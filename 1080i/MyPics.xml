@@ -20,7 +20,7 @@
 			<param name="title" value="$LOCALIZE[1]"/>
 			<param name="sub" value="$INFO[Container.FolderName]"/>
 			<param name="extra" value="Misc_Extra_Pictures"/>
-			<param name="hide" value="Control.IsVisible(519)"/>
+			<param name="hide" value="[Control.IsVisible(519) + Skin.HasSetting(aeon.fglass)]"/>
 			<param name="subnav_w" value="1080"/>
 			<param name="count" value="false"/>
 		</include>

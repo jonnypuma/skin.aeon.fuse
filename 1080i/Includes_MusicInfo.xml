@@ -490,7 +490,7 @@
 				<top>3</top>
 				<width>1000</width>
 				<height>64</height>
-				<texture border="20" colordiffuse="$VAR[AG_Accent]">$VAR[Aeon_TexCard16]</texture>
+				<texture border="20" colordiffuse="$VAR[AG_FocusFill]">$VAR[Aeon_TexCard16]</texture>
 				<visible>$PARAM[focused] + Control.HasFocus(50)</visible>
 			</control>
 			<!-- track number / album cover -->
@@ -510,7 +510,7 @@
 				<width>50</width>
 				<height>70</height>
 				<font>lb_ui_22_semibold</font>
-				<textcolor>$VAR[AG_OnAccent]</textcolor>
+				<textcolor>$VAR[AG_FocusInk]</textcolor>
 				<label>$INFO[ListItem.TrackNumber]</label>
 				<visible>String.IsEqual(ListItem.DBType,song) + $PARAM[focused] + Control.HasFocus(50)</visible>
 			</control>
@@ -560,7 +560,7 @@
 				<width>760</width>
 				<height>70</height>
 				<font>lb_ui_24_semibold</font>
-				<textcolor>$VAR[AG_OnAccent]</textcolor>
+				<textcolor>$VAR[AG_FocusInk]</textcolor>
 				<scroll>true</scroll>
 				<label>$VAR[MusInfo_RowTitle]</label>
 				<visible>$PARAM[focused] + Control.HasFocus(50)</visible>
@@ -584,7 +584,7 @@
 				<height>70</height>
 				<align>right</align>
 				<font>lb_ui_22_semibold</font>
-				<textcolor>$VAR[AG_OnAccent]</textcolor>
+				<textcolor>$VAR[AG_FocusInk]</textcolor>
 				<label>$VAR[MusInfo_RowRight]</label>
 				<visible>$PARAM[focused] + Control.HasFocus(50)</visible>
 			</control>

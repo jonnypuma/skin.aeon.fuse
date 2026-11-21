@@ -876,7 +876,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>lb_cap_20</font>
-						<textcolor>$VAR[Aeon_StripFocusTxt_L]</textcolor><selectedcolor>$VAR[Aeon_StripFocusTxt_L]</selectedcolor>
+						<textcolor>$VAR[FGS_StripInk_L]</textcolor><selectedcolor>$VAR[Aeon_StripFocusTxt_L]</selectedcolor>
 						<label>$INFO[ListItem.Label]</label>
 						<visible>Control.HasFocus(5102)</visible>
 					</control>

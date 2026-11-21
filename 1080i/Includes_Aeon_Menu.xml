@@ -65,27 +65,7 @@
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id])</visible>
 				<animation effect="fade" start="0" end="100" time="200">Visible</animation>
 				<include>Aeon_LandFocusAll</include><!-- 0.56.20 system_screen -->
-				<control type="image">
-					<left>360</left>
-					<top>0</top>
-					<width>1200</width>
-					<height>1</height>
-					<texture colordiffuse="44ffffff">common/white.png</texture>
-				</control>
-				<control type="image">
-					<left>360</left>
-					<top>99</top>
-					<width>1200</width>
-					<height>1</height>
-					<texture colordiffuse="44ffffff">common/white.png</texture>
-				</control>
-				<control type="image">
-					<left>808</left>
-					<top>0</top>
-					<width>5</width>
-					<height>100</height>
-					<texture colordiffuse="aeon_white">common/white.png</texture>
-				</control>
+				<control type="image"><!-- 0.56.56 sysfrost: the Aeon Glass frosted focus --><left>360</left><top>0</top><width>1200</width><height>100</height><texture colordiffuse="ffffffff">common/aeon_row_glass.png</texture></control>
 			</control>
 			<!-- icon (dim) / (bright) -->
 			<control type="image">
@@ -356,18 +336,18 @@
 	</include>
 	<!-- Left settings strip (dialogs 1160, 1166): 80 px icon column, coloured boxes top and bottom like the A-Z strip -->
 	<include name="Aeon_StripFrame">
-		<control type="image"><left>0</left><top>0</top><width>80</width><height>1080</height><texture colordiffuse="$VAR[Aeon_StripBg]">$VAR[FG_Rail80]</texture><visible>!$EXP[Aeon_FGlass] | ![Window.IsActive(1160) | Window.IsActive(1166)]</visible></control>
+		<control type="image"><left>0</left><top>0</top><width>80</width><height>1080</height><texture colordiffuse="$VAR[Aeon_StripBg]">$VAR[FG_Rail80]</texture><visible>!$EXP[Aeon_FGlass] | ![Window.IsActive(1160) | Window.IsActive(1166)]</visible></control><control type="image"><left>79</left><top>0</top><width>1</width><height>1080</height><texture colordiffuse="24ffffff">common/white.png</texture><visible>$EXP[FGS] + ![Window.IsActive(1160) | Window.IsActive(1166)]</visible></control>
 		<control type="image"><left>0</left><top>0</top><width>80</width><height>108</height><texture colordiffuse="$VAR[Aeon_BoxCol]">$VAR[FG_BoxTex]</texture></control>
 		<include content="Aeon_BoxFan"><param name="box" value="tl80"/></include>
-		<control type="image"><left>12</left><top>26</top><width>56</width><height>56</height><texture colordiffuse="fg_sel">fg/circle.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
-		<control type="image"><left>12</left><top>998</top><width>56</width><height>56</height><texture colordiffuse="fg_sel">fg/circle.png</texture><visible>$EXP[Aeon_FGlass] + Player.HasAudio + !Window.IsActive(1160)</visible></control>
+		<control type="image"><left>12</left><top>26</top><width>56</width><height>56</height><texture colordiffuse="fg_sel">$VAR[FGS_StripDot]</texture><visible>$EXP[Aeon_FGlass]</visible></control>
+		<control type="image"><left>12</left><top>998</top><width>56</width><height>56</height><texture colordiffuse="fg_sel">$VAR[FGS_StripDot]</texture><visible>$EXP[Aeon_FGlass] + Player.HasAudio + !Window.IsActive(1160)</visible></control>
 		<!-- open dialog (1160 / 1166) in Fused Glass: the rail grows into a frosted panel -->
 		
 		
-		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="lib_x_deep">fg/r32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)]</visible></control>
-		<control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><aspectratio>stretch</aspectratio><fadetime>300</fadetime><texture background="true" diffuse="fg/bmp_8_8_444_1064_32.png" colordiffuse="$VAR[Aeon_VFanAlphaG]">$INFO[Window(Home).Property(aeon.blur)]</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)] + $EXP[FG_PanelBlur]</visible></control>
-		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="$VAR[FG_MenuPanel]">fg/r32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)]</visible></control>
-		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="$VAR[FG_EdgeM]">fg/e32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)]</visible></control>
+		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="lib_x_deep">fg/r32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)] + !$EXP[FGS]</visible></control>
+		<control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><aspectratio>stretch</aspectratio><fadetime>300</fadetime><texture background="true" diffuse="fg/bmp_8_8_444_1064_32.png" colordiffuse="$VAR[Aeon_VFanAlphaG]">$INFO[Window(Home).Property(aeon.blur)]</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)] + !$EXP[FGS] + $EXP[FG_PanelBlur]</visible></control>
+		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="$VAR[FG_MenuPanel]">fg/r32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)] + !$EXP[FGS]</visible></control>
+		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="$VAR[FG_EdgeM]">fg/e32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)] + !$EXP[FGS]</visible></control><control type="group"><!-- 0.56.56 fgsstrip --><visible>$EXP[FGS] + [Window.IsActive(1160) | Window.IsActive(1166)]</visible><control type="image"><left>0</left><top>0</top><width>452</width><height>1080</height><texture colordiffuse="lib_x_deep">common/white.png</texture></control><control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><aspectratio>stretch</aspectratio><fadetime>300</fadetime><texture background="true" diffuse="fg/bmp_0_0_452_1080_0.png" colordiffuse="$VAR[Aeon_VFanAlphaG]">$INFO[Window(Home).Property(aeon.blur)]</texture><visible>$EXP[FG_PanelBlur]</visible></control><control type="image"><left>0</left><top>0</top><width>452</width><height>1080</height><texture colordiffuse="$VAR[FG_MenuPanel]">common/white.png</texture></control><control type="image"><left>452</left><top>0</top><width>1</width><height>1080</height><texture colordiffuse="24ffffff">common/white.png</texture></control></control>
 		<control type="image"><left>18</left><top>32</top><width>44</width><height>44</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">$VAR[Aeon_StripSectionIcon]</texture></control>
 		<control type="image"><left>0</left><top>972</top><width>80</width><height>108</height><texture colordiffuse="$VAR[Aeon_BoxCol]">$VAR[FG_BoxTex]</texture></control>
 		<include content="Aeon_BoxFan"><param name="box" value="bl80"/></include>
@@ -378,18 +358,18 @@
 	</include>
 	<!-- Aeon_StripFrame_L: the library windows' copy of Aeon_StripFrame (lib_ colours: palette for menus / library / both, 0.40.4) -->
 	<include name="Aeon_StripFrame_L">
-		<control type="image"><left>0</left><top>0</top><width>80</width><height>1080</height><texture colordiffuse="$VAR[Aeon_StripBg_L]">$VAR[FG_Rail80]</texture><visible>!$EXP[Aeon_FGlass] | ![Window.IsActive(1160) | Window.IsActive(1166)]</visible></control>
+		<control type="image"><left>0</left><top>0</top><width>80</width><height>1080</height><texture colordiffuse="$VAR[Aeon_StripBg_L]">$VAR[FG_Rail80]</texture><visible>!$EXP[Aeon_FGlass] | ![Window.IsActive(1160) | Window.IsActive(1166)]</visible></control><control type="image"><left>79</left><top>0</top><width>1</width><height>1080</height><texture colordiffuse="24ffffff">common/white.png</texture><visible>$EXP[FGS] + ![Window.IsActive(1160) | Window.IsActive(1166)]</visible></control>
 		<control type="image"><left>0</left><top>0</top><width>80</width><height>108</height><texture colordiffuse="$VAR[Aeon_BoxCol_L]">$VAR[FG_BoxTex]</texture></control>
 		<include content="Aeon_BoxFan"><param name="box" value="tl80"/></include>
-		<control type="image"><left>12</left><top>26</top><width>56</width><height>56</height><texture colordiffuse="fg_sel">fg/circle.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
-		<control type="image"><left>12</left><top>998</top><width>56</width><height>56</height><texture colordiffuse="fg_sel">fg/circle.png</texture><visible>$EXP[Aeon_FGlass] + Player.HasAudio + !Window.IsActive(1160)</visible></control>
+		<control type="image"><left>12</left><top>26</top><width>56</width><height>56</height><texture colordiffuse="fg_sel">$VAR[FGS_StripDot]</texture><visible>$EXP[Aeon_FGlass]</visible></control>
+		<control type="image"><left>12</left><top>998</top><width>56</width><height>56</height><texture colordiffuse="fg_sel">$VAR[FGS_StripDot]</texture><visible>$EXP[Aeon_FGlass] + Player.HasAudio + !Window.IsActive(1160)</visible></control>
 		<!-- open dialog (1160 / 1166) in Fused Glass: the rail grows into a frosted panel -->
 		
 		
-		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="lib_x_deep">fg/r32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)]</visible></control>
-		<control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><aspectratio>stretch</aspectratio><fadetime>300</fadetime><texture background="true" diffuse="fg/bmp_8_8_444_1064_32.png" colordiffuse="$VAR[Aeon_VFanAlphaG]">$INFO[Window(Home).Property(aeon.blur)]</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)] + $EXP[FG_PanelBlur]</visible></control>
-		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="$VAR[FG_MenuPanel]">fg/r32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)]</visible></control>
-		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="$VAR[FG_EdgeM]">fg/e32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)]</visible></control>
+		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="lib_x_deep">fg/r32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)] + !$EXP[FGS]</visible></control>
+		<control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><aspectratio>stretch</aspectratio><fadetime>300</fadetime><texture background="true" diffuse="fg/bmp_8_8_444_1064_32.png" colordiffuse="$VAR[Aeon_VFanAlphaG]">$INFO[Window(Home).Property(aeon.blur)]</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)] + !$EXP[FGS] + $EXP[FG_PanelBlur]</visible></control>
+		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="$VAR[FG_MenuPanel]">fg/r32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)] + !$EXP[FGS]</visible></control>
+		<control type="image"><left>8</left><top>8</top><width>444</width><height>1064</height><texture border="32" colordiffuse="$VAR[FG_EdgeM]">fg/e32.png</texture><visible>$EXP[Aeon_FGlass] + [Window.IsActive(1160) | Window.IsActive(1166)] + !$EXP[FGS]</visible></control><control type="group"><!-- 0.56.56 fgsstrip --><visible>$EXP[FGS] + [Window.IsActive(1160) | Window.IsActive(1166)]</visible><control type="image"><left>0</left><top>0</top><width>452</width><height>1080</height><texture colordiffuse="lib_x_deep">common/white.png</texture></control><control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><aspectratio>stretch</aspectratio><fadetime>300</fadetime><texture background="true" diffuse="fg/bmp_0_0_452_1080_0.png" colordiffuse="$VAR[Aeon_VFanAlphaG]">$INFO[Window(Home).Property(aeon.blur)]</texture><visible>$EXP[FG_PanelBlur]</visible></control><control type="image"><left>0</left><top>0</top><width>452</width><height>1080</height><texture colordiffuse="$VAR[FG_MenuPanel]">common/white.png</texture></control><control type="image"><left>452</left><top>0</top><width>1</width><height>1080</height><texture colordiffuse="24ffffff">common/white.png</texture></control></control>
 		<control type="image"><left>18</left><top>32</top><width>44</width><height>44</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">$VAR[Aeon_StripSectionIcon]</texture></control>
 		<control type="image"><left>0</left><top>972</top><width>80</width><height>108</height><texture colordiffuse="$VAR[Aeon_BoxCol_L]">$VAR[FG_BoxTex]</texture></control>
 		<include content="Aeon_BoxFan"><param name="box" value="bl80"/></include>
@@ -423,13 +403,13 @@
 			<control type="group">
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id])</visible>
 				<control type="image"><left>0</left><top>0</top><width>420</width><height>80</height><texture colordiffuse="$VAR[Aeon_StripFocusBox]">common/white.png</texture><animation effect="zoom" start="19,100" end="100,100" center="0,0" time="200" tween="cubic" easing="out" condition="!Skin.HasSetting(aeon.reducemotion)">Focus</animation><visible>!$EXP[Aeon_FGlass]</visible></control>
-				<control type="image"><left>20</left><top>8</top><width>420</width><height>64</height><texture border="16" colordiffuse="$VAR[Aeon_StripFocusBox]">fg/r16.png</texture><animation effect="zoom" start="19,100" end="100,100" center="0,0" time="200" tween="cubic" easing="out" condition="!Skin.HasSetting(aeon.reducemotion)">Focus</animation><visible>$EXP[Aeon_FGlass]</visible></control>
-				<control type="image"><left>24</left><top>24</top><width>32</width><height>32</height><aspectratio>keep</aspectratio><texture colordiffuse="$VAR[Aeon_StripFocusTxt]">$INFO[ListItem.Icon]</texture></control>
+				<control type="image"><left>20</left><top>8</top><width>420</width><height>64</height><visible>!$EXP[FGS]</visible><texture border="16" colordiffuse="$VAR[Aeon_StripFocusBox]">fg/r16.png</texture><animation effect="zoom" start="19,100" end="100,100" center="0,0" time="200" tween="cubic" easing="out" condition="!Skin.HasSetting(aeon.reducemotion)">Focus</animation><visible>$EXP[Aeon_FGlass]</visible></control><control type="image"><!-- 0.56.56 fgsstrip --><left>0</left><top>0</top><width>452</width><height>80</height><texture border="20" colordiffuse="ffffffff">fg/fgs_bar_dk.png</texture><visible>$EXP[FGS]</visible></control>
+				<control type="image"><left>24</left><top>24</top><width>32</width><height>32</height><aspectratio>keep</aspectratio><texture colordiffuse="$VAR[FGS_StripInk]">$INFO[ListItem.Icon]</texture></control>
 				<control type="group">
 					<animation effect="fade" start="0" end="100" delay="80" time="150">Focus</animation>
-					<control type="label"><left>96</left><top>14</top><width>300</width><height>26</height><align>right</align><font>lb_cap_20</font><textcolor>$VAR[Aeon_StripFocusTxt]</textcolor><selectedcolor>$VAR[Aeon_StripFocusTxt]</selectedcolor><label>[UPPERCASE]$INFO[ListItem.Label][/UPPERCASE]</label><visible>!String.IsEmpty(ListItem.Label2)</visible></control>
-					<control type="label"><left>96</left><top>38</top><width>300</width><height>30</height><align>right</align><font>lb_small_20_bold</font><textcolor>$VAR[Aeon_StripFocusTxt]</textcolor><selectedcolor>$VAR[Aeon_StripFocusTxt]</selectedcolor><label>[UPPERCASE]$INFO[ListItem.Label2][/UPPERCASE]</label><visible>!String.IsEmpty(ListItem.Label2)</visible></control>
-					<control type="label"><left>96</left><top>0</top><width>300</width><height>80</height><align>right</align><aligny>center</aligny><font>lb_small_20_bold</font><textcolor>$VAR[Aeon_StripFocusTxt]</textcolor><selectedcolor>$VAR[Aeon_StripFocusTxt]</selectedcolor><label>[UPPERCASE]$INFO[ListItem.Label][/UPPERCASE]</label><visible>String.IsEmpty(ListItem.Label2)</visible></control>
+					<control type="label"><left>96</left><top>14</top><width>300</width><height>26</height><align>right</align><font>lb_cap_20</font><textcolor>$VAR[FGS_StripInk]</textcolor><selectedcolor>$VAR[FGS_StripInk]</selectedcolor><label>[UPPERCASE]$INFO[ListItem.Label][/UPPERCASE]</label><visible>!String.IsEmpty(ListItem.Label2)</visible></control>
+					<control type="label"><left>96</left><top>38</top><width>300</width><height>30</height><align>right</align><font>lb_small_20_bold</font><textcolor>$VAR[FGS_StripInk]</textcolor><selectedcolor>$VAR[FGS_StripInk]</selectedcolor><label>[UPPERCASE]$INFO[ListItem.Label2][/UPPERCASE]</label><visible>!String.IsEmpty(ListItem.Label2)</visible></control>
+					<control type="label"><left>96</left><top>0</top><width>300</width><height>80</height><align>right</align><aligny>center</aligny><font>lb_small_20_bold</font><textcolor>$VAR[FGS_StripInk]</textcolor><selectedcolor>$VAR[FGS_StripInk]</selectedcolor><label>[UPPERCASE]$INFO[ListItem.Label][/UPPERCASE]</label><visible>String.IsEmpty(ListItem.Label2)</visible></control>
 				</control>
 			</control>
 		</definition>

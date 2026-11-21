@@ -1411,7 +1411,7 @@
 		<param name="scroll">true</param>
 		<definition>
 			<control type="image"><left>0</left><top>0</top><width>60</width><height>1080</height><texture colordiffuse="$VAR[Aeon_StripBg]">$VAR[FG_Rail60]</texture><visible>!$EXP[Aeon_VGlass]</visible></control>
-			<control type="image"><left>0</left><top>0</top><width>60</width><height>1080</height><texture colordiffuse="$VAR[FG_GlassNavCol]">$VAR[FG_Rail60]</texture><visible>$EXP[Aeon_VGlass]</visible></control>
+			<control type="image"><left>0</left><top>0</top><width>60</width><height>1080</height><texture colordiffuse="$VAR[FG_GlassNavCol]">$VAR[FG_Rail60]</texture><visible>$EXP[Aeon_VGlass]</visible></control><control type="image"><!-- 0.56.56 fgsstrip --><left>0</left><top>0</top><width>1</width><height>1080</height><texture colordiffuse="24ffffff">common/white.png</texture><visible>$EXP[FGS]</visible></control>
 			<control type="image"><left>0</left><top>0</top><width>60</width><height>108</height><texture colordiffuse="$VAR[Aeon_BoxCol]">$VAR[FG_BoxTex]</texture><visible>!$EXP[Aeon_VGlass]</visible></control>
 			<include content="Aeon_BoxFan"><param name="box" value="tl60"/><param name="vis" value="!$EXP[Aeon_VGlass]"/></include>
 			<control type="label"><left>0</left><top>16</top><width>60</width><height>40</height><align>center</align><font>lb_ui_24_semibold</font><textcolor>ffffffff</textcolor><selectedcolor>ffffffff</selectedcolor><label>$INFO[System.Time(HH)]</label><visible>!$EXP[Aeon_VGlass]</visible></control>

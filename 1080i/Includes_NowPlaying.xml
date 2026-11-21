@@ -294,17 +294,10 @@
 			<!-- last song -->
 			<control type="group">
 				<visible>!MusicPlayer.HasNext</visible>
-				<control type="image">
-					<left>40</left>
-					<top>68</top>
-					<width>64</width>
-					<height>64</height>
-					<texture colordiffuse="$VAR[AG_AccentText]">$VAR[AG_MoodIcon]</texture>
-				</control>
 				<control type="label">
-					<left>136</left>
+					<left>40</left>
 					<top>56</top>
-					<width>1400</width>
+					<width>1496</width>
 					<height>48</height>
 					<font>pl_serif_34</font>
 					<textcolor>$VAR[AG_Ink]</textcolor>

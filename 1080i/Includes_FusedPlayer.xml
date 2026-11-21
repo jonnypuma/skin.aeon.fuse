@@ -1083,12 +1083,6 @@
 				<orientation>horizontal</orientation>
 				<itemgap>14</itemgap>
 				<usecontrolcoords>true</usecontrolcoords>
-				<control type="image">
-					<top>39</top>
-					<width>30</width>
-					<height>30</height>
-					<texture colordiffuse="ffffffff">$VAR[AG_MoodIcon]</texture>
-				</control>
 				<control type="label">
 					<width max="740">auto</width>
 					<height>108</height>
@@ -1114,6 +1108,8 @@
 				</control>
 			</control>
 
+			<!-- 0.56.56 osddisc: the disc behind the poster, peeking out above it -->
+			<control type="image"><left>70</left><top>500</top><width>180</width><height>180</height><aspectratio>keep</aspectratio><fadetime>300</fadetime><texture background="true">$INFO[Player.Art(discart)]</texture><animation effect="rotate" end="-360" center="auto" time="24000" loop="true" reversible="false" condition="Player.Playing">Conditional</animation><visible>!$EXP[Aeon_FGlass] + !String.IsEmpty(Player.Art(discart))</visible></control>
 			<!-- poster: the season's, the show's when the season has none, else the film's -->
 			<control type="image">
 				<left>60</left>
@@ -1157,12 +1153,6 @@
 				<align>right</align>
 				<itemgap>10</itemgap>
 				<usecontrolcoords>true</usecontrolcoords>
-				<control type="image">
-					<top>8</top>
-					<width>24</width>
-					<height>24</height>
-					<texture colordiffuse="ffffffff">$VAR[AG_MoodIcon]</texture>
-				</control>
 				<control type="label">
 					<width max="760">auto</width>
 					<height>40</height>

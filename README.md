@@ -10,9 +10,24 @@ This skin is an attempt to merge the design ideas and style of Aeon 2 concept sk
 
 Aeon Fuse brings together the look of Aeon 2 and ideas from Arctic Fuse (hence the name). It was called Glass Aeon up to version 0.26.0; from 0.27.0 the skin is skin.aeon.fuse and its screensaver screensaver.aeon.fuse (the helper keeps its id script.aeon.helper, the waveform visualisation visualization.aeonwave).
 
-A Kodi skin: Glass, restyled after the Aeon 2 concept. Three looks (the solid **Aeon** theme with 51 palettes, the
-frosted **Glass** theme, and **Fused Glass**, its redesign with rounded frosted panels and white focus, in progress), library views built around the Aeon 2 list and walls, a Home screen with a spotlight and
-widget rows, and its own screensaver.
+A Kodi skin: Glass, restyled after the Aeon 2 concept, with library views built around the Aeon 2 list and walls, a
+Home screen with a spotlight and widget rows, and its own screensaver. Four looks, each with its own design language:
+
+- **Aeon**: solid panels with hard edges and corners that meet, a white rectangular focus bar, 51 palettes. Four menu
+  styles: Mosaic, Ledger, Bridge (the default) and Tab slab.
+- **Aeon Glass**: Aeon's hard edges everywhere, on frosted glass panels with a frosted rectangular focus bar and white
+  text; never rounded, never a white bar. The same glass at every hour: the base skin's time-of-day moods (morning,
+  afternoon, evening and night colours) were removed in 0.56.56. The same four menu styles.
+- **Fused Glass**: rounded frosted panels and a white focus bar, in the Dark, Clear or Frost material.
+- **Fusion**: the Fused Glass theme with the Fusion style, a mix of rounded artwork and hard-edged menus, buttons and
+  bars (1 px frame lines, a dark focus bar with white text, capitals). Live TV has its own Fusion pages: Channels as a
+  ledger with a Now / Next strip, and a Guide with square cells, a gold edge on what is on now and a small pill with
+  the current time above the now line. It was called "Fused Glass style" before 0.56.56.
+
+The screensaver, widgets, spotlights, start-up splash and setup wizard are the same in every look.
+
+Fuse, the fifth menu style for Aeon and Aeon Glass, was removed in 0.56.56: a skin set to it switches to Bridge, the
+default style, on the first start after the update.
 
 ## Screenshots
 
@@ -61,7 +76,7 @@ All taken on a CoreELEC box with the skin as built. Click a picture for the full
 | Add-on | What it does |
 | --- | --- |
 | `skin.aeon.fuse` — Aeon Fuse | The skin. |
-| `script.aeon.helper` — Aeon Fuse Helper | Required. Library counts, ratings, artwork colours, fonts, the context menu items, the Planner list, memory hand-back on small Linux boxes, the setup wizard's finishing step. |
+| `script.aeon.helper` — Aeon Fuse Helper | Required (0.3.128 or newer). Library counts, ratings, artwork colours, fonts, the context menu items, the Planner list, the TV guide's day chips and current time pill, the start-up splash backdrops (family-rated films and shows only), memory hand-back on small Linux boxes, the setup wizard's finishing step. |
 | `screensaver.aeon.fuse` — Aeon Fuse Screensaver | Optional. The skin's screensaver (library slides with zoom and slide, now playing). |
 | `visualization.aeonwave.<platform>` — Aeon Fuse Waveform Visualizer | Optional. The thin waveform on the Now playing card. One add-on per platform, from the Skippy Repo: `linux-arm64` (64-bit ARM, OpenGL ES: CoreELEC / LibreELEC 64-bit, Raspberry Pi 4/5), `linux-armv7` (32-bit ARM, OpenGL ES: 32-bit LibreELEC / CoreELEC images), `linux-x86_64` (x86-64 Linux, OpenGL: desktop Linux, LibreELEC Generic), `windows-x64` (Kodi for Windows, DirectX 11; it also fixes the stock Waveform drawing at twice the offset and width there). The Recommended add-ons list installs the one for the device. Source and build script: <https://github.com/jonnypuma/visualization.aeonwave> (folder `source/`). |
 
@@ -126,8 +141,8 @@ Interface > Regional > Language; a text missing from a language shows in English
 ## First start
 
 A setup wizard opens on Home the first time. It starts with the credits, then asks for the library backdrop (and, with
-Neutral, a palette), the skin theme, the menu theme (the theme's own menus or Fuse), the Home menu items, the Home
-menu position and spotlight, the corner boxes, watched indicators, titles or logos, media info, extra fanart, spoilers,
+Neutral, a palette), the skin theme, the Skin style (Mosaic, Ledger, Bridge or Tab slab in Aeon and Aeon Glass; Fused Glass or Fusion in
+Fused Glass), the Home menu items, the Home menu position and spotlight, the corner boxes, watched indicators, titles or logos, media info, extra fanart, spoilers,
 motion and (on Linux boxes) memory hand-back, each with a preview. Run it again any time from
 Skin settings > Motion, memory, reset > Setup wizard.
 
@@ -152,7 +167,7 @@ The ten lyric fonts of the Words lyrics style (`fonts/lyrics/`) are the ones Est
 the SIL Open Font License or Apache 2.0, five free fonts under their authors' own terms; each is listed with its author
 and terms in `fonts/lyrics/README-lyrics-fonts.txt`.
 The optional Home menu icons in `media/icons/af3/` (one of them, `arrows-left-right.png`, is also the File manager's
-two-way arrow in the Aeon look) come unchanged from Arctic Fuse 3 by jurialmunkey and stay under its Creative Commons
+two-way arrow in the Aeon, Aeon Glass and Fused Glass looks) come unchanged from Arctic Fuse 3 by jurialmunkey and stay under its Creative Commons
 BY-NC-SA 4.0 licence (see `media/icons/af3/LICENSE.txt`).
 The four pictures behind the Skin settings preview cards (`media/previews/clear_*.jpg`) are smaller copies of pictures
 from Skin Backgrounds - Clear Design by Orna Post and Benny Buchnik and stay under its Creative Commons BY-SA 3.0 US

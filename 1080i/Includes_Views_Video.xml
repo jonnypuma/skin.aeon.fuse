@@ -378,7 +378,7 @@
 		<param name="visible">true</param>
 		<param name="aspect">scale</param>
 		<param name="fade">0</param>
-		<param name="round">Skin.HasSetting(aeon.vglass)</param><!-- 0.56.20 fuse_survey: the information page passes Aeon + Fuse too -->
+		<param name="round">Skin.HasSetting(aeon.fglass)</param><!-- 0.56.20 fuse_survey: the information page passes Aeon + Fuse too -->
 		<definition>
 			<control type="image">
 				<left>0</left>
@@ -539,7 +539,16 @@
 			<height>150</height>
 			<texture border="0,0,0,0" diffuse="aeon/mask_fade_card.png" colordiffuse="$VAR[AG_Surface_L]">aeon/fade_bottom_150.png</texture>
 			<visible>!$EXP[VidView_Wide]</visible>
-		</control>
+		<visible>Skin.HasSetting(aeon.fglass)</visible><!-- sqmask -->
+</control><control type="image">
+			<left>vv_card_x</left>
+			<top>866</top>
+			<width>vv_card_w</width>
+			<height>150</height>
+			<texture border="0,0,0,0" diffuse="aeon/mask_fade_card_sq.png" colordiffuse="$VAR[AG_Surface_L]">aeon/fade_bottom_150.png</texture>
+			<visible>!$EXP[VidView_Wide]</visible>
+		<visible>!Skin.HasSetting(aeon.fglass)</visible><!-- sqmask: square twin -->
+</control>
 		<control type="image">
 			<left>page_margin</left>
 			<top>866</top>
@@ -547,7 +556,16 @@
 			<height>150</height>
 			<texture diffuse="aeon/mask_fade_wide.png" colordiffuse="$VAR[AG_Surface_L]">aeon/fade_bottom_150.png</texture>
 			<visible>$EXP[VidView_WideFade]</visible>
-		</control>
+		<visible>Skin.HasSetting(aeon.fglass)</visible><!-- sqmask -->
+</control><control type="image">
+			<left>page_margin</left>
+			<top>866</top>
+			<width>page_width</width>
+			<height>150</height>
+			<texture diffuse="aeon/mask_fade_wide_sq.png" colordiffuse="$VAR[AG_Surface_L]">aeon/fade_bottom_150.png</texture>
+			<visible>$EXP[VidView_WideFade]</visible>
+		<visible>!Skin.HasSetting(aeon.fglass)</visible><!-- sqmask: square twin -->
+</control>
 	</include>
 
 	<!-- Card header: title + caption on the left, filter / sort / view pills on the right -->
@@ -902,8 +920,7 @@
 	</include>
 	<variable name="VidView_WhenIcon">
 		<value condition="!String.IsEmpty(ListItem.Property(aeon.missing))">aeon/icons/clock.png</value>
-		<value condition="$EXP[VidView_IsPlayable] + [$EXP[AG_IsNight] | $EXP[AG_IsEvening]]">aeon/icons/moon.png</value>
-		<value condition="$EXP[VidView_IsPlayable]">aeon/icons/sun.png</value>
+		<value condition="$EXP[VidView_IsPlayable]">aeon/icons/moon.png</value>
 		<value>aeon/icons/nextup.png</value>
 	</variable>
 	<variable name="VidView_WhenHeading">

@@ -56,7 +56,16 @@
 			<height>150</height>
 			<texture diffuse="aeon/mask_fade_card.png" colordiffuse="$VAR[AG_Surface_L]">aeon/fade_bottom_150.png</texture>
 			<visible>!$EXP[MusicView_Wide]</visible>
-		</control>
+		<visible>Skin.HasSetting(aeon.fglass)</visible><!-- sqmask -->
+</control><control type="image">
+			<left>vv_card_x</left>
+			<top>866</top>
+			<width>vv_card_w</width>
+			<height>150</height>
+			<texture diffuse="aeon/mask_fade_card_sq.png" colordiffuse="$VAR[AG_Surface_L]">aeon/fade_bottom_150.png</texture>
+			<visible>!$EXP[MusicView_Wide]</visible>
+		<visible>!Skin.HasSetting(aeon.fglass)</visible><!-- sqmask: square twin -->
+</control>
 		<control type="image">
 			<left>page_margin</left>
 			<top>866</top>
@@ -64,7 +73,16 @@
 			<height>150</height>
 			<texture diffuse="aeon/mask_fade_wide.png" colordiffuse="$VAR[AG_Surface_L]">aeon/fade_bottom_150.png</texture>
 			<visible>Control.IsVisible(508)</visible>
-		</control>
+		<visible>Skin.HasSetting(aeon.fglass)</visible><!-- sqmask -->
+</control><control type="image">
+			<left>page_margin</left>
+			<top>866</top>
+			<width>page_width</width>
+			<height>150</height>
+			<texture diffuse="aeon/mask_fade_wide_sq.png" colordiffuse="$VAR[AG_Surface_L]">aeon/fade_bottom_150.png</texture>
+			<visible>Control.IsVisible(508)</visible>
+		<visible>!Skin.HasSetting(aeon.fglass)</visible><!-- sqmask: square twin -->
+</control>
 		<!-- empty folder -->
 		<control type="group">
 			<left>720</left>

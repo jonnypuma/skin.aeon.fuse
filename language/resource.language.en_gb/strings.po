@@ -1977,10 +1977,6 @@ msgctxt "#31460"
 msgid "For now"
 msgstr ""
 
-msgctxt "#31461"
-msgid "Kept all day"
-msgstr ""
-
 msgctxt "#31462"
 msgid "Past midnight"
 msgstr ""
@@ -2987,26 +2983,6 @@ msgstr ""
 
 msgctxt "#31732"
 msgid "Home menu"
-msgstr ""
-
-msgctxt "#31733"
-msgid "Auto"
-msgstr ""
-
-msgctxt "#31734"
-msgid "Morning"
-msgstr ""
-
-msgctxt "#31735"
-msgid "Afternoon"
-msgstr ""
-
-msgctxt "#31736"
-msgid "Evening"
-msgstr ""
-
-msgctxt "#31737"
-msgid "Night"
 msgstr ""
 
 msgctxt "#31738"
@@ -4605,10 +4581,6 @@ msgctxt "#32149"
 msgid "by"
 msgstr ""
 
-msgctxt "#32150"
-msgid "now"
-msgstr ""
-
 msgctxt "#32151"
 msgid "night"
 msgstr ""
@@ -5810,11 +5782,11 @@ msgid "Tab slab"
 msgstr ""
 
 msgctxt "#32456"
-msgid "How the menus join their boxes: Mosaic, Ledger, Bridge or Tab slab. Fuse uses rounded cards and needs Kodi to start again."
+msgid "How the menus join their boxes: Mosaic, Ledger, Bridge or Tab slab."
 msgstr ""
 
 msgctxt "#32457"
-msgid "Aeon Glass keeps its own menus. Fuse uses rounded cards and needs Kodi to start again."
+msgid "Aeon Glass keeps its own menus."
 msgstr ""
 
 msgctxt "#32458"
@@ -6282,7 +6254,7 @@ msgid "Dark"
 msgstr ""
 
 msgctxt "#32574"
-msgid "Dark: dark panels. Clear: thin glass that shows more of the backdrop. Frost: light frosted glass over the blurred backdrop. Fused Glass: the System screen's menus, full screen with thin rules and a white bar on the row in focus; Kodi starts again."
+msgid "Dark: dark panels. Clear: thin glass that shows more of the backdrop. Frost: light frosted glass over the blurred backdrop. Fusion: the System screen's menus, full screen with thin rules and a white bar on the row in focus; Kodi starts again."
 msgstr ""
 
 msgctxt "#32575"
@@ -6706,7 +6678,7 @@ msgid "Screen"
 msgstr ""
 
 msgctxt "#32691"
-msgid "Menus and dialogs in the Fused Glass style. Fanart: the item's fanart behind them. Screen: the screen they opened on, dimmed."
+msgid "Menus and dialogs in Fusion. Fanart: the item's fanart behind them. Screen: the screen they opened on, dimmed."
 msgstr ""
 
 msgctxt "#32692"
@@ -6718,7 +6690,7 @@ msgid "OK chooses  ·  Back closes"
 msgstr ""
 
 msgctxt "#32694"
-msgid "Its own library views and menus: rounded glass cards with soft shadows float over the artwork, in Dark, Clear, Frost or the Fused Glass style."
+msgid "Its own library views and menus: rounded glass cards with soft shadows float over the artwork, in Dark, Clear, Frost or Fusion."
 msgstr ""
 
 msgctxt "#32695"
@@ -7211,4 +7183,8 @@ msgstr ""
 
 msgctxt "#32820"
 msgid "CoreELEC only"
+msgstr ""
+
+msgctxt "#32821"
+msgid "Fusion"
 msgstr ""

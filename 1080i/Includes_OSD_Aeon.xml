@@ -151,12 +151,6 @@
 					<align>right</align>
 					<itemgap>10</itemgap>
 					<usecontrolcoords>true</usecontrolcoords>
-					<control type="image">
-						<top>7</top>
-						<width>26</width>
-						<height>26</height>
-						<texture colordiffuse="$VAR[AG_AccentText]">$VAR[AG_MoodIcon]</texture>
-					</control>
 					<control type="label">
 						<width max="640">auto</width>
 						<height>40</height>
@@ -237,7 +231,7 @@
 				<top>0</top>
 				<width>dlosd_track_w</width>
 				<height>12</height>
-				<texture border="6,0,6,0" colordiffuse="$VAR[AG_Line2]">aeon/track_12.png</texture>
+				<texture border="6,0,6,0" colordiffuse="$VAR[AG_Line2]">aeon/track_12_sq.png</texture>
 				<visible>!$EXP[Aeon_FGlass]</visible>
 			</control>
 			<control type="progress">
@@ -247,8 +241,8 @@
 				<height>12</height>
 				<info>Player.ProgressCache</info>
 				<visible>!$EXP[Aeon_FGlass]</visible>
-				<texturebg border="6,0,6,0" colordiffuse="clear">aeon/track_12.png</texturebg>
-				<midtexture subpixel="true" border="6,0,6,0" colordiffuse="$VAR[AG_Line2]">aeon/track_12.png</midtexture>
+				<texturebg border="6,0,6,0" colordiffuse="clear">aeon/track_12_sq.png</texturebg>
+				<midtexture subpixel="true" border="6,0,6,0" colordiffuse="$VAR[AG_Line2]">aeon/track_12_sq.png</midtexture>
 				<visible>Player.SeekEnabled</visible>
 			</control>
 			<control type="progress">
@@ -257,8 +251,8 @@
 				<width>dlosd_track_w</width>
 				<height>12</height>
 				<info>Player.SeekBar</info>
-				<texturebg border="6,0,6,0" colordiffuse="clear">aeon/track_12.png</texturebg>
-				<midtexture subpixel="true" border="6,0,6,0" colordiffuse="$VAR[AG_Accent]">aeon/track_12.png</midtexture>
+				<texturebg border="6,0,6,0" colordiffuse="clear">aeon/track_12_sq.png</texturebg>
+				<midtexture subpixel="true" border="6,0,6,0" colordiffuse="$VAR[AG_Accent]">aeon/track_12_sq.png</midtexture>
 				<visible>!$EXP[Aeon_FGlass]</visible>
 			</control>
 			<!-- bedtime tick: where your bedtime falls in the film (aeon.bedpct, set when the OSD /
@@ -289,11 +283,11 @@
 				<left>0</left>
 				<top>-6</top>
 				<width>dlosd_track_w</width>
-				<height>24</height>
+				<height>12</height>
 				<texturebg>osd/slider_bg.png</texturebg>
 				<lefttexture />
 				<midtexture subpixel="true" />
-				<righttexture subpixel="true" colordiffuse="$VAR[AG_Ink2]">osd/tick.png</righttexture>
+				<righttexture subpixel="true" colordiffuse="ff000000">aeon/chgap_sq.png</righttexture>
 				<info>Player.Chapters</info>
 				<visible>$EXP[OSD_HasChapters] + !$EXP[Aeon_FGlass]</visible>
 			</control>
@@ -301,11 +295,11 @@
 				<left>0</left>
 				<top>-6</top>
 				<width>dlosd_track_w</width>
-				<height>24</height>
+				<height>12</height>
 				<texturebg>osd/slider_bg.png</texturebg>
 				<lefttexture />
 				<midtexture subpixel="true" />
-				<righttexture subpixel="true" colordiffuse="$VAR[AG_Ink2]">osd/tick.png</righttexture>
+				<righttexture subpixel="true" colordiffuse="ff000000">aeon/chgap_sq.png</righttexture>
 				<info>Window(Home).Property(aeon.sk.ranges)</info>
 				<visible>$EXP[OSD_HasSkChapters] + !$EXP[Aeon_FGlass]</visible>
 			</control>

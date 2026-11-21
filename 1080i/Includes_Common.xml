@@ -189,12 +189,6 @@
 			<orientation>horizontal</orientation>
 			<itemgap>14</itemgap>
 			<usecontrolcoords>true</usecontrolcoords>
-			<control type="image">
-				<top>11</top>
-				<width>30</width>
-				<height>30</height>
-				<texture colordiffuse="$VAR[AG_Accent]">$VAR[AG_MoodIcon]</texture>
-			</control>
 			<control type="label">
 				<width>auto</width>
 				<height>topbar_item_h</height>
@@ -237,12 +231,6 @@
 			<orientation>horizontal</orientation>
 			<itemgap>14</itemgap>
 			<usecontrolcoords>true</usecontrolcoords>
-			<control type="image">
-				<top>11</top>
-				<width>30</width>
-				<height>30</height>
-				<texture colordiffuse="$VAR[AG_Accent_L]">$VAR[AG_MoodIcon]</texture>
-			</control>
 			<control type="label">
 				<width>auto</width>
 				<height>topbar_item_h</height>
@@ -304,12 +292,6 @@
 				<orientation>horizontal</orientation>
 				<itemgap>18</itemgap>
 				<usecontrolcoords>true</usecontrolcoords>
-				<control type="image">
-					<top>11</top>
-					<width>30</width>
-					<height>30</height>
-					<texture colordiffuse="$VAR[AG_Accent]">$VAR[AG_MoodIcon]</texture>
-				</control>
 				<control type="label">
 					<width max="760">auto</width>
 					<height>topbar_item_h</height>
@@ -348,10 +330,11 @@
 		<param name="index"></param>
 		<param name="title"></param>
 		<param name="sub"></param>
+		<param name="rule">true</param>
 		<definition>
 			<include content="Aeon_MenuHeader_L"><param name="lead" value="$PARAM[lead]"/><param name="label" value="$PARAM[title]"/></include>
 			<include>Aeon_ClockBox_L</include>
-			<control type="image"><left>120</left><top>168</top><width>1680</width><height>1</height><texture colordiffuse="30ffffff">common/white.png</texture><visible>!$EXP[Aeon_Fused] + !$EXP[Aeon_FGlass]</visible></control>
+			<control type="image"><left>120</left><top>168</top><width>1680</width><height>1</height><texture colordiffuse="30ffffff">common/white.png</texture><visible>[$PARAM[rule]] + !$EXP[Aeon_Fused] + !$EXP[Aeon_FGlass]</visible></control>
 		</definition>
 	</include>
 
@@ -805,7 +788,7 @@
 	<include name="AG_CardDense">
 		<definition>
 			<include>Aeon_Glass</include>
-			<control type="image"><left>0</left><top>0</top><right>0</right><bottom>0</bottom><texture border="28" colordiffuse="a60c0c10">fg/r28.png</texture><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control>
+			<control type="image"><left>0</left><top>0</top><right>0</right><bottom>0</bottom><texture colordiffuse="a60c0c10">common/white.png</texture><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control>
 		</definition>
 	</include>
 	<!-- AG_Card_L: the library windows' copy of AG_Card (lib_ colours: palette for menus / library / both, 0.40.4) -->
@@ -1001,6 +984,10 @@
 		<texturefocus border="28,0,28,0" colordiffuse="$VAR[AG_Accent]">aeon/pill_56.png</texturefocus>
 		<texturenofocus border="28,0,28,0" colordiffuse="$VAR[AG_Line2]">aeon/pill_56_line.png</texturenofocus>
 	</include>
+	<include name="AG_Tex_ButtonPrimary_gs">
+		<texturefocus border="28,0,28,0" colordiffuse="$VAR[AG_FocusFill]">common/aeon_flat_pill.png</texturefocus>
+		<texturenofocus border="8" colordiffuse="$VAR[AG_Line2]">common/aeon_outline_sq.png</texturenofocus>
+	</include>
 	<include name="AG_Tex_ButtonPrimary_f">
 		<texturefocus colordiffuse="aeon_white">common/white.png</texturefocus>
 		<texturenofocus border="8" colordiffuse="$VAR[AG_Line2]">common/aeon_outline_sq.png</texturenofocus>
@@ -1011,7 +998,8 @@
 		<texturenofocus border="28,0,28,0" colordiffuse="$VAR[AG_Line2]">aeon/pill_56_line.png</texturenofocus>
 	</include>
 	<include name="AG_Tex_ButtonPrimary">
-		<include condition="Skin.HasSetting(aeon.vglass)">AG_Tex_ButtonPrimary_g</include>
+		<include condition="Skin.HasSetting(aeon.fglass)">AG_Tex_ButtonPrimary_g</include>
+		<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)">AG_Tex_ButtonPrimary_gs</include>
 		<include condition="!Skin.HasSetting(aeon.vglass) + !$EXP[Aeon_Fused]">AG_Tex_ButtonPrimary_f</include>
 		<include condition="!Skin.HasSetting(aeon.vglass) + $EXP[Aeon_Fused]">AG_Tex_ButtonPrimary_fu</include>
 	</include>
@@ -1027,7 +1015,7 @@
 				<right>-24</right>
 				<bottom>-34</bottom>
 				<texture border="52,0,52,0" colordiffuse="$VAR[AG_Halo]">aeon/pill_$PARAM[h]_glow.png</texture>
-				<visible>Skin.HasSetting(aeon.vglass)</visible>
+				<visible>Skin.HasSetting(aeon.fglass)</visible>
 			</control>
 			<control type="image">
 				<left>-5</left>
@@ -1035,6 +1023,7 @@
 				<right>-5</right>
 				<bottom>-5</bottom>
 				<texture border="33,0,33,0" colordiffuse="$PARAM[ring]">aeon/pill_$PARAM[h]_ring.png</texture>
+				<visible>Skin.HasSetting(aeon.fglass)</visible>
 			</control>
 		</definition>
 	</include>
@@ -1091,7 +1080,7 @@
 					<top>17</top>
 					<width>22</width>
 					<height>22</height>
-					<texture colordiffuse="$VAR[AG_OnAccent]">$PARAM[icon]</texture>
+					<texture colordiffuse="$VAR[AG_FocusInk]">$PARAM[icon]</texture>
 					<visible>Control.HasFocus($PARAM[id])</visible>
 				</control>
 				<control type="image">
@@ -1108,7 +1097,7 @@
 					<right>20</right>
 					<height>button_h</height>
 					<font>ui_22_bold</font>
-					<textcolor>$VAR[AG_OnAccent]</textcolor>
+					<textcolor>$VAR[AG_FocusInk]</textcolor>
 					<label>$PARAM[label]</label>
 					<visible>Control.HasFocus($PARAM[id])</visible>
 				</control>
@@ -1161,7 +1150,7 @@
 					<label>$PARAM[label]</label>
 					<font>ui_22_semibold</font>
 					<textcolor>$VAR[AG_Ink]</textcolor>
-					<focusedcolor>$VAR[AG_OnAccent]</focusedcolor>
+					<focusedcolor>$VAR[AG_FocusInk]</focusedcolor>
 					<align>center</align>
 					<textoffsetx>0</textoffsetx>
 					<include>AG_Tex_ButtonPrimary</include>

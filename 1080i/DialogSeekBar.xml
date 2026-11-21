@@ -76,12 +76,6 @@
 				<align>right</align>
 				<itemgap>10</itemgap>
 				<usecontrolcoords>true</usecontrolcoords>
-				<control type="image">
-					<top>8</top>
-					<width>24</width>
-					<height>24</height>
-					<texture colordiffuse="$VAR[AG_AccentText]">$VAR[AG_MoodIcon]</texture>
-				</control>
 				<control type="label">
 					<width max="800">auto</width>
 					<height>40</height>
@@ -136,7 +130,7 @@
 		<!-- trickplay-overlay-rev:10 -->
 		<!-- trickplay preview (service.trickplay): sits above the track, follows the playhead by PreviewSlot 0-100 -->
 		<control type="group" id="94100">
-			<visible>String.IsEqual(Window.Property(Trickplay.PreviewVisible),true) + !String.IsEmpty(Window.Property(Trickplay.PreviewImage)) + String.IsEmpty(Window(Home).Property(Skippy.Skipping)) + [Window.IsVisible(videoosd) | !$EXP[Aeon_VGlass]] + !$EXP[Aeon_FGlass]</visible>
+			<visible>String.IsEqual(Window.Property(Trickplay.PreviewVisible),true) + !String.IsEmpty(Window.Property(Trickplay.PreviewImage)) + String.IsEmpty(Window(Home).Property(Skippy.Skipping)) + [Window.IsVisible(videoosd) | !$EXP[Aeon_VGlass]] + !$EXP[Aeon_FGlass] + !Window.IsVisible(fullscreeninfo)</visible>
 			<left>0</left>
 			<top>500</top>
 			<width>296</width>
@@ -280,7 +274,7 @@
 		<!-- 0.41.0 Fused Glass player card: the preview over the card's seek bar (388..1792), 352 x 198 with rounded corners
 		     and a white ring, the time on a white pill under it; slot 0-100 moves it with the playhead (212 + 14.04 x slot) -->
 		<control type="group" id="94102">
-			<visible>String.IsEqual(Window.Property(Trickplay.PreviewVisible),true) + !String.IsEmpty(Window.Property(Trickplay.PreviewImage)) + String.IsEmpty(Window(Home).Property(Skippy.Skipping)) + Window.IsVisible(videoosd) + $EXP[Aeon_FGlass]</visible>
+			<visible>String.IsEqual(Window.Property(Trickplay.PreviewVisible),true) + !String.IsEmpty(Window.Property(Trickplay.PreviewImage)) + String.IsEmpty(Window(Home).Property(Skippy.Skipping)) + Window.IsVisible(videoosd) + $EXP[Aeon_FGlass] + !Window.IsVisible(fullscreeninfo)</visible>
 			<left>212</left>
 			<top>486</top>
 			<width>352</width>
@@ -410,7 +404,7 @@
 			</control>
 		</control>
 		<control type="group" id="94101">
-			<visible>String.IsEqual(Window.Property(Trickplay.PreviewVisible),true) + !String.IsEmpty(Window.Property(Trickplay.PreviewImage)) + String.IsEmpty(Window(Home).Property(Skippy.Skipping)) + !Window.IsVisible(videoosd) + $EXP[Aeon_VGlass]</visible>
+			<visible>String.IsEqual(Window.Property(Trickplay.PreviewVisible),true) + !String.IsEmpty(Window.Property(Trickplay.PreviewImage)) + String.IsEmpty(Window(Home).Property(Skippy.Skipping)) + !Window.IsVisible(videoosd) + $EXP[Aeon_VGlass] + !Window.IsVisible(fullscreeninfo)</visible>
 			<left>0</left>
 			<top>672</top>
 			<width>296</width>

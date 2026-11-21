@@ -28,7 +28,7 @@
 			<top>content_top</top>
 			<width>760</width>
 			<height>620</height>
-			<include>AG_Card</include>
+			<include condition="!$EXP[FGS]">AG_Card</include><!-- 0.56.56 wxfgs --><include content="FGS_LineFrame" condition="$EXP[FGS]"><param name="w" value="760"/><param name="h" value="620"/></include>
 			<control type="group">
 				<visible>Weather.IsFetched + !String.StartsWith(Weather.Temperature,$LOCALIZE[503])</visible>
 				<include>Anim_FadeVisible</include>
@@ -132,23 +132,43 @@
 			<onright condition="!Control.IsVisible(15100)">noop</onright>
 			<onup>noop</onup>
 			<ondown>noop</ondown>
-			<include content="AG_DialogButton">
+			<include content="AG_DialogButton" condition="!$EXP[FGS]">
 				<param name="id" value="9011"/>
 				<param name="width" value="240"/>
 				<param name="label" value="$LOCALIZE[31648]"/>
 				<param name="onclick" value="Weather.LocationNext"/>
 				<param name="visible" value="Weather.IsFetched"/>
 			</include>
-			<include content="AG_DialogButton">
+			<include content="FGS_SquareButton" condition="$EXP[FGS]">
+				<param name="id" value="9011"/>
+				<param name="width" value="240"/>
+				<param name="label" value="$LOCALIZE[31648]"/>
+				<param name="onclick" value="Weather.LocationNext"/>
+				<param name="visible" value="Weather.IsFetched"/>
+			</include>
+			<include content="AG_DialogButton" condition="!$EXP[FGS]">
 				<param name="id" value="9012"/>
 				<param name="width" value="200"/>
 				<param name="label" value="$LOCALIZE[184]"/>
 				<param name="onclick" value="Weather.Refresh"/>
 				<param name="visible" value="Weather.IsFetched"/>
 			</include>
-			<include content="AG_DialogButton">
+			<include content="FGS_SquareButton" condition="$EXP[FGS]">
+				<param name="id" value="9012"/>
+				<param name="width" value="240"/>
+				<param name="label" value="$LOCALIZE[184]"/>
+				<param name="onclick" value="Weather.Refresh"/>
+				<param name="visible" value="Weather.IsFetched"/>
+			</include>
+			<include content="AG_DialogButton" condition="!$EXP[FGS]">
 				<param name="id" value="9013"/>
 				<param name="width" value="200"/>
+				<param name="label" value="$LOCALIZE[5]"/>
+				<param name="onclick" value="ActivateWindow(servicesettings)"/>
+			</include>
+			<include content="FGS_SquareButton" condition="$EXP[FGS]">
+				<param name="id" value="9013"/>
+				<param name="width" value="240"/>
 				<param name="label" value="$LOCALIZE[5]"/>
 				<param name="onclick" value="ActivateWindow(servicesettings)"/>
 			</include>
@@ -161,7 +181,7 @@
 			<width>880</width>
 			<height>848</height>
 			<visible>Weather.IsFetched</visible>
-			<include>AG_Card</include>
+			<include condition="!$EXP[FGS]">AG_Card</include><!-- 0.56.56 wxfgs --><include content="FGS_LineFrame" condition="$EXP[FGS]"><param name="w" value="880"/><param name="h" value="848"/></include><!-- 0.56.56 round3: Aeon, the forecast card flush with the now card, a second shade --><control type="image"><left>-40</left><top>0</top><width>920</width><height>848</height><texture colordiffuse="x_raised">common/white.png</texture><visible>!Skin.HasSetting(aeon.vglass)</visible></control>
 			<control type="label">
 				<left>40</left>
 				<top>30</top>

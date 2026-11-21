@@ -123,12 +123,6 @@
 			<orientation>horizontal</orientation>
 			<itemgap>14</itemgap>
 			<usecontrolcoords>true</usecontrolcoords>
-			<control type="image">
-				<top>11</top>
-				<width>30</width>
-				<height>30</height>
-				<texture colordiffuse="$VAR[AG_Accent]">$VAR[AG_MoodIcon]</texture>
-			</control>
 			<control type="label">
 				<width>auto</width>
 				<height>topbar_item_h</height>

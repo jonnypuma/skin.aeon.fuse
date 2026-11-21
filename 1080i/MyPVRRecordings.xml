@@ -22,8 +22,19 @@
 			<param name="options" value="Misc_PVROptions_Recordings"/>
 		</include>
 		<include content="FGS_Recordings" condition="$EXP[FGS]"/>
-		<include content="Misc_PVRList" condition="!$EXP[FGS]">
+		<include content="Misc_PVRList" condition="!$EXP[FGS] + Skin.HasSetting(aeon.fglass)">
 			<param name="label2" value="$INFO[ListItem.Label2]"/>
+			<param name="empty_label" value="$ADDON[skin.aeon.fuse 32357]"/>
+		</include>
+		<include content="Misc_PVRGuideList" condition="!Skin.HasSetting(aeon.fglass)"><!-- 0.56.56 aeonpvrlist -->
+			<param name="kind" value="recordings"/>
+			<param name="h1" value="$LOCALIZE[369]"/>
+			<param name="h2" value="$LOCALIZE[19029]"/>
+			<param name="h3" value="$LOCALIZE[552]"/>
+			<param name="x2" value="880"/>
+			<param name="x3" value="1190"/>
+			<param name="align3" value="right"/>
+			<param name="plot_w" value="1220"/>
 			<param name="empty_label" value="$ADDON[skin.aeon.fuse 32357]"/>
 		</include>
 		<!-- backend disk space, bottom right -->

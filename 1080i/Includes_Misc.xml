@@ -90,7 +90,9 @@
 	     1016), the path row and the list move up with them and the list shows 11 rows instead of 10. FM_Geo* below. -->
 	<include name="FM_CardW_fg"><width>776</width></include>
 	<include name="FM_CardW"><width>820</width></include>
-	<include name="FM_Side">
+	<include name="FM_ListX_fg"><left>16</left><width>780</width></include>
+	<include name="FM_ListX_flush"><left>0</left><width>820</width></include><!-- 0.56.56 fmflush -->
+	<include name="FM_Side"><!-- 0.56.56 fmarrow -->
 		<definition>
 			<control type="group">
 				<left>$PARAM[x]</left>
@@ -146,9 +148,9 @@
 				<include condition="Skin.HasSetting(aeon.vglass)">FM_GeoBody</include>
 				<width>820</width>
 				<control type="list" id="$PARAM[list]">
-					<left>16</left>
+					<include condition="$EXP[Aeon_FGlass]">FM_ListX_fg</include>
+					<include condition="!$EXP[Aeon_FGlass]">FM_ListX_flush</include><!-- 0.56.56 fmflush -->
 					<top>0</top>
-					<width>780</width>
 					<include condition="!Skin.HasSetting(aeon.vglass)">FM_GeoList_Aeon</include>
 					<include condition="Skin.HasSetting(aeon.vglass)">FM_GeoList</include>
 					<onup>$PARAM[list]</onup>
@@ -159,22 +161,36 @@
 					<onright condition="!$PARAM[onright_if]">$PARAM[onright_else]</onright>
 					<pagecontrol>$PARAM[scroll]</pagecontrol>
 					<scrolltime tween="cubic" easing="out">200</scrolltime>
-					<include content="AG_ListLayout">
+					<include content="AG_ListLayout" condition="$EXP[Aeon_FGlass]">
 						<param name="width" value="776"/>
 						<param name="height" value="list_row_h"/>
 						<param name="list_id" value="$PARAM[list]"/>
 					</include>
+					<include content="AG_ListLayout" condition="!$EXP[Aeon_FGlass]">
+						<param name="width" value="820"/>
+						<param name="height" value="list_row_h"/>
+						<param name="list_id" value="$PARAM[list]"/>
+					</include>
 				</control>
-				<include content="AG_Scrollbar" condition="!Skin.HasSetting(aeon.vglass)">
+				<include content="AG_Scrollbar" condition="!Skin.HasSetting(aeon.vglass)"><!-- 0.56.56 fmsb: scroll bar outside the card -->
 					<param name="id" value="$PARAM[scroll]"/>
-					<param name="left" value="802"/>
+					<param name="left" value="$PARAM[sbx]"/>
 					<param name="top" value="0"/>
 					<param name="height" value="820"/>
-					<param name="onleft" value="$PARAM[list]"/>
+					<param name="onleft" value="$PARAM[sb_onleft]"/>
 					<param name="onright" value="$PARAM[sb_onright]"/>
 					<param name="onback" value="$PARAM[list]"/>
 				</include>
-				<include content="AG_Scrollbar" condition="Skin.HasSetting(aeon.vglass)">
+				<include content="AG_Scrollbar" condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)">
+					<param name="id" value="$PARAM[scroll]"/>
+					<param name="left" value="$PARAM[sbx]"/>
+					<param name="top" value="0"/>
+					<param name="height" value="760"/>
+					<param name="onleft" value="$PARAM[sb_onleft]"/>
+					<param name="onright" value="$PARAM[sb_onright]"/>
+					<param name="onback" value="$PARAM[list]"/>
+				</include>
+				<include content="AG_Scrollbar" condition="Skin.HasSetting(aeon.fglass)">
 					<param name="id" value="$PARAM[scroll]"/>
 					<param name="left" value="802"/>
 					<param name="top" value="0"/>
@@ -220,7 +236,7 @@
 			</control>
 		</control>
 		<!-- 0.56.25 Aeon Glass: the two-way arrow in the 40 px gap between the cards (120-940, 980-1800; 168-1016), no bar -->
-		<control type="image"><left>930</left><top>562</top><width>60</width><height>60</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">icons/af3/arrows-left-right.png</texture><visible>Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)</visible></control>
+		<control type="image"><left>930</left><top>562</top><width>60</width><height>60</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">icons/af3/arrows-left-right.png</texture><visible>Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)</visible></control><!-- 0.56.56 round3: Fused Glass arrow --><control type="image"><left>934</left><top>572</top><width>40</width><height>40</height><aspectratio>keep</aspectratio><texture colordiffuse="b3ffffff">icons/af3/arrows-left-right.png</texture><visible>Skin.HasSetting(aeon.fglass)</visible></control>
 	</include>
 
 	<!-- Add-on info: one screenshot in the hero card (rounded, focus ring when the panel has focus) -->
@@ -658,7 +674,7 @@
 		<param name="extra">Misc_None</param>
 		<definition>
 			<include>AG_Background</include>
-			<include content="AG_TopBar">
+			<include content="AG_TopBar"><param name="rule" value="false"/>
 				<param name="title" value="$PARAM[title]"/>
 				<param name="sub" value="$PARAM[sub]"/>
 			</include>
@@ -678,7 +694,16 @@
 				<height>150</height>
 				<texture diffuse="aeon/mask_fade_card.png" colordiffuse="$VAR[AG_Surface]">aeon/fade_bottom_150.png</texture>
 				<visible>$EXP[Aeon_VGlass]</visible>
-			</control>
+			<visible>Skin.HasSetting(aeon.fglass)</visible><!-- sqmask -->
+</control><control type="image">
+				<left>666</left>
+				<top>866</top>
+				<width>1134</width>
+				<height>150</height>
+				<texture diffuse="aeon/mask_fade_card_sq.png" colordiffuse="$VAR[AG_Surface]">aeon/fade_bottom_150.png</texture>
+				<visible>false + $EXP[Aeon_VGlass]</visible>
+			<visible>!Skin.HasSetting(aeon.fglass)</visible><!-- sqmask: square twin -->
+</control>
 			<control type="grouplist" id="9000">
 				<left>720</left>
 				<top>200</top>
@@ -736,7 +761,7 @@
 		<param name="count">true</param>
 		<definition>
 			<include>AG_Background_L</include>
-			<include content="AG_TopBar_L">
+			<include content="AG_TopBar_L"><param name="rule" value="false"/>
 				<param name="title" value="$PARAM[title]"/>
 				<param name="sub" value="$PARAM[sub]"/>
 			</include>
@@ -757,7 +782,16 @@
 				<height>150</height>
 				<texture diffuse="aeon/mask_fade_card.png" colordiffuse="$VAR[AG_Surface_L]">aeon/fade_bottom_150.png</texture>
 				<visible>$EXP[Aeon_VGlass] + !$PARAM[hide]</visible>
-			</control>
+			<visible>Skin.HasSetting(aeon.fglass)</visible><!-- sqmask -->
+</control><control type="image">
+				<left>666</left>
+				<top>866</top>
+				<width>1134</width>
+				<height>150</height>
+				<texture diffuse="aeon/mask_fade_card_sq.png" colordiffuse="$VAR[AG_Surface_L]">aeon/fade_bottom_150.png</texture>
+				<visible>false + $EXP[Aeon_VGlass] + !$PARAM[hide]</visible>
+			<visible>!Skin.HasSetting(aeon.fglass)</visible><!-- sqmask: square twin -->
+</control>
 			<control type="grouplist" id="9000">
 				<animation effect="slide" end="-630,-72" time="0" condition="$PARAM[hide]">Conditional</animation>
 				<left>720</left>
@@ -904,7 +938,7 @@
 				<onright condition="String.IsEmpty(Window.Property(IsRadio))">$PARAM[right_tv]</onright>
 				<onright condition="!String.IsEmpty(Window.Property(IsRadio))">$PARAM[right_radio]</onright>
 				<onup>noop</onup>
-				<ondown>9001</ondown>
+				<ondown condition="[Window.IsActive(TVTimers) | Window.IsActive(TVTimerRules)] + !Skin.HasSetting(aeon.fglass)">9100</ondown><ondown condition="![[Window.IsActive(TVTimers) | Window.IsActive(TVTimerRules)] + !Skin.HasSetting(aeon.fglass)]">9001</ondown>
 				<onback>$PARAM[back]</onback>
 			</control>
 		</definition>
@@ -929,7 +963,7 @@
 				<left>subnav_left</left>
 				<top>misc_nav2_top</top>
 				<animation effect="slide" end="$PARAM[fg_subnav_slide]" time="0" condition="Skin.HasSetting(aeon.fglass)">Conditional</animation>
-				<animation effect="slide" end="0,-3000" time="0" condition="[$EXP[FGS] + [Window.IsActive(TVTimers) | Window.IsActive(TVTimerRules)]]">Conditional</animation>
+				<animation effect="slide" end="0,-3000" time="0" condition="[$EXP[PVRP_TOn] + [Window.IsActive(TVTimers) | Window.IsActive(TVTimerRules)]]">Conditional</animation>
 				<visible>!Skin.HasSetting(aeon.fglass) | $PARAM[fg_subnav]</visible>
 				<width>1500</width>
 				<height>subnav_h</height>
@@ -971,8 +1005,11 @@
 		<param name="subnav_cond">true</param>
 		<definition>
 			<include>AG_Background</include>
+			<!-- 0.56.56 pvrrule: the header rule under the tabs, not through them -->
+			<control type="image"><left>120</left><top>183</top><width>1680</width><height>1</height><texture colordiffuse="30ffffff">common/white.png</texture><visible>!Skin.HasSetting(aeon.fglass)</visible></control>
 			<include content="AG_TopBar" condition="!Skin.HasSetting(aeon.fglass)">
 				<param name="index" value="10"/>
+				<param name="rule" value="false"/>
 				<param name="title" value="$VAR[Misc_PVRMedium]  ·  $PARAM[title]"/>
 				<param name="sub" value="$PARAM[group_label]"/>
 			</include>
@@ -1019,12 +1056,12 @@
 				<control type="image"><left>-32</left><top>-24</top><width>1296</width><height>124</height><texture border="56" colordiffuse="66000000">fg/sh16.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
 				<control type="image"><width>1232</width><height>60</height><texture border="30" colordiffuse="$VAR[FG_Frost]">fg/r30.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
 				<control type="image"><width>1232</width><height>60</height><texture border="30" colordiffuse="$VAR[FG_Edge]">fg/e30.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
-				<control type="image"><left>8</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">fg/r22.png</texture><visible>[Window.IsActive(TVChannels) | Window.IsActive(RadioChannels)] + !Control.HasFocus(100)</visible></control>
-				<control type="image"><left>212</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">fg/r22.png</texture><visible>[Window.IsActive(TVGuide) | Window.IsActive(RadioGuide)] + !Control.HasFocus(101)</visible></control>
-				<control type="image"><left>416</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">fg/r22.png</texture><visible>[Window.IsActive(TVRecordings) | Window.IsActive(RadioRecordings)] + !Control.HasFocus(102)</visible></control>
-				<control type="image"><left>620</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">fg/r22.png</texture><visible>[Window.IsActive(TVTimers) | Window.IsActive(RadioTimers)] + !Control.HasFocus(103)</visible></control>
-				<control type="image"><left>824</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">fg/r22.png</texture><visible>[Window.IsActive(TVTimerRules) | Window.IsActive(RadioTimerRules)] + !Control.HasFocus(104)</visible></control>
-				<control type="image"><left>1028</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">fg/r22.png</texture><visible>[Window.IsActive(TVSearch) | Window.IsActive(RadioSearch)] + !Control.HasFocus(105)</visible></control>
+				<control type="image"><left>8</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">$VAR[Misc_PVRTabTex]</texture><visible>[Window.IsActive(TVChannels) | Window.IsActive(RadioChannels)] + !Control.HasFocus(100)</visible></control>
+				<control type="image"><left>212</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">$VAR[Misc_PVRTabTex]</texture><visible>[Window.IsActive(TVGuide) | Window.IsActive(RadioGuide)] + !Control.HasFocus(101)</visible></control>
+				<control type="image"><left>416</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">$VAR[Misc_PVRTabTex]</texture><visible>[Window.IsActive(TVRecordings) | Window.IsActive(RadioRecordings)] + !Control.HasFocus(102)</visible></control>
+				<control type="image"><left>620</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">$VAR[Misc_PVRTabTex]</texture><visible>[Window.IsActive(TVTimers) | Window.IsActive(RadioTimers)] + !Control.HasFocus(103)</visible></control>
+				<control type="image"><left>824</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">$VAR[Misc_PVRTabTex]</texture><visible>[Window.IsActive(TVTimerRules) | Window.IsActive(RadioTimerRules)] + !Control.HasFocus(104)</visible></control>
+				<control type="image"><left>1028</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[Misc_PVRTabSel]">$VAR[Misc_PVRTabTex]</texture><visible>[Window.IsActive(TVSearch) | Window.IsActive(RadioSearch)] + !Control.HasFocus(105)</visible></control>
 				<control type="image"><left>8</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="$VAR[FG_PillFocusCol]">fg/r22.png</texture><visible>$EXP[Aeon_FGlass] + Control.HasFocus(100) + !String.IsEqual(Skin.String(aeon.fgfocus),flat) + !String.IsEqual(Skin.String(aeon.fgfocus),outline)</visible><include>FG_LandVisible</include></control>
 				<control type="image"><left>8</left><top>8</top><width>196</width><height>44</height><texture border="22" colordiffuse="ffffffff">fg/e22.png</texture><visible>$EXP[Aeon_FGlass] + Control.HasFocus(100) + String.IsEqual(Skin.String(aeon.fgfocus),outline)</visible><include>FG_LandVisible</include></control>
 				<control type="image"><left>8</left><top>8</top><width>196</width><height>44</height><texture>fg/fxb_flat.png</texture><visible>$EXP[Aeon_FGlass] + Control.HasFocus(100) + String.IsEqual(Skin.String(aeon.fgfocus),flat)</visible><include>FG_LandVisible</include></control>
@@ -1375,6 +1412,144 @@
 
 	<!-- PVR window content: list 50 (inside focus group 9100 with an empty-state fallback button),
 	     scrollbar 60, focused-item panel. params as Misc_PVRRowLayouts + empty_label -->
+	<!-- 0.56.56 fgrecempty -->
+	<expression name="FG_RecEmpty">!$EXP[FGS] + Window.IsActive(TVRecordings) + Integer.IsEqual(Container(50).NumItems,0) + !Container(50).IsUpdating</expression>
+	<!-- 0.56.56 pvrtabs -->
+	<variable name="Misc_PVRTabTex">
+		<value condition="Skin.HasSetting(aeon.fglass)">fg/r22.png</value>
+		<value>common/aeon_row_flat64.png</value>
+	</variable>
+	<!-- 0.56.56 pvrport: Fusion's Timers / Timer rules / Search pages, also in Aeon and Aeon Glass (square there) -->
+	<expression name="PVRP_TOn">[$EXP[PVRP_On] | Skin.HasSetting(aeon.fglass)]</expression><!-- 0.56.56 fgtimers: Timers / Timer rules pages in every look -->
+	<expression name="PVRP_On">[$EXP[FGS] | !Skin.HasSetting(aeon.fglass)]</expression>
+	<variable name="PVRP_e16">
+		<value condition="Skin.HasSetting(aeon.fglass)">fg/e16.png</value>
+		<value>common/aeon_outline_sq.png</value>
+	</variable>
+	<variable name="PVRP_e40">
+		<value condition="Skin.HasSetting(aeon.fglass)">fg/e40.png</value>
+		<value>common/outline_sq_96.png</value>
+	</variable>
+	<variable name="PVRP_r12">
+		<value condition="Skin.HasSetting(aeon.fglass)">fg/r12.png</value>
+		<value>common/aeon_row_flat64.png</value>
+	</variable>
+	<variable name="PVRP_r16">
+		<value condition="Skin.HasSetting(aeon.fglass)">fg/r16.png</value>
+		<value>common/aeon_row_flat64.png</value>
+	</variable>
+	<variable name="PVRP_r40">
+		<value condition="Skin.HasSetting(aeon.fglass)">fg/r40.png</value>
+		<value>common/aeon_row_flat64.png</value>
+	</variable>
+	<variable name="PVRP_r8">
+		<value condition="Skin.HasSetting(aeon.fglass)">fg/r8.png</value>
+		<value>common/aeon_row_flat64.png</value>
+	</variable>
+	<variable name="PVRP_sh16">
+		<value condition="Skin.HasSetting(aeon.fglass)">fg/sh16.png</value>
+		<value></value>
+	</variable>
+	<!-- 0.56.56 aeonpvrlist: Aeon / Aeon Glass Channels and Recordings in the guide's shape -->
+	<variable name="Misc_PVRGInk"><value condition="Control.HasFocus(50)">$VAR[Misc_EpgOnInk]</value><value>$VAR[AG_Ink]</value></variable>
+	<variable name="Misc_PVRGInk2"><value condition="Control.HasFocus(50)">$VAR[Misc_EpgOnInk]</value><value>$VAR[AG_Ink2]</value></variable>
+	<include name="Misc_PVRGuideRow_channels">
+		<param name="focused">false</param>
+		<definition>
+			<control type="label"><left>12</left><top>0</top><width>60</width><height>66</height><aligny>center</aligny><font>num_20</font><textcolor>$VAR[AG_Ink3]</textcolor><label>$INFO[ListItem.ChannelNumberLabel]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
+			<control type="label"><left>12</left><top>0</top><width>60</width><height>66</height><aligny>center</aligny><font>num_20</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><label>$INFO[ListItem.ChannelNumberLabel]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="image"><left>68</left><top>9</top><width>56</width><height>48</height><aspectratio>keep</aspectratio><texture background="true">$INFO[ListItem.Icon]</texture></control>
+			<control type="label"><left>140</left><top>0</top><width>440</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[AG_Ink]</textcolor><label>$INFO[ListItem.ChannelName]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
+			<control type="label"><left>140</left><top>0</top><width>440</width><height>66</height><aligny>center</aligny><font>un_ui_22_bold</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><scroll>true</scroll><label>$INFO[ListItem.ChannelName]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="label"><left>600</left><top>0</top><width>560</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[AG_Ink2]</textcolor><label>$INFO[ListItem.Title]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
+			<control type="label"><left>600</left><top>0</top><width>560</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><label>$INFO[ListItem.Title]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="progress"><left>600</left><top>54</top><width>560</width><height>2</height><info>ListItem.Progress</info><visible>ListItem.HasEpg + !ListItem.IsRecording</visible></control>
+			<control type="label"><left>1190</left><top>0</top><width>478</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[AG_Ink3]</textcolor><label>$INFO[ListItem.NextStartTime,,   ]$INFO[ListItem.NextTitle]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
+			<control type="label"><left>1190</left><top>0</top><width>478</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><label>$INFO[ListItem.NextStartTime,,   ]$INFO[ListItem.NextTitle]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+		</definition>
+	</include>
+	<include name="Misc_PVRGuideRow_recordings">
+		<param name="focused">false</param>
+		<definition>
+			<control type="label"><left>12</left><top>0</top><width>850</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[AG_Ink]</textcolor><label>$INFO[ListItem.Label]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
+			<control type="label"><left>12</left><top>0</top><width>850</width><height>66</height><aligny>center</aligny><font>un_ui_22_bold</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><scroll>true</scroll><label>$INFO[ListItem.Label]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="label"><left>880</left><top>0</top><width>420</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[AG_Ink2]</textcolor><label>$INFO[ListItem.ChannelName]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
+			<control type="label"><left>880</left><top>0</top><width>420</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><label>$INFO[ListItem.ChannelName]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="label"><left>1320</left><top>0</top><width>348</width><height>66</height><align>right</align><aligny>center</aligny><font>small_20</font><textcolor>$VAR[AG_Ink3]</textcolor><label>$INFO[ListItem.Label2]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
+			<control type="label"><left>1320</left><top>0</top><width>348</width><height>66</height><align>right</align><aligny>center</aligny><font>small_20</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><label>$INFO[ListItem.Label2]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+		</definition>
+	</include>
+	<include name="Misc_PVRGuideList">
+		<param name="kind">channels</param>
+		<param name="h1"></param>
+		<param name="h2"></param>
+		<param name="h3"></param>
+		<param name="x2">600</param>
+		<param name="x3" value="1190"/>
+		<param name="align3">left</param>
+		<param name="plot_w">1680</param>
+		<param name="empty_label">$ADDON[skin.aeon.fuse 32297]</param>
+		<definition>
+			<control type="grouplist"><left>120</left><top>232</top><width>1200</width><height>60</height><orientation>horizontal</orientation><itemgap>16</itemgap><usecontrolcoords>true</usecontrolcoords><visible>$EXP[FG_RecEmpty]</visible><control type="label"><width>auto</width><height>60</height><aligny>center</aligny><font>st_display_40</font><textcolor>fg_mark</textcolor><label>$NUMBER[0]</label></control><control type="label"><width>auto</width><height>60</height><aligny>center</aligny><font>st_ui_28_bold</font><textcolor>ffffffff</textcolor><label>[LOWERCASE]$LOCALIZE[19017][/LOWERCASE]</label></control></control>
+			<!-- column heads, as the guide's time ruler -->
+			<control type="group">
+				<left>page_margin</left>
+				<top>misc_pvr_top</top>
+				<visible>Integer.IsGreater(Container.NumItems,0)</visible>
+				<control type="label"><left>12</left><top>0</top><width>560</width><height>45</height><aligny>center</aligny><font>cap_20</font><textcolor>$VAR[AG_Ink3]</textcolor><label>$PARAM[h1]</label></control>
+				<control type="label"><left>$PARAM[x2]</left><top>0</top><width>560</width><height>45</height><aligny>center</aligny><font>cap_20</font><textcolor>$VAR[AG_Ink3]</textcolor><label>$PARAM[h2]</label></control>
+				<control type="label"><left>$PARAM[x3]</left><top>0</top><width>478</width><height>45</height><align>$PARAM[align3]</align><aligny>center</aligny><font>cap_20</font><textcolor>$VAR[AG_Ink3]</textcolor><label>$PARAM[h3]</label></control>
+				<control type="image"><left>0</left><top>44</top><width>1680</width><height>rule_h</height><texture colordiffuse="$VAR[AG_Line2]">common/hairline.png</texture></control>
+			</control>
+			<control type="group" id="9100">
+				<defaultcontrol always="true">50</defaultcontrol>
+				<control type="list" id="50">
+					<animation effect="slide" end="0,3000" time="0" condition="$EXP[FG_RecEmpty]">Conditional</animation>
+					<left>page_margin</left>
+					<top>295</top>
+					<width>1680</width>
+					<height>594</height>
+					<onup>9001</onup>
+					<ondown>noop</ondown>
+					<onleft>noop</onleft>
+					<onright>60</onright>
+					<pagecontrol>60</pagecontrol>
+					<scrolltime tween="cubic" easing="out">200</scrolltime>
+					<viewtype label="535">list</viewtype>
+					<itemlayout height="66" width="1680"><include content="Misc_PVRGuideRow_$PARAM[kind]"/><control type="image"><left>0</left><bottom>0</bottom><width>1680</width><height>rule_h</height><texture colordiffuse="$VAR[AG_Line]">common/hairline.png</texture></control></itemlayout>
+					<focusedlayout height="66" width="1680"><control type="image"><left>0</left><top>0</top><width>1680</width><height>66</height><include>FG_EpgCellFocus</include><visible>Control.HasFocus(50)</visible></control><include content="Misc_PVRGuideRow_$PARAM[kind]"><param name="focused" value="true"/></include><control type="image"><left>0</left><bottom>0</bottom><width>1680</width><height>rule_h</height><texture colordiffuse="$VAR[AG_Line]">common/hairline.png</texture></control></focusedlayout>
+				</control>
+				<include content="Misc_EmptyStateButton">
+					<param name="top" value="misc_pvr_top"/>
+					<param name="label" value="$PARAM[empty_label]"/>
+				</include>
+			</control>
+			<include content="AG_Scrollbar">
+				<param name="id" value="60"/>
+				<param name="left" value="1828"/>
+				<param name="top" value="295"/>
+				<param name="height" value="594"/>
+				<param name="onleft" value="50"/>
+				<param name="onright" value="50"/>
+				<param name="onback" value="50"/>
+				<param name="showonepage" value="false"/>
+			</include>
+			<!-- the selected programme, as under the guide -->
+			<control type="group">
+				<left>page_margin</left>
+				<top>910</top>
+				<width>page_width</width>
+				<visible>Integer.IsGreater(Container.NumItems,0)</visible>
+				<include content="AG_Rule"><param name="left" value="0"/><param name="top" value="0"/></include>
+				<control type="grouplist">
+					<left>0</left><top>16</top><width>$PARAM[plot_w]</width><height>40</height><orientation>horizontal</orientation><itemgap>24</itemgap><usecontrolcoords>true</usecontrolcoords>
+					<control type="label"><width max="1000">auto</width><height>40</height><font>un_ui_22_bold</font><label>$VAR[Misc_PVRTitle]$INFO[ListItem.EpisodeName,  ·  ,]</label></control>
+					<control type="label"><top>4</top><width max="700">auto</width><height>34</height><font>cap_20</font><textcolor>$VAR[AG_Accent]</textcolor><label>$INFO[ListItem.StartTime]$INFO[ListItem.EndTime, - ,]$INFO[ListItem.Genre,  ·  ,]</label></control>
+				</control>
+				<control type="textbox"><left>0</left><top>62</top><width>$PARAM[plot_w]</width><height>66</height><font>body_24</font><label>$INFO[ListItem.Plot]</label><autoscroll delay="6000" time="3000" repeat="10000">true</autoscroll></control>
+			</control>
+		</definition>
+	</include>
 	<include name="Misc_PVRList">
 		<param name="number"></param>
 		<param name="text_x">28</param>
@@ -1386,24 +1561,28 @@
 		<param name="empty_label">$ADDON[skin.aeon.fuse 32297]</param>
 		<definition>
 			<!-- Aeon card behind the PVR list -->
+			<!-- 0.56.56 fgrecempty: no recordings in Fused Glass: the count, no empty card -->
+			<control type="grouplist"><left>120</left><top>232</top><width>1200</width><height>60</height><orientation>horizontal</orientation><itemgap>16</itemgap><usecontrolcoords>true</usecontrolcoords><visible>$EXP[FG_RecEmpty]</visible><control type="label"><width>auto</width><height>60</height><aligny>center</aligny><font>st_display_40</font><textcolor>fg_mark</textcolor><label>$NUMBER[0]</label></control><control type="label"><width>auto</width><height>60</height><aligny>center</aligny><font>st_ui_28_bold</font><textcolor>ffffffff</textcolor><label>[LOWERCASE]$LOCALIZE[19017][/LOWERCASE]</label></control></control>
 			<control type="group">
 				<left>102</left>
 				<top>230</top>
 				<width>1232</width>
 				<height>830</height>
+				<visible>![$EXP[FG_RecEmpty]]</visible>
 				<include>AG_Card</include>
 			</control>
 			<control type="group" id="9100">
 				<defaultcontrol always="true">50</defaultcontrol>
 				<control type="list" id="50">
+					<animation effect="slide" end="0,3000" time="0" condition="$EXP[FG_RecEmpty]">Conditional</animation>
 					<left>page_margin</left>
 					<top>misc_pvr_top</top>
 					<width>1174</width>
 					<height>misc_pvr_list_h</height>
-					<onup condition="$EXP[FGS] + Window.IsActive(TVTimers)">103</onup><onup condition="$EXP[FGS] + Window.IsActive(TVTimerRules)">104</onup><onup condition="![$EXP[FGS] + Window.IsActive(TVTimers)] + ![$EXP[FGS] + Window.IsActive(TVTimerRules)]">9001</onup>
-					<ondown condition="$EXP[FGS] + Window.IsActive(TVTimers)">9050</ondown><ondown condition="$EXP[FGS] + Window.IsActive(TVTimerRules)">9060</ondown><ondown condition="![$EXP[FGS] + Window.IsActive(TVTimers)] + ![$EXP[FGS] + Window.IsActive(TVTimerRules)]">50</ondown>
+					<onup condition="$EXP[PVRP_TOn] + Window.IsActive(TVTimers)">103</onup><onup condition="$EXP[PVRP_TOn] + Window.IsActive(TVTimerRules)">104</onup><onup condition="![$EXP[PVRP_TOn] + Window.IsActive(TVTimers)] + ![$EXP[PVRP_TOn] + Window.IsActive(TVTimerRules)]">9001</onup>
+					<ondown condition="$EXP[PVRP_TOn] + Window.IsActive(TVTimers)">9050</ondown><ondown condition="$EXP[PVRP_TOn] + Window.IsActive(TVTimerRules)">9060</ondown><ondown condition="![$EXP[PVRP_TOn] + Window.IsActive(TVTimers)] + ![$EXP[PVRP_TOn] + Window.IsActive(TVTimerRules)]">50</ondown>
 					<onleft>noop</onleft>
-					<onright condition="$EXP[FGS] + Window.IsActive(TVTimers)">9050</onright><onright condition="$EXP[FGS] + Window.IsActive(TVTimerRules)">9060</onright><onright condition="![$EXP[FGS] + Window.IsActive(TVTimers)] + ![$EXP[FGS] + Window.IsActive(TVTimerRules)]">60</onright>
+					<onright condition="$EXP[PVRP_TOn] + Window.IsActive(TVTimers)">9050</onright><onright condition="$EXP[PVRP_TOn] + Window.IsActive(TVTimerRules)">9060</onright><onright condition="![$EXP[PVRP_TOn] + Window.IsActive(TVTimers)] + ![$EXP[PVRP_TOn] + Window.IsActive(TVTimerRules)]">60</onright>
 					<pagecontrol>60</pagecontrol>
 					<scrolltime tween="cubic" easing="out">200</scrolltime>
 					<viewtype label="535">list</viewtype>
@@ -1450,7 +1629,7 @@
 				<width>32</width><height>list_row_h</height>
 				<aspectratio>keep</aspectratio>
 				<texture colordiffuse="66ffffff">aeon/icons/info.png</texture>
-				<visible>Integer.IsEqual(Container.NumItems,0) + !Container.IsUpdating</visible>
+				<visible>Integer.IsEqual(Container.NumItems,0) + !Container.IsUpdating + ![$EXP[FG_RecEmpty]]</visible>
 			</control>
 			<control type="label">
 				<left>164</left>
@@ -1460,7 +1639,7 @@
 				<font>cap_20</font>
 				<textcolor>$VAR[AG_Ink3]</textcolor>
 				<label>$PARAM[label]</label>
-				<visible>Integer.IsEqual(Container.NumItems,0) + !Container.IsUpdating</visible>
+				<visible>Integer.IsEqual(Container.NumItems,0) + !Container.IsUpdating + ![$EXP[FG_RecEmpty]]</visible>
 			</control>
 			<control type="group">
 				<left>page_margin</left>
@@ -1477,7 +1656,7 @@
 					<focusedcolor>$VAR[Aeon_AccentText]</focusedcolor>
 					<align>center</align>
 					<textoffsetx>16</textoffsetx>
-					<texturefocus border="10" colordiffuse="$VAR[AG_Accent]">common/rect_square.png</texturefocus>
+					<texturefocus border="10" colordiffuse="$VAR[AG_FocusFill]">common/rect_square.png</texturefocus>
 					<texturenofocus border="10" colordiffuse="$VAR[AG_Line2]">common/rect_outline_1.png</texturenofocus>
 					<onclick>ActivateWindow(pvrsettings)</onclick>
 					<onup>9001</onup>
@@ -1495,7 +1674,7 @@
 			<left>misc_pvr_panel_x</left>
 			<top>misc_pvr_top</top>
 			<width>misc_pvr_panel_w</width>
-			<visible>Integer.IsGreater(Container.NumItems,0)</visible>
+			<visible>Integer.IsGreater(Container.NumItems,0)</visible><visible>![[Window.IsActive(TVSearch) | Window.IsActive(RadioSearch)] + String.IsEmpty(ListItem.ChannelName)]</visible><!-- 0.56.56 searchpanel -->
 			<control type="image">
 				<left>0</left>
 				<top>0</top>
@@ -1976,7 +2155,7 @@
 					<textcolor>$VAR[AG_Ink]</textcolor>
 					<focusedcolor>$VAR[Aeon_AccentText]</focusedcolor>
 					<align>center</align>
-					<texturefocus border="10" colordiffuse="$VAR[AG_Accent]">common/rect_square.png</texturefocus>
+					<texturefocus border="10" colordiffuse="$VAR[AG_FocusFill]">common/rect_square.png</texturefocus>
 					<texturenofocus border="10" colordiffuse="$VAR[AG_Line2]">common/rect_outline_1.png</texturenofocus>
 					<onup>noop</onup>
 					<ondown>7</ondown>
@@ -2073,6 +2252,19 @@
 	     programme's length: 1 / 4 = title labels, 2 / 3 = block images). Kept in an include so the window file has
 	     no repeated ids (Groove pattern, 2026-10-21). -->
 	<!-- 0.39.7 Fused Glass guide (mockup A): ruler / channel / programme layouts, see _src/fg_guide_a.py -->
+	<!-- 0.56.56 epgink -->
+	<variable name="Misc_EpgOnInk"><value>$VAR[Aeon_OnBarInk]</value></variable><!-- 0.56.56 agfrost: white in Aeon Glass (frost) -->
+	<variable name="Misc_EpgChInk">
+		<value>$VAR[AG_Ink2]</value>
+	</variable>
+	<variable name="Misc_EpgChName">
+		<value>$VAR[AG_Ink]</value>
+	</variable>
+	<!-- 0.56.56 editink -->
+	<variable name="Edit_OnInk">
+		<value condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)">ff0f1115</value>
+		<value>$VAR[Aeon_OnBarInk]</value>
+	</variable>
 	<include name="Misc_EPGLayouts">
 		<include condition="Skin.HasSetting(aeon.fglass)">Misc_EPGLayouts_fg</include>
 		<include condition="!Skin.HasSetting(aeon.fglass)">Misc_EPGLayouts_old</include>
@@ -2147,7 +2339,7 @@
 				<top>0</top>
 				<width>list_bar_w</width>
 				<height>66</height>
-				<texture colordiffuse="$VAR[AG_Accent]">common/white.png</texture>
+				<texture colordiffuse="$VAR[AG_FocusFill]">common/white.png</texture>
 				<visible>Control.HasFocus(50)</visible>
 			</control>
 			<control type="label">
@@ -2156,7 +2348,7 @@
 				<width>60</width>
 				<height>66</height>
 				<font>num_20</font>
-				<textcolor>$VAR[AG_Ink2]</textcolor>
+				<textcolor>$VAR[Misc_EpgChInk]</textcolor>
 				<label>$INFO[ListItem.ChannelNumberLabel]</label>
 			</control>
 			<control type="image">
@@ -2173,6 +2365,7 @@
 				<width>160</width>
 				<height>66</height>
 				<font>un_ui_22_bold</font>
+				<textcolor>$VAR[Misc_EpgChName]</textcolor>
 				<label>$INFO[ListItem.ChannelName]</label>
 			</control>
 			<control type="image">
@@ -2224,7 +2417,7 @@
 				<width>20</width>
 				<height>66</height>
 				<font>small_20_bold</font>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Misc_EpgOnInk]</textcolor>
 				<label>$INFO[ListItem.Label]</label>
 				<visible>Control.HasFocus(50)</visible>
 			</control>

@@ -218,13 +218,71 @@
 		<value condition="String.IsEmpty(Container(519).ListItem.PictureCamMake) | String.StartsWith(Container(519).ListItem.PictureCamModel,Canon) | String.StartsWith(Container(519).ListItem.PictureCamModel,NIKON) | String.StartsWith(Container(519).ListItem.PictureCamModel,Nikon) | String.StartsWith(Container(519).ListItem.PictureCamModel,Samsung) | String.StartsWith(Container(519).ListItem.PictureCamModel,SAMSUNG) | String.StartsWith(Container(519).ListItem.PictureCamModel,Pixel) | String.StartsWith(Container(519).ListItem.PictureCamModel,Google)">$INFO[Container(519).ListItem.PictureCamModel]</value>
 		<value>$INFO[Container(519).ListItem.PictureCamMake]$INFO[Container(519).ListItem.PictureCamModel, ,]</value>
 	</variable>
+	<!-- 0.56.56 picsaeon: view 519 in Aeon / Aeon Glass, in the frame of the other Aeon windows -->
 	<include name="Aeon_519_View">
+		<include condition="Skin.HasSetting(aeon.fglass)">Aeon_519_FG</include>
+		<include condition="!Skin.HasSetting(aeon.fglass)">Aeon_519_Aeon</include>
+	</include>
+	<include name="Aeon_519_Aeon">
+		<control type="group">
+			<visible>Control.IsVisible(519)</visible>
+			<include>Anim_VisibleFade</include>
+			<control type="list" id="519">
+				<left>666</left>
+				<top>262</top>
+				<width>1134</width>
+				<height>754</height>
+				<onup>9000</onup>
+				<ondown>Action(FirstPage)</ondown>
+				<onleft>noop</onleft>
+				<onright>5190</onright>
+				<pagecontrol>5190</pagecontrol>
+				<scrolltime tween="cubic" easing="out">200</scrolltime>
+				<viewtype label="$ADDON[skin.aeon.fuse 32641]">list</viewtype>
+				<itemlayout width="1134" height="76">
+					<include content="AG_LibListRow_L"><param name="id" value="519"/></include>
+				</itemlayout>
+				<focusedlayout width="1134" height="76">
+					<include content="AG_LibListRow_L"><param name="focused" value="true"/><param name="id" value="519"/></include>
+				</focusedlayout>
+			</control>
+			<control type="scrollbar" id="5190">
+				<left>1786</left>
+				<top>262</top>
+				<width>10</width>
+				<height>754</height>
+				<texturesliderbackground colordiffuse="22ffffff">common/white.png</texturesliderbackground>
+				<texturesliderbar colordiffuse="66ffffff">common/white.png</texturesliderbar>
+				<texturesliderbarfocus colordiffuse="$VAR[Aeon_SBFocus_L]">common/white.png</texturesliderbarfocus>
+				<textureslidernib colordiffuse="66ffffff">common/white.png</textureslidernib>
+				<textureslidernibfocus colordiffuse="ffffffff">common/white.png</textureslidernibfocus>
+				<orientation>vertical</orientation>
+				<showonepage>false</showonepage>
+				<onleft>519</onleft>
+				<onright>noop</onright>
+				<onup>9000</onup>
+				<ondown>noop</ondown>
+				<onback>519</onback>
+			</control>
+			<!-- the photo's facts under the title (AG_GenericDetail draws art, title and the second line) -->
+			<control type="group">
+				<left>page_margin</left>
+				<top>800</top>
+				<width>500</width>
+				<visible>Integer.IsGreater(Container.NumItems,0) + !Container(519).ListItem.IsFolder</visible>
+				<control type="label"><left>0</left><top>0</top><width>500</width><height>32</height><aligny>center</aligny><font>lb_small_20_bold</font><textcolor>$VAR[AG_Ink]</textcolor><label>$VAR[AeonP_Facts]</label></control>
+				<control type="label"><left>0</left><top>36</top><width>500</width><height>32</height><aligny>center</aligny><font>lb_ui_22</font><textcolor>$VAR[AG_Ink2]</textcolor><label>$VAR[AeonP_Cam]$INFO[Container(519).ListItem.PictureAperture,  •  f/,]$INFO[Container(519).ListItem.PictureExpTime,  •  ,]</label></control>
+			</control>
+		</control>
+	</include>
+	<variable name="FGS_PicInk"><!-- 0.56.56 picfgs2 --><value condition="$EXP[FGS]">ffffffff</value><value>$VAR[AG_OnAccent_L]</value></variable>
+	<include name="Aeon_519_FG">
 		<control type="group">
 			<visible>Control.IsVisible(519)</visible>
 			<include>Anim_VisibleFade</include>
 			<control type="label"><left>1300</left><top>136</top><width>500</width><height>40</height><align>right</align><aligny>center</aligny><font>lb_small_20</font><textcolor>$VAR[AG_Ink2]</textcolor><label>$INFO[Container.CurrentItem,, / ]$INFO[Container.NumItems]</label></control>
 			<!-- the list's card -->
-			<control type="group"><left>90</left><top>196</top><width>1000</width><height>768</height><include>AG_Card_L</include></control>
+			<control type="group"><left>90</left><top>196</top><width>1000</width><height>768</height><include condition="!$EXP[FGS]">AG_Card_L</include><include content="FGS_LineFrame" condition="$EXP[FGS]"><param name="w" value="1000"/><param name="h" value="768"/></include></control><!-- 0.56.56 picfgs -->
 			<control type="list" id="519">
 				<left>90</left><top>196</top><width>1000</width><height>768</height>
 				<onup>9000</onup>
@@ -246,17 +304,17 @@
 				</itemlayout>
 				<focusedlayout width="1000" height="64">
 						<control type="image"><left>0</left><top>0</top><width>1000</width><height>64</height><texture border="20" colordiffuse="ffffffff">$VAR[Aeon_MenuRowTex]</texture><visible>Control.HasFocus(519) + !$EXP[Aeon_VGlass]</visible></control>
-						<control type="image"><left>4</left><top>4</top><width>992</width><height>56</height><texture border="24" colordiffuse="$VAR[AG_Accent_L]">$VAR[Aeon_TexCard20]</texture><visible>Control.HasFocus(519) + $EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control>
-						<control type="image"><left>12</left><top>4</top><width>976</width><height>56</height><texture border="20" colordiffuse="$VAR[AG_Accent_L]">$VAR[Aeon_MenuFocusRowTex]</texture><visible>Control.HasFocus(519) + $EXP[Aeon_FGlass]</visible></control>
+						<control type="image"><left>4</left><top>4</top><width>992</width><height>56</height><texture border="24" colordiffuse="$VAR[AG_FocusFill_L]">$VAR[Aeon_TexCard20]</texture><visible>Control.HasFocus(519) + $EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control>
+						<control type="image"><left>12</left><top>4</top><width>976</width><height>56</height><texture border="20" colordiffuse="$VAR[AG_FocusFill_L]">$VAR[Aeon_MenuFocusRowTex]</texture><visible>Control.HasFocus(519) + $EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control><control type="image"><!-- 0.56.56 picfgs2 --><left>0</left><top>0</top><width>1000</width><height>64</height><texture border="20" colordiffuse="ffffffff">fg/fgs_bar_dk.png</texture><visible>Control.HasFocus(519) + $EXP[FGS]</visible></control>
 						<control type="image"><left>0</left><top>63</top><width>1000</width><height>1</height><texture colordiffuse="18ffffff">common/white.png</texture><visible>!$EXP[Aeon_VGlass]</visible></control>
 						<control type="image"><left>28</left><top>16</top><width>32</width><height>32</height><aspectratio>keep</aspectratio><texture colordiffuse="ccffffff">$VAR[AeonP_RowIcon]</texture><visible>ListItem.IsFolder + !Control.HasFocus(519)</visible></control>
 						<control type="label"><left>76</left><top>0</top><width>500</width><height>64</height><aligny>center</aligny><font>lb_ui_24</font><textcolor>$VAR[AG_Ink]</textcolor><selectedcolor>$VAR[AG_Ink]</selectedcolor><label>$VAR[AG_RowLabel]</label><visible>ListItem.IsFolder + !Control.HasFocus(519)</visible></control>
 						<control type="label"><left>28</left><top>0</top><width>548</width><height>64</height><aligny>center</aligny><font>lb_ui_24</font><textcolor>$VAR[AG_Ink]</textcolor><selectedcolor>$VAR[AG_Ink]</selectedcolor><label>$VAR[AG_RowLabel]</label><visible>!ListItem.IsFolder + !Control.HasFocus(519)</visible></control>
 						<control type="label"><left>576</left><top>0</top><width>396</width><height>64</height><align>right</align><aligny>center</aligny><font>lb_small_20</font><textcolor>$VAR[AG_Ink2]</textcolor><selectedcolor>$VAR[AG_Ink2]</selectedcolor><label>$VAR[AeonP_RowFacts]</label><visible>!Control.HasFocus(519)</visible></control>
-						<control type="image"><left>28</left><top>16</top><width>32</width><height>32</height><aspectratio>keep</aspectratio><texture colordiffuse="$VAR[AG_OnAccent_L]">$VAR[AeonP_RowIcon]</texture><visible>ListItem.IsFolder + Control.HasFocus(519)</visible></control>
-						<control type="label"><left>76</left><top>0</top><width>500</width><height>64</height><aligny>center</aligny><font>lb_ui_24_semibold</font><textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor><scroll>true</scroll><label>$VAR[AG_RowLabel]</label><visible>ListItem.IsFolder + Control.HasFocus(519)</visible></control>
-						<control type="label"><left>28</left><top>0</top><width>548</width><height>64</height><aligny>center</aligny><font>lb_ui_24_semibold</font><textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor><scroll>true</scroll><label>$VAR[AG_RowLabel]</label><visible>!ListItem.IsFolder + Control.HasFocus(519)</visible></control>
-						<control type="label"><left>576</left><top>0</top><width>396</width><height>64</height><align>right</align><aligny>center</aligny><font>lb_small_20</font><textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor><label>$VAR[AeonP_RowFacts]</label><visible>Control.HasFocus(519)</visible></control>
+						<control type="image"><left>28</left><top>16</top><width>32</width><height>32</height><aspectratio>keep</aspectratio><texture colordiffuse="$VAR[FGS_PicInk]">$VAR[AeonP_RowIcon]</texture><visible>ListItem.IsFolder + Control.HasFocus(519)</visible></control>
+						<control type="label"><left>76</left><top>0</top><width>500</width><height>64</height><aligny>center</aligny><font>lb_ui_24_semibold</font><textcolor>$VAR[FGS_PicInk]</textcolor><selectedcolor>$VAR[FGS_PicInk]</selectedcolor><scroll>true</scroll><label>$VAR[AG_RowLabel]</label><visible>ListItem.IsFolder + Control.HasFocus(519)</visible></control>
+						<control type="label"><left>28</left><top>0</top><width>548</width><height>64</height><aligny>center</aligny><font>lb_ui_24_semibold</font><textcolor>$VAR[FGS_PicInk]</textcolor><selectedcolor>$VAR[FGS_PicInk]</selectedcolor><scroll>true</scroll><label>$VAR[AG_RowLabel]</label><visible>!ListItem.IsFolder + Control.HasFocus(519)</visible></control>
+						<control type="label"><left>576</left><top>0</top><width>396</width><height>64</height><align>right</align><aligny>center</aligny><font>lb_small_20</font><textcolor>$VAR[FGS_PicInk]</textcolor><selectedcolor>$VAR[FGS_PicInk]</selectedcolor><label>$VAR[AeonP_RowFacts]</label><visible>Control.HasFocus(519)</visible></control>
 				</focusedlayout>
 			</control>
 			<control type="scrollbar" id="5190">
@@ -275,14 +333,14 @@
 			<control type="group">
 				<left>1130</left><top>196</top>
 				<visible>Integer.IsGreater(Container.NumItems,0)</visible>
-				<control type="image"><left>0</left><top>0</top><width>670</width><height>504</height><texture border="28" colordiffuse="$VAR[FG_Frost]">fg/r28.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
-				<control type="image"><left>0</left><top>0</top><width>670</width><height>504</height><texture border="28" colordiffuse="$VAR[FG_Edge]">fg/e28.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
+				<control type="image"><left>0</left><top>0</top><width>670</width><height>504</height><texture border="28" colordiffuse="$VAR[FG_Frost]">fg/r28.png</texture><visible>$EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control>
+				<control type="image"><left>0</left><top>0</top><width>670</width><height>504</height><texture border="28" colordiffuse="$VAR[FG_Edge]">fg/e28.png</texture><visible>$EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control><control type="group"><visible>$EXP[FGS]</visible><control type="image"><left>0</left><top>0</top><width>670</width><height>650</height><texture colordiffuse="$VAR[FG_Frost]">common/white.png</texture></control><control type="image"><left>1</left><top>505</top><width>668</width><height>144</height><texture colordiffuse="0fffffff">common/white.png</texture></control><control type="image"><left>0</left><top>504</top><width>670</width><height>1</height><texture colordiffuse="24ffffff">common/white.png</texture></control><include content="FGS_LineFrame"><param name="w" value="670"/><param name="h" value="650"/></include></control>
 				<control type="image"><left>0</left><top>0</top><width>670</width><height>504</height><texture colordiffuse="4d000000">common/white.png</texture><visible>!$EXP[Aeon_VGlass]</visible></control><control type="image"><left>0</left><top>0</top><width>670</width><height>504</height><texture border="24" colordiffuse="66000000">$VAR[Aeon_TexCard20]</texture><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control>
 				<control type="image"><left>12</left><top>12</top><width>646</width><height>480</height><aspectratio>keep</aspectratio><fadetime>160</fadetime><texture background="true">$VAR[AeonP_PanelArt]</texture><visible>!Container(519).ListItem.IsParentFolder</visible></control>
 				<control type="image"><left>295</left><top>212</top><width>80</width><height>80</height><aspectratio>keep</aspectratio><texture colordiffuse="99ffffff">aeon/icons/back.png</texture><visible>Container(519).ListItem.IsParentFolder</visible></control>
-				<control type="label"><left>0</left><top>524</top><width>670</width><height>44</height><aligny>center</aligny><font>lb_ui_30_semibold</font><textcolor>$VAR[AG_Ink]</textcolor><label>$VAR[AeonP_PanelLabel]</label></control>
-				<control type="label"><left>0</left><top>572</top><width>670</width><height>32</height><aligny>center</aligny><font>lb_small_20_bold</font><textcolor>$VAR[AG_Ink]</textcolor><label>$VAR[AeonP_Facts]</label></control>
-				<control type="label"><left>0</left><top>608</top><width>670</width><height>32</height><aligny>center</aligny><font>lb_ui_22</font><textcolor>$VAR[AG_Ink2]</textcolor><label>$VAR[AeonP_Cam]$INFO[Container(519).ListItem.PictureAperture,  •  f/,]$INFO[Container(519).ListItem.PictureExpTime,  •  ,]$INFO[Container(519).ListItem.PictureISO,  •  ISO ,]</label><visible>!Container(519).ListItem.IsFolder</visible></control>
+				<control type="label"><left>0</left><top>524</top><width>670</width><animation effect="slide" end="24,0" time="0" condition="$EXP[FGS]">Conditional</animation><height>44</height><aligny>center</aligny><font>lb_ui_30_semibold</font><textcolor>$VAR[AG_Ink]</textcolor><label>$VAR[AeonP_PanelLabel]</label></control>
+				<control type="label"><left>0</left><top>572</top><width>670</width><animation effect="slide" end="24,0" time="0" condition="$EXP[FGS]">Conditional</animation><height>32</height><aligny>center</aligny><font>lb_small_20_bold</font><textcolor>$VAR[AG_Ink]</textcolor><label>$VAR[AeonP_Facts]</label></control>
+				<control type="label"><left>0</left><top>608</top><width>670</width><animation effect="slide" end="24,0" time="0" condition="$EXP[FGS]">Conditional</animation><height>32</height><aligny>center</aligny><font>lb_ui_22</font><textcolor>$VAR[AG_Ink2]</textcolor><label>$VAR[AeonP_Cam]$INFO[Container(519).ListItem.PictureAperture,  •  f/,]$INFO[Container(519).ListItem.PictureExpTime,  •  ,]$INFO[Container(519).ListItem.PictureISO,  •  ISO ,]</label><visible>!Container(519).ListItem.IsFolder</visible></control>
 				<control type="group"><left>0</left><top>664</top>
 					<control type="image"><left>0</left><top>0</top><width>128</width><height>72</height><aspectratio scalediffuse="false">scale</aspectratio><texture background="true" diffuse="fg/m128x72.png">$INFO[Container(519).ListItem(-2).Art(thumb)]</texture><visible>!String.IsEmpty(Container(519).ListItem(-2).Art(thumb)) + $EXP[Aeon_FGlass]</visible></control>
 					<control type="image"><left>0</left><top>0</top><width>128</width><height>72</height><aspectratio>scale</aspectratio><texture background="true">$INFO[Container(519).ListItem(-2).Art(thumb)]</texture><visible>!String.IsEmpty(Container(519).ListItem(-2).Art(thumb)) + !$EXP[Aeon_FGlass]</visible></control>
@@ -309,11 +367,11 @@
 					<control type="image"><left>544</left><top>0</top><width>128</width><height>72</height><texture colordiffuse="80000000">common/white.png</texture><visible>!String.IsEmpty(Container(519).ListItem(2).Art(thumb)) + !$EXP[Aeon_FGlass]</visible></control>
 				</control>
 			</control>
-			<!-- the band: the folder, its items, the hint, the sort -->
+			<!-- the band: the folder, its items, the hint, the sort --><control type="group"><left>90</left><top>980</top><visible>$EXP[FGS]</visible><include content="FGS_LineFrame"><param name="w" value="1710"/><param name="h" value="88"/></include></control>
 			<control type="image"><left>0</left><top>976</top><width>1820</width><height>104</height><texture colordiffuse="ff121214">common/white.png</texture><visible>!$EXP[Aeon_VGlass]</visible></control>
 			<control type="image"><left>0</left><top>976</top><width>1820</width><height>1</height><texture colordiffuse="1fffffff">common/white.png</texture><visible>!$EXP[Aeon_VGlass]</visible></control>
-			<control type="image"><left>90</left><top>980</top><width>1710</width><height>88</height><texture border="24" colordiffuse="$VAR[FG_Frost]">fg/r24.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
-			<control type="image"><left>90</left><top>980</top><width>1710</width><height>88</height><texture border="24" colordiffuse="$VAR[FG_Edge]">fg/e24.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
+			<control type="image"><left>90</left><top>980</top><width>1710</width><height>88</height><texture border="24" colordiffuse="$VAR[FG_Frost]">fg/r24.png</texture><visible>$EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control>
+			<control type="image"><left>90</left><top>980</top><width>1710</width><height>88</height><texture border="24" colordiffuse="$VAR[FG_Edge]">fg/e24.png</texture><visible>$EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control>
 			<control type="image"><left>90</left><top>980</top><width>1710</width><height>88</height><texture border="24" colordiffuse="66000000">$VAR[Aeon_TexCard20]</texture><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control>
 			<control type="label"><left>120</left><top>986</top><width>1300</width><height>38</height><aligny>center</aligny><font>lb_ui_26_semibold</font><textcolor>$VAR[AG_Ink]</textcolor><label>[UPPERCASE]$INFO[Container.FolderName]$INFO[Container.NumItems,  •  , $LOCALIZE[31954]][/UPPERCASE]</label></control>
 			<control type="label"><left>120</left><top>1026</top><width>1300</width><height>32</height><aligny>center</aligny><font>lb_small_20</font><textcolor>$VAR[AG_Ink2]</textcolor><label>$ADDON[skin.aeon.fuse 32642]</label></control>

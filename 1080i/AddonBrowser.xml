@@ -19,6 +19,7 @@
 		     (script.aeon.helper aeon.ab.repofanart), before the backdrop -->
 		<include content="Aeon_AddonFanart"><param name="art" value="$INFO[Window(Home).Property(aeon.ab.repofanart)]"/><param name="cond" value="String.IsEmpty(Container(50).ListItem.Art(fanart)) + !String.IsEmpty(Window(Home).Property(aeon.ab.repofanart))"/></include>
 		<include content="AG_TopBar">
+			<param name="rule" value="false"/>
 			<param name="index" value="SYS"/>
 			<param name="title" value="$LOCALIZE[24001]"/>
 			<param name="sub" value="$INFO[Container.FolderName]"/>
@@ -32,7 +33,7 @@
 		</control>
 		<!-- Aeon: the add-on icon sits right next to the list with a thin frame; name / status under it -->
 		<control type="group">
-			<visible>$EXP[Aeon_VGlass] + !$EXP[FGS]</visible>
+			<visible>$EXP[Aeon_FGlass] + !$EXP[FGS]</visible>
 			<include>AG_GenericDetail</include>
 		</control>
 		<control type="group">
@@ -40,7 +41,7 @@
 			<top>168</top>
 			<width>600</width>
 			<height>848</height>
-			<visible>![$EXP[Aeon_VGlass]] + Integer.IsGreater(Container.NumItems,0) + !$EXP[FGS]</visible>
+			<visible>!$EXP[Aeon_FGlass] + Integer.IsGreater(Container.NumItems,0) + !$EXP[FGS]</visible>
 			<include>Anim_FadeVisible</include>
 			<control type="image"><left>90</left><top>0</top><width>456</width><height>452</height><texture colordiffuse="ff565656">common/white.png</texture><visible>!$EXP[Aeon_Fused]</visible></control>
 			<control type="image"><left>92</left><top>2</top><width>454</width><height>448</height><texture colordiffuse="ff000000">common/white.png</texture><visible>!$EXP[Aeon_Fused]</visible></control>
@@ -60,9 +61,10 @@
 			<top>866</top>
 			<width>1134</width>
 			<height>150</height>
-			<texture diffuse="aeon/mask_fade_card.png" colordiffuse="$VAR[AG_Surface]">aeon/fade_bottom_150.png</texture>
+			<texture diffuse="aeon/mask_fade_card_sq.png" colordiffuse="$VAR[AG_Surface]">aeon/fade_bottom_150.png</texture>
 			<visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible><!-- 0.56.11 not over the Fused Glass card -->
-		</control>
+		<!-- sqmask -->
+</control>
 		<!-- empty folder / still loading -->
 		<control type="label">
 			<left>720</left>

@@ -385,16 +385,16 @@
 				<control type="progress"><left>0</left><top>-1</top><width>$PARAM[width]</width><height>4</height><texturebg>aeon/line4_clear.png</texturebg><midtexture subpixel="true" colordiffuse="ffffffff">aeon/line4.png</midtexture><info>Player.SeekBar</info><visible>$PARAM[thick]</visible></control>
 				<!-- chapter marks -->
 				<control type="ranges">
-					<left>0</left><top>-5</top><width>$PARAM[width]</width><height>12</height>
+					<left>0</left><top>-11</top><width>$PARAM[width]</width><height>12</height>
 					<texturebg></texturebg><lefttexture /><midtexture subpixel="true" />
-					<righttexture subpixel="true" colordiffuse="99ffffff">aeon/seek_tick.png</righttexture>
+					<righttexture subpixel="true" colordiffuse="ff000000">aeon/chgap_sq_thin.png</righttexture>
 					<info>Player.Chapters</info>
 					<visible>$EXP[OSD_HasChapters]</visible>
 				</control>
 				<control type="ranges">
-					<left>0</left><top>-5</top><width>$PARAM[width]</width><height>12</height>
+					<left>0</left><top>-11</top><width>$PARAM[width]</width><height>12</height>
 					<texturebg></texturebg><lefttexture /><midtexture subpixel="true" />
-					<righttexture subpixel="true" colordiffuse="99ffffff">aeon/seek_tick.png</righttexture>
+					<righttexture subpixel="true" colordiffuse="ff000000">aeon/chgap_sq_thin.png</righttexture>
 					<info>Window(Home).Property(aeon.sk.ranges)</info>
 					<visible>$EXP[OSD_HasSkChapters]</visible>
 				</control>

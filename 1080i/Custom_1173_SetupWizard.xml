@@ -376,7 +376,7 @@
 						<onclick>SetFocus(9107,$VAR[Wiz_Pos_7],absolute)</onclick>
 					</item>
 					<item>
-						<label>$ADDON[skin.aeon.fuse 32402]</label>
+						<label>$ADDON[skin.aeon.fuse 32821]</label>
 						<label2></label2>
 						<icon>aeon/wizard/shots/fused_fgstyle_system.jpg</icon>
 						<property name="val">system</property>

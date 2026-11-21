@@ -20,8 +20,8 @@
 			<param name="title" value="$LOCALIZE[137]"/>
 			<param name="group_label" value="$INFO[Control.GetLabel(29)]$INFO[Control.GetLabel(30), ,]"/>
 		</include>
-		<include content="FGS_Search" condition="$EXP[FGS]"/>
-		<include content="Misc_PVRList" condition="!$EXP[FGS]">
+		<control type="group"><!-- 0.56.56 pvrport: under the Aeon header and tab row (Fusion has none there) --><animation effect="slide" end="0,60" time="0" condition="!Skin.HasSetting(aeon.fglass)">Conditional</animation><include content="FGS_Search" condition="$EXP[PVRP_On]"/></control>
+		<include content="Misc_PVRList" condition="!$EXP[PVRP_On]">
 			<param name="label" value="$VAR[Misc_PVRSearchLabel]"/>
 			<param name="label2" value="$INFO[ListItem.Date]"/>
 			<param name="empty_label" value="$ADDON[skin.aeon.fuse 32358]"/>

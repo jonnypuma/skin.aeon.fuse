@@ -22,7 +22,7 @@
 			<include condition="$EXP[Aeon_MS_tabslab]">MS_Confirm_tabslab</include>
 		</control>
 		<!-- 0.56.22 splash_b: the guard while the dialog is held: OK or Back ends the splash, then No has the focus -->
-		<control type="button" id="9990"><left>0</left><top>0</top><width>1</width><height>1</height><label></label><texturefocus></texturefocus><texturenofocus></texturenofocus><onup>noop</onup><ondown>noop</ondown><onleft>noop</onleft><onright>noop</onright><onclick>ClearProperty(aeon.splash,home)</onclick><onclick>SetFocus(10)</onclick><onback>ClearProperty(aeon.splash,home)</onback><onback>SetFocus(10)</onback></control>
+		<control type="button" id="9990"><left>0</left><top>0</top><width>1</width><height>1</height><label></label><texturefocus></texturefocus><texturenofocus></texturenofocus><onup condition="$EXP[Aeon_SplHold]">noop</onup><onup condition="!$EXP[Aeon_SplHold]">10</onup><ondown condition="$EXP[Aeon_SplHold]">noop</ondown><ondown condition="!$EXP[Aeon_SplHold]">10</ondown><onleft condition="$EXP[Aeon_SplHold]">noop</onleft><onleft condition="!$EXP[Aeon_SplHold]">10</onleft><onright condition="$EXP[Aeon_SplHold]">noop</onright><onright condition="!$EXP[Aeon_SplHold]">10</onright><onclick>ClearProperty(aeon.splash,home)</onclick><onclick>SetFocus(10)</onclick><onback>ClearProperty(aeon.splash,home)</onback><onback>SetFocus(10)</onback></control>
 		<!-- 0.56.22 splash: the toast on the splash: the dialog's heading, "waits until loading is done" -->
 		<control type="group">
 			<visible>$EXP[Aeon_SplHold]</visible>

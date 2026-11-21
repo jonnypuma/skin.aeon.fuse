@@ -109,8 +109,9 @@ def hero(s):
       '<control type="label"><width>300</width><height>34</height><aligny>center</aligny><font>st_small_20</font><textcolor>b8ffffff</textcolor><label>[COLOR 73ffffff]$LOCALIZE[20417][/COLOR]  $INFO[ListItem.Writer]</label><visible>!String.IsEmpty(ListItem.Writer)</visible></control>'
       '<control type="label"><width>300</width><height>34</height><aligny>center</aligny><font>st_small_20</font><textcolor>b8ffffff</textcolor><label>[COLOR 73ffffff]$LOCALIZE[572][/COLOR]  $INFO[ListItem.Studio]</label><visible>!String.IsEmpty(ListItem.Studio)</visible></control>'
       '</control>')
-    # the studio / network logo under the facts (user note, 2026-11-20), as on today's page
-    o('<control type="image"><left>120</left><top>792</top><width>300</width><height>66</height><aspectratio align="left" aligny="center">keep</aspectratio>'
+    # the studio / network logo at the right, level with the watched bar (user's canvas notes, 2026-11-21: "studio logo can
+    # be moved here"; it sat under the facts at 120,792 before 0.56.56)
+    o('<control type="image"><left>1440</left><top>527</top><width>380</width><height>66</height><aspectratio align="right" aligny="center">keep</aspectratio>'
       '<texture background="true">resource://resource.images.studios.white/$INFO[Window(Home).Property(aeon.studio)].png</texture>'
       '<visible>!Skin.HasSetting(aeon.nostudio) + !String.IsEmpty(Window(Home).Property(aeon.studio)) + String.IsEqual(Window(Home).Property(aeon.studio.of),ListItem.Studio)</visible></control>')
     # title column

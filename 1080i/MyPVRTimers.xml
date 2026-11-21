@@ -10,7 +10,7 @@
 	<!-- 0.39.3: opened with Left / Right on the area tabs: the focus stays on the tabs -->
 	<onload condition="!String.IsEmpty(Window(Home).Property(aeon.pvrnav)) + [Window.IsActive(TVTimerRules) | Window.IsActive(RadioTimerRules)]">SetFocus(104)</onload>
 	<onload condition="!String.IsEmpty(Window(Home).Property(aeon.pvrnav)) + ![Window.IsActive(TVTimerRules) | Window.IsActive(RadioTimerRules)]">SetFocus(103)</onload>
-	<onload condition="$EXP[FGS] + String.IsEmpty(Window(Home).Property(aeon.pvrnav))">AlarmClock(fgstmfocus,SetFocus(50,1,absolute),00:00,silent)</onload>
+	<onload condition="$EXP[PVRP_TOn] + String.IsEmpty(Window(Home).Property(aeon.pvrnav))">AlarmClock(fgstmfocus,SetFocus(50,1,absolute),00:00,silent)</onload>
 	<onload>ClearProperty(aeon.pvrnav,home)</onload>
 	<menucontrol>9000</menucontrol>
 	<backgroundcolor>ff000000</backgroundcolor>
@@ -22,7 +22,7 @@
 			<param name="title" value="$VAR[Misc_PVRTimersTitle]"/>
 			<param name="options" value="Misc_PVROptions_Timers"/>
 		</include>
-		<control type="group"><animation effect="slide" end="0,-3000" time="0" condition="[$EXP[FGS] + [Window.IsActive(TVTimers) | Window.IsActive(TVTimerRules)]]">Conditional</animation>
+		<control type="group"><animation effect="slide" end="0,-3000" time="0" condition="[$EXP[PVRP_TOn] + [Window.IsActive(TVTimers) | Window.IsActive(TVTimerRules)]]">Conditional</animation>
 		<include content="Misc_PVRList">
 			<param name="label2" value="$INFO[ListItem.Date]"/>
 			<param name="empty_label" value="$ADDON[skin.aeon.fuse 32359]"/>
@@ -37,7 +37,7 @@
 			<label>$INFO[PVR.NextTimer]</label>
 		</control>
 		</control>
-		<include condition="$EXP[FGS]">FGS_TimersWeek</include>
-		<include condition="$EXP[FGS]">FGS_TimerRules</include>
+		<control type="group"><!-- 0.56.56 pvrport: under the Aeon header and tab row (Fusion has none there) --><animation effect="slide" end="0,66" time="0" condition="!Skin.HasSetting(aeon.fglass)">Conditional</animation><include condition="$EXP[PVRP_TOn]">FGS_TimersWeek</include></control>
+		<control type="group"><!-- 0.56.56 pvrport: under the Aeon header and tab row (Fusion has none there) --><animation effect="slide" end="0,66" time="0" condition="!Skin.HasSetting(aeon.fglass)">Conditional</animation><include condition="$EXP[PVRP_TOn]">FGS_TimerRules</include></control>
 	</controls>
 </window>

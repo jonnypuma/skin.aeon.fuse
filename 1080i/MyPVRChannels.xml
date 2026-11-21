@@ -25,7 +25,7 @@
 			<param name="fg_subnav_slide" value="2,-36"/>
 			<param name="subnav_cond" value="!Skin.HasSetting(aeon.fglass)"/>
 		</include>
-		<include condition="Skin.HasSetting(aeon.fglass)">FG_PVRChannels</include>
+		<include condition="Skin.HasSetting(aeon.fglass) + !$EXP[FGS]">FG_PVRChannels</include><include condition="$EXP[FGS]">FGS_PVRChannels</include>
 		<!-- 0.56.6: the sort row over the channels card in Fused Glass (drawn first, the card's glass dimmed it:
 		     strongly with Material Dark) -->
 		<include content="Misc_PVRSubNav" condition="Skin.HasSetting(aeon.fglass)">
@@ -34,13 +34,15 @@
 			<param name="group_label" value="$INFO[Control.GetLabel(29)]"/>
 			<param name="fg_subnav_slide" value="2,-36"/>
 		</include>
-		<include content="Misc_PVRList" condition="!Skin.HasSetting(aeon.fglass)">
-			<param name="number" value="$INFO[ListItem.ChannelNumberLabel]"/>
-			<param name="text_x" value="196"/>
-			<param name="logo" value="true"/>
-			<param name="logo_x" value="108"/>
-			<param name="label2" value="$INFO[ListItem.Title]"/>
-			<param name="progress" value="ListItem.HasEpg + !ListItem.IsRecording"/>
+		<include content="Misc_PVRGuideList" condition="!Skin.HasSetting(aeon.fglass)"><!-- 0.56.56 aeonpvrlist -->
+			<param name="kind" value="channels"/>
+			<param name="h1" value="$LOCALIZE[19029]"/>
+			<param name="h2" value="$LOCALIZE[19030]"/>
+			<param name="h3" value="$LOCALIZE[19031]"/>
+			<param name="x2" value="600"/>
+			<param name="x3" value="1190"/>
+			<param name="align3" value="left"/>
+			<param name="plot_w" value="1680"/>
 			<param name="empty_label" value="$ADDON[skin.aeon.fuse 32356]"/>
 		</include>
 	</controls>

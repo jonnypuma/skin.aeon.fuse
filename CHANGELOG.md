@@ -1,5 +1,147 @@
 # Aeon Fuse changelog
 
+## 0.56.56
+- Needs Aeon Fuse Helper 0.3.128 (addon.xml): the Fusion guide's current time pill, the family-rated splash backdrops
+  and the edition names from the NFO come from it.
+- The four looks get one design language each (user, 2026-11-20): Aeon and Aeon Glass hard-edged everywhere (Aeon
+  Glass = Aeon with frosted panels and a frosted rectangular bar), Fused Glass (Dark / Clear / Frost) rounded, and
+  Fusion the mix of rounded and hard edges. The screensaver, widgets, spotlights, start-up splash and setup wizard are
+  the same in every look.
+- The fourth Skin style, "Fused Glass", is now called Fusion (style row, its preview, the setup wizard's style step,
+  the style's descriptions in all 23 languages; string 32821; _src/fusion_05656.py). The theme keeps its name.
+- Aeon Glass shared pieces made square (_src/aeonhard_05656.py, _src/agsquare_05656.py): pills, switches, knobs,
+  outlines and cards take Aeon's square shapes; the menu and dialog panel is a square frosted panel with hairline
+  edges instead of the rounded card; the Frost / Outline / Tight / Pill focus bars are square; the information page's
+  rows are no longer rounded. Fused Glass is unchanged. Also square in Aeon Glass: the context menu and the other
+  classic dialog panels (AG_PanelTex), the dialog buttons (OK / Cancel and the like: Aeon_T_*_gs twins) and the
+  keyboard's focused key, the information page's buttons (Resume / From start / Trailer / More) and media flags.
+  The pill-shaped focus glow and ring behind a button show only in Fused Glass (the ring drew in every look).
+- The Fuse menu theme (rounded cards in Aeon and Aeon Glass) is removed: on the Skin style row it is dimmed and does
+  nothing, the row descriptions drop it, and the helper (0.3.126) moves anyone on it to the standard menus
+  (_src/nofuse_05656.py).
+- Aeon / Aeon Glass player timeline: a square-ended bar, chapters as square black gaps instead of tick lines (also on
+  the information card's line) (_src/aeongaps_05656.py).
+- Fusion keyboard: Left / Right move between the suggestions (library hits and recent searches) (_src/kbnav_05656.py).
+- Live TV channels (Fused Glass, Fusion): the focus bar has the usual 16 px corners instead of half-circle ends (also
+  the player's channel list) (_src/chbar_05656.py); the panel beside the list shows a smaller logo with the channel name
+  beside it, the programme title smaller under them (_src/chinfo_05656.py).
+- Live TV recordings with none (all looks but Fusion, which has its own page): "0 recordings" at the top, no empty
+  card (_src/fgrecempty_05656.py). Aeon / Aeon Glass: the open tab of the Live TV tab row is square (_src/pvrtabs_05656.py).
+- Aeon Glass guide: the focused programme's title is dark on its light accent cell (_src/epgink_05656.py).
+- Live TV Timers (the week in lanes), Timer rules and Search: Fusion's pages now also in Aeon and Aeon Glass, drawn
+  hard-edged there (square fills and outlines, no rounded shadows) (_src/pvrport_05656.py, after fgstimers / fgslivetv).
+- Live TV, Aeon / Aeon Glass: the header rule runs under the area tabs, not through them (it showed once Fuse was gone;
+  _src/pvrrule_05656.py); the ported Timers / Timer rules / Search pages sit under the header and tab row.
+- Aeon / Aeon Glass: common/rect_outline_1.png and rect_square.png (outline and focus of buttons, keys, the guide's
+  cells, dialogs) are truly square; they had ~5 px rounded corners (_src/sqtex_05656.py).
+- A text viewer that opens during the start-up splash (CoreELEC's update summary) waits below the screen like the
+  yes / no dialog: the splash names it ("... waits until loading is done"), OK or Back ends the splash, and the viewer
+  comes up when loading is done (_src/splashtv_05656.py).
+- Pictures, Aeon / Aeon Glass: the Photos view uses the frame of the other Aeon windows (card at the right with the sort
+  row in its header, the photo, title and its date / camera lines on the left, square full-width rows); the Fused
+  Glass layout (list at x 90, thumbnail strip, bottom band) stays for Fused Glass only (_src/picsaeon_05656.py).
+- Information page: the media chips keep their bottom edge under a two-line title (_src/chipclip_05656.py).
+- Aeon Glass: the media chips are square (_src/agchips_05656.py); the fade masks of the info page hero and the cards
+  (mask_fade_card, mask_fade_wide, mhero1160) have square twins outside Fused Glass: no rounded dark corner inside a
+  square card (_src/sqmask_05656.py).
+- Live TV Search: the side panel no longer repeats "New search..." / "Saved searches"; it shows only for a result
+  (_src/searchpanel_05656.py).
+- Live TV Channels and Recordings, Aeon / Aeon Glass: in the guide's shape (Misc_PVRGuideList): full width, column
+  heads, 66 px rows with the guide's focus fill edge to edge; Channels shows number, logo, the channel name beside it,
+  the programme on now with its progress and the next one; the selected programme under the list. No card and no
+  side panel (_src/aeonpvrlist_05656.py).
+- Start-up splash: a yes / no dialog it held back (CoreELEC's update prompt) gets the focus on No when the splash ends
+  by itself; it had no focused button (_src/splashyesno_05656.py).
+- File manager, Aeon / Aeon Glass: the rows and the focus bar run the card's full width (16 px gap gone; _src/fmflush_05656.py).
+- Favourites / Programs / Pictures / add-ons, Aeon / Aeon Glass: the art box beside the list card is 546 wide, so wide
+  art meets the card's edge (_src/artflush_05656.py).
+- Sort and show only: the focus bar follows the look: white in Aeon, near-white in Aeon Glass (square, dark text),
+  rounded white in Fused Glass, Fusion's dark bar unchanged; in Fused Glass the panel is a rounded frosted card instead
+  of the straight frame lines (_src/sortfocus_05656.py, after sortshow_05653.py).
+- Live TV channels, Fused Glass / Fusion: the scroll bar sits in the gap beside the list card, no longer inside it against
+  the rounded corner (_src/fgchsb_05656.py).
+- Live TV Timers / Timer rules, Fused Glass: Fusion's pages (the week in lanes, the rule list) in their rounded shapes
+  replace the classic list, whose side panel repeated "Add timer..." (_src/fgtimers_05656.py, after pvrport_05656.py).
+- Live TV Timers / Timer rules / Search pages: the action buttons take the look's focus bar (white in Aeon, near-white
+  in Aeon Glass, rounded white in Fused Glass, Fusion's own in Fusion); in Fused Glass the action row is a rounded card
+  (_src/pvrfocus_05656.py, after sortfocus_05656.py).
+- Weather, Fusion: Fusion's 1 px frame lines instead of the rounded cards and square outlined buttons in capitals with
+  Fusion's focus bar instead of pills; Fused Glass keeps its cards (_src/wxfgs_05656.py).
+- Planner, Fusion: hard-edged around the rounded artwork: a square white row focus, square day tabs, band, week title
+  box, header buttons and option outlines; Fused Glass unchanged (_src/planfgs_05656.py).
+- Pictures (Photos view), Fusion: the list card and bottom band are Fusion's frame lines, the focused row a square bar;
+  the photo panel and thumbnails stay rounded (_src/picfgs_05656.py, after picsaeon_05656.py).
+- Player information, Aeon / Aeon Glass: the film's disc art behind the poster, peeking out above it and turning
+  slowly while it plays (only with a discart; _src/osddisc_05656.py).
+- Player information, every look: the trickplay preview no longer floats over the page (it hides while the page is
+  open; _src/tpinfo_05656.py).
+- Video information, Fusion: the next section no longer peeks in at the foot; a centred label with a down chevron
+  names it (Cast, then Recommended, Similar, Reviews - the next one with items), Down slides the page up as before
+  and the section fades in (_src/fgschev_05656.py, after fgsvideoinfo_05653.py).
+- Video information, Fusion: the studio / network logo sits at the right, level with the watched bar, instead of under
+  the facts (_src/fgsvideoinfo_05653.py).
+- Fusion: the sort / view pills above the media windows (Pictures, Programs, Videos ...) are square: a square fill at
+  rest, a square white bar with focus; Fused Glass keeps its pills (_src/fgspills_05656.py).
+- Live TV Search results, Aeon / Aeon Glass: the focused row is the look's square white (near-white) bar with dark
+  text, not Fusion's dark bar (_src/srchfocus_05656.py, after pvrport_05656.py).
+- Live TV pages, Aeon / Aeon Glass: the 40 px square outline (Search summary row) no longer breaks into notches and
+  bands; a 96 px outline takes the 40 px slicing (_src/sqoutline_05656.py).
+- Edit fields on the skin default (the Live TV search dialog's text and other plain edits), Aeon Glass: dark text on
+  the white focus bar; it was white on white (_src/editink_05656.py).
+- Aeon Glass focus is the frosted rectangle with white text everywhere: the guide's focused cell (and the new Channels
+  / Recordings rows), the sort panel, the Live TV pages' action buttons and the Search results row had a white or
+  near-white bar with dark text (_src/agfrost_05656.py, after epgink, sortfocus and srchfocus).
+- Aeon Glass artwork is square (information page posters, library and cast art through VidView_ArtImage); rounded only
+  in Fused Glass and Fusion (_src/agart_05656.py).
+- File manager, Aeon / Aeon Glass: the scroll bar sits just outside the card, so the full-width focus bar no longer
+  covers it (_src/fmsb_05656.py, after fmflush_05656.py).
+- Canvas notes, third round (_src/round3_05656.py): Aeon Glass menu corner pieces square; Aeon Glass selected row
+  without the white edge; Fused Glass guide: white focus bar with dark text and Fusion's weekday chips; Fused Glass
+  file manager: the left / right arrow between the lists; no header rule over the media windows and Add-ons; the
+  card fade only in Fused Glass; Aeon / Aeon Glass art flush with the list card (Aeon Glass Add-ons with Aeon's
+  framed icon); Aeon Weather cards flush in two shades; Fusion context poster and Fused Glass Favourites /
+  Programs art rounded.
+- Aeon Glass System screen: the focused entry is one frosted rectangle, not two rules and a white bar (_src/sysfrost_05656.py).
+- Fusion TV channels, its own page (FGS_PVRChannels): a ledger. Square sheets with frame lines, header bands, a ruled
+  number column and a hairline under every channel; logos in rounded tiles; the dark Fusion bar with white ink; on the
+  right a NOW | NEXT strip of ruled cells and PLAY / RECORD / GUIDE as one flush row of square cells
+  (_src/fgschannels_05656.py). Fused Glass keeps its page.
+- Fusion TV guide in its own language: square sheet with frame lines, a shaded ruler band and ruled channel column,
+  square programme cells, the dark bar on the focused one (the gold ring is gone), a 3 px gold edge on programmes airing
+  now, square weekday chips / group button / Now tag (_src/fgsguide_05656.py).
+- Fusion TV guide: a small current time pill above the yellow now dot. It is drawn by the ruler item of the current half
+  hour at the minute's place, so it follows the grid when it scrolls (helper 0.3.128 publishes the half hour;
+  _src/nowpill_05656.py).
+- Fusion library side strips: flush square rails with a frame line, a square options sheet flush with the screen edges
+  (blur masked to it), the dark bar from frame line to frame line with white ink, the dark bar on the focused letter
+  (_src/fgsstrip_05656.py).
+- Fusion library views, the right rail (clock, letters, count): a square sheet with frame lines instead of the rounded
+  capsule (_src/fgsrail_05656.py).
+- Fusion Pictures, second pass: the dark bar, flush, with white ink on the focused row; the photo panel a square sheet with
+  frame lines and a shaded caption band (_src/picfgs2_05656.py).
+- Aeon Glass context menu: the panel is the look's glass card (frosted fills that follow Panel opacity / tint, hairline
+  edges), not the base skin's time-of-day picture (always the opaque navy night sheet); the focused row is the frosted
+  rectangle with white ink, not a white bar with dark ink (_src/agctx_05656.py).
+- Fusion offset slider (subtitle offset, audio delay): a square sheet with frame lines instead of a rounded one with a
+  soft shadow (_src/fgsslider_05656.py).
+- The Mood setting is gone (the base skin's time-of-day switch: night had been pinned for a long time, so it changed
+  nothing, and its page was no longer in the settings categories) (_src/nomood_05656.py).
+- The base skin's time-of-day mood engine is gone. Aeon Glass's colour tokens, panels and glows keep the one set that
+  was in use (night had been pinned for a long time); the mood expressions and variables, the morning / afternoon /
+  evening colours in the colour files, their pictures and strings are deleted. The mood icon (always a moon, even at
+  noon) is out of the top bars, OSD rows and Now Playing's last-song line. Greeting, day-part words, bedtime and
+  weather follow the real clock and stay (_src/nomood2_05656.py, _src/nomood3_05656.py).
+- Aeon Glass focus bars are frosted everywhere they were the near-white accent: list rows (programs, favourites, pictures,
+  files, add-ons, music lists, the PVR channel column) and square buttons now take AG_FocusFill (white at 29 %, as
+  aeon_row_glass) with white ink (AG_FocusInk); round OSD buttons, Home menu pills, rings, checks and dots keep the
+  accent. The dense card's dark sheet is square, not a rounded sheet over the square glass (_src/agsweep_05656.py).
+- Aeon Glass buttons: the square glass focus (info page Resume / Browse / Trailer, dialog buttons, primary and secondary
+  buttons) is frosted with white ink too, not a white block with dark ink (_src/agbtn_05656.py).
+- File manager, Aeon and Aeon Glass: the left card's scroll bar sits outside its left edge, so the gap between the cards
+  is the two-way arrow's alone (no scroll bar over it, no bar clipping it); Left / Right follow (_src/fmarrow_05656.py).
+- README: the four looks and their design language (Aeon, Aeon Glass, Fused Glass, Fusion), Fuse removed, the
+  wizard's Skin style step.
+
 ## 0.56.55
 - The start-up splash stays until Home is really loaded: each section's row and its spotlight must have their items and
   have stopped loading (it ended at once after a skin switch, when the helper's "row in" flags were already set, and

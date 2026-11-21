@@ -19,11 +19,11 @@
 				<top>4</top>
 				<width>1126</width>
 				<height>68</height>
-				<texture border="24" colordiffuse="$VAR[AG_Accent]">$VAR[Aeon_TexCard20]</texture>
+				<texture border="24" colordiffuse="$VAR[AG_FocusFill]">$VAR[Aeon_TexCard20]</texture>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id]) + $EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible>
 			</control>
 			<!-- Fused Glass (0.54.3): 12 px inside the row, in the focus bar's r16 shape -->
-			<control type="image"><left>12</left><top>4</top><right>12</right><height>68</height><texture border="20" colordiffuse="$VAR[AG_Accent]">$VAR[Aeon_MenuFocusRowTex]</texture><visible>$PARAM[focused] + Control.HasFocus($PARAM[id]) + $EXP[Aeon_FGlass]</visible></control>
+			<control type="image"><left>12</left><top>4</top><right>12</right><height>68</height><texture border="20" colordiffuse="$VAR[AG_FocusFill]">$VAR[Aeon_MenuFocusRowTex]</texture><visible>$PARAM[focused] + Control.HasFocus($PARAM[id]) + $EXP[Aeon_FGlass]</visible></control>
 			<control type="image">
 				<left>4</left>
 				<top>4</top>
@@ -72,7 +72,7 @@
 				<width>700</width>
 				<height>76</height>
 				<font>lb_ui_24_semibold</font>
-				<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
+				<textcolor>$VAR[AG_FocusInk]</textcolor><selectedcolor>$VAR[AG_FocusInk]</selectedcolor>
 				<label>$VAR[AG_RowLabel]</label>
 				<scroll>true</scroll>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id])</visible>
@@ -95,7 +95,7 @@
 				<height>76</height>
 				<align>right</align>
 				<font>lb_small_20</font>
-				<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
+				<textcolor>$VAR[AG_FocusInk]</textcolor><selectedcolor>$VAR[AG_FocusInk]</selectedcolor>
 				<label>$INFO[ListItem.Label2]</label>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id])</visible>
 			</control>
@@ -114,11 +114,11 @@
 				<top>4</top>
 				<width>1126</width>
 				<height>68</height>
-				<texture border="24" colordiffuse="$VAR[AG_Accent_L]">$VAR[Aeon_TexCard20]</texture>
+				<texture border="24" colordiffuse="$VAR[AG_FocusFill_L]">$VAR[Aeon_TexCard20]</texture>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id]) + $EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible>
 			</control>
 			<!-- Fused Glass (0.54.3): 12 px inside the row, in the focus bar's r16 shape -->
-			<control type="image"><left>12</left><top>4</top><right>12</right><height>68</height><texture border="20" colordiffuse="$VAR[AG_Accent_L]">$VAR[Aeon_MenuFocusRowTex]</texture><visible>$PARAM[focused] + Control.HasFocus($PARAM[id]) + $EXP[Aeon_FGlass]</visible></control>
+			<control type="image"><left>12</left><top>4</top><right>12</right><height>68</height><texture border="20" colordiffuse="$VAR[AG_FocusFill_L]">$VAR[Aeon_MenuFocusRowTex]</texture><visible>$PARAM[focused] + Control.HasFocus($PARAM[id]) + $EXP[Aeon_FGlass]</visible></control>
 			<control type="image">
 				<left>4</left>
 				<top>4</top>
@@ -167,7 +167,7 @@
 				<width>700</width>
 				<height>76</height>
 				<font>lb_ui_24_semibold</font>
-				<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
+				<textcolor>$VAR[AG_FocusInk_L]</textcolor><selectedcolor>$VAR[AG_FocusInk_L]</selectedcolor>
 				<label>$VAR[AG_RowLabel]</label>
 				<scroll>true</scroll>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id])</visible>
@@ -190,7 +190,7 @@
 				<height>76</height>
 				<align>right</align>
 				<font>lb_small_20</font>
-				<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
+				<textcolor>$VAR[AG_FocusInk_L]</textcolor><selectedcolor>$VAR[AG_FocusInk_L]</selectedcolor>
 				<label>$INFO[ListItem.Label2]</label>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id])</visible>
 			</control>
@@ -395,7 +395,17 @@
 				<aspectratio align="left" aligny="top">keep</aspectratio>
 				<fadetime>160</fadetime>
 				<texture background="true" colordiffuse="$VAR[AG_ArtDim]">$VAR[AG_RowIconLarge]</texture>
-				<visible>![$EXP[Aeon_FGlass] + Window.IsActive(addonbrowser)]</visible>
+				<visible>$EXP[Aeon_FGlass] + !Window.IsActive(addonbrowser) + !Window.IsActive(favouritesbrowser) + !Window.IsActive(programs)</visible>
+			</control><control type="image"><!-- 0.56.56 round3: Fused Glass Favourites, rounded --><left>0</left><top>0</top><width>500</width><height>281</height><aspectratio scalediffuse="false">scale</aspectratio><fadetime>160</fadetime><texture background="true" diffuse="fg/m500x281.png" colordiffuse="$VAR[AG_ArtDim]">$VAR[AG_RowIconLarge]</texture><visible>$EXP[Aeon_FGlass] + Window.IsActive(favouritesbrowser)</visible></control><control type="image"><!-- 0.56.56 round3: Fused Glass Programs, rounded --><left>0</left><top>0</top><width>420</width><height>420</height><aspectratio scalediffuse="false">scale</aspectratio><fadetime>160</fadetime><texture background="true" diffuse="fg/m420x420.png" colordiffuse="$VAR[AG_ArtDim]">$VAR[AG_RowIconLarge]</texture><visible>$EXP[Aeon_FGlass] + Window.IsActive(programs)</visible></control>
+			<control type="image"><!-- 0.56.56 artflush: Aeon / Aeon Glass, flush with the card at 666 -->
+				<left>0</left>
+				<top>0</top>
+				<width>546</width>
+				<height>420</height>
+				<aspectratio align="right" aligny="top">keep</aspectratio>
+				<fadetime>160</fadetime>
+				<texture background="true" colordiffuse="$VAR[AG_ArtDim]">$VAR[AG_RowIconLarge]</texture>
+				<visible>!$EXP[Aeon_FGlass]</visible>
 			</control>
 			<control type="group">
 				<left>0</left>

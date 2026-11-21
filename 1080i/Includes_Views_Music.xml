@@ -135,7 +135,7 @@
 				<top>4</top>
 				<width>1068</width>
 				<height>68</height>
-				<texture border="24" colordiffuse="$VAR[AG_Accent_L]">$VAR[Aeon_TexCard20]</texture>
+				<texture border="24" colordiffuse="$VAR[AG_FocusFill_L]">$VAR[Aeon_TexCard20]</texture>
 				<visible>$PARAM[focused] + Control.HasFocus(50)</visible>
 			</control>
 			<control type="label">
@@ -179,11 +179,11 @@
 		</definition>
 	</include>
 	<variable name="MusicView_FocusInk">
-		<value condition="Control.HasFocus(50)">$VAR[AG_OnAccent_L]</value>
+		<value condition="Control.HasFocus(50)">$VAR[AG_FocusInk_L]</value>
 		<value>$VAR[AG_Ink]</value>
 	</variable>
 	<variable name="MusicView_FocusInk2">
-		<value condition="Control.HasFocus(50)">$VAR[AG_OnAccent_L]</value>
+		<value condition="Control.HasFocus(50)">$VAR[AG_FocusInk_L]</value>
 		<value>$VAR[AG_Ink2]</value>
 	</variable>
 

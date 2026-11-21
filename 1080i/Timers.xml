@@ -288,7 +288,8 @@
 		<start>!String.IsEmpty(Window(Home).Property(aeon.splash.fin))</start>
 		<stop>true</stop>
 		<onstart condition="Window.IsActive(home) + Control.HasFocus(9999)">SetFocus(9000)</onstart>
-		<onstart condition="Control.HasFocus(9990)">SetFocus(10)</onstart>
+		<onstart condition="Window.IsActive(textviewer)">SetFocus(1000)</onstart>
+		<onstart condition="Window.IsActive(yesnodialog)">SetFocus(10)</onstart><!-- 0.56.56 splashyesno -->
 		<onstart>ClearProperty(aeon.splash,home)</onstart>
 		<onstart>ClearProperty(aeon.splash.to,home)</onstart>
 		<onstart>ClearProperty(aeon.splash.fin,home)</onstart>

@@ -154,7 +154,7 @@
 	<default type="edit">
 		<font>font13</font>
 		<textcolor>$VAR[AG_Ink]</textcolor>
-		<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+		<focusedcolor>$VAR[Edit_OnInk]</focusedcolor>
 		<disabledcolor>$VAR[AG_Disabled]</disabledcolor>
 		<invalidcolor>$VAR[AG_Accent]</invalidcolor>
 		<texturefocus border="4,0,0,0" colordiffuse="aeon_white">common/aeon_row_flat.png</texturefocus>

@@ -428,7 +428,7 @@
 					<top>0</top>
 					<width>$PARAM[width]</width>
 					<height>66</height>
-					<texture border="20" colordiffuse="$VAR[AG_Accent]">$VAR[Aeon_TexCard16]</texture>
+					<texture border="20" colordiffuse="$VAR[AG_FocusFill]">$VAR[Aeon_TexCard16]</texture>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
 				<control type="label">
@@ -448,7 +448,7 @@
 					<right>200</right>
 					<height>66</height>
 					<font>lb_ui_24_bold</font>
-					<textcolor>$VAR[AG_OnAccent]</textcolor>
+					<textcolor>$VAR[AG_FocusInk]</textcolor>
 					<scroll>true</scroll>
 					<label>$VAR[Music_ItemLabel]</label>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
@@ -471,7 +471,7 @@
 					<height>66</height>
 					<align>right</align>
 					<font>lb_num_20</font>
-					<textcolor>$VAR[AG_OnAccent]</textcolor>
+					<textcolor>$VAR[AG_FocusInk]</textcolor>
 					<label>$INFO[ListItem.Label2]</label>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
@@ -509,7 +509,7 @@
 					<top>0</top>
 					<width>$PARAM[width]</width>
 					<height>66</height>
-					<texture border="20" colordiffuse="$VAR[AG_Accent]">$VAR[Aeon_TexCard16]</texture>
+					<texture border="20" colordiffuse="$VAR[AG_FocusFill]">$VAR[Aeon_TexCard16]</texture>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
 				<include content="Music_SongRow">

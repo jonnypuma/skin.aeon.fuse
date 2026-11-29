@@ -62,14 +62,7 @@ def page():
         fw.label(1204, 256, 600, 30, '#$INFO[Container(6).ListItem.Label2]', 'st_Mono26', 'a6ffffff') +
         pv +
         # 0.3.117 helper: the colour in focus against white and against the style's dark ground
-        fw.img(1200, 640, 290, 70, 'fg/r16.png', 'ffffffff').replace('<texture colordiffuse', '<texture border="16" colordiffuse') +
-        '<control type="label"><left>1200</left><top>640</top><width>290</width><height>70</height><align>center</align><aligny>center</aligny><font>st_ui_26_semibold</font>'
-        '<textcolor>%s</textcolor><label>Aa  $INFO[Window(Home).Property(aeon.cp.white)]</label></control>' % HEX +
-        fw.img(1510, 640, 290, 70, 'fg/r16.png', 'ff08090c').replace('<texture colordiffuse', '<texture border="16" colordiffuse') +
-        fw.img(1510, 640, 290, 70, 'fg/e16.png', '33ffffff').replace('<texture colordiffuse', '<texture border="16" colordiffuse') +
-        '<control type="label"><left>1510</left><top>640</top><width>290</width><height>70</height><align>center</align><aligny>center</aligny><font>st_ui_26_semibold</font>'
-        '<textcolor>%s</textcolor><label>Aa  $INFO[Window(Home).Property(aeon.cp.dark)]</label></control>' % HEX +
-        fw.img(1764, 650, 22, 22, 'aeon/icons/check.png', 'fg_mark', '!String.IsEmpty(Window(Home).Property(aeon.cp.ok))') +
+        __import__('fgscp_05659').new() +  # 0.56.59: square cells (the user: the white pill was Fused Glass style)
         fw.line(1180, 890, 640) +
         '<control type="grouplist" id="9001"><left>1181</left><top>891</top><width>639</width><height>70</height><orientation>horizontal</orientation><itemgap>0</itemgap>'
         '<usecontrolcoords>true</usecontrolcoords><onleft>61</onleft><onright>noop</onright><onup>noop</onup><ondown>noop</ondown>'

@@ -1,5 +1,153 @@
 # Aeon Fuse changelog
 
+## 0.56.59
+- Information page (Aeon, Aeon Glass, Fused Glass): navigation chevrons like Fusion's - the next section's name with
+  a bobbing down chevron at the foot, and while a section has focus an up chevron with the name of what is above at
+  the top, each on a fade of the page ground. (_src/chevclassic_05659.py)
+- Player information page 2 (file and season: Video / Audio / Subtitles, the file, playing on) in Aeon and Aeon
+  Glass too: Down on the player information opens it, Up goes back, as in Fused Glass. A square card (Aeon: palette
+  panel, Aeon Glass: frosted with a dark layer) with a head band; the same lists as Fused Glass.
+  (_src/info2aeon_05659.py)
+- The TV channel manager and the channel group manager in the Aeon menu styles (Mosaic / Ledger / Bridge / Tab
+  slab), on the Settings-page frame: channels or groups left, the focused one in the header with its logo, its
+  options / the group's channels in the body, the buttons as cells in the foot. (_src/pvrmgr_05659.py)
+- Video calibration: the title, help and value lines sit higher, clear of the pixel-ratio circle (they ran into it in
+  every look). (_src/calib_05659.py)
+- Picture information over the paused slideshow: in Fusion the slideshow's side rail hides while the page is up (its
+  "PICTURE 1/36" ran under the page header) and the photo behind is dimmed; in Aeon Glass the details card gets a
+  dark layer so the rows read over a bright photo. (_src/picslide_05659.py)
+- Up next (Skippy's next-episode prompt) is the skin's own card in every look now, not only in Fused Glass: with
+  Skin settings > Skippy: the skin's skip button on, Aeon and Aeon Glass get a hard-edged card (head band with UP NEXT,
+  the countdown and its bar, the episode picture flush left beside the show and title, Play / Close as two flush cells;
+  Aeon in the palette colours with the white focus bar, Aeon Glass frosted with the frosted focus). The setting's help
+  text no longer says "In Fused Glass" (all languages). (_src/upnext_05659.py, run after fg_upnext.py)
+- One view picker: the classic library header's View pills opened the old picker 1161, whose views (500-509) the
+  library windows no longer have; they now open the music (1164) / video (1165) picker like everything else, and 1161
+  is removed. (_src/viewpick_05659.py)
+- Aeon menu styles (Mosaic / Ledger / Bridge / Tab slab) now also draw System information, the Event log, Profiles and
+  the Smart playlist editor, on each style's Settings-page frame (title box, header with the focused item, art tile,
+  body, foot band). System information: sections left, Kodi's lines in the body, build lines + memory / CPU meters in
+  the foot, the section's glyph as the tile. Event log: options left, one event a row, the focused event's description
+  in the foot, its icon as the tile. Profiles: the profile picture as the tile. Smart playlist editor: options with
+  their values left, the rules in the body, hint + OK / Cancel in the foot. Every other look keeps today's windows.
+  _src/msmore_05659.py (writes Includes_MenuStyles2.xml)
+- Aeon menu styles also draw the text viewer (Kodi's heading in the title box, the add-on it belongs to in the left
+  column, the page in the header, the text in the body) and Browse for folder (OK / Cancel / New folder / Mirror as
+  rows, the folders in the body, the focused folder's icon as the tile, the path in the foot). Same script.
+- Aeon menu styles: the player process info over the video is a palette panel per style: title box, the poster as the
+  tile, a header with the source and the hint, then the facts under Video / Audio / System info section rows, each a
+  key cell and a value cell. Same script (PPI_Std keeps the old card for every other look).
+- Add-on information draws the add-on's fanart faint (10 %) in every look, as Fusion did: a title-card fanart no longer
+  stands behind the cards in Aeon, Aeon Glass and Fused Glass. _src/addonfan_05659.py
+- Media info chips: Frame rate and Bit depth (from the media info sidecar, off by default, picked in Skin settings >
+  Media info chips; helper 0.3.130). They follow the 3D chip everywhere it is (library views, widgets, Home
+  spotlights, information page) and the Aeon / Aeon Glass media text line. _src/fpsbits_05659.py (after sidechips /
+  sidetext)
+- Media facts listed by Video / Audio (the 2026-11-17 review): the information page in Aeon, Aeon Glass and Fused Glass
+  has a new row "In this file", the first stop of Down before the cast, with three columns VIDEO (resolution, codec,
+  dynamic range, bit depth, frame rate, aspect ratio, source, bitrate) / AUDIO (main track, tracks, the other
+  tracks, commentary) / SUBTITLES · FILE (subtitles, languages, container, size, chapters, version); Fusion's
+  information page shows the same as four framed rows (Video / Audio / Subtitles / File) on its Cast screen; the
+  Fused Glass player's second page lists Video | Audio + Subtitles the same way. Kodi's stream details, the media
+  info sidecar for the rest. New strings 32824-32832. _src/mediasec_05659.py
+- Skin settings > Widget screens: ratings: the preview card lists the sample ratings one a line (they ran in one line
+  that the card cut off). _src/ratingprev_05659.py
+- Canvas notes (board 14 / 12, 2026-11-28):
+  - The channel's programmes over live TV: a 72 px channel logo left of the programme's name and time (it was a
+    560 x 300 box over the panel). _src/chguide_05659.py
+  - Seeking without the OSD (Aeon Glass, Fused Glass, Fusion): the trickplay thumbnail is centred over the playhead,
+    so the time bubble sits under its middle. _src/seekthumb_05659.py
+  - Fusion: the guide tools, the channel list over TV and the channel's programmes use Fusion's focus bar (white
+    ink, the guide tools' rows the panel's full width) instead of Fused Glass's pill. _src/fgspvrfocus_05659.py
+  - Font picker: Aeon Glass's mock-up shows the frosted focus row; Fusion's focused card ring is no longer cut off
+    at the top and left. _src/fontpick_05659.py
+  - Login screen: Fused Glass's avatar tile and frame are rounded; Aeon has its own page in the menu styles'
+    vocabulary (title box, header band, square profile tiles, foot with last login and Power). _src/login_05659.py
+  - Volume: Fused Glass uses Fusion's vertical pill. _src/volfg_05659.py
+  - Find subtitles rebuilt from cards (each look draws them its own way): a header card with the film's poster and
+    title, the audio playing, the subtitle on, how many subtitles the file has and Kodi's status (Aeon: the palette
+    box); the services as a row of cells; the results card; Search manually. _src/subsui_05659.py
+- Skin settings > Theme & style > Gold focus accent (Fusion; off = white): Fusion's focus bars and the main button's
+  mark (OK, which was always gold) follow it, so the style is one colour either way. Strings 32833-32834.
+  _src/focusgold_05659.py (run after the Fusion generators, then ok_only.py)
+- Fusion colour picker: the contrast samples (the colour on white / on the dark ground) are two square cells running
+  frame line to frame line instead of the rounded Fused Glass pills. _src/fgscp_05659.py
+
+## 0.56.58
+- Smart playlist editor in the Fusion style: the full-screen line grid of the style's select dialog (options | rules,
+  OK / Cancel row, capitals), Kodi's ids kept; every other look keeps today's dialog (SPE_Standard). _src/spefgs_05658.py
+- Player process info: the Fusion style draws a square frame with a header rule, capitals and frame-to-frame rules
+  (it was the rounded Fused Glass card); in Aeon the card sits 60 px higher so it ends above the OSD bar (it covered
+  the poster and the seek bar). _src/procfgs_05658.py
+- Chapters & bookmarks in Aeon / Aeon Glass: five whole thumbs from the button row's left edge to the playing time's
+  right edge (the sixth was cut at the screen side), a hairline round every thumb (a black chapter frame read as
+  nothing), Aeon Glass focus frame square. _src/bookmarks_05658.py
+- Aeon (Bridge) select dialog: the accent header ends where the right column starts and the position box is as wide as
+  that column (it left a hole). _src/msselect_05658.py
+- Aeon (Bridge) add-on settings: the box over the categories says Categories (the add-on heading was cut short there and
+  repeated beside it); the settings box carries the heading once, whole; the position stub only while the categories
+  have focus. _src/msaddonset_05658.py
+- Aeon (Bridge) keyboard over the Search page sits two rows lower, under the search field. _src/mskbsearch_05658.py
+- Profiles in Aeon / Aeon Glass: the dark card is the list's own width, so the focus bar meets both its edges (it sat
+  20 px in on the left and 160 px short on the right). _src/profflush_05658.py
+- Aeon Glass player: the tools end at the seek line's right end like Fused Glass (transport left, tools right; the gap
+  follows which buttons show); the skin's skip dialog sits on the seek panel's right edge (on its top edge while the seek
+  bar is up; it hung past the panel and into it); the docked skip pill in the controls ends at 1860 with the tools; the
+  trickplay preview clears the time bubble. _src/agskip_05658.py
+- Aeon Glass docked skip button is square like every Aeon Glass box (it was Fused Glass's rounded pill): frosted panel
+  with hairline edges, accent frosted focus with white text, right edge on the seek line's end. _src/agpill_05658.py
+- Fusion: Profiles get the style's own page (the Event log layout: frame lines, General options | profiles, capitals,
+  the grey glass bar frame line to frame line); programme and recording information get the add-on information grid
+  (channel logo and facts left of the divider, the episode and plot right of it, the actions as rows). The other looks
+  keep their pages. _src/fgsprofpvr_05658.py
+- Aeon menu styles (Bridge, Mosaic, Ledger, Tab slab): a yes / no question from CoreELEC shows CoreELEC's icon in the
+  dialog's picture box instead of the info icon, as the classic and Fusion dialogs do. _src/msconfirmicon_05658.py
+- Number pad in the Fusion style: the entry in the dialog grid's left cell, the keys as a frame-line grid right of the
+  divider (digits 3 x 4, Delete and Done in their own column), focus bars line to line; it was the rounded Fused Glass
+  card with Home showing through. Add-on information in Fusion: the add-on's fanart is drawn faint (10 %),
+  so a title-card fanart (the helper's) no longer runs into the facts column or stands behind the rows. _src/fgsnum_05658.py
+  (run after _src/ms_menus.py)
+
+## 0.56.57
+- Needs Aeon Fuse Helper 0.3.129 (addon.xml).
+- Fusion information page navigation: Left / Right in the button row reach every button (Resume, Play, From start,
+  Browse, Trailer, Versions, Extras, More); each button sits in its own group for its shadow and Kodi did not hand
+  Left / Right on between them, so More could not be reached. Up from Cast, Recommended, Similar and Reviews works:
+  the sections above (and the plot and buttons) hide while a lower one has focus, and Kodi could not move the focus to
+  a hidden control (_src/fgsinfonav_05657.py).
+- Fusion information page: while a section has focus, a bobbing up chevron at the top names what Up leads to (the
+  section above, or the title from Cast) (_src/fgschevup_05657.py).
+- The chevrons on the versions / set panes (up / down pills) and the one on a row with versions or a set now bob like the
+  information page's; off with Reduce motion (_src/chevbob_05657.py).
+- Live TV Channels, Fused Glass and Fusion: Record records the focused channel. It sent Kodi's Record action, which the
+  Channels window does not handle, so Kodi recorded the playing channel instead (or nothing). The helper now toggles
+  recording on the focused channel the way the context menu's Record does (_src/fgschannels_05657_record.py). Needs a
+  PVR add-on that records (IPTV Simple does not).
+- Aeon Glass keyboard and dialog buttons (OK / Cancel, the letter and function keys, every classic dialog button): the
+  focus is the frosted fill with white text; the keys were a white fill and the text was dark on the frost
+  (_src/agkbink_05657.py).
+- Profiles: the profile in use (Kodi's selected item) drew its name in Kodi's selected colour, white: invisible on
+  the white focus bar in Fused Glass and Fusion, faint in Aeon. Its labels now keep their own colour
+  (_src/profilesel_05657.py).
+- Player process info: the heading said "Playing on this Shield" on every box; it now reads "Playing on this device"
+  in all languages (_src/devicename_05657.py).
+- Fusion OSD subtitle settings look like the audio tab: the offset card with its -0.5 .. +0.5 s ruler sits on top and
+  the subtitle cards (round flag, language) run in one row under it, scrolling sideways; the SUBTITLES / count header
+  is gone. Both card rows (subtitles and audio) open on the stream in use and ring it: the ring follows the helper's
+  aeon.strm.sub / aeon.strm.aud, and the helper scrolls the row there when a tab opens or the stream changes, without
+  taking the focus (_src/fgssubruler_05657.py).
+- Fusion OSD audio settings: one row of audio stream cards (round flag, language, codec and channels) under the audio
+  offset, like the subtitle cards; OK plays that stream, the playing one is ringed (_src/fgsaudiocards_05657.py).
+- Aeon Live TV (Channels, Guide, Recordings, Timers, Search): Aeon's shades instead of one flat grey: a near-black band
+  behind the tabs, a darker sort row, the content on a dark card with a black strip for the column heads and rulers, a
+  darker channel / day column and a black band for the programme line, all from the palette's own roles (x_deep,
+  x_column, x_surface) so every Aeon palette follows; Aeon Glass keeps its glass (_src/aeonpvrshade_05657.py).
+- Aeon Glass focus styles Pill and Tight are gone (white bars with dark text, against the frosted rule): the Skin
+  settings row and the setup wizard step offer Default, Frost and Outline; a skin set to Pill or Tight goes back to
+  Default at the next start; their textures and wizard pictures are deleted (_src/nopilltight_05657.py).
+- Fusion information page: the dim over the backdrop while Cast / Recommended / Similar / Reviews has focus is 90 %
+  (was 69 %), so a busy fanart no longer shows through behind the rows (_src/fgsinfodim_05657.py).
+
 ## 0.56.56
 - Needs Aeon Fuse Helper 0.3.128 (addon.xml): the Fusion guide's current time pill, the family-rated splash backdrops
   and the edition names from the NFO come from it.

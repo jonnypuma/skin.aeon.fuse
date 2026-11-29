@@ -397,8 +397,8 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr "Selaa opasta  ·  Takaisin sulkee"
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
-msgstr "Toistetaan tällä Shieldillä"
+msgid "Playing on this device"
+msgstr "Toistetaan tällä laitteella"
 
 msgctxt "#31216"
 msgid "OK or Back closes"
@@ -3885,8 +3885,8 @@ msgid "Skippy: the skin's skip button"
 msgstr "Skippy: ulkoasun ohituspainike"
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
-msgstr "Päällä: segmentin aikana, josta Skippy kysyy (Kysy), soitin näyttää ulkoasun tyylisen Ohita-painikkeen; OK ohittaa, Takaisin piilottaa sen. Pois: Skippy avaa oman ikkunansa. Fused Glassissa myös jakson lopun Seuraavaksi-kehote on ulkoasun oma."
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
+msgstr "Päällä: segmentin aikana, josta Skippy kysyy (Kysy), soitin näyttää ulkoasun tyylisen Ohita-painikkeen; OK ohittaa, Takaisin piilottaa sen. Pois: Skippy avaa oman ikkunansa. Myös jakson lopun Seuraavaksi-kehote on ulkoasun oma."
 
 msgctxt "#31960"
 msgid "Skippy: segment line in the player"
@@ -7187,3 +7187,55 @@ msgstr "Vain CoreELEC"
 msgctxt "#32821"
 msgid "Fusion"
 msgstr "Fusion"
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr "Kuvataajuus (sidecar)"
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr "Bittisyvyys (sidecar)"
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr "Koodekki"
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr "Kuvataajuus"
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr "Bittisyvyys"
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr "Bittinopeus"
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr "Raidat"
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr "Kielet"
+
+msgctxt "#32830"
+msgid "Container"
+msgstr "Säiliö"
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr "Pääraita"
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr "Alas tiedoston tietoihin"
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr "Kultainen valinnan korostus"
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
+msgstr "Fusion: valintapalkit ja päänapin merkki kultaisella korostuksella valkoisen sijaan."

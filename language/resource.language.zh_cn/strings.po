@@ -397,8 +397,8 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr "在节目指南中跳转  ·  返回键关闭"
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
-msgstr "正在这台 Shield 上播放"
+msgid "Playing on this device"
+msgstr "正在这台设备上播放"
 
 msgctxt "#31216"
 msgid "OK or Back closes"
@@ -3885,8 +3885,8 @@ msgid "Skippy: the skin's skip button"
 msgstr "Skippy：皮肤的跳过按钮"
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
-msgstr "开：在 Skippy 询问的片段（询问）期间，播放器以皮肤风格显示跳过按钮；OK 跳过，返回键隐藏。关：Skippy 打开自己的对话框。 在 Fused Glass 中，剧集结尾的“下一集”提示也使用皮肤风格。"
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
+msgstr "开：在 Skippy 询问的片段（询问）期间，播放器以皮肤风格显示跳过按钮；OK 跳过，返回键隐藏。关：Skippy 打开自己的对话框。剧集结尾的“下一集”提示也使用皮肤风格。"
 
 msgctxt "#31960"
 msgid "Skippy: segment line in the player"
@@ -7187,3 +7187,55 @@ msgstr "仅限 CoreELEC"
 msgctxt "#32821"
 msgid "Fusion"
 msgstr "Fusion"
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr "帧率（附属文件）"
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr "位深（附属文件）"
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr "编解码器"
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr "帧率"
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr "位深"
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr "码率"
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr "音轨"
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr "语言"
+
+msgctxt "#32830"
+msgid "Container"
+msgstr "容器"
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr "主音轨"
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr "向下查看文件详情"
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr "金色焦点强调"
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
+msgstr "Fusion：焦点条和主按钮标记使用金色而不是白色。"

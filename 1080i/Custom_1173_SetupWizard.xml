@@ -2470,7 +2470,7 @@
 					</item>
 			</content>
 		</control>
-		<control type="list" id="9116"><!-- step 16: agfocus -->
+		<!-- 0.56.57 nopilltight --><control type="list" id="9116"><!-- step 16: agfocus -->
 			<left>110</left><top>430</top><width>660</width><height>540</height>
 			<visible allowhiddenfocus="true">String.IsEqual(Window(Home).Property(aeon.wiz.step),16)</visible>
 			<animation type="Visible" condition="!Skin.HasSetting(aeon.reducemotion)"><effect type="fade" start="0" end="100" time="200"/><effect type="slide" start="0,30" end="0,0" time="260" tween="cubic" easing="out"/></animation>
@@ -2516,18 +2516,6 @@
 						<onclick>SetFocus(9117,$VAR[Wiz_Pos_17],absolute)</onclick>
 					</item>
 					<item>
-						<label>$ADDON[skin.aeon.fuse 32409]</label>
-						<label2></label2>
-						<icon>aeon/wizard/shots/glass_agfocus_pill.jpg</icon>
-						<property name="val">pill</property>
-						<property name="cur">$VAR[Wiz_Cur_16]</property>
-						<property name="more"></property>
-						<onclick>Skin.SetString(aeon.agfocus,pill)</onclick>
-						<onclick condition="!String.IsEqual(Skin.String(aeon.agfocus),pill)">SetProperty(aeon.wiz.reload,1,home)</onclick>
-						<onclick>SetProperty(aeon.wiz.step,17,home)</onclick>
-						<onclick>SetFocus(9117,$VAR[Wiz_Pos_17],absolute)</onclick>
-					</item>
-					<item>
 						<label>$ADDON[skin.aeon.fuse 32411]</label>
 						<label2></label2>
 						<icon>aeon/wizard/shots/glass_agfocus_frost.jpg</icon>
@@ -2548,18 +2536,6 @@
 						<property name="more"></property>
 						<onclick>Skin.SetString(aeon.agfocus,outline)</onclick>
 						<onclick condition="!String.IsEqual(Skin.String(aeon.agfocus),outline)">SetProperty(aeon.wiz.reload,1,home)</onclick>
-						<onclick>SetProperty(aeon.wiz.step,17,home)</onclick>
-						<onclick>SetFocus(9117,$VAR[Wiz_Pos_17],absolute)</onclick>
-					</item>
-					<item>
-						<label>$ADDON[skin.aeon.fuse 32413]</label>
-						<label2></label2>
-						<icon>aeon/wizard/shots/glass_agfocus_tight.jpg</icon>
-						<property name="val">tight</property>
-						<property name="cur">$VAR[Wiz_Cur_16]</property>
-						<property name="more"></property>
-						<onclick>Skin.SetString(aeon.agfocus,tight)</onclick>
-						<onclick condition="!String.IsEqual(Skin.String(aeon.agfocus),tight)">SetProperty(aeon.wiz.reload,1,home)</onclick>
 						<onclick>SetProperty(aeon.wiz.step,17,home)</onclick>
 						<onclick>SetFocus(9117,$VAR[Wiz_Pos_17],absolute)</onclick>
 					</item>

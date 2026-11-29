@@ -11,7 +11,8 @@
 	<backgroundcolor>ff000000</backgroundcolor>
 	<include>Anim_WindowOpenClose</include>
 	<controls>
-		<include condition="!$EXP[FGS]">Login_PageClassic</include>
+		<include condition="!$EXP[FGS] + $EXP[Aeon_VGlass]">Login_PageClassic</include><!-- 0.56.59 login -->
+		<include condition="!$EXP[Aeon_VGlass]">Login_PageAeon</include>
 		<include condition="$EXP[FGS]">Login_PageFGS</include>
 	</controls>
 </window>

@@ -397,8 +397,8 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr "Переход по телегиду  ·  «Назад» закрывает"
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
-msgstr "Играет на этом Shield"
+msgid "Playing on this device"
+msgstr "Играет на этом устройстве"
 
 msgctxt "#31216"
 msgid "OK or Back closes"
@@ -3885,8 +3885,8 @@ msgid "Skippy: the skin's skip button"
 msgstr "Skippy: кнопка пропуска скина"
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
-msgstr "Вкл.: во время сегмента, о котором спрашивает Skippy («Спрашивать»), плеер показывает кнопку «Пропустить» в стиле обложки; OK пропускает, «Назад» её скрывает. Выкл.: Skippy открывает своё окно. В Fused Glass подсказка «Далее» в конце серии тоже в стиле скина."
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
+msgstr "Вкл.: во время сегмента, о котором спрашивает Skippy («Спрашивать»), плеер показывает кнопку «Пропустить» в стиле обложки; OK пропускает, «Назад» её скрывает. Выкл.: Skippy открывает своё окно. Подсказка «Далее» в конце серии тоже в стиле скина."
 
 msgctxt "#31960"
 msgid "Skippy: segment line in the player"
@@ -7187,3 +7187,55 @@ msgstr "Только CoreELEC"
 msgctxt "#32821"
 msgid "Fusion"
 msgstr "Fusion"
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr "Частота кадров (sidecar)"
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr "Глубина цвета (sidecar)"
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr "Кодек"
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr "Частота кадров"
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr "Глубина цвета"
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr "Битрейт"
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr "Дорожки"
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr "Языки"
+
+msgctxt "#32830"
+msgid "Container"
+msgstr "Контейнер"
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr "Основная дорожка"
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr "Вниз — сведения о файле"
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr "Золотой акцент фокуса"
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
+msgstr "Fusion: полосы фокуса и метка главной кнопки золотым вместо белого."

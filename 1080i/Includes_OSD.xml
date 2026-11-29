@@ -231,7 +231,9 @@
 					<font>pl_small_20_semibold</font>
 					<textcolor>$VAR[AG_Ink2]</textcolor>
 					<label>$PARAM[key]</label>
+					<visible>!$EXP[FGS]</visible>
 				</control>
+				<control type="label"><left>0</left><top>0</top><width>220</width><height>40</height><font>st_small_20</font><textcolor>8cffffff</textcolor><label>[UPPERCASE]$PARAM[key][/UPPERCASE]</label><visible>$EXP[FGS]</visible></control><!-- procfgs -->
 				<control type="label">
 					<left>220</left>
 					<top>0</top>
@@ -247,7 +249,9 @@
 					<width>860</width>
 					<height>rule_h</height>
 					<texture colordiffuse="$VAR[AG_Line]">common/hairline.png</texture>
+					<visible>!$EXP[FGS]</visible>
 				</control>
+				<control type="image"><left>-39</left><bottom>0</bottom><width>958</width><height>1</height><texture colordiffuse="12ffffff">common/white.png</texture><visible>$EXP[FGS]</visible></control>
 			</control>
 		</definition>
 	</include>
@@ -257,7 +261,7 @@
 	     mono meta (language + rating 0-5), HI outlined badge, SYNC accent badge.
 	     param focused: true/false (file name brighter when focused) -->
 	<include name="OSD_SubtitleRow">
-		<param name="focused">false</param>
+		<param name="focused">false</param><!-- 0.56.59 subsui --><param name="lw">464</param><param name="b1">568</param><param name="b2">618</param><param name="b3">640</param><param name="rw">696</param>
 		<definition>
 			<control type="image">
 				<left>16</left>
@@ -279,7 +283,7 @@
 			<control type="label">
 				<left>86</left>
 				<top>12</top>
-				<width>464</width>
+				<width>$PARAM[lw]</width>
 				<height>32</height>
 				<font>pl_ui_22_semibold</font>
 				<textcolor>$VAR[AG_Ink]</textcolor>
@@ -289,7 +293,7 @@
 			<control type="label">
 				<left>86</left>
 				<top>46</top>
-				<width>464</width>
+				<width>$PARAM[lw]</width>
 				<height>24</height>
 				<font>pl_cap_20</font>
 				<textcolor>$VAR[AG_Ink3]</textcolor>
@@ -297,7 +301,7 @@
 			</control>
 			<!-- HI: next to SYNC, or at the right edge without it -->
 			<control type="group">
-				<left>568</left>
+				<left>$PARAM[b1]</left>
 				<top>27</top>
 				<width>40</width>
 				<height>30</height>
@@ -321,7 +325,7 @@
 				</control>
 			</control>
 			<control type="group">
-				<left>640</left>
+				<left>$PARAM[b3]</left>
 				<top>27</top>
 				<width>40</width>
 				<height>30</height>
@@ -345,7 +349,7 @@
 				</control>
 			</control>
 			<control type="group">
-				<left>618</left>
+				<left>$PARAM[b2]</left>
 				<top>27</top>
 				<width>62</width>
 				<height>30</height>
@@ -371,7 +375,7 @@
 			<control type="image">
 				<left>0</left>
 				<bottom>0</bottom>
-				<width>696</width>
+				<width>$PARAM[rw]</width>
 				<height>rule_h</height>
 				<texture colordiffuse="$VAR[AG_Line]">common/hairline.png</texture>
 			</control>
@@ -392,22 +396,26 @@
 	     is not clipped by the panel). No art -> raised block with the time. param label_color -->
 	<include name="OSD_BookmarkItem">
 		<param name="label_color">$VAR[AG_Ink2]</param>
+		<param name="tw">320</param>
+		<param name="th">180</param>
+		<param name="ly">206</param>
+		<param name="ly2">238</param>
 		<definition>
 			<!-- Fused Glass (0.35.0): a soft shadow under the rounded thumb and a fine light edge round it -->
 			<control type="image"><left>-32</left><top>-20</top><width>400</width><height>260</height><texture border="56" colordiffuse="b3000000">fg/sh16.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
 			<control type="image">
 				<left>8</left>
 				<top>12</top>
-				<width>320</width>
-				<height>180</height>
+				<width>$PARAM[tw]</width>
+				<height>$PARAM[th]</height>
 				<texture border="20" colordiffuse="22ffffff">$VAR[Aeon_TexCard16]</texture>
 			</control>
 			<!-- the time in the empty box, until a picture covers it -->
 			<control type="label">
 				<left>8</left>
 				<top>12</top>
-				<width>320</width>
-				<height>180</height>
+				<width>$PARAM[tw]</width>
+				<height>$PARAM[th]</height>
 				<align>center</align>
 				<aligny>center</aligny>
 				<font>pl_num_20</font>
@@ -419,8 +427,8 @@
 			<control type="image">
 				<left>8</left>
 				<top>12</top>
-				<width>320</width>
-				<height>180</height>
+				<width>$PARAM[tw]</width>
+				<height>$PARAM[th]</height>
 				<aspectratio>scale</aspectratio>
 				<fadetime>120</fadetime>
 				<texture background="true">$VAR[OSD_ChapThumb]</texture>
@@ -428,8 +436,8 @@
 			</control><control type="image">
 				<left>8</left>
 				<top>12</top>
-				<width>320</width>
-				<height>180</height>
+				<width>$PARAM[tw]</width>
+				<height>$PARAM[th]</height>
 				<aspectratio scalediffuse="false">scale</aspectratio>
 				<fadetime>120</fadetime>
 				<texture background="true" diffuse="fg/m320x180.png">$VAR[OSD_ChapThumb]</texture>
@@ -438,8 +446,8 @@
 			<control type="image">
 				<left>8</left>
 				<top>12</top>
-				<width>320</width>
-				<height>180</height>
+				<width>$PARAM[tw]</width>
+				<height>$PARAM[th]</height>
 				<aspectratio>scale</aspectratio>
 				<fadetime>120</fadetime>
 				<texture background="true">$INFO[ListItem.Art(thumb)]</texture>
@@ -447,18 +455,20 @@
 			</control><control type="image">
 				<left>8</left>
 				<top>12</top>
-				<width>320</width>
-				<height>180</height>
+				<width>$PARAM[tw]</width>
+				<height>$PARAM[th]</height>
 				<aspectratio scalediffuse="false">scale</aspectratio>
 				<fadetime>120</fadetime>
 				<texture background="true" diffuse="fg/m320x180.png">$INFO[ListItem.Art(thumb)]</texture>
 				<visible>!String.IsEmpty(ListItem.Art(thumb)) + $EXP[Aeon_FGlass]</visible>
 			</control>
-			<control type="image"><left>8</left><top>12</top><width>320</width><height>180</height><texture border="16" colordiffuse="4dffffff">fg/e16.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
+			<control type="image"><left>8</left><top>12</top><width>$PARAM[tw]</width><height>$PARAM[th]</height><texture border="16" colordiffuse="4dffffff">fg/e16.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
+			<!-- 0.56.58 bookmarks: Aeon / Aeon Glass hairline round the thumb (a black chapter frame still reads as a card) -->
+			<control type="image"><left>8</left><top>12</top><width>$PARAM[tw]</width><height>$PARAM[th]</height><texture border="10" colordiffuse="33ffffff">common/rect_outline_1.png</texture><visible>!$EXP[Aeon_FGlass]</visible></control>
 			<control type="label">
 				<left>8</left>
-				<top>206</top>
-				<width>320</width>
+				<top>$PARAM[ly]</top>
+				<width>$PARAM[tw]</width>
 				<height>30</height>
 				<font>pl_ui_22_bold</font>
 				<textcolor>$PARAM[label_color]</textcolor>
@@ -466,8 +476,8 @@
 			</control>
 			<control type="label">
 				<left>8</left>
-				<top>238</top>
-				<width>320</width>
+				<top>$PARAM[ly2]</top>
+				<width>$PARAM[tw]</width>
 				<height>26</height>
 				<font>pl_num_20</font>
 				<textcolor>$VAR[AG_Ink3]</textcolor>

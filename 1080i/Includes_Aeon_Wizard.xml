@@ -419,20 +419,8 @@
 		<value condition="String.IsEqual(Skin.String(aeon.fgshadow),heavy)">$NUMBER[3]</value>
 		<value>$NUMBER[1]</value>
 	</variable>
-	<variable name="Wiz_Cur_16">
-		<value condition="String.IsEqual(Skin.String(aeon.agfocus),pill)">pill</value>
-		<value condition="String.IsEqual(Skin.String(aeon.agfocus),frost)">frost</value>
-		<value condition="String.IsEqual(Skin.String(aeon.agfocus),outline)">outline</value>
-		<value condition="String.IsEqual(Skin.String(aeon.agfocus),tight)">tight</value>
-		<value>default</value>
-	</variable>
-	<variable name="Wiz_Pos_16">
-		<value condition="String.IsEqual(Skin.String(aeon.agfocus),pill)">$NUMBER[1]</value>
-		<value condition="String.IsEqual(Skin.String(aeon.agfocus),frost)">$NUMBER[2]</value>
-		<value condition="String.IsEqual(Skin.String(aeon.agfocus),outline)">$NUMBER[3]</value>
-		<value condition="String.IsEqual(Skin.String(aeon.agfocus),tight)">$NUMBER[4]</value>
-		<value>$NUMBER[0]</value>
-	</variable>
+	<variable name="Wiz_Cur_16"><!-- 0.56.57 nopilltight --><value condition="String.IsEqual(Skin.String(aeon.agfocus),frost)">frost</value><value condition="String.IsEqual(Skin.String(aeon.agfocus),outline)">outline</value><value>default</value></variable>
+	<variable name="Wiz_Pos_16"><value condition="String.IsEqual(Skin.String(aeon.agfocus),frost)">$NUMBER[1]</value><value condition="String.IsEqual(Skin.String(aeon.agfocus),outline)">$NUMBER[2]</value><value>$NUMBER[0]</value></variable>
 	<variable name="Wiz_Cur_17">
 		<value condition="String.IsEqual(Skin.String(aeon.boxbg),neutral)">neutral</value>
 		<value condition="String.IsEqual(Skin.String(aeon.boxbg),fanart)">fanart</value>

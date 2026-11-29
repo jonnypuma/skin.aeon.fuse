@@ -187,6 +187,7 @@
 	<!-- Dialog button: 1px outline at rest, accent fill + ink text on focus (always visible focus).
 	     params: id, label, width, height, onclick, onclick2 (second action), visible -->
 	<!-- No <enable>: Kodi enables/disables its own dialog buttons (5/7/8, 28-30); a skin <enable> would override it. -->
+	<variable name="AG_FocusInkBtn"><!-- 0.56.57 agkbink --><value condition="$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]">ffffffff</value><value>$VAR[Aeon_AccentText]</value></variable>
 	<include name="AG_DialogButton">
 		<param name="width">300</param>
 		<param name="height">dialog_row_h</param>
@@ -201,7 +202,7 @@
 				<label>$PARAM[label]</label>
 				<font>ui_22_semibold</font>
 				<textcolor>$VAR[AG_Ink]</textcolor>
-				<focusedcolor>$VAR[Aeon_AccentText]</focusedcolor>
+				<focusedcolor>$VAR[AG_FocusInkBtn]</focusedcolor>
 				<disabledcolor>$VAR[AG_Disabled]</disabledcolor>
 				<align>center</align>
 				<textoffsetx>16</textoffsetx>
@@ -1480,7 +1481,7 @@
 	<include name="AG_KeyboardKey">
 		<font>ui_26</font>
 		<textcolor>99ffffff</textcolor>
-		<focusedcolor>$VAR[Aeon_AccentText]</focusedcolor>
+		<focusedcolor>$VAR[AG_FocusInkBtn]</focusedcolor>
 		<disabledcolor>$VAR[AG_Disabled]</disabledcolor>
 		<align>center</align>
 		<aligny>center</aligny>
@@ -1492,7 +1493,7 @@
 	<include name="AG_KeyboardFunc">
 		<font>cap_20</font>
 		<textcolor>$VAR[AG_Ink2]</textcolor>
-		<focusedcolor>$VAR[Aeon_AccentText]</focusedcolor>
+		<focusedcolor>$VAR[AG_FocusInkBtn]</focusedcolor>
 		<disabledcolor>$VAR[AG_Disabled]</disabledcolor>
 		<align>center</align>
 		<aligny>center</aligny>
@@ -1516,7 +1517,7 @@
 		<include condition="!Skin.HasSetting(aeon.fglass) + ![!Skin.HasSetting(aeon.fglass) + [$EXP[Aeon_Fused]]]">Dlg_Tex_Key_Plain</include>
 	</include>
 	<include name="Dlg_Tex_Key_Plain">
-		<texturefocus colordiffuse="$VAR[AG_Accent]">common/white.png</texturefocus>
+		<texturefocus colordiffuse="$VAR[AG_FocusFill]">common/white.png</texturefocus>
 		<texturenofocus colordiffuse="00ffffff">common/white.png</texturenofocus>
 	</include>
 	<!-- 0.53.2 Fused Glass: rounded keys on the rounded keyboard card (_src/fg_keyboard.py) -->

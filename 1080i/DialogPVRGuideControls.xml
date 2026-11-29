@@ -8,7 +8,7 @@
 <window>
 	<defaultcontrol always="true">9701</defaultcontrol>
 	<include>Anim_DialogOpenClose</include>
-	<controls>
+	<controls><!-- 0.56.59 fgspvrfocus: Fusion bar on the rows (12) -->
 		<control type="image">
 			<left>0</left>
 			<top>0</top>
@@ -72,9 +72,9 @@
 					<label>$LOCALIZE[31156]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<onclick>Dialog.Close(pvrguidecontrols)</onclick>
 					<onclick>PVR.EpgGridControl(CurrentProgramme)</onclick>
 					<onup>9710</onup>
@@ -87,9 +87,9 @@
 					<label>$LOCALIZE[31157]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<onclick>Dialog.Close(pvrguidecontrols)</onclick>
 					<onclick>PVR.EpgGridControl(PlayingChannel)</onclick>
 					<onup>9701</onup>
@@ -102,9 +102,9 @@
 					<label>$LOCALIZE[31158]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<!-- 0.39.6: the helper closes this card, opens the group list and then goes to the new group's first channel -->
 					<onclick>RunScript(script.aeon.helper,epggroup)</onclick>
 					<onup>9702</onup>
@@ -118,9 +118,9 @@
 					<label>$ADDON[skin.aeon.fuse 32440]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>SetFocus(60)</onclick>
 					<onup>9703</onup>
@@ -133,9 +133,9 @@
 					<label>$LOCALIZE[31159]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<onclick>Dialog.Close(pvrguidecontrols)</onclick>
 					<onclick>PVR.EpgGridControl(SelectDate)</onclick>
 					<onup>9711</onup>
@@ -148,9 +148,9 @@
 					<label>$LOCALIZE[31160]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>ActivateWindow(TVRecordings)</onclick>
 					<onup>9704</onup>
@@ -163,9 +163,9 @@
 					<label>$LOCALIZE[31161]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>ActivateWindow(TVTimers)</onclick>
 					<onup>9705</onup>
@@ -178,9 +178,9 @@
 					<label>$LOCALIZE[31162]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>ActivateWindow(TVTimerRules)</onclick>
 					<onup>9706</onup>
@@ -193,9 +193,9 @@
 					<label>$LOCALIZE[31163]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>ActivateWindow(TVSearch)</onclick>
 					<onup>9707</onup>
@@ -209,9 +209,9 @@
 					<label>$ADDON[skin.aeon.fuse 32593]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<onclick>RunScript(script.aeon.helper,epgreload)</onclick>
 					<onup>9708</onup>
 					<ondown>9709</ondown>
@@ -223,9 +223,9 @@
 					<label>$LOCALIZE[31164]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<onclick>Dialog.Close(pvrguidecontrols)</onclick>
 					<onup>9712</onup>
 					<ondown>9710</ondown>
@@ -237,9 +237,9 @@
 					<label>$LOCALIZE[31165]</label>
 					<font>ui_24_semibold</font>
 					<textcolor>99ffffff</textcolor>
-					<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
-					<include>Aeon_TexRowFocus</include>
+					<include>PVR_FGSRowFocus</include>
 					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>ActivateWindow(Home)</onclick>
 					<onup>9709</onup>

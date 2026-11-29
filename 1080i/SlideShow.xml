@@ -34,7 +34,7 @@
 			<top>0</top>
 			<width>440</width>
 			<height>1080</height>
-			<visible>SlideShow.IsPaused</visible>
+			<visible>SlideShow.IsPaused + ![$EXP[FGS] + Window.IsVisible(pictureinfo)]</visible><!-- 0.56.59 picslide -->
 			<animation type="Visible" tween="cubic" easing="out" condition="!Skin.HasSetting(aeon.reducemotion)">
 				<effect type="slide" start="-440" end="0" time="300"/>
 				<effect type="fade" start="0" end="100" time="300"/>

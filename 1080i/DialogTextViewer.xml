@@ -7,14 +7,18 @@
 -->
 <window>
 	<defaultcontrol always="true">1000</defaultcontrol>
-	<include>Anim_DialogOpenClose</include>
+	<include condition="!$EXP[Aeon_MS]">Anim_DialogOpenClose</include>
 	<!-- 0.56.56 splashtv: a viewer held back by the splash opens on the guard button -->
 	<onload condition="$EXP[Aeon_SplHold]">SetFocus(9990)</onload>
 	<controls>
 		<control type="group">
 			<!-- 0.56.56 splashtv: while the start-up splash is up the viewer waits below the screen -->
 			<animation effect="slide" end="0,4000" time="0" condition="$EXP[Aeon_SplHold]">Conditional</animation>
-			<include condition="!$EXP[FGS]">TV_Classic</include>
+			<include condition="!$EXP[FGS] + !$EXP[Aeon_MS]">TV_Classic</include><!-- 0.56.59 msmore -->
+		<include condition="$EXP[Aeon_MS_mosaic]">MS_TextView_mosaic</include>
+		<include condition="$EXP[Aeon_MS_ledger]">MS_TextView_ledger</include>
+		<include condition="$EXP[Aeon_MS_bridge]">MS_TextView_bridge</include>
+		<include condition="$EXP[Aeon_MS_tabslab]">MS_TextView_tabslab</include>
 			<include condition="$EXP[FGS]">FGS_TextViewer3</include><!-- 0.56.53 fgstextviewer -->
 		</control>
 		<!-- 0.56.56 splashtv: the guard while the viewer is held: OK or Back ends the splash -->

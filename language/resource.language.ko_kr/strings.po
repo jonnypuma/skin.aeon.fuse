@@ -397,8 +397,8 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr "가이드 이동  ·  뒤로로 닫기"
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
-msgstr "이 Shield에서 재생 중"
+msgid "Playing on this device"
+msgstr "이 기기에서 재생 중"
 
 msgctxt "#31216"
 msgid "OK or Back closes"
@@ -3885,8 +3885,8 @@ msgid "Skippy: the skin's skip button"
 msgstr "Skippy: 스킨의 건너뛰기 버튼"
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
-msgstr "켜짐: Skippy가 묻는 구간(묻기) 동안 플레이어에 스킨 모양의 건너뛰기 버튼을 표시합니다. OK로 건너뛰고 뒤로로 숨깁니다. 꺼짐: Skippy가 자체 대화 상자를 엽니다. Fused Glass에서는 에피소드 끝의 다음 에피소드 안내도 스킨 모양으로 표시합니다."
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
+msgstr "켜짐: Skippy가 묻는 구간(묻기) 동안 플레이어에 스킨 모양의 건너뛰기 버튼을 표시합니다. OK로 건너뛰고 뒤로로 숨깁니다. 꺼짐: Skippy가 자체 대화 상자를 엽니다. 에피소드 끝의 다음 에피소드 안내도 스킨 모양으로 표시합니다."
 
 msgctxt "#31960"
 msgid "Skippy: segment line in the player"
@@ -7187,3 +7187,55 @@ msgstr "CoreELEC 전용"
 msgctxt "#32821"
 msgid "Fusion"
 msgstr "Fusion"
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr "프레임 속도(사이드카)"
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr "비트 심도(사이드카)"
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr "코덱"
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr "프레임 속도"
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr "비트 심도"
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr "비트레이트"
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr "트랙"
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr "언어"
+
+msgctxt "#32830"
+msgid "Container"
+msgstr "컨테이너"
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr "주 트랙"
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr "아래로 파일 세부 정보"
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr "골드 포커스 강조"
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
+msgstr "Fusion: 포커스 막대와 주 버튼 표시를 흰색 대신 골드로 표시합니다."

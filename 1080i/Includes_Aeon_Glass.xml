@@ -319,7 +319,6 @@
 	<variable name="Aeon_OnBarInk">
 		<value condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_FocusLight]">ffffffff</value>
 		<value condition="Skin.HasSetting(aeon.fglass)">ff0f1115</value>
-		<value condition="$EXP[AG_FocusDark]">ff0f1115</value>
 		<value condition="Skin.HasSetting(aeon.vglass)">ffffffff</value>
 		<value>aeon_onbar</value>
 	</variable>
@@ -334,7 +333,6 @@
 	<variable name="Aeon_OnBarInk2">
 		<value condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_FocusLight]">c7ffffff</value>
 		<value condition="Skin.HasSetting(aeon.fglass)">c70f1115</value>
-		<value condition="$EXP[AG_FocusDark]">c70f1115</value>
 		<value condition="Skin.HasSetting(aeon.vglass)">ccffffff</value>
 		<value>aeon_onbar_cc</value>
 	</variable>
@@ -348,7 +346,6 @@
 	<variable name="Aeon_OnBarInk3">
 		<value condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_FocusLight]">99ffffff</value>
 		<value condition="Skin.HasSetting(aeon.fglass)">990f1115</value>
-		<value condition="$EXP[AG_FocusDark]">990f1115</value>
 		<value condition="Skin.HasSetting(aeon.vglass)">99ffffff</value>
 		<value>aeon_onbar_99</value>
 	</variable>
@@ -363,42 +360,36 @@
 	<variable name="Aeon_OnBarTrack">
 		<value condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_FocusLight]">26ffffff</value>
 		<value condition="Skin.HasSetting(aeon.fglass)">260f1115</value>
-		<value condition="$EXP[AG_FocusDark]">260f1115</value>
 		<value condition="Skin.HasSetting(aeon.vglass)">33ffffff</value>
 		<value>26000000</value>
 	</variable>
 	<variable name="Aeon_OnBarLine">
 		<value condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_FocusLight]">88ffffff</value>
 		<value condition="Skin.HasSetting(aeon.fglass)">880f1115</value>
-		<value condition="$EXP[AG_FocusDark]">880f1115</value>
 		<value condition="Skin.HasSetting(aeon.vglass)">88ffffff</value>
 		<value>88000000</value>
 	</variable>
 	<variable name="Aeon_OnBarLine2">
 		<value condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_FocusLight]">99ffffff</value>
 		<value condition="Skin.HasSetting(aeon.fglass)">990f1115</value>
-		<value condition="$EXP[AG_FocusDark]">990f1115</value>
 		<value condition="Skin.HasSetting(aeon.vglass)">99ffffff</value>
 		<value>99000000</value>
 	</variable>
 	<variable name="Aeon_OnBarInv">
 		<value condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_FocusLight]">ff0f1115</value>
 		<value condition="Skin.HasSetting(aeon.fglass)">ffffffff</value>
-		<value condition="$EXP[AG_FocusDark]">ffffffff</value>
 		<value condition="Skin.HasSetting(aeon.vglass)">lib_aeon_onbar</value>
 		<value>ffffffff</value>
 	</variable>
 	<variable name="Aeon_OnBarIcon">
 		<value condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_FocusLight]">ffffffff</value>
 		<value condition="Skin.HasSetting(aeon.fglass)">ff0f1115</value>
-		<value condition="$EXP[AG_FocusDark]">ff0f1115</value>
 		<value condition="Skin.HasSetting(aeon.vglass)">$VAR[Aeon_Accent]</value>
 		<value>aeon_onbar</value>
 	</variable>
 	<variable name="Aeon_OnBarFill">
 		<value condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_FocusLight]">ffffffff</value>
 		<value condition="Skin.HasSetting(aeon.fglass)">ff0f1115</value>
-		<value condition="$EXP[AG_FocusDark]">ff0f1115</value>
 		<value condition="Skin.HasSetting(aeon.vglass)">$VAR[Aeon_Accent]</value>
 		<value>aeon_onbar</value>
 	</variable>
@@ -412,14 +403,12 @@
 	<variable name="Aeon_SegSelTxt">
 		<value condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_FocusLight]">ff0f1115</value>
 		<value condition="Skin.HasSetting(aeon.fglass)">ffffffff</value>
-		<value condition="$EXP[AG_FocusDark]">ffffffff</value>
 		<value condition="Skin.HasSetting(aeon.vglass)">$VAR[Aeon_AccentText]</value>
 		<value>ffffffff</value>
 	</variable>
 	<variable name="Aeon_SegUnselF">
 		<value condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_FocusLight]">99ffffff</value>
 		<value condition="Skin.HasSetting(aeon.fglass)">990f1115</value>
-		<value condition="$EXP[AG_FocusDark]">990f1115</value>
 		<value condition="Skin.HasSetting(aeon.vglass)">99ffffff</value>
 		<value>aeon_onbar_aa</value>
 	</variable>
@@ -525,7 +514,12 @@
 		<value condition="Skin.HasSetting(aeon.vglass)">lib_aeon_accent</value>
 		<value>lib_aeon_white</value>
 	</variable>
+	<!-- 0.56.59 focusgold: Fusion's focus bar and main-action mark, white or the gold accent -->
+	<variable name="FGS_FocusTint"><value condition="Skin.HasSetting(aeon.focusgold)">fg_mark</value><value>ffffffff</value></variable>
+	<variable name="FGS_PrimaryTint"><value condition="Skin.HasSetting(aeon.focusgold)">24e8b04b</value><value>24ffffff</value></variable>
+	<variable name="FGS_MarkTint"><value condition="Skin.HasSetting(aeon.focusgold)">fg_mark</value><value>ffffffff</value></variable>
 	<variable name="Aeon_MenuFocusColR">
+		<value condition="$EXP[FGS] + Skin.HasSetting(aeon.focusgold)">fg_mark</value><!-- 0.56.59 focusgold -->
 		<value condition="$EXP[AG_FocusOn]">ffffffff</value>
 		<value condition="Skin.HasSetting(aeon.fglass) + !$EXP[Aeon_Fused]">ffffffff</value>
 		<value condition="$EXP[Aeon_Fused] + Skin.HasSetting(aeon.vglass)">4dffffff</value>
@@ -651,24 +645,18 @@
 		<value>55000000</value>
 	</variable>
 	<expression name="AG_BlurMenus">Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass) + !String.IsEmpty(Skin.String(aeon.agblur))</expression>
-	<expression name="AG_FocusOn">Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass) + !String.IsEqual(Skin.String(aeon.menutheme),fused) + !String.IsEmpty(Skin.String(aeon.agfocus))</expression>
-	<expression name="AG_FocusDark">Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass) + !String.IsEqual(Skin.String(aeon.menutheme),fused) + [String.IsEqual(Skin.String(aeon.agfocus),pill) | String.IsEqual(Skin.String(aeon.agfocus),tight)]</expression>
+	<!-- 0.56.57 nopilltight --><expression name="AG_FocusOn">Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass) + !String.IsEqual(Skin.String(aeon.menutheme),fused) + !String.IsEmpty(Skin.String(aeon.agfocus))</expression>
 	<variable name="AG_FocusTex">
 		<value condition="String.IsEqual(Skin.String(aeon.agfocus),frost)">fg/fx_frost_sq.png</value>
 		<value condition="String.IsEqual(Skin.String(aeon.agfocus),outline)">fg/fx_outline_sq.png</value>
-		<value condition="String.IsEqual(Skin.String(aeon.agfocus),tight)">fg/fx_tight_sq.png</value>
-		<value>fg/fx_pill_sq.png</value>
+		<value>fg/fx_frost_sq.png</value>
 	</variable>
 	<!-- 0.56.56 aeonhard: Aeon Glass focus options, square -->
 	<include name="AG_BtnFocusTex_frost_sq"><texturefocus border="20,18,20,24" colordiffuse="ffffffff">fg/fxb_frost_sq.png</texturefocus></include>
 	<include name="AG_BtnFocusTex_outline_sq"><texturefocus border="20,18,20,24" colordiffuse="ffffffff">fg/fxb_outline_sq.png</texturefocus></include>
-	<include name="AG_BtnFocusTex_tight_sq"><texturefocus border="20,18,20,24" colordiffuse="ffffffff">fg/fxb_tight_sq.png</texturefocus></include>
-	<include name="AG_BtnFocusTex_pill_sq"><texturefocus border="20,18,20,24" colordiffuse="ffffffff">fg/fxb_pill_sq.png</texturefocus></include>
 	<include name="AG_BtnFocusTex">
 		<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass) + !String.IsEqual(Skin.String(aeon.menutheme),fused) + String.IsEqual(Skin.String(aeon.agfocus),frost)">AG_BtnFocusTex_frost_sq</include>
 		<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass) + !String.IsEqual(Skin.String(aeon.menutheme),fused) + String.IsEqual(Skin.String(aeon.agfocus),outline)">AG_BtnFocusTex_outline_sq</include>
-		<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass) + !String.IsEqual(Skin.String(aeon.menutheme),fused) + String.IsEqual(Skin.String(aeon.agfocus),tight)">AG_BtnFocusTex_tight_sq</include>
-		<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass) + !String.IsEqual(Skin.String(aeon.menutheme),fused) + String.IsEqual(Skin.String(aeon.agfocus),pill)">AG_BtnFocusTex_pill_sq</include>
 	</include>
 	<include name="Aeon_Glass">
 		<param name="fgs">false</param>

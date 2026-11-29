@@ -8,7 +8,7 @@
 <window>
 	<zorder>4</zorder>
 	<controls>
-		<include condition="!$EXP[FGS]">Vol_PageClassic</include>
-		<include condition="$EXP[FGS]">Vol_PageFGS</include>
+		<include condition="!$EXP[Aeon_FGlass]">Vol_PageClassic</include><!-- 0.56.59 volfg: both Fused Glass looks take the pill -->
+		<include condition="$EXP[Aeon_FGlass]">Vol_PageFGS</include>
 	</controls>
 </window>

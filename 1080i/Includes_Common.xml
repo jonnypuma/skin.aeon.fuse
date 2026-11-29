@@ -1190,7 +1190,7 @@
 		<focusedcolor>ffffffff</focusedcolor>
 		<textoffsetx>30</textoffsetx>
 		<aligny>center</aligny>
-		<texturefocus border="20" colordiffuse="ffffffff">fg/fgs_bar_dk.png</texturefocus>
+		<texturefocus border="20" colordiffuse="$VAR[FGS_FocusTint]">fg/fgs_bar_dk.png</texturefocus>
 		<texturenofocus border="0,0,2,0" colordiffuse="1affffff">fg/fgs_sep_r.png</texturenofocus>
 		<include>FGS_RowAnim</include>
 	</include>

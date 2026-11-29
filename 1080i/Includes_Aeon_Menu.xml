@@ -403,7 +403,7 @@
 			<control type="group">
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id])</visible>
 				<control type="image"><left>0</left><top>0</top><width>420</width><height>80</height><texture colordiffuse="$VAR[Aeon_StripFocusBox]">common/white.png</texture><animation effect="zoom" start="19,100" end="100,100" center="0,0" time="200" tween="cubic" easing="out" condition="!Skin.HasSetting(aeon.reducemotion)">Focus</animation><visible>!$EXP[Aeon_FGlass]</visible></control>
-				<control type="image"><left>20</left><top>8</top><width>420</width><height>64</height><visible>!$EXP[FGS]</visible><texture border="16" colordiffuse="$VAR[Aeon_StripFocusBox]">fg/r16.png</texture><animation effect="zoom" start="19,100" end="100,100" center="0,0" time="200" tween="cubic" easing="out" condition="!Skin.HasSetting(aeon.reducemotion)">Focus</animation><visible>$EXP[Aeon_FGlass]</visible></control><control type="image"><!-- 0.56.56 fgsstrip --><left>0</left><top>0</top><width>452</width><height>80</height><texture border="20" colordiffuse="ffffffff">fg/fgs_bar_dk.png</texture><visible>$EXP[FGS]</visible></control>
+				<control type="image"><left>20</left><top>8</top><width>420</width><height>64</height><visible>!$EXP[FGS]</visible><texture border="16" colordiffuse="$VAR[Aeon_StripFocusBox]">fg/r16.png</texture><animation effect="zoom" start="19,100" end="100,100" center="0,0" time="200" tween="cubic" easing="out" condition="!Skin.HasSetting(aeon.reducemotion)">Focus</animation><visible>$EXP[Aeon_FGlass]</visible></control><control type="image"><!-- 0.56.56 fgsstrip --><left>0</left><top>0</top><width>452</width><height>80</height><texture border="20" colordiffuse="$VAR[FGS_FocusTint]">fg/fgs_bar_dk.png</texture><visible>$EXP[FGS]</visible></control>
 				<control type="image"><left>24</left><top>24</top><width>32</width><height>32</height><aspectratio>keep</aspectratio><texture colordiffuse="$VAR[FGS_StripInk]">$INFO[ListItem.Icon]</texture></control>
 				<control type="group">
 					<animation effect="fade" start="0" end="100" delay="80" time="150">Focus</animation>
@@ -444,6 +444,9 @@
 	</include>
 	<!-- Font picker (script-aeon-fonts.xml): a mock-up screen drawn in family n. The fonts pv<n>_* are written into
 	     Font.xml by script.aeon.helper (resources/lib/fonts.py: PREVIEW). -->
+	<!-- 0.56.59 fontpick -->
+	<variable name="FontMock_Ink"><value condition="$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]">ffffffff</value><value>aeon_onbar</value></variable>
+	<variable name="FontMock_Edge"><value condition="$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]">ccffffff</value><value>ff14171c</value></variable>
 	<include name="Aeon_FontMock">
 		<!-- 0.37.0: the rows carry h (family of the title) and b (family of the rest), the font picker's preview numbers -->
 		<definition>
@@ -452,12 +455,12 @@
 				<control type="label"><left>40</left><top>26</top><width>920</width><height>30</height><font>pv$PARAM[n]_c</font><textcolor>$VAR[AG_Ink3]</textcolor><label>[UPPERCASE]$LOCALIZE[31846]: $INFO[Window.Property(section)][/UPPERCASE]</label></control>
 				<control type="image"><left>40</left><top>146</top><width>920</width><height>1</height><texture colordiffuse="55ffffff">common/white.png</texture></control>
 				<!-- focused row -->
-				<control type="image"><left>40</left><top>162</top><width>920</width><height>88</height><texture colordiffuse="aeon_white">common/white.png</texture><visible>!$EXP[Aeon_FGlass]</visible></control>
+				<control type="image"><left>40</left><top>162</top><width>920</width><height>88</height><texture colordiffuse="aeon_white">common/white.png</texture><visible>!$EXP[Aeon_VGlass]</visible></control><control type="image"><left>40</left><top>162</top><width>920</width><height>88</height><texture border="4,0,0,0" colordiffuse="aeon_accent">common/aeon_row_glass.png</texture><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control><!-- 0.56.59 fontpick -->
 				<control type="image"><left>28</left><top>162</top><width>944</width><height>88</height><texture border="16" colordiffuse="ffffffff">fg/r16.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
-				<control type="label"><left>64</left><top>168</top><width>640</width><height>44</height><font>pv$PARAM[n]_t</font><textcolor>aeon_onbar</textcolor><label>$LOCALIZE[31864]</label></control>
-				<control type="label"><left>64</left><top>210</top><width>640</width><height>30</height><font>pv$PARAM[n]_s</font><textcolor>aeon_onbar</textcolor><label>$LOCALIZE[31865]</label></control>
-				<control type="image"><left>796</left><top>188</top><width>140</width><height>36</height><texture border="8" colordiffuse="ff14171c">common/aeon_outline_sq.png</texture></control>
-				<control type="label"><left>796</left><top>188</top><width>140</width><height>36</height><align>center</align><font>pv$PARAM[n]_c</font><textcolor>aeon_onbar</textcolor><label>$LOCALIZE[31418]</label></control>
+				<control type="label"><left>64</left><top>168</top><width>640</width><height>44</height><font>pv$PARAM[n]_t</font><textcolor>$VAR[FontMock_Ink]</textcolor><label>$LOCALIZE[31864]</label></control>
+				<control type="label"><left>64</left><top>210</top><width>640</width><height>30</height><font>pv$PARAM[n]_s</font><textcolor>$VAR[FontMock_Ink]</textcolor><label>$LOCALIZE[31865]</label></control>
+				<control type="image"><left>796</left><top>188</top><width>140</width><height>36</height><texture border="8" colordiffuse="$VAR[FontMock_Edge]">common/aeon_outline_sq.png</texture></control>
+				<control type="label"><left>796</left><top>188</top><width>140</width><height>36</height><align>center</align><font>pv$PARAM[n]_c</font><textcolor>$VAR[FontMock_Ink]</textcolor><label>$LOCALIZE[31418]</label></control>
 				<!-- two plain rows -->
 				<control type="label"><left>64</left><top>256</top><width>640</width><height>44</height><font>pv$PARAM[n]_t</font><textcolor>$VAR[AG_Ink]</textcolor><label>$LOCALIZE[31866]</label></control>
 				<control type="label"><left>64</left><top>298</top><width>640</width><height>30</height><font>pv$PARAM[n]_s</font><textcolor>$VAR[AG_Ink3]</textcolor><label>$LOCALIZE[31867]</label></control>

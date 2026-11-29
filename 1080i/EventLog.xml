@@ -16,11 +16,16 @@
 	<controls>
 		<include>AG_Background</include>
 		<include content="AG_TopBar">
+			<param name="rule" value="!$EXP[Aeon_MS]"/><!-- 0.56.59 msmore: the frame has its own boxes -->
 			<param name="index" value="14"/>
 			<param name="title" value="$LOCALIZE[31264]"/>
 			<param name="sub" value="$INFO[Container.NumItems]"/>
 		</include>
-		<include condition="!$EXP[FGS]">EventLog_Classic</include>
+		<include condition="!$EXP[FGS] + !$EXP[Aeon_MS]">EventLog_Classic</include><!-- 0.56.59 msmore -->
+		<include condition="$EXP[Aeon_MS_mosaic]">MS_EventLog_mosaic</include>
+		<include condition="$EXP[Aeon_MS_ledger]">MS_EventLog_ledger</include>
+		<include condition="$EXP[Aeon_MS_bridge]">MS_EventLog_bridge</include>
+		<include condition="$EXP[Aeon_MS_tabslab]">MS_EventLog_tabslab</include>
 		<include condition="$EXP[FGS]">FGS_EventLog</include><!-- 0.56.53 fgseventlog -->
 	</controls>
 </window>

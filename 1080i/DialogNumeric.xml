@@ -8,7 +8,8 @@
 	<defaultcontrol always="true">21</defaultcontrol>
 	<include>Anim_DialogOpenClose</include>
 	<controls>
-		<include condition="!$EXP[Aeon_MS]">Num_Classic</include>
+		<include condition="!$EXP[Aeon_MS] + !$EXP[FGS]">Num_Classic</include>
+		<include condition="$EXP[FGS]">FGS_Num</include><!-- 0.56.58 fgsnum -->
 		<include condition="$EXP[Aeon_MS_mosaic]">MS_Num_mosaic</include>
 		<include condition="$EXP[Aeon_MS_ledger]">MS_Num_ledger</include>
 		<include condition="$EXP[Aeon_MS_bridge]">MS_Num_bridge</include>

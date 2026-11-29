@@ -397,8 +397,8 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr "Parcourir le guide  ·  Retour pour fermer"
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
-msgstr "Lecture sur ce Shield"
+msgid "Playing on this device"
+msgstr "Lecture sur cet appareil"
 
 msgctxt "#31216"
 msgid "OK or Back closes"
@@ -3885,8 +3885,8 @@ msgid "Skippy: the skin's skip button"
 msgstr "Skippy : le bouton Passer du skin"
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
-msgstr "Activé : pendant un segment pour lequel Skippy demande (Demander), le lecteur affiche un bouton Passer au style du skin ; OK passe, Retour le masque. Désactivé : Skippy ouvre sa propre fenêtre. Dans Fused Glass, l'invite « À suivre » en fin d'épisode est aussi celle du skin."
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
+msgstr "Activé : pendant un segment pour lequel Skippy demande (Demander), le lecteur affiche un bouton Passer au style du skin ; OK passe, Retour le masque. Désactivé : Skippy ouvre sa propre fenêtre. L'invite « À suivre » en fin d'épisode est aussi celle du skin."
 
 msgctxt "#31960"
 msgid "Skippy: segment line in the player"
@@ -7187,3 +7187,55 @@ msgstr "CoreELEC uniquement"
 msgctxt "#32821"
 msgid "Fusion"
 msgstr "Fusion"
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr "Fréquence d'images (sidecar)"
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr "Profondeur de bits (sidecar)"
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr "Codec"
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr "Fréquence d'images"
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr "Profondeur de bits"
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr "Débit"
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr "Pistes"
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr "Langues"
+
+msgctxt "#32830"
+msgid "Container"
+msgstr "Conteneur"
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr "Piste principale"
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr "Bas pour les détails du fichier"
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr "Accent doré du focus"
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
+msgstr "Fusion : les barres de focus et la marque du bouton principal en doré au lieu de blanc."

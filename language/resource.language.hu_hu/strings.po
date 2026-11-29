@@ -397,8 +397,8 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr "Ugrálás a műsorújságban  ·  Vissza bezár"
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
-msgstr "Lejátszás ezen a Shielden"
+msgid "Playing on this device"
+msgstr "Lejátszás ezen az eszközön"
 
 msgctxt "#31216"
 msgid "OK or Back closes"
@@ -3885,8 +3885,8 @@ msgid "Skippy: the skin's skip button"
 msgstr "Skippy: a felület átugrás gombja"
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
-msgstr "Be: egy szakasz alatt, amelyről a Skippy kérdez (Kérdezés), a lejátszó a felület stílusában mutat Átugrás gombot; az OK átugorja, a Vissza elrejti. Ki: a Skippy a saját ablakát nyitja meg. A Fused Glass témában az epizód végi Következő ablak is a felületé."
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
+msgstr "Be: egy szakasz alatt, amelyről a Skippy kérdez (Kérdezés), a lejátszó a felület stílusában mutat Átugrás gombot; az OK átugorja, a Vissza elrejti. Ki: a Skippy a saját ablakát nyitja meg. Az epizód végi Következő ablak is a felületé."
 
 msgctxt "#31960"
 msgid "Skippy: segment line in the player"
@@ -7187,3 +7187,55 @@ msgstr "Csak CoreELEC"
 msgctxt "#32821"
 msgid "Fusion"
 msgstr "Fusion"
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr "Képkockasebesség (sidecar)"
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr "Bitmélység (sidecar)"
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr "Kodek"
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr "Képkockasebesség"
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr "Bitmélység"
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr "Bitráta"
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr "Sávok"
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr "Nyelvek"
+
+msgctxt "#32830"
+msgid "Container"
+msgstr "Konténer"
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr "Fő sáv"
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr "Le a fájl részleteiért"
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr "Arany kijelölési kiemelés"
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
+msgstr "Fusion: a kijelölősávok és a fő gomb jelölése arany kiemeléssel fehér helyett."

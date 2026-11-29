@@ -398,7 +398,7 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr ""
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
+msgid "Playing on this device"
 msgstr ""
 
 msgctxt "#31216"
@@ -3886,7 +3886,7 @@ msgid "Skippy: the skin's skip button"
 msgstr ""
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
 msgstr ""
 
 msgctxt "#31960"
@@ -7187,4 +7187,56 @@ msgstr ""
 
 msgctxt "#32821"
 msgid "Fusion"
+msgstr ""
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr ""
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr ""
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr ""
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr ""
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr ""
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr ""
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr ""
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr ""
+
+msgctxt "#32830"
+msgid "Container"
+msgstr ""
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr ""
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr ""
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr ""
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
 msgstr ""

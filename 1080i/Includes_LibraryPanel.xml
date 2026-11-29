@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-	Library panel (Custom_1160_LibraryPanel.xml) and view picker (Custom_1161_ViewPicker.xml): shared
+	Library panel (Custom_1160_LibraryPanel.xml) and the view pickers (Custom_1164 / 1165, 0.56.59 viewpick): shared
 	variables and the picker card. docs/requests/library-panel/BRIEF.md.
 	Window(Home) properties:
 	  aeon.libmode   empty = the panel of the library underneath (Videos / Music window);

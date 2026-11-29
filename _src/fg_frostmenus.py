@@ -28,7 +28,7 @@ FG = 'Skin.HasSetting(aeon.fglass)'
 MENU = 'Skin.String(aeon.fgmenu)'
 EQ = lambda v: 'String.IsEqual(%s,%s)' % (MENU, v)
 DIALOGS = ('contextmenu', 'selectdialog', 'yesnodialog', 'okdialog', 'textviewer', 'numericinput', 'virtualkeyboard',
-           'filebrowser', 'sliderdialog', 'addonsettings', 'smartplaylisteditor', 'mediasource', '1161')
+           'filebrowser', 'sliderdialog', 'addonsettings', 'smartplaylisteditor', 'mediasource')
 
 
 def read(p):

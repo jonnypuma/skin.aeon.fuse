@@ -20,7 +20,7 @@
 
 	Focus map: nav 9400 -Down-> header pills 9000 -Down-> view. View -Up (top row)-> 9000 -Up-> 9400.
 	0.9.8: Library panel 1160 = Left / Right past the edges of any view, past either end of the pills,
-	or Options (9407, top line). View pills 9326 / 9327 open the view picker 1161.
+	or Options (9407, top line). View pills 9326 / 9327 open the view picker 1165 (0.56.59 viewpick).
 	Back = Kodi parent folder; Back on the pills returns to the view.
 	Borrowed colour: TMDb Helper reads the focused item of the media window (ListItem prefix).
 -->
@@ -666,14 +666,14 @@
 			<control type="button" id="9326">
 				<include content="VidView_PillFixed"><param name="w" value="172"/></include>  <!-- 0.9.15: "View: Spotlight" -->
 				<label>$LOCALIZE[31011]: $INFO[Container.Viewmode]</label>
-				<onclick>ActivateWindow(1161)</onclick>
+				<onclick>ActivateWindow(1165)</onclick>
 				<visible>Integer.IsGreater(Container.ViewCount,1) + !Container.Content(episodes)</visible>
 			</control>
 			<!-- episodes: Episodes / List -->
 			<control type="button" id="9327">
 				<include content="VidView_PillFixed"><param name="w" value="164"/></include>
 				<label>$LOCALIZE[31011]: $INFO[Container.Viewmode]</label>
-				<onclick>ActivateWindow(1161)</onclick>
+				<onclick>ActivateWindow(1165)</onclick>
 				<visible>Integer.IsGreater(Container.ViewCount,1) + Container.Content(episodes)</visible>
 			</control>
 		</control>

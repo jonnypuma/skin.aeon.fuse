@@ -397,8 +397,8 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr "Hoppa genom guiden  ·  Bakåt stänger"
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
-msgstr "Spelas på den här Shield"
+msgid "Playing on this device"
+msgstr "Spelas på den här enheten"
 
 msgctxt "#31216"
 msgid "OK or Back closes"
@@ -3885,8 +3885,8 @@ msgid "Skippy: the skin's skip button"
 msgstr "Skippy: skalets hoppa över-knapp"
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
-msgstr "På: under ett segment som Skippy frågar om (Fråga) visar spelaren en Hoppa över-knapp i skalets stil; OK hoppar över, Bakåt döljer den. Av: Skippy öppnar sin egen dialog. I Fused Glass är även Nästa-frågan i slutet av ett avsnitt skalets."
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
+msgstr "På: under ett segment som Skippy frågar om (Fråga) visar spelaren en Hoppa över-knapp i skalets stil; OK hoppar över, Bakåt döljer den. Av: Skippy öppnar sin egen dialog. Även Nästa-frågan i slutet av ett avsnitt är skalets."
 
 msgctxt "#31960"
 msgid "Skippy: segment line in the player"
@@ -7187,3 +7187,55 @@ msgstr "Endast CoreELEC"
 msgctxt "#32821"
 msgid "Fusion"
 msgstr "Fusion"
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr "Bildfrekvens (sidecar)"
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr "Bitdjup (sidecar)"
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr "Kodek"
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr "Bildfrekvens"
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr "Bitdjup"
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr "Bithastighet"
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr "Spår"
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr "Språk"
+
+msgctxt "#32830"
+msgid "Container"
+msgstr "Container"
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr "Huvudspår"
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr "Ned för fildetaljer"
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr "Guld fokusaccent"
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
+msgstr "Fusion: fokusfälten och huvudknappens markering i guld i stället för vitt."

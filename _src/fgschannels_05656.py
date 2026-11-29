@@ -139,7 +139,7 @@ def page():
     o.append(img(1357, 968, 1, 74, '24ffffff'))
     o.append(img(1590, 968, 1, 74, '24ffffff'))
     o.append(button(9201, 1125, 232, '$LOCALIZE[208]', '<onclick>SetFocus(50)</onclick><onclick>Action(Select)</onclick>', '60', '9202', 'play'))
-    o.append(button(9202, 1358, 232, '$LOCALIZE[264]', '<onclick>SetFocus(50)</onclick><onclick>Action(Record)</onclick>', '9201', '9203', 'rec'))
+    o.append(button(9202, 1358, 232, '$LOCALIZE[264]', '<onclick>RunScript(script.aeon.helper,record,$ESCINFO[Container(50).ListItem.ChannelNumberLabel],$ESCINFO[Container(50).ListItem.ChannelName])</onclick>', '9201', '9203', 'rec'))
     o.append(button(9203, 1591, 232, '$LOCALIZE[19069]', '<onclick>ActivateWindow(TVGuide)</onclick>', '9202', 'noop'))
     o.append('<control type="image"><left>1186</left><top>994</top><width>22</width><height>22</height><aspectratio>keep</aspectratio>'
              '<texture colordiffuse="ffffffff">aeon/icons/play.png</texture></control>')

@@ -397,8 +397,8 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr "Μετακίνηση στον οδηγό  ·  Πίσω για κλείσιμο"
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
-msgstr "Αναπαράγεται σε αυτό το Shield"
+msgid "Playing on this device"
+msgstr "Αναπαράγεται σε αυτή τη συσκευή"
 
 msgctxt "#31216"
 msgid "OK or Back closes"
@@ -3885,8 +3885,8 @@ msgid "Skippy: the skin's skip button"
 msgstr "Skippy: κουμπί παράλειψης κελύφους"
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
-msgstr "Ναι: σε ένα τμήμα για το οποίο ρωτά το Skippy (Ερώτηση), η αναπαραγωγή δείχνει κουμπί Παράλειψη στο στυλ του κελύφους· το OK παραλείπει, το Πίσω το κρύβει. Όχι: το Skippy ανοίγει το δικό του παράθυρο. Στο Fused Glass, και το «Επόμενο» στο τέλος ενός επεισοδίου είναι του κελύφους."
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
+msgstr "Ναι: σε ένα τμήμα για το οποίο ρωτά το Skippy (Ερώτηση), η αναπαραγωγή δείχνει κουμπί Παράλειψη στο στυλ του κελύφους· το OK παραλείπει, το Πίσω το κρύβει. Όχι: το Skippy ανοίγει το δικό του παράθυρο. Και το «Επόμενο» στο τέλος ενός επεισοδίου είναι του κελύφους."
 
 msgctxt "#31960"
 msgid "Skippy: segment line in the player"
@@ -7187,3 +7187,55 @@ msgstr "Μόνο CoreELEC"
 msgctxt "#32821"
 msgid "Fusion"
 msgstr "Fusion"
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr "Ρυθμός καρέ (sidecar)"
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr "Βάθος bit (sidecar)"
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr "Κωδικοποιητής"
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr "Ρυθμός καρέ"
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr "Βάθος bit"
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr "Ρυθμός bit"
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr "Κομμάτια"
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr "Γλώσσες"
+
+msgctxt "#32830"
+msgid "Container"
+msgstr "Περιέκτης"
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr "Κύριο κομμάτι"
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr "Κάτω για τα στοιχεία του αρχείου"
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr "Χρυσή έμφαση εστίασης"
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
+msgstr "Fusion: οι μπάρες εστίασης και η σήμανση του κύριου κουμπιού σε χρυσό αντί για λευκό."

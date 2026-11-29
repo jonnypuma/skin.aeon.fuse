@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw
 
 D = '1080i'
 H = 'Window(Home).Property(Skippy.%s)'
-ON = 'Skin.HasSetting(aeon.skippy.button) + Skin.HasSetting(aeon.fglass)'
+ON = 'Skin.HasSetting(aeon.skippy.button)'  # 0.56.59 upnext: every look (run upnext_05659.py after)
 DIALOGS = ('videoosd', 'osdvideosettings', 'osdaudiosettings', 'osdsubtitlesettings', 'videobookmarks', 'playerprocessinfo', 'subtitlesearch',
            'selectdialog', 'contextmenu', 'sliderdialog', 'pvrosdchannels', 'pvrchannelguide', 'fullscreeninfo', 'yesnodialog', 'okdialog')
 WANTED = ('Window.IsActive(fullscreenvideo) + Player.HasVideo + %s + String.IsEqual(%s,true) + String.IsEqual(%s,true)'

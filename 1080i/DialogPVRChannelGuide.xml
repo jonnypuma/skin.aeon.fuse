@@ -65,26 +65,27 @@
 			<top>168</top>
 			<width>list_panel_w</width>
 			<control type="image">
+				<!-- 0.56.59 chguide: a small logo left of the name -->
 				<left>0</left>
 				<top>0</top>
-				<width>list_panel_w</width>
-				<height>300</height>
-				<aspectratio align="left" aligny="top">keep</aspectratio>
+				<width>72</width>
+				<height>72</height>
+				<aspectratio align="center" aligny="center">keep</aspectratio>
 				<fadetime>120</fadetime>
 				<texture background="true">$INFO[Container(11).ListItem.Icon]</texture>
 			</control>
 			<control type="label">
-				<left>0</left>
-				<top>320</top>
-				<width>list_panel_w</width>
+				<left>92</left>
+				<top>0</top>
+				<width>468</width>
 				<height>40</height>
 				<font>un_ui_22_bold</font>
 				<label>$INFO[Container(11).ListItem.Label]$INFO[Container(11).ListItem.EpisodeName,  ·  ,]</label>
 			</control>
 			<control type="label">
-				<left>0</left>
-				<top>364</top>
-				<width>list_panel_w</width>
+				<left>92</left>
+				<top>42</top>
+				<width>468</width>
 				<height>28</height>
 				<font>cap_20</font>
 				<textcolor>$VAR[AG_Ink3]</textcolor>
@@ -92,7 +93,7 @@
 			</control>
 			<control type="textbox">
 				<left>0</left>
-				<top>408</top>
+				<top>100</top>
 				<width>list_panel_w</width>
 				<height>424</height>  <!-- 13 lines exactly: no half-clipped line at the bottom -->
 				<font>body_24</font>

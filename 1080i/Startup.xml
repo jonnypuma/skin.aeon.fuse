@@ -6,6 +6,7 @@
 	(default Home), like Estuary, so "Settings > Interface > Startup window" keeps working.
 -->
 <window>
+	<onload condition="String.IsEqual(Skin.String(aeon.agfocus),pill) | String.IsEqual(Skin.String(aeon.agfocus),tight)">Skin.Reset(aeon.agfocus)</onload><!-- 0.56.57 nopilltight -->
 	<onload>ClearProperty(aeon.splash.min,home)</onload>
 	<onload>SetProperty(aeon.splash,1,home)</onload>
 	<onload>AlarmClock(aeonstartup,ReplaceWindow($INFO[System.StartupWindow]),00:01,silent)</onload>

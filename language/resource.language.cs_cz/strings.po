@@ -397,8 +397,8 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr "Procházet průvodce  ·  Zpět zavře"
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
-msgstr "Hraje na tomto Shieldu"
+msgid "Playing on this device"
+msgstr "Hraje na tomto zařízení"
 
 msgctxt "#31216"
 msgid "OK or Back closes"
@@ -3885,8 +3885,8 @@ msgid "Skippy: the skin's skip button"
 msgstr "Skippy: tlačítko přeskočení ve vzhledu"
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
-msgstr "Zapnuto: během segmentu, na který se Skippy ptá (Zeptat se), přehrávač ukáže tlačítko Přeskočit ve vzhledu; OK přeskočí, Zpět ho skryje. Vypnuto: Skippy otevře vlastní dialog. Ve Fused Glass je i výzva Další díl na konci epizody ve vzhledu."
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
+msgstr "Zapnuto: během segmentu, na který se Skippy ptá (Zeptat se), přehrávač ukáže tlačítko Přeskočit ve vzhledu; OK přeskočí, Zpět ho skryje. Vypnuto: Skippy otevře vlastní dialog. I výzva Další díl na konci epizody je ve vzhledu."
 
 msgctxt "#31960"
 msgid "Skippy: segment line in the player"
@@ -7187,3 +7187,55 @@ msgstr "Jen pro CoreELEC"
 msgctxt "#32821"
 msgid "Fusion"
 msgstr "Fusion"
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr "Snímková frekvence (sidecar)"
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr "Bitová hloubka (sidecar)"
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr "Kodek"
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr "Snímková frekvence"
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr "Bitová hloubka"
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr "Datový tok"
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr "Stopy"
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr "Jazyky"
+
+msgctxt "#32830"
+msgid "Container"
+msgstr "Kontejner"
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr "Hlavní stopa"
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr "Dolů pro podrobnosti o souboru"
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr "Zlatý akcent výběru"
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
+msgstr "Fusion: pruhy výběru a značka hlavního tlačítka ve zlatém akcentu místo bílé."

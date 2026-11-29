@@ -9,9 +9,13 @@
 <window>
 	<defaultcontrol always="true">450</defaultcontrol>
 	<onunload>ClearProperty(aeon.arttype,home)</onunload>
-	<include>Anim_DialogOpenClose</include>
+	<include condition="!$EXP[Aeon_MS]">Anim_DialogOpenClose</include>
 	<controls>
-		<include condition="!$EXP[FGS]">FB_Classic</include>
+		<include condition="!$EXP[FGS] + !$EXP[Aeon_MS]">FB_Classic</include><!-- 0.56.59 msmore -->
+		<include condition="$EXP[Aeon_MS_mosaic]">MS_FileBrowse_mosaic</include>
+		<include condition="$EXP[Aeon_MS_ledger]">MS_FileBrowse_ledger</include>
+		<include condition="$EXP[Aeon_MS_bridge]">MS_FileBrowse_bridge</include>
+		<include condition="$EXP[Aeon_MS_tabslab]">MS_FileBrowse_tabslab</include>
 		<include condition="$EXP[FGS]">FGS_FileBrowser3</include><!-- 0.56.53 fgsfilebrowser -->
 	</controls>
 </window>

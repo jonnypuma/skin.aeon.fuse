@@ -397,8 +397,8 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr "Percorrer o guia  ·  Voltar para fechar"
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
-msgstr "A reproduzir neste Shield"
+msgid "Playing on this device"
+msgstr "A reproduzir neste dispositivo"
 
 msgctxt "#31216"
 msgid "OK or Back closes"
@@ -3885,8 +3885,8 @@ msgid "Skippy: the skin's skip button"
 msgstr "Skippy: o botão de saltar do skin"
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
-msgstr "Ligado: num segmento sobre o qual o Skippy pergunta (Perguntar), o leitor mostra um botão Saltar com o aspeto do skin; OK salta, Voltar oculta-o. Desligado: o Skippy abre o seu próprio diálogo. No Fused Glass, o aviso de próximo episódio no fim também é do skin."
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
+msgstr "Ligado: num segmento sobre o qual o Skippy pergunta (Perguntar), o leitor mostra um botão Saltar com o aspeto do skin; OK salta, Voltar oculta-o. Desligado: o Skippy abre o seu próprio diálogo. O aviso de próximo episódio no fim também é do skin."
 
 msgctxt "#31960"
 msgid "Skippy: segment line in the player"
@@ -7187,3 +7187,55 @@ msgstr "Só CoreELEC"
 msgctxt "#32821"
 msgid "Fusion"
 msgstr "Fusion"
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr "Taxa de fotogramas (sidecar)"
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr "Profundidade de bits (sidecar)"
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr "Codec"
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr "Taxa de fotogramas"
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr "Profundidade de bits"
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr "Taxa de bits"
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr "Faixas"
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr "Idiomas"
+
+msgctxt "#32830"
+msgid "Container"
+msgstr "Contentor"
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr "Faixa principal"
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr "Para baixo para os detalhes do ficheiro"
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr "Destaque dourado do foco"
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
+msgstr "Fusion: as barras de foco e a marca do botão principal em dourado em vez de branco."

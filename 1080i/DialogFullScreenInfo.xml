@@ -13,8 +13,8 @@
 <window>
 	<include>AGOSD_BedTickOnload</include>
 	<defaultcontrol always="true">999</defaultcontrol>
-	<onload condition="Skin.HasSetting(aeon.fglass)">ClearProperty(fgpage,fullscreeninfo)</onload>
-	<onload condition="Skin.HasSetting(aeon.fglass)">RunScript(script.aeon.helper,playerfacts)</onload>
+	<onload>ClearProperty(fgpage,fullscreeninfo)</onload>
+	<onload>RunScript(script.aeon.helper,playerfacts)</onload>
 	<include>Anim_OSDSlideUp</include>
 	<controls>
 		<include condition="Skin.HasSetting(aeon.fglass)">FG_FullInfo</include>

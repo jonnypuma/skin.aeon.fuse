@@ -397,8 +397,8 @@ msgid "Jump through the guide  ·  Back to close"
 msgstr "在節目表中跳轉  ·  返回鍵關閉"
 
 msgctxt "#31215"
-msgid "Playing on this Shield"
-msgstr "正在這台 Shield 上播放"
+msgid "Playing on this device"
+msgstr "正在這台裝置上播放"
 
 msgctxt "#31216"
 msgid "OK or Back closes"
@@ -3885,8 +3885,8 @@ msgid "Skippy: the skin's skip button"
 msgstr "Skippy：面板的略過按鈕"
 
 msgctxt "#31959"
-msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. In Fused Glass, Up next at the end of an episode is the skin's too."
-msgstr "開：在 Skippy 詢問的片段（詢問）期間，播放器以面板風格顯示略過按鈕；OK 略過，返回鍵隱藏。關：Skippy 開啟自己的對話框。 在 Fused Glass 中，劇集結尾的「下一集」提示也使用面板風格。"
+msgid "On: during a segment Skippy asks about (Ask), the player shows a Skip button in the skin's look; OK skips, Back hides it. Off: Skippy opens its own dialog. Up next at the end of an episode is the skin's too."
+msgstr "開：在 Skippy 詢問的片段（詢問）期間，播放器以面板風格顯示略過按鈕；OK 略過，返回鍵隱藏。關：Skippy 開啟自己的對話框。劇集結尾的「下一集」提示也使用面板風格。"
 
 msgctxt "#31960"
 msgid "Skippy: segment line in the player"
@@ -7187,3 +7187,55 @@ msgstr "僅限 CoreELEC"
 msgctxt "#32821"
 msgid "Fusion"
 msgstr "Fusion"
+
+msgctxt "#32822"
+msgid "Frame rate (sidecar)"
+msgstr "影格率（附屬檔案）"
+
+msgctxt "#32823"
+msgid "Bit depth (sidecar)"
+msgstr "位元深度（附屬檔案）"
+
+msgctxt "#32824"
+msgid "Codec"
+msgstr "編解碼器"
+
+msgctxt "#32825"
+msgid "Frame rate"
+msgstr "影格率"
+
+msgctxt "#32826"
+msgid "Bit depth"
+msgstr "位元深度"
+
+msgctxt "#32827"
+msgid "Bitrate"
+msgstr "位元率"
+
+msgctxt "#32828"
+msgid "Tracks"
+msgstr "音軌"
+
+msgctxt "#32829"
+msgid "Languages"
+msgstr "語言"
+
+msgctxt "#32830"
+msgid "Container"
+msgstr "容器"
+
+msgctxt "#32831"
+msgid "Main track"
+msgstr "主音軌"
+
+msgctxt "#32832"
+msgid "Down for the file details"
+msgstr "向下查看檔案詳情"
+
+msgctxt "#32833"
+msgid "Gold focus accent"
+msgstr "金色焦點強調"
+
+msgctxt "#32834"
+msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
+msgstr "Fusion：焦點條與主按鈕標記使用金色而非白色。"

@@ -20,6 +20,9 @@
 			<height>96</height>
 			<animation type="WindowOpen" condition="!Skin.HasSetting(aeon.reducemotion)"><effect type="slide" start="120,0" end="0,0" time="300" tween="cubic" easing="out"/><effect type="fade" start="0" end="100" time="200"/></animation>
 			<animation type="WindowClose"><effect type="fade" start="100" end="0" time="200"/></animation>
+			<!-- 0.56.58 agskip: Aeon Glass - right edge on the seek panel's (1800); with the seek bar up, on the panel's top edge -->
+			<animation effect="slide" start="0,0" end="-20,0" time="0" condition="$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + ![Window.IsVisible(seekbar) + !$EXP[OSD_SeekBarHidden] + !Player.HasGame]">Conditional</animation>
+			<animation effect="slide" start="0,0" end="-20,-68" time="0" condition="$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + Window.IsVisible(seekbar) + !$EXP[OSD_SeekBarHidden] + !Player.HasGame">Conditional</animation>
 			<!-- Fused Glass (0.36.0): a white capsule with a soft shadow; on its left a dark disc with the skip icon inside a
 			     ring that fills as the segment plays (fg/pring/N.png, Skippy.Segment.Progress is a whole per cent), then
 			     "Skip Intro" and the time left. The button itself draws nothing in Fused Glass. -->

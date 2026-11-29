@@ -247,7 +247,15 @@
 					<param name="icon" value="aeon/icons/stop.png"/>
 					<param name="onclick" value="PlayerControl(Stop)"/>
 				</include>
-				<control type="group"><width>26</width><height>90</height></control>
+				<control type="group"><width>26</width><height>90</height><visible>![$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]]</visible></control><!-- agskip: Aeon keeps the 26 px gap -->
+				<control type="group"><width>725</width><height>90</height><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + !$EXP[OSD_HasPrevNext] + !Player.SeekEnabled + !$EXP[OSD_HasChapters]</visible></control><!-- agskip: Aeon Glass, 2 transport + 5 tools, tools end at 1860 -->
+				<control type="group"><width>631</width><height>90</height><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + !$EXP[OSD_HasPrevNext] + !Player.SeekEnabled + $EXP[OSD_HasChapters]</visible></control><!-- agskip: Aeon Glass, 2 transport + 6 tools, tools end at 1860 -->
+				<control type="group"><width>537</width><height>90</height><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + !$EXP[OSD_HasPrevNext] + Player.SeekEnabled + !$EXP[OSD_HasChapters]</visible></control><!-- agskip: Aeon Glass, 4 transport + 5 tools, tools end at 1860 -->
+				<control type="group"><width>443</width><height>90</height><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + !$EXP[OSD_HasPrevNext] + Player.SeekEnabled + $EXP[OSD_HasChapters]</visible></control><!-- agskip: Aeon Glass, 4 transport + 6 tools, tools end at 1860 -->
+				<control type="group"><width>537</width><height>90</height><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + $EXP[OSD_HasPrevNext] + !Player.SeekEnabled + !$EXP[OSD_HasChapters]</visible></control><!-- agskip: Aeon Glass, 4 transport + 5 tools, tools end at 1860 -->
+				<control type="group"><width>443</width><height>90</height><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + $EXP[OSD_HasPrevNext] + !Player.SeekEnabled + $EXP[OSD_HasChapters]</visible></control><!-- agskip: Aeon Glass, 4 transport + 6 tools, tools end at 1860 -->
+				<control type="group"><width>349</width><height>90</height><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + $EXP[OSD_HasPrevNext] + Player.SeekEnabled + !$EXP[OSD_HasChapters]</visible></control><!-- agskip: Aeon Glass, 6 transport + 5 tools, tools end at 1860 -->
+				<control type="group"><width>255</width><height>90</height><visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + $EXP[OSD_HasPrevNext] + Player.SeekEnabled + $EXP[OSD_HasChapters]</visible></control><!-- agskip: Aeon Glass, 6 transport + 6 tools, tools end at 1860 -->
 				<include content="Aeon_OSD_IconBtn">
 					<param name="id" value="70046"/>
 					<param name="label" value="$VAR[Aeon_OSD_LblSubs]"/>
@@ -681,15 +689,26 @@
 			<animation type="Visible" condition="!Skin.HasSetting(aeon.reducemotion)"><effect type="fade" start="0" end="100" time="200"/><effect type="slide" start="0,16" end="0,0" time="240" tween="cubic" easing="out"/></animation>
 			<control type="group">
 				<left>1504</left><top>712</top>
-				<visible>[$EXP[Aeon_FGlass] | Skin.HasSetting(aeon.vglass)] + !$EXP[FG_SkipGlass]</visible>
+				<visible>$EXP[Aeon_FGlass] + !$EXP[FG_SkipGlass]</visible><!-- agpill: Aeon Glass draws AG_SkipBox -->
 				<animation type="Conditional" condition="Control.HasFocus(88)" reversible="true"><effect type="zoom" start="100" end="106" center="auto" time="160" tween="cubic" easing="out"/></animation>
 				<control type="image"><left>-5</left><top>-5</top><width>366</width><height>74</height><texture border="32" colordiffuse="ffffffff">fg/e32.png</texture><visible>Control.HasFocus(88)</visible></control>
 				<include content="FG_SkipTab"/>
 			</control>
 			<control type="group">
 				<left>1460</left><top>664</top>
-				<visible>[$EXP[Aeon_FGlass] | Skin.HasSetting(aeon.vglass)] + $EXP[FG_SkipGlass]</visible>
+				<visible>$EXP[Aeon_FGlass] + $EXP[FG_SkipGlass]</visible><!-- agpill: Aeon Glass draws AG_SkipBox -->
 				<include content="FG_SkipGlass"><param name="lit" value="Control.HasFocus(88)"/></include>
+			</control>
+			<!-- 0.56.58 agpill: Aeon Glass, square; each card style keeps its size, right edge on 1860 -->
+			<control type="group">
+				<left>1504</left><top>712</top>
+				<visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + !$EXP[FG_SkipGlass]</visible>
+				<include content="AG_SkipBox"><param name="w" value="356"/><param name="lit" value="Control.HasFocus(88)"/></include>
+			</control>
+			<control type="group">
+				<left>1436</left><top>664</top>
+				<visible>$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass] + $EXP[FG_SkipGlass]</visible>
+				<include content="AG_SkipBox"><param name="w" value="424"/><param name="lit" value="Control.HasFocus(88)"/></include>
 			</control>
 			<!-- Aeon theme (0.40.3): box pair above the controls, or tile and label cell beside the clock box -->
 			<control type="group">

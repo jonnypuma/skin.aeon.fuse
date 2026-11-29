@@ -10,9 +10,13 @@
 -->
 <window>
 	<defaultcontrol always="true">4</defaultcontrol>
-	<include>Anim_DialogOpenClose</include>
+	<include condition="!$EXP[Aeon_MS]">Anim_DialogOpenClose</include>
 	<controls>
-		<include condition="!$EXP[FGS]">PVRChMgr_PageClassic</include>
+		<include condition="!$EXP[FGS] + !$EXP[Aeon_MS]">PVRChMgr_PageClassic</include><!-- 0.56.59 pvrmgr -->
+		<include condition="$EXP[Aeon_MS_mosaic]">MS_PVRChMgr_mosaic</include>
+		<include condition="$EXP[Aeon_MS_ledger]">MS_PVRChMgr_ledger</include>
+		<include condition="$EXP[Aeon_MS_bridge]">MS_PVRChMgr_bridge</include>
+		<include condition="$EXP[Aeon_MS_tabslab]">MS_PVRChMgr_tabslab</include>
 		<include condition="$EXP[FGS]">PVRChMgr_PageFGS</include>
 	</controls>
 </window>

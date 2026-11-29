@@ -1,6 +1,15 @@
 # Aeon Fuse changelog
 
 ## 0.56.59
+- Setup wizard: a Gold focus accent step (White / Gold, with box-shot previews) after the dialog background step when
+  Fusion is chosen. (_src/wizard_05640.py; nopilltight_05657.py now finds the Aeon Glass focus step by its setting)
+- Information page chips on two lines: the picture and the sound (with frame rate and bit depth beside the codec) on
+  the first, the file (edition, container, bitrate, size, subtitles, chapters, commentary, 3D) on the second. The
+  second line shows only when it has chips; the page makes room for it (classic page: the hero grows, the buttons and
+  the rest move down; Fusion: the plot and the progress line move down). (_src/chips2_05659.py)
+- Versions / extras manager in Aeon, Aeon Glass and Fused Glass on Fusion's layout: the backdrop, the logo, a card per
+  version (picture, name, file, Default badge), the actions in a row - Aeon in the palette with flush cells, Aeon
+  Glass frosted, Fused Glass rounded glass with pills. (_src/vidmgr_05659.py)
 - Information page (Aeon, Aeon Glass, Fused Glass): navigation chevrons like Fusion's - the next section's name with
   a bobbing down chevron at the foot, and while a section has focus an up chevron with the name of what is above at
   the top, each on a fade of the page ground. (_src/chevclassic_05659.py)

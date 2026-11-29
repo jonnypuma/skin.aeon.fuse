@@ -209,6 +209,9 @@ for x in o:
 add(Step('fgstyle', L(31726), A(32250), A(32574), {'theme': 'fused'}, o, c, 'fused_fgstyle'))
 o, c = str_setting('aeon.fgsdlgbg', [('default', L(31550)), ('screen', A(32690))], 'default')
 add(Step('dlgbg', L(31726), A(32689), A(32691), {'theme': 'fused', 'fgs': True}, o, c, 'fused_dlgbg'))
+# 0.56.59 focusgold (user 2026-11-29: the wizard gets the Gold focus accent step): Fusion only, off = white
+o, c = bool_setting('aeon.focusgold', L(31666), A(32595))
+add(Step('focusgold', L(31726), A(32833), A(32834), {'theme': 'fused', 'fgs': True}, o, c, 'fused_focusgold'))
 o, c = str_setting('aeon.fgshadow', [('mild', A(32670)), ('default', L(31071)), ('strong', L(31673)), ('heavy', A(32671))], 'default')
 add(Step('shadow', L(31726), A(32668), A(32669), {'theme': 'fused'}, o, c, 'fused_shadow'))
 o, c = str_setting('aeon.fgfocus', [('default', A(32409)), ('frost', A(32411)), ('outline', A(32412)), ('tight', A(32413))], 'default')

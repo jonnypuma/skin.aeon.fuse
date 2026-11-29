@@ -16,7 +16,9 @@
 	<onunload>ClearProperty(aeon.vm.logo,home)</onunload>
 	<include>Anim_DialogOpenClose</include>
 	<controls>
-		<include condition="!$EXP[FGS]">VidMgr_PageClassic</include>
+		<include condition="!$EXP[Aeon_VGlass]">VidMgr_PageAeon</include><!-- 0.56.59 vidmgr -->
+		<include condition="$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]">VidMgr_PageAG</include>
+		<include condition="$EXP[Aeon_FGlass] + !$EXP[FGS]">VidMgr_PageFG</include>
 		<include condition="$EXP[FGS]">VidMgr_PageFGS</include>
 	</controls>
 </window>

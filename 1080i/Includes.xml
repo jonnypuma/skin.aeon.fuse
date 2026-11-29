@@ -55,4 +55,5 @@
 	<include file="Includes_CustomMenuPills.xml"/>
 	<include file="Includes_Plural.xml"/>
 	<include file="Includes_UpNext.xml"/>
+	<include file="Includes_VidMgr.xml"/>
 </includes>

@@ -71,10 +71,16 @@ def settings(s):
     return s
 
 
+def agstep(w):
+    """the wizard's Aeon Glass focus step number (16 in 0.56.57; 17 since the 0.56.59 Gold focus accent step)"""
+    i = w.index('Skin.SetString(aeon.agfocus,')
+    return int(re.findall(r'<control type="list" id="91(\d\d)">', w[:i])[-1])
+
+
 def wizard(s):
     if MARK in s:
         return s
-    a = s.index('<control type="list" id="9116">')
+    a = s.index('<control type="list" id="91%02d">' % agstep(s))
     e = s.index('</control>', s.index('</content>', a))
     b = s[a:e]
     b = re.sub(r'\s*<item>(?:(?!</item>).)*?glass_agfocus_(?:pill|tight)\.jpg.*?</item>', '', b, flags=re.S)
@@ -86,13 +92,14 @@ def wizard(s):
 def wizvars(s):
     if MARK in s:
         return s
-    old_cur = re.search(r'<variable name="Wiz_Cur_16">.*?</variable>', s, re.S).group(0)
-    new_cur = ('<variable name="Wiz_Cur_16">' + MARK +
+    n = agstep(io.open(os.path.join(D, 'Custom_1173_SetupWizard.xml'), encoding='utf-8').read())
+    old_cur = re.search(r'<variable name="Wiz_Cur_%d">.*?</variable>' % n, s, re.S).group(0)
+    new_cur = ('<variable name="Wiz_Cur_%d">' % n + MARK +
                '<value condition="String.IsEqual(Skin.String(aeon.agfocus),frost)">frost</value>'
                '<value condition="String.IsEqual(Skin.String(aeon.agfocus),outline)">outline</value>'
                '<value>default</value></variable>')
-    old_pos = re.search(r'<variable name="Wiz_Pos_16">.*?</variable>', s, re.S).group(0)
-    new_pos = ('<variable name="Wiz_Pos_16">'
+    old_pos = re.search(r'<variable name="Wiz_Pos_%d">.*?</variable>' % n, s, re.S).group(0)
+    new_pos = ('<variable name="Wiz_Pos_%d">' % n +
                '<value condition="String.IsEqual(Skin.String(aeon.agfocus),frost)">$NUMBER[1]</value>'
                '<value condition="String.IsEqual(Skin.String(aeon.agfocus),outline)">$NUMBER[2]</value>'
                '<value>$NUMBER[0]</value></variable>')

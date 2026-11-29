@@ -18,11 +18,11 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),14)">[UPPERCASE]$LOCALIZE[31726][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),15)">[UPPERCASE]$LOCALIZE[31726][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),16)">[UPPERCASE]$LOCALIZE[31726][/UPPERCASE]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),17)">[UPPERCASE]$ADDON[skin.aeon.fuse 32244][/UPPERCASE]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),17)">[UPPERCASE]$LOCALIZE[31726][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),18)">[UPPERCASE]$ADDON[skin.aeon.fuse 32244][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),19)">[UPPERCASE]$ADDON[skin.aeon.fuse 32244][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),20)">[UPPERCASE]$ADDON[skin.aeon.fuse 32244][/UPPERCASE]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),21)">[UPPERCASE]$LOCALIZE[31019][/UPPERCASE]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),21)">[UPPERCASE]$ADDON[skin.aeon.fuse 32244][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),22)">[UPPERCASE]$LOCALIZE[31019][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),23)">[UPPERCASE]$LOCALIZE[31019][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),24)">[UPPERCASE]$LOCALIZE[31019][/UPPERCASE]</value>
@@ -30,13 +30,14 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),26)">[UPPERCASE]$LOCALIZE[31019][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),27)">[UPPERCASE]$LOCALIZE[31019][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),28)">[UPPERCASE]$LOCALIZE[31019][/UPPERCASE]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),29)">[UPPERCASE]$LOCALIZE[31729][/UPPERCASE]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),29)">[UPPERCASE]$LOCALIZE[31019][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),30)">[UPPERCASE]$LOCALIZE[31729][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),31)">[UPPERCASE]$LOCALIZE[31729][/UPPERCASE]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),32)">[UPPERCASE]$LOCALIZE[31729][/UPPERCASE]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),33)">[UPPERCASE]$LOCALIZE[31822][/UPPERCASE]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),34)">[UPPERCASE]$LOCALIZE[31019][/UPPERCASE]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),35)">[UPPERCASE]$LOCALIZE[20177][/UPPERCASE]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),33)">[UPPERCASE]$LOCALIZE[31729][/UPPERCASE]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),34)">[UPPERCASE]$LOCALIZE[31822][/UPPERCASE]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),35)">[UPPERCASE]$LOCALIZE[31019][/UPPERCASE]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),36)">[UPPERCASE]$LOCALIZE[20177][/UPPERCASE]</value>
 	</variable>
 	<variable name="Aeon_WizTitle">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),1)">$ADDON[skin.aeon.fuse 32246]</value>
@@ -45,35 +46,36 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),4)">$ADDON[skin.aeon.fuse 32035]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),5)">$ADDON[skin.aeon.fuse 32250]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),6)">$ADDON[skin.aeon.fuse 32689]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),7)">$ADDON[skin.aeon.fuse 32668]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),8)">$ADDON[skin.aeon.fuse 32408]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),9)">$ADDON[skin.aeon.fuse 32415]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),10)">$ADDON[skin.aeon.fuse 32474]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),11)">$ADDON[skin.aeon.fuse 32250]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),12)">$ADDON[skin.aeon.fuse 32248]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),13)">$ADDON[skin.aeon.fuse 32594]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),14)">$ADDON[skin.aeon.fuse 32250]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),15)">$ADDON[skin.aeon.fuse 32668]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),16)">$ADDON[skin.aeon.fuse 32408]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),17)">$ADDON[skin.aeon.fuse 32253]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),18)">$LOCALIZE[31748]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),19)">$LOCALIZE[31800]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),20)">$ADDON[skin.aeon.fuse 32458]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),21)">$LOCALIZE[31856]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),22)">$ADDON[skin.aeon.fuse 32425]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),23)">$ADDON[skin.aeon.fuse 32607]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),24)">$LOCALIZE[31765]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),7)">$ADDON[skin.aeon.fuse 32833]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),8)">$ADDON[skin.aeon.fuse 32668]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),9)">$ADDON[skin.aeon.fuse 32408]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),10)">$ADDON[skin.aeon.fuse 32415]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),11)">$ADDON[skin.aeon.fuse 32474]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),12)">$ADDON[skin.aeon.fuse 32250]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),13)">$ADDON[skin.aeon.fuse 32248]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),14)">$ADDON[skin.aeon.fuse 32594]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),15)">$ADDON[skin.aeon.fuse 32250]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),16)">$ADDON[skin.aeon.fuse 32668]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),17)">$ADDON[skin.aeon.fuse 32408]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),18)">$ADDON[skin.aeon.fuse 32253]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),19)">$LOCALIZE[31748]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),20)">$LOCALIZE[31800]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),21)">$ADDON[skin.aeon.fuse 32458]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),22)">$LOCALIZE[31856]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),23)">$ADDON[skin.aeon.fuse 32425]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),24)">$ADDON[skin.aeon.fuse 32607]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),25)">$LOCALIZE[31765]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),26)">$LOCALIZE[31821]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),27)">$ADDON[skin.aeon.fuse 32600]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),28)">$ADDON[skin.aeon.fuse 32741]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),29)">$LOCALIZE[31763]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),30)">$LOCALIZE[31764]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),31)">$ADDON[skin.aeon.fuse 32247]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),32)">$ADDON[skin.aeon.fuse 32608]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),33)">$ADDON[skin.aeon.fuse 32423]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),34)">$ADDON[skin.aeon.fuse 32251]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),35)">$ADDON[skin.aeon.fuse 32257]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),26)">$LOCALIZE[31765]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),27)">$LOCALIZE[31821]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),28)">$ADDON[skin.aeon.fuse 32600]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),29)">$ADDON[skin.aeon.fuse 32741]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),30)">$LOCALIZE[31763]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),31)">$LOCALIZE[31764]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),32)">$ADDON[skin.aeon.fuse 32247]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),33)">$ADDON[skin.aeon.fuse 32608]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),34)">$ADDON[skin.aeon.fuse 32423]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),35)">$ADDON[skin.aeon.fuse 32251]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),36)">$ADDON[skin.aeon.fuse 32257]</value>
 	</variable>
 	<variable name="Aeon_WizText">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),1)">$ADDON[skin.aeon.fuse 32258]</value>
@@ -82,35 +84,36 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),4)">$ADDON[skin.aeon.fuse 32715]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),5)">$ADDON[skin.aeon.fuse 32574]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),6)">$ADDON[skin.aeon.fuse 32691]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),7)">$ADDON[skin.aeon.fuse 32669]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),8)">$ADDON[skin.aeon.fuse 32414]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),9)">$ADDON[skin.aeon.fuse 32422]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),10)">$ADDON[skin.aeon.fuse 32475]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),11)">$ADDON[skin.aeon.fuse 32456]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),12)">$ADDON[skin.aeon.fuse 32260]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),13)">$ADDON[skin.aeon.fuse 32718]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),14)">$ADDON[skin.aeon.fuse 32457]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),15)">$ADDON[skin.aeon.fuse 32669]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),16)">$ADDON[skin.aeon.fuse 32414]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),17)">$ADDON[skin.aeon.fuse 32470]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),18)">$LOCALIZE[31577]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),19)">$ADDON[skin.aeon.fuse 32716]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),20)">$ADDON[skin.aeon.fuse 32461]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),21)">$ADDON[skin.aeon.fuse 32264]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),22)">$ADDON[skin.aeon.fuse 32426]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),23)">$ADDON[skin.aeon.fuse 32612]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),24)">$LOCALIZE[31580]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),25)">$ADDON[skin.aeon.fuse 32745]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),26)">$ADDON[skin.aeon.fuse 32717]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),27)">$ADDON[skin.aeon.fuse 32602]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),28)">$ADDON[skin.aeon.fuse 32744]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),29)">$LOCALIZE[31576]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),30)">$LOCALIZE[31581]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),31)">$LOCALIZE[31578]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),32)">$ADDON[skin.aeon.fuse 32613]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),33)">$ADDON[skin.aeon.fuse 32424]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),34)">$ADDON[skin.aeon.fuse 32263]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),35)">$ADDON[skin.aeon.fuse 32275]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),7)">$ADDON[skin.aeon.fuse 32834]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),8)">$ADDON[skin.aeon.fuse 32669]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),9)">$ADDON[skin.aeon.fuse 32414]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),10)">$ADDON[skin.aeon.fuse 32422]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),11)">$ADDON[skin.aeon.fuse 32475]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),12)">$ADDON[skin.aeon.fuse 32456]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),13)">$ADDON[skin.aeon.fuse 32260]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),14)">$ADDON[skin.aeon.fuse 32718]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),15)">$ADDON[skin.aeon.fuse 32457]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),16)">$ADDON[skin.aeon.fuse 32669]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),17)">$ADDON[skin.aeon.fuse 32414]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),18)">$ADDON[skin.aeon.fuse 32470]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),19)">$LOCALIZE[31577]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),20)">$ADDON[skin.aeon.fuse 32716]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),21)">$ADDON[skin.aeon.fuse 32461]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),22)">$ADDON[skin.aeon.fuse 32264]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),23)">$ADDON[skin.aeon.fuse 32426]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),24)">$ADDON[skin.aeon.fuse 32612]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),25)">$LOCALIZE[31580]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),26)">$ADDON[skin.aeon.fuse 32745]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),27)">$ADDON[skin.aeon.fuse 32717]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),28)">$ADDON[skin.aeon.fuse 32602]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),29)">$ADDON[skin.aeon.fuse 32744]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),30)">$LOCALIZE[31576]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),31)">$LOCALIZE[31581]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),32)">$LOCALIZE[31578]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),33)">$ADDON[skin.aeon.fuse 32613]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),34)">$ADDON[skin.aeon.fuse 32424]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),35)">$ADDON[skin.aeon.fuse 32263]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),36)">$ADDON[skin.aeon.fuse 32275]</value>
 	</variable>
 	<variable name="Aeon_WizPreview">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),1)">$INFO[Container(9101).ListItem.Icon]</value>
@@ -148,6 +151,7 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),33)">$INFO[Container(9133).ListItem.Icon]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),34)">$INFO[Container(9134).ListItem.Icon]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),35)">$INFO[Container(9135).ListItem.Icon]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),36)">$INFO[Container(9136).ListItem.Icon]</value>
 	</variable>
 	<variable name="Aeon_WizMore">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),1)">$INFO[Container(9101).ListItem.Property(more)]</value>
@@ -185,6 +189,7 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),33)">$INFO[Container(9133).ListItem.Property(more)]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),34)">$INFO[Container(9134).ListItem.Property(more)]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),35)">$INFO[Container(9135).ListItem.Property(more)]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),36)">$INFO[Container(9136).ListItem.Property(more)]</value>
 	</variable>
 	<variable name="Aeon_WizFocusName">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),1)">$INFO[Container(9101).ListItem.Label]</value>
@@ -222,6 +227,7 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),33)">$INFO[Container(9133).ListItem.Label]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),34)">$INFO[Container(9134).ListItem.Label]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),35)">$INFO[Container(9135).ListItem.Label]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),36)">$INFO[Container(9136).ListItem.Label]</value>
 	</variable>
 	<variable name="Wiz_Cur_1">
 		<value></value>
@@ -269,29 +275,37 @@
 		<value>$NUMBER[0]</value>
 	</variable>
 	<variable name="Wiz_Cur_7">
+		<value condition="Skin.HasSetting(aeon.focusgold)">on</value>
+		<value>off</value>
+	</variable>
+	<variable name="Wiz_Pos_7">
+		<value condition="Skin.HasSetting(aeon.focusgold)">$NUMBER[1]</value>
+		<value>$NUMBER[0]</value>
+	</variable>
+	<variable name="Wiz_Cur_8">
 		<value condition="String.IsEqual(Skin.String(aeon.fgshadow),mild)">mild</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fgshadow),strong)">strong</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fgshadow),heavy)">heavy</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_7">
+	<variable name="Wiz_Pos_8">
 		<value condition="String.IsEqual(Skin.String(aeon.fgshadow),strong)">$NUMBER[2]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fgshadow),heavy)">$NUMBER[3]</value>
 		<value>$NUMBER[1]</value>
 	</variable>
-	<variable name="Wiz_Cur_8">
+	<variable name="Wiz_Cur_9">
 		<value condition="String.IsEqual(Skin.String(aeon.fgfocus),frost)">frost</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fgfocus),outline)">outline</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fgfocus),tight)">tight</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_8">
+	<variable name="Wiz_Pos_9">
 		<value condition="String.IsEqual(Skin.String(aeon.fgfocus),frost)">$NUMBER[1]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fgfocus),outline)">$NUMBER[2]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fgfocus),tight)">$NUMBER[3]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_9">
+	<variable name="Wiz_Cur_10">
 		<value condition="String.IsEqual(Skin.String(aeon.fganim),grow)">grow</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fganim),fade)">fade</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fganim),glow)">glow</value>
@@ -300,7 +314,7 @@
 		<value condition="String.IsEqual(Skin.String(aeon.fganim),none)">none</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_9">
+	<variable name="Wiz_Pos_10">
 		<value condition="String.IsEqual(Skin.String(aeon.fganim),grow)">$NUMBER[1]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fganim),fade)">$NUMBER[2]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fganim),glow)">$NUMBER[3]</value>
@@ -309,28 +323,28 @@
 		<value condition="String.IsEqual(Skin.String(aeon.fganim),none)">$NUMBER[6]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_10">
+	<variable name="Wiz_Cur_11">
 		<value condition="Skin.HasSetting(aeon.toastpill)">on</value>
 		<value>off</value>
 	</variable>
-	<variable name="Wiz_Pos_10">
+	<variable name="Wiz_Pos_11">
 		<value condition="Skin.HasSetting(aeon.toastpill)">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_11">
+	<variable name="Wiz_Cur_12">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.menutheme),mosaic)">mosaic</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.menutheme),ledger)">ledger</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.menutheme),tabslab)">tabslab</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.menutheme),fused)">fused</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_11">
+	<variable name="Wiz_Pos_12">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.menutheme),ledger)">$NUMBER[1]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.menutheme),tabslab)">$NUMBER[3]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.menutheme),fused)">$NUMBER[4]</value>
 		<value>$NUMBER[2]</value>
 	</variable>
-	<variable name="Wiz_Cur_12">
+	<variable name="Wiz_Cur_13">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.palette),Abyss)">Abyss</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.palette),Amethyst)">Amethyst</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.palette),Aquamarine)">Aquamarine</value>
@@ -384,193 +398,193 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.palette),Wine)">Wine</value>
 		<value>SKINDEFAULT</value>
 	</variable>
-	<variable name="Wiz_Pos_12">
+	<variable name="Wiz_Pos_13">
 		<value condition="!String.IsEmpty(Window(Home).Property(aeon.wiz.palidx))">$INFO[Window(Home).Property(aeon.wiz.palidx)]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_13">
+	<variable name="Wiz_Cur_14">
 		<value condition="String.IsEqual(Skin.String(aeon.boxaccent),slate)">slate</value>
 		<value condition="String.IsEqual(Skin.String(aeon.boxaccent),teal)">teal</value>
 		<value condition="String.IsEqual(Skin.String(aeon.boxaccent),moss)">moss</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_13">
+	<variable name="Wiz_Pos_14">
 		<value condition="String.IsEqual(Skin.String(aeon.boxaccent),slate)">$NUMBER[1]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.boxaccent),teal)">$NUMBER[2]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.boxaccent),moss)">$NUMBER[3]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_14">
+	<variable name="Wiz_Cur_15">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.menutheme),fused)">fused</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_14">
+	<variable name="Wiz_Pos_15">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.menutheme),fused)">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_15">
+	<variable name="Wiz_Cur_16">
 		<value condition="String.IsEqual(Skin.String(aeon.fgshadow),mild)">mild</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fgshadow),strong)">strong</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fgshadow),heavy)">heavy</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_15">
+	<variable name="Wiz_Pos_16">
 		<value condition="String.IsEqual(Skin.String(aeon.fgshadow),strong)">$NUMBER[2]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.fgshadow),heavy)">$NUMBER[3]</value>
 		<value>$NUMBER[1]</value>
 	</variable>
-	<variable name="Wiz_Cur_16"><!-- 0.56.57 nopilltight --><value condition="String.IsEqual(Skin.String(aeon.agfocus),frost)">frost</value><value condition="String.IsEqual(Skin.String(aeon.agfocus),outline)">outline</value><value>default</value></variable>
-	<variable name="Wiz_Pos_16"><value condition="String.IsEqual(Skin.String(aeon.agfocus),frost)">$NUMBER[1]</value><value condition="String.IsEqual(Skin.String(aeon.agfocus),outline)">$NUMBER[2]</value><value>$NUMBER[0]</value></variable>
-	<variable name="Wiz_Cur_17">
+	<variable name="Wiz_Cur_17"><!-- 0.56.57 nopilltight --><value condition="String.IsEqual(Skin.String(aeon.agfocus),frost)">frost</value><value condition="String.IsEqual(Skin.String(aeon.agfocus),outline)">outline</value><value>default</value></variable>
+	<variable name="Wiz_Pos_17"><value condition="String.IsEqual(Skin.String(aeon.agfocus),frost)">$NUMBER[1]</value><value condition="String.IsEqual(Skin.String(aeon.agfocus),outline)">$NUMBER[2]</value><value>$NUMBER[0]</value></variable>
+	<variable name="Wiz_Cur_18">
 		<value condition="String.IsEqual(Skin.String(aeon.boxbg),neutral)">neutral</value>
 		<value condition="String.IsEqual(Skin.String(aeon.boxbg),fanart)">fanart</value>
 		<value condition="String.IsEqual(Skin.String(aeon.boxbg),follow)">follow</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_17">
+	<variable name="Wiz_Pos_18">
 		<value condition="String.IsEqual(Skin.String(aeon.boxbg),neutral)">$NUMBER[1]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.boxbg),fanart)">$NUMBER[2]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.boxbg),follow)">$NUMBER[3]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_18">
+	<variable name="Wiz_Cur_19">
 		<value condition="Skin.HasSetting(aeon.vsbwhite)">on</value>
 		<value>off</value>
 	</variable>
-	<variable name="Wiz_Pos_18">
+	<variable name="Wiz_Pos_19">
 		<value condition="Skin.HasSetting(aeon.vsbwhite)">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_19">
+	<variable name="Wiz_Cur_20">
 		<value condition="Skin.HasSetting(aeon.strip.perm)">on</value>
 		<value>off</value>
 	</variable>
-	<variable name="Wiz_Pos_19">
+	<variable name="Wiz_Pos_20">
 		<value condition="Skin.HasSetting(aeon.strip.perm)">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_20">
+	<variable name="Wiz_Cur_21">
 		<value condition="Skin.HasSetting(aeon.libpanel.box)">on</value>
 		<value>off</value>
 	</variable>
-	<variable name="Wiz_Pos_20">
+	<variable name="Wiz_Pos_21">
 		<value condition="Skin.HasSetting(aeon.libpanel.box)">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_21">
+	<variable name="Wiz_Cur_22">
 		<value condition="Skin.HasSetting(aeon.lowmenu)">on</value>
 		<value>off</value>
 	</variable>
-	<variable name="Wiz_Pos_21">
+	<variable name="Wiz_Pos_22">
 		<value condition="Skin.HasSetting(aeon.lowmenu)">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_22">
+	<variable name="Wiz_Cur_23">
 		<value condition="Skin.HasSetting(aeon.hm.icons)">on</value>
 		<value>off</value>
 	</variable>
-	<variable name="Wiz_Pos_22">
+	<variable name="Wiz_Pos_23">
 		<value condition="Skin.HasSetting(aeon.hm.icons)">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_23">
+	<variable name="Wiz_Cur_24">
 		<value condition="Skin.HasSetting(aeon.hm.underline)">on</value>
 		<value>off</value>
 	</variable>
-	<variable name="Wiz_Pos_23">
+	<variable name="Wiz_Pos_24">
 		<value condition="Skin.HasSetting(aeon.hm.underline)">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_24">
+	<variable name="Wiz_Cur_25">
 		<value condition="String.IsEqual(Skin.String(aeon.npplace),b)">b</value>
 		<value condition="String.IsEqual(Skin.String(aeon.npplace),c)">c</value>
 		<value condition="String.IsEqual(Skin.String(aeon.npplace),d)">d</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_24">
+	<variable name="Wiz_Pos_25">
 		<value condition="String.IsEqual(Skin.String(aeon.npplace),b)">$NUMBER[1]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.npplace),c)">$NUMBER[2]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.npplace),d)">$NUMBER[3]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_25">
+	<variable name="Wiz_Cur_26">
 		<value condition="Skin.HasSetting(aeon.fgnpleft)">on</value>
 		<value>off</value>
 	</variable>
-	<variable name="Wiz_Pos_25">
+	<variable name="Wiz_Pos_26">
 		<value condition="Skin.HasSetting(aeon.fgnpleft)">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_26">
+	<variable name="Wiz_Cur_27">
 		<value condition="String.IsEqual(Skin.String(aeon.vignette),b)">b</value>
 		<value condition="String.IsEqual(Skin.String(aeon.vignette),c)">c</value>
 		<value condition="String.IsEqual(Skin.String(aeon.vignette),e)">e</value>
 		<value condition="String.IsEqual(Skin.String(aeon.vignette),d)">d</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_26">
+	<variable name="Wiz_Pos_27">
 		<value condition="String.IsEqual(Skin.String(aeon.vignette),b)">$NUMBER[1]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.vignette),c)">$NUMBER[2]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.vignette),e)">$NUMBER[3]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.vignette),d)">$NUMBER[4]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_27">
+	<variable name="Wiz_Cur_28">
 		<value condition="Skin.HasSetting(aeon.vignette.side)">on</value>
 		<value>off</value>
 	</variable>
-	<variable name="Wiz_Pos_27">
+	<variable name="Wiz_Pos_28">
 		<value condition="Skin.HasSetting(aeon.vignette.side)">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_28">
+	<variable name="Wiz_Cur_29">
 		<value condition="String.IsEqual(Skin.String(aeon.homegrad),off)">off</value>
 		<value condition="String.IsEqual(Skin.String(aeon.homegrad),strong)">strong</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_28">
+	<variable name="Wiz_Pos_29">
 		<value condition="String.IsEqual(Skin.String(aeon.homegrad),strong)">$NUMBER[2]</value>
 		<value>$NUMBER[1]</value>
 	</variable>
-	<variable name="Wiz_Cur_29">
+	<variable name="Wiz_Cur_30">
 		<value condition="!Skin.HasSetting(aeon.nobackdrop)">on</value>
 		<value>off</value>
 	</variable>
-	<variable name="Wiz_Pos_29">
+	<variable name="Wiz_Pos_30">
 		<value condition="!Skin.HasSetting(aeon.nobackdrop)">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_30">
+	<variable name="Wiz_Cur_31">
 		<value condition="String.IsEqual(Skin.String(aeon.backdrop.dim),light)">light</value>
 		<value condition="String.IsEqual(Skin.String(aeon.backdrop.dim),strong)">strong</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_30">
+	<variable name="Wiz_Pos_31">
 		<value condition="String.IsEqual(Skin.String(aeon.backdrop.dim),strong)">$NUMBER[2]</value>
 		<value>$NUMBER[1]</value>
 	</variable>
-	<variable name="Wiz_Cur_31">
+	<variable name="Wiz_Cur_32">
 		<value condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">fanart</value>
 		<value condition="String.IsEqual(Skin.String(aeon.vbg),color)">color</value>
 		<value>default</value>
 	</variable>
-	<variable name="Wiz_Pos_31">
+	<variable name="Wiz_Pos_32">
 		<value condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">$NUMBER[1]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.vbg),color)">$NUMBER[2]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_32">
+	<variable name="Wiz_Cur_33">
 		<value condition="String.IsEqual(Skin.String(aeon.fanartlook),frosted) | [String.IsEmpty(Skin.String(aeon.fanartlook)) + !String.IsEqual(Window(Home).Property(aeon.wiz.theme),aeon)]">frosted</value>
 		<value>dimmed</value>
 	</variable>
-	<variable name="Wiz_Pos_32">
+	<variable name="Wiz_Pos_33">
 		<value condition="String.IsEqual(Skin.String(aeon.fanartlook),frosted) | [String.IsEmpty(Skin.String(aeon.fanartlook)) + !String.IsEqual(Window(Home).Property(aeon.wiz.theme),aeon)]">$NUMBER[1]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_33">
+	<variable name="Wiz_Cur_34">
 		<value>$INFO[Window(Home).Property(aeon.wiz.fontkey)]</value>
 	</variable>
-	<variable name="Wiz_Pos_33">
+	<variable name="Wiz_Pos_34">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.fontkey),fraunces)">$NUMBER[1]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.fontkey),bebas)">$NUMBER[2]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.fontkey),oswald)">$NUMBER[3]</value>
@@ -584,13 +598,13 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.fontkey),gnomon)">$NUMBER[11]</value>
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Pos_34">
+	<variable name="Wiz_Pos_35">
 		<value>$NUMBER[0]</value>
 	</variable>
-	<variable name="Wiz_Cur_35">
+	<variable name="Wiz_Cur_36">
 		<value></value>
 	</variable>
-	<variable name="Wiz_Pos_35">
+	<variable name="Wiz_Pos_36">
 		<value>$NUMBER[0]</value>
 	</variable>
 	<variable name="Wiz_Addon_plugin_video_themoviedb_helper">
@@ -802,25 +816,25 @@
 	</variable>
 	<variable name="Aeon_WizCardF">
 		<value condition="Skin.HasSetting(aeon.vglass)">40ffffff</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),12)">$INFO[Container(9112).ListItem.Property(swatch)]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),13)">$INFO[Container(9113).ListItem.Property(swatch)]</value>
 		<value condition="!String.IsEmpty(Window(Home).Property(aeon.wiz.pw))">$INFO[Window(Home).Property(aeon.wiz.pw)]</value>
 		<value>$VAR[Aeon_RowFocusCol]</value>
 	</variable>
 	<variable name="Aeon_WizInk">
 		<value condition="Skin.HasSetting(aeon.vglass)">ffffffff</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),12)">$INFO[Container(9112).ListItem.Property(pk)]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),13)">$INFO[Container(9113).ListItem.Property(pk)]</value>
 		<value condition="!String.IsEmpty(Window(Home).Property(aeon.wiz.pk))">$INFO[Window(Home).Property(aeon.wiz.pk)]</value>
 		<value>$VAR[Aeon_OnBarInk]</value>
 	</variable>
 	<variable name="Aeon_WizInk3">
 		<value condition="Skin.HasSetting(aeon.vglass)">$VAR[Aeon_OnBarInk3]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),12)">$INFO[Container(9112).ListItem.Property(pk2)]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),13)">$INFO[Container(9113).ListItem.Property(pk2)]</value>
 		<value condition="!String.IsEmpty(Window(Home).Property(aeon.wiz.pk2))">$INFO[Window(Home).Property(aeon.wiz.pk2)]</value>
 		<value>$VAR[Aeon_OnBarInk3]</value>
 	</variable>
 	<variable name="Aeon_WizAccent">
 		<value condition="Skin.HasSetting(aeon.vglass)">$VAR[Aeon_Accent]</value>
-		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),12)">$INFO[Container(9112).ListItem.Property(pa)]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.wiz.step),13)">$INFO[Container(9113).ListItem.Property(pa)]</value>
 		<value condition="!String.IsEmpty(Window(Home).Property(aeon.wiz.pa))">$INFO[Window(Home).Property(aeon.wiz.pa)]</value>
 		<value>$VAR[Aeon_Accent]</value>
 	</variable>

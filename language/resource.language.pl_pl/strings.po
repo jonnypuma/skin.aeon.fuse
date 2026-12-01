@@ -7239,3 +7239,19 @@ msgstr "Złoty akcent zaznaczenia"
 msgctxt "#32834"
 msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
 msgstr "Fusion: paski zaznaczenia i znacznik głównego przycisku w złocie zamiast bieli."
+
+msgctxt "#32835"
+msgid "Now"
+msgstr "Teraz"
+
+msgctxt "#32836"
+msgid "New"
+msgstr "Nowy"
+
+msgctxt "#32837"
+msgid "Saved"
+msgstr "Zapisany"
+
+msgctxt "#32838"
+msgid "No picture"
+msgstr "Brak obrazu"

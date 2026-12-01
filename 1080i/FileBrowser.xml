@@ -9,13 +9,22 @@
 <window>
 	<defaultcontrol always="true">450</defaultcontrol>
 	<onunload>ClearProperty(aeon.arttype,home)</onunload>
+	<onunload>ClearProperty(aeon.artfanart,home)</onunload>
+	<onunload>ClearProperty(aeon.artnow,home)</onunload>
+	<onunload>ClearProperty(aeon.arttypeid,home)</onunload>
 	<include condition="!$EXP[Aeon_MS]">Anim_DialogOpenClose</include>
 	<controls>
-		<include condition="!$EXP[FGS] + !$EXP[Aeon_MS]">FB_Classic</include><!-- 0.56.59 msmore -->
-		<include condition="$EXP[Aeon_MS_mosaic]">MS_FileBrowse_mosaic</include>
-		<include condition="$EXP[Aeon_MS_ledger]">MS_FileBrowse_ledger</include>
-		<include condition="$EXP[Aeon_MS_bridge]">MS_FileBrowse_bridge</include>
-		<include condition="$EXP[Aeon_MS_tabslab]">MS_FileBrowse_tabslab</include>
-		<include condition="$EXP[FGS]">FGS_FileBrowser3</include><!-- 0.56.53 fgsfilebrowser -->
+		<include condition="$EXP[ArtPick_On] + $EXP[ArtPick_Tall]">ArtPick_tall</include>
+		<include condition="$EXP[ArtPick_On] + $EXP[ArtPick_Banner]">ArtPick_banner</include>
+		<include condition="$EXP[ArtPick_On] + $EXP[ArtPick_Logo]">ArtPick_logo</include>
+		<include condition="$EXP[ArtPick_On] + $EXP[ArtPick_Disc]">ArtPick_disc</include>
+		<include condition="$EXP[ArtPick_On] + !$EXP[ArtPick_Tall] + !$EXP[ArtPick_Banner] + !$EXP[ArtPick_Logo] + !$EXP[ArtPick_Disc]">ArtPick_wide</include><!-- 0.56.60 artpick -->
+
+		<include condition="!$EXP[FGS] + !$EXP[Aeon_MS] + !$EXP[ArtPick_On]">FB_Classic</include><!-- 0.56.59 msmore -->
+		<include condition="$EXP[Aeon_MS_mosaic] + !$EXP[ArtPick_On]">MS_FileBrowse_mosaic</include>
+		<include condition="$EXP[Aeon_MS_ledger] + !$EXP[ArtPick_On]">MS_FileBrowse_ledger</include>
+		<include condition="$EXP[Aeon_MS_bridge] + !$EXP[ArtPick_On]">MS_FileBrowse_bridge</include>
+		<include condition="$EXP[Aeon_MS_tabslab] + !$EXP[ArtPick_On]">MS_FileBrowse_tabslab</include>
+		<include condition="$EXP[FGS] + !$EXP[ArtPick_On]">FGS_FileBrowser3</include><!-- 0.56.53 fgsfilebrowser -->
 	</controls>
 </window>

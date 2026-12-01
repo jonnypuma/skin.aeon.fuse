@@ -7239,3 +7239,19 @@ msgstr "Altın odak vurgusu"
 msgctxt "#32834"
 msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
 msgstr "Fusion: odak çubukları ve ana düğmenin işareti beyaz yerine altın renginde."
+
+msgctxt "#32835"
+msgid "Now"
+msgstr "Şimdi"
+
+msgctxt "#32836"
+msgid "New"
+msgstr "Yeni"
+
+msgctxt "#32837"
+msgid "Saved"
+msgstr "Kayıtlı"
+
+msgctxt "#32838"
+msgid "No picture"
+msgstr "Resim yok"

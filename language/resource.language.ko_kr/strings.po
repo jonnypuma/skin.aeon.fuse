@@ -7239,3 +7239,19 @@ msgstr "골드 포커스 강조"
 msgctxt "#32834"
 msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
 msgstr "Fusion: 포커스 막대와 주 버튼 표시를 흰색 대신 골드로 표시합니다."
+
+msgctxt "#32835"
+msgid "Now"
+msgstr "현재"
+
+msgctxt "#32836"
+msgid "New"
+msgstr "새 항목"
+
+msgctxt "#32837"
+msgid "Saved"
+msgstr "저장됨"
+
+msgctxt "#32838"
+msgid "No picture"
+msgstr "이미지 없음"

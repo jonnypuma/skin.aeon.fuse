@@ -7239,3 +7239,19 @@ msgstr "フォーカスをゴールドに"
 msgctxt "#32834"
 msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
 msgstr "Fusion: フォーカスバーとメインボタンの印を白ではなくゴールドで表示します。"
+
+msgctxt "#32835"
+msgid "Now"
+msgstr "現在"
+
+msgctxt "#32836"
+msgid "New"
+msgstr "新規"
+
+msgctxt "#32837"
+msgid "Saved"
+msgstr "保存済み"
+
+msgctxt "#32838"
+msgid "No picture"
+msgstr "画像なし"

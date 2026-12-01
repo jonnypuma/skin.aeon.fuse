@@ -7239,3 +7239,19 @@ msgstr "Золотий акцент фокусу"
 msgctxt "#32834"
 msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
 msgstr "Fusion: смуги фокусу та позначка головної кнопки золотим замість білого."
+
+msgctxt "#32835"
+msgid "Now"
+msgstr "Зараз"
+
+msgctxt "#32836"
+msgid "New"
+msgstr "Нове"
+
+msgctxt "#32837"
+msgid "Saved"
+msgstr "Збережено"
+
+msgctxt "#32838"
+msgid "No picture"
+msgstr "Немає зображення"

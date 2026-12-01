@@ -7240,3 +7240,19 @@ msgstr ""
 msgctxt "#32834"
 msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
 msgstr ""
+
+msgctxt "#32835"
+msgid "Now"
+msgstr ""
+
+msgctxt "#32836"
+msgid "New"
+msgstr ""
+
+msgctxt "#32837"
+msgid "Saved"
+msgstr ""
+
+msgctxt "#32838"
+msgid "No picture"
+msgstr ""

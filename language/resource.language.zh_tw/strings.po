@@ -7239,3 +7239,19 @@ msgstr "金色焦點強調"
 msgctxt "#32834"
 msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
 msgstr "Fusion：焦點條與主按鈕標記使用金色而非白色。"
+
+msgctxt "#32835"
+msgid "Now"
+msgstr "目前"
+
+msgctxt "#32836"
+msgid "New"
+msgstr "新"
+
+msgctxt "#32837"
+msgid "Saved"
+msgstr "已儲存"
+
+msgctxt "#32838"
+msgid "No picture"
+msgstr "無圖片"

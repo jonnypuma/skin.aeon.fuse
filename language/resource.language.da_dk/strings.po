@@ -7239,3 +7239,19 @@ msgstr "Guld-fokusaccent"
 msgctxt "#32834"
 msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
 msgstr "Fusion: fokusbjælker og hovedknappens mærke i guldaccenten i stedet for hvid."
+
+msgctxt "#32835"
+msgid "Now"
+msgstr "Nu"
+
+msgctxt "#32836"
+msgid "New"
+msgstr "Ny"
+
+msgctxt "#32837"
+msgid "Saved"
+msgstr "Gemt"
+
+msgctxt "#32838"
+msgid "No picture"
+msgstr "Intet billede"

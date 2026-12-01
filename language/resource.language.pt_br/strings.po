@@ -7239,3 +7239,19 @@ msgstr "Destaque dourado do foco"
 msgctxt "#32834"
 msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
 msgstr "Fusion: as barras de foco e a marca do botão principal em dourado em vez de branco."
+
+msgctxt "#32835"
+msgid "Now"
+msgstr "Atual"
+
+msgctxt "#32836"
+msgid "New"
+msgstr "Nova"
+
+msgctxt "#32837"
+msgid "Saved"
+msgstr "Salva"
+
+msgctxt "#32838"
+msgid "No picture"
+msgstr "Sem imagem"

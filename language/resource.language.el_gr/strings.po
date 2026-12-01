@@ -7239,3 +7239,19 @@ msgstr "Χρυσή έμφαση εστίασης"
 msgctxt "#32834"
 msgid "Fusion: the focus bars and the main button's mark in the gold accent instead of white."
 msgstr "Fusion: οι μπάρες εστίασης και η σήμανση του κύριου κουμπιού σε χρυσό αντί για λευκό."
+
+msgctxt "#32835"
+msgid "Now"
+msgstr "Τώρα"
+
+msgctxt "#32836"
+msgid "New"
+msgstr "Νέο"
+
+msgctxt "#32837"
+msgid "Saved"
+msgstr "Αποθηκευμένο"
+
+msgctxt "#32838"
+msgid "No picture"
+msgstr "Χωρίς εικόνα"

@@ -1,5 +1,16 @@
 # Aeon Fuse changelog
 
+## 0.56.60
+- Choose art: the picture picker shows the saved picture (Now) beside the one you are on (New), both in the art
+  type's own shape - poster and key art 2:3 side by side, fanart / landscape / thumb 16:9 one above the other with the
+  names beside, banner 5.4:1, clear logo and clear art on a strip of the title's fanart, disc art square; pictures
+  are drawn whole, so one of the wrong shape shows bars. The list rows carry their pictures in the same shape. In
+  Aeon, Aeon Glass, Fused Glass and Fusion, each in its own dress; needs helper 0.3.131. (_src/artpick_05660.py)
+- The Home menu's option pages (Widget screen options, Spotlight, Planner spotlight, Live TV on Home) remade: Aeon
+  gets the menu style's Settings-page frame (title box, header with the item, the page's glyph, what it does on the
+  left, the rows in the body), Aeon Glass and Fused Glass the Skin settings screen (backdrop, header and clock, one
+  card with the title band, the settings rows and the look's own focus). (_src/optpages_05660.py)
+
 ## 0.56.59
 - Setup wizard: a Gold focus accent step (White / Gold, with box-shot previews) after the dialog background step when
   Fusion is chosen. (_src/wizard_05640.py; nopilltight_05657.py now finds the Aeon Glass focus step by its setting)

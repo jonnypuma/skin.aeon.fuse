@@ -21,6 +21,7 @@
 	<onload>RunScript(script.aeon.helper,trailer,probe)</onload>
 	<onunload>ClearProperty(aeon.trailer,home)</onunload>
 	<onunload>ClearProperty(aeon.arttype,home)</onunload>
+	<onunload>Skin.Reset(aeon.artflip)</onunload>
 	<onunload>ClearProperty(aeon.artfanart,home)</onunload>
 	<onunload>ClearProperty(aeon.artnow,home)</onunload>
 	<onunload>ClearProperty(aeon.arttypeid,home)</onunload>

@@ -11,7 +11,6 @@
 		<include condition="$EXP[Aeon_MS_ledger]">Opt1162_MS_ledger</include>
 		<include condition="$EXP[Aeon_MS_bridge]">Opt1162_MS_bridge</include>
 		<include condition="$EXP[Aeon_MS_tabslab]">Opt1162_MS_tabslab</include>
-		<include condition="!$EXP[Aeon_MS] + !$EXP[Aeon_Fused] + !$EXP[FGS]">Opt1162_Card</include>
-		<include condition="$EXP[Aeon_Fused]">Spot1162_Classic</include>
+		<include condition="!$EXP[Aeon_MS] + !$EXP[FGS]">Opt1162_Card</include>
 	</controls>
 </window>

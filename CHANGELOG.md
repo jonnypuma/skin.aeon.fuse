@@ -1,5 +1,17 @@
 # Aeon Fuse changelog
 
+## 0.56.61
+- Choose art in Fused Glass and Fusion: a deeper dim behind the picker card (about 88 % black), so the information
+  page no longer shows through the see-through card.
+- Choose art > Browse...: the sources and folders now open in the art picker too (Now and New frames, the path under
+  the list); until now the picker emptied its properties when Kodi reloaded it for Browse and fell back to the plain
+  file browser. The information page clears them when it closes.
+- Choose art > Mirror image (fanart): the New frame is drawn mirrored and its heading reads "New · Mirror image" while
+  it is on, as Kodi will save it; it resets each time the picker opens. Needs helper 0.3.132. Folders in Browse get
+  the folder glyph. (_src/artpick_05660.py)
+- The Home menu's option pages with the Fuse menu style (Aeon / Aeon Glass): the Skin settings card on that style's
+  deep ground instead of the old flat page. (_src/optpages_05660.py)
+
 ## 0.56.60
 - Choose art: the picture picker shows the saved picture (Now) beside the one you are on (New), both in the art
   type's own shape - poster and key art 2:3 side by side, fanart / landscape / thumb 16:9 one above the other with the

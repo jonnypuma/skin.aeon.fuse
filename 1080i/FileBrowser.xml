@@ -8,11 +8,8 @@
 -->
 <window>
 	<defaultcontrol always="true">450</defaultcontrol>
-	<onunload>ClearProperty(aeon.arttype,home)</onunload>
-	<onunload>ClearProperty(aeon.artfanart,home)</onunload>
-	<onunload>ClearProperty(aeon.artnow,home)</onunload>
-	<onunload>ClearProperty(aeon.arttypeid,home)</onunload>
 	<include condition="!$EXP[Aeon_MS]">Anim_DialogOpenClose</include>
+	<onunload>Skin.Reset(aeon.artflip)</onunload>
 	<controls>
 		<include condition="$EXP[ArtPick_On] + $EXP[ArtPick_Tall]">ArtPick_tall</include>
 		<include condition="$EXP[ArtPick_On] + $EXP[ArtPick_Banner]">ArtPick_banner</include>

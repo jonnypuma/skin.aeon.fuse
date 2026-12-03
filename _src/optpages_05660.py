@@ -9,7 +9,7 @@ now those looks showed the plain classic page (rows at x 140 on a flat ground); 
   (Aeon_Glass: hard-edged frosted in Aeon Glass, rounded in Fused Glass) 120-1820 / 108-960, the title band (the page
   and the item, what it does, rule at 191), rows 70 high from 191 with the settings rows' hairline and the look's own
   focus (Aeon_TexRowFocus / Aeon_OnBarInk); Aeon Glass rows run card edge to card edge, Fused Glass rows keep 12 px.
-- Aeon with the Fuse menu style keeps the classic page.
+- Aeon with the Fuse menu style: the card too, on that style's deep ground (0.56.61; it kept the classic page before).
 Every button keeps its id, actions, navigation and visibility (taken from Spot<id>_Classic); the row name and value
 become the button's label / label2, so hidden rows leave no gap (the rows sit in a grouplist). Repeatable.
 Run from the skin folder after fgspot_05653.py: python _src/optpages_05660.py"""
@@ -114,6 +114,11 @@ def card_page(page, item, desc, rows):
         return f
     o = ('<control type="image"><width>1920</width><height>1080</height><texture colordiffuse="$VAR[AG_Ground]">common/white.png</texture></control>'
          '<control type="group"><visible>$EXP[Aeon_VGlass]</visible><include>Aeon_Backdrop</include></control>'
+         # 0.56.61: the Fuse menu style's ground, as on its Skin settings screen (deep ground, soft glow top left)
+         '<control type="image"><width>1920</width><height>1080</height><texture colordiffuse="x_deep">common/white.png</texture>'
+         '<visible>$EXP[Aeon_Fused]</visible></control>'
+         '<control type="image"><left>-300</left><top>-300</top><width>1400</width><height>1000</height>'
+         '<texture colordiffuse="14ffffff">aeon/glow_soft.png</texture><visible>$EXP[Aeon_Fused]</visible></control>'
          '<control type="group"><left>%d</left><top>%d</top><width>%d</width><height>%d</height>'
          '<include content="Aeon_Glass"><param name="fgs" value="true"/></include></control>' % (CL, CT, CR - CL, CB - CT))
     o += ('<include content="Aeon_MenuHeader"><param name="lead" value="Aeon Fuse"/><param name="label" value="%s"/></include>'
@@ -143,15 +148,15 @@ def main():
         for st in M.STYLES:
             out.append(M.include('Opt%d_MS_%s' % (wid, st), f(st)))
         out.append(M.include('Opt%d_Card' % wid, card_page(page, item, desc, rows)))
-        # the window: Fusion, the Aeon styles, the card, the classic page for Aeon + Fuse menu style
+        # the window: Fusion, the Aeon styles, the card (Aeon Glass, Fused Glass, the Fuse menu style)
         p = os.path.join(X, fname)
         s = io.open(p, encoding='utf-8').read()
         a = s.index('<controls>') + len('<controls>')
         e = s.rindex('</controls>')
         inc = ['<include condition="$EXP[Aeon_FGlass] + $EXP[FGS]">Spot%d_FGS</include>' % wid]
         inc += ['<include condition="$EXP[Aeon_MS_%s]">Opt%d_MS_%s</include>' % (st, wid, st) for st in M.STYLES]
-        inc += ['<include condition="!$EXP[Aeon_MS] + !$EXP[Aeon_Fused] + !$EXP[FGS]">Opt%d_Card</include>' % wid,
-                '<include condition="$EXP[Aeon_Fused]">Spot%d_Classic</include>' % wid]
+        # 0.56.61: the Fuse menu style (Aeon / Aeon Glass) gets the card too; the classic page is no longer used
+        inc += ['<include condition="!$EXP[Aeon_MS] + !$EXP[FGS]">Opt%d_Card</include>' % wid]
         s = s[:a] + '\n\t\t' + MARK + '\n\t\t' + '\n\t\t'.join(inc) + '\n\t' + s[e:]
         io.open(p, 'w', encoding='utf-8', newline='\n').write(s)
         print('window %d: %d rows (%s)' % (wid, len(rows), ', '.join(r[1] for r in rows)))

@@ -52,6 +52,7 @@ NEWP = '$INFO[Container(450).ListItem.Icon]'
 NEW_NONE = 'String.IsEmpty(Container(450).ListItem.Icon) | Container(450).ListItem.IsFolder'
 NOW_NONE = 'String.IsEmpty(Window(Home).Property(aeon.artnow))'
 FANART = '$INFO[Window(Home).Property(aeon.artfanart)]'
+FLIP = 'Skin.HasSetting(aeon.artflip)'
 
 
 def img(x, y, w, h, tex, col='', aspect='', vis='', bg=False):
@@ -76,19 +77,28 @@ def frame_line(x, y, w, h, vis=''):
             img(x - 3, y, 3, h, 'common/white.png', c, vis=vis) + img(x + w, y, 3, h, 'common/white.png', c, vis=vis))
 
 
-def picture(x, y, w, h, info, none_vis, shape):
-    """a frame: dark ground, the picture whole; logos on the dimmed fanart strip; 'No picture' when there is none"""
+def picture(x, y, w, h, info, none_vis, shape, mirror=False):
+    """a frame: dark ground, the picture whole; logos on the dimmed fanart strip; 'No picture' when there is none.
+    mirror (the NEW frame, 0.56.61): drawn flipped while Mirror image is on, as Kodi will save it"""
     o = img(x, y, w, h, 'common/white.png', 'ff101114')
+    px, py, pw, ph = x, y, w, h
     if shape == 'logo':
         o += img(x, y, w, h, FANART, 'ff6b6b6b', 'scale', bg=True)
-        o += img(x + 48, y + 24, w - 96, h - 48, info, aspect='keep', bg=True)
+        px, py, pw, ph = x + 48, y + 24, w - 96, h - 48
+    if mirror:
+        o += img(px, py, pw, ph, info, aspect='keep', bg=True, vis='!' + FLIP)
+        o += img(px, py, pw, ph, info, aspect='keep', bg=True, vis=FLIP).replace('<texture', '<texture flipx="true"', 1)
     else:
-        o += img(x, y, w, h, info, aspect='keep', bg=True)
+        o += img(px, py, pw, ph, info, aspect='keep', bg=True)
     o += lab(x, y, w, h, A % S_NONE, 'ui_22', '80ffffff', align='center', vis=none_vis)
     return o
 
 
 def kicker(x, y, w, text, col):
+    if text == A % S_NEW:
+        # 0.56.61: "New · Mirror image" while Mirror image is on
+        return (lab(x, y, w, 28, '[UPPERCASE]%s[/UPPERCASE]' % text, 'cap_16', col, vis='!' + FLIP) +
+                lab(x, y, w, 28, '[UPPERCASE]%s  ·  $LOCALIZE[749][/UPPERCASE]' % text, 'cap_16', col, vis=FLIP))
     return lab(x, y, w, 28, '[UPPERCASE]%s[/UPPERCASE]' % text, 'cap_16', col)
 
 
@@ -101,7 +111,7 @@ def right_zone(shape):
         fw, fh = (340, 510) if shape == 'tall' else (340, 340)
         x1, x2, fy = RX + 16, RX + 16 + fw + 32, LT + 36
         o += kicker(x1, LT, fw, A % S_NOW, '99ffffff') + kicker(x2, LT, fw, A % S_NEW, 'ffffffff')
-        o += picture(x1, fy, fw, fh, NOW, NOW_NONE, shape) + picture(x2, fy, fw, fh, NEWP, NEW_NONE, shape) + frame_line(x2, fy, fw, fh)
+        o += picture(x1, fy, fw, fh, NOW, NOW_NONE, shape) + picture(x2, fy, fw, fh, NEWP, NEW_NONE, shape, True) + frame_line(x2, fy, fw, fh)
         cy = fy + fh + 16
         o += lab(x1, cy, fw, 32, now_cap, 'ui_22', 'ccffffff') + lab(x2, cy, fw, 32, new_cap, 'ui_22_semibold', 'ffffffff', scroll=True)
         o += lab(x2, cy + 34, fw, 28, new_sub, 'small_20', '88ffffff')
@@ -113,7 +123,7 @@ def right_zone(shape):
                                                                (A % S_NEW, 'ffffffff', NEWP, NEW_NONE, new_cap, new_sub))):
             fy = gap[n]
             o += kicker(x1, fy - 36, fw, kick, col)
-            o += picture(x1, fy, fw, fh, info, none, shape)
+            o += picture(x1, fy, fw, fh, info, none, shape, bool(n))
             if n:
                 o += frame_line(x1, fy, fw, fh)
             if shape == 'wide':
@@ -135,7 +145,9 @@ def thumb(shape):
     o = img(24, 7, 96, 54, 'common/white.png', 'ff101114')
     if shape == 'logo':
         o += img(24, 7, 96, 54, FANART, 'ff6b6b6b', 'scale', bg=True)
-    return o + img(box[0], box[1], box[2], box[3], '$INFO[ListItem.Icon]', aspect='keep', bg=True)
+    # 0.56.61: Browse... lists folders; Kodi's DefaultFolder.png is not in the skin, so they get the menu folder glyph
+    return (o + img(box[0], box[1], box[2], box[3], '$INFO[ListItem.Icon]', aspect='keep', bg=True, vis='!ListItem.IsFolder') +
+            img(24 + 32, 7 + 11, 32, 32, 'common/aeon_mi_folder.png', '99ffffff', 'keep', vis='ListItem.IsFolder'))
 
 
 def rows(shape):
@@ -161,6 +173,9 @@ def page(shape):
     o = '<control type="group"><left>%d</left><top>%d</top><width>%d</width><height>%d</height>' % (PX, PY, W, H)
     # a deeper dim than the shared dialogs': the information page's text must not read through the card
     o += img(-PX, -PY, 1920, 1080, 'common/white.png', 'b4000000')
+    # 0.56.61 (the user): Fused Glass / Fusion cards are see-through, so the page still showed faintly; a second layer
+    # takes the dim there to about 88 % black
+    o += img(-PX, -PY, 1920, 1080, 'common/white.png', '99000000', vis='$EXP[Aeon_FGlass]')
     o += ('<include content="AG_GenericDialog"><param name="width" value="%d"/><param name="height" value="%d"/>'
           '<param name="header_id" value="411"/><param name="header_visible" value="false"/>'
           '<param name="kicker" value="$INFO[Container(450).CurrentItem]$INFO[Container(450).NumItems, / ,]"/></include>' % (W, H))
@@ -182,7 +197,8 @@ def page(shape):
     o += right_zone(shape)
     btn = ''.join('<include content="AG_DialogButton"><param name="id" value="%d"/><param name="label" value="%s"/>'
                   '<param name="width" value="%d"/>%s</include>'
-                  % (i, l, w, '<param name="visible" value="Control.IsEnabled(%d)"/>' % i if i in (415, 416) else '')
+                  % (i, l, w, ('<param name="visible" value="Control.IsEnabled(%d)"/>' % i if i in (415, 416) else '') +
+                     ('<param name="onclick" value="Skin.ToggleSetting(aeon.artflip)"/>' if i == 416 else ''))
                   for i, l, w in ((413, '$LOCALIZE[186]', 180), (414, '$LOCALIZE[222]', 180), (415, '$LOCALIZE[119]', 200), (416, '$LOCALIZE[749]', 220)))
     o += ('<control type="grouplist" id="9000"><left>%d</left><top>%d</top><width>%d</width><height>68</height>'
           '<orientation>horizontal</orientation><itemgap>12</itemgap><usecontrolcoords>true</usecontrolcoords>'
@@ -218,10 +234,12 @@ def main():
         inc.append('<include condition="$EXP[ArtPick_On] + $EXP[ArtPick_%s]">ArtPick_%s</include>' % (sh.capitalize(), sh))
     inc.append('<include condition="$EXP[ArtPick_On] + %s">ArtPick_wide</include>' % ' + '.join(other))
     s = s[:a] + '\n\t\t' + '\n\t\t'.join(inc) + MARK + '\n' + body + s[e:]
-    for p in ('aeon.arttypeid', 'aeon.artnow', 'aeon.artfanart'):
-        u = '<onunload>ClearProperty(%s,home)</onunload>' % p
-        if u not in s:
-            s = s.replace('<onunload>ClearProperty(aeon.arttype,home)</onunload>', '<onunload>ClearProperty(aeon.arttype,home)</onunload>\n\t' + u, 1)
+    # 0.56.61: the picker no longer clears the type properties when it closes. Browse... reloads the window, which
+    # then lost them and fell back to the plain file browser; the information page's unload clears them instead (and
+    # the helper refreshes Now after a pick). The picker only resets Mirror image (Kodi starts every open unmirrored).
+    s = re.sub(r'\n\t<onunload>ClearProperty\(aeon\.art(type|typeid|now|fanart),home\)</onunload>', '', s)
+    if '<onunload>Skin.Reset(aeon.artflip)</onunload>' not in s:
+        s = s.replace('<controls>', '<onunload>Skin.Reset(aeon.artflip)</onunload>\n\t<controls>', 1)
     io.open(FB, 'w', encoding='utf-8', newline='\n').write(s)
     vi = os.path.join(X, 'DialogVideoInfo.xml')
     s = io.open(vi, encoding='utf-8').read()
@@ -229,6 +247,9 @@ def main():
         u = '<onunload>ClearProperty(%s,home)</onunload>' % p
         if u not in s:
             s = s.replace('<onunload>ClearProperty(aeon.arttype,home)</onunload>', '<onunload>ClearProperty(aeon.arttype,home)</onunload>\n\t' + u, 1)
+    if '<onunload>Skin.Reset(aeon.artflip)</onunload>' not in s:
+        s = s.replace('<onunload>ClearProperty(aeon.arttype,home)</onunload>',
+                      '<onunload>ClearProperty(aeon.arttype,home)</onunload>\n\t<onunload>Skin.Reset(aeon.artflip)</onunload>', 1)
     io.open(vi, 'w', encoding='utf-8', newline='').write(s)
     ip = os.path.join(X, 'Includes.xml')
     s = io.open(ip, encoding='utf-8').read()

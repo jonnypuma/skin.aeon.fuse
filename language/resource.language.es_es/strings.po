@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "Lista de reproducción"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "Vacía. Elige canciones o álbumes a la izquierda y pulsa OK para añadirlos."
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "Vacía. Elige canciones o álbumes y usa Añadir en el menú contextual."
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "Guardada"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "Sin imagen"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "Pista anterior"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "Vuelve al principio, otra vez para la anterior"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "la canción se detiene donde está; OK de nuevo sigue"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "la canción sigue desde donde se detuvo"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "El artista que suena, en la biblioteca"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "El álbum que suena, en la biblioteca"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "La ventana completa de Reproduciendo"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "Atrás cierra el panel  ·  la biblioteca queda donde estaba"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "Vista de carpeta del Showcase"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "Muro de fotos"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "Tira de película"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "Imágenes > Showcase: cómo se abre una carpeta de fotos. Muro de fotos: cada foto como mosaico. Tira de película: una foto grande junto a sus datos, la carpeta como tira abajo. Mosaico: las fotos con su propia forma."
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "carpetas"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "carpeta"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "Arriba  la barra lateral   ·   Izquierda / Derecha  las carpetas   ·   OK  abrir la carpeta"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  pantalla completa   ·   Atrás  el showcase"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "Izquierda / Derecha  las fotos   ·   OK  pantalla completa"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "Cámara"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "Exposición"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "Esta carpeta"

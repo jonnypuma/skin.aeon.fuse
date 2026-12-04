@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "Плейлист"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "Порожньо. Додайте пісні чи альбоми зліва кнопкою OK."
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "Порожньо. Виберіть пісні чи альбоми й пункт «Додати» в меню."
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "Збережено"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "Немає зображення"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "Попередній трек"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "На початок, ще раз — до попереднього"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "пісня зупиняється на місці; OK знову — грає далі"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "пісня грає далі з місця зупинки"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "Виконавець, що грає, у медіатеці"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "Альбом, що грає, у медіатеці"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "Повне вікно «Зараз грає»"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "Назад закриває панель  ·  медіатека лишається на місці"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "Вигляд теки в Showcase"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "Стіна фото"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "Плівка"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "Зображення > Showcase: як відкривається тека з фото. Стіна фото: кожне фото плиткою. Плівка: одне фото велике поруч із даними, тека стрічкою внизу. Мозаїка: фото у власній формі."
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "тек"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "тека"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "Вгору  бічна панель   ·   Ліворуч / Праворуч  теки   ·   OK  відкрити теку"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  на весь екран   ·   Назад  showcase"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "Ліворуч / Праворуч  фото   ·   OK  на весь екран"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "Камера"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "Експозиція"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "Ця тека"

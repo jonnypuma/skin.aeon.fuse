@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "재생 목록"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "비어 있습니다. 왼쪽에서 노래나 앨범을 고르고 OK를 눌러 추가하세요."
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "비어 있습니다. 노래나 앨범을 고르고 메뉴에서 추가를 선택하세요."
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "저장됨"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "이미지 없음"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "이전 트랙"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "처음으로, 한 번 더 누르면 이전 곡"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "곡이 그 자리에서 멈춥니다. 다시 OK를 누르면 계속"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "멈춘 곳에서 곡을 계속 재생"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "재생 중인 아티스트를 라이브러리에서"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "재생 중인 앨범을 라이브러리에서"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "전체 지금 재생 중 화면"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "뒤로를 누르면 패널이 닫힘  ·  라이브러리는 그대로"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "쇼케이스 폴더 보기"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "사진 벽"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "필름 스트립"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "사진 > 쇼케이스: 사진 폴더가 열리는 방식. 사진 벽: 모든 사진을 타일로. 필름 스트립: 사진 한 장을 크게 정보 옆에, 폴더는 아래 띠로. 모자이크: 사진을 원래 모양으로."
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "폴더"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "폴더"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "위  사이드 바   ·   왼쪽 / 오른쪽  폴더   ·   OK  폴더 열기"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  전체 화면   ·   뒤로  쇼케이스"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "왼쪽 / 오른쪽  사진   ·   OK  전체 화면"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "카메라"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "노출"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "이 폴더"

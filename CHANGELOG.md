@@ -1,5 +1,31 @@
 # Aeon Fuse changelog
 
+## 0.57.0
+The approved Aeon 2 ideas boards (round 2), built.
+- Pictures > Showcase, a new view: one big card per folder or photo, the neighbours dimmed at both edges. A folder's
+  card shows its name large, "3 folders · 9 photos · 3 – 4 Oct 2026" and its number of photos, and its newest photo
+  (Kodi 22 draws picture folders as a 2 x 2 collage; that only stands in until the photo is known). The top band is as
+  tall as the clock dock and flush with it: the view's name, the letters A-Z (the focused card's letter lit, the
+  letters the folder has bright) and the scroll bar. Up opens the side strip. Aeon and Aeon Glass in hard edges,
+  Fused Glass and Fusion in rounded cards with the letters in a pill as tall as the clock pill, the focused picture
+  blurred behind.
+- A folder with photos only opens in the Showcase folder view of your choice, Skin settings > Libraries > Showcase
+  folder view: Photo wall (the default: every photo a tile, its facts in the foot band), Film strip (one photo large
+  beside its facts: taken, size, camera, exposure, folder; the folder as a strip along the foot) or Mosaic (the photos
+  at their own shape, the focused one lifted with its name). Back returns to the Showcase on that folder. The side
+  strip in Pictures gets Slideshow (this folder) and, in a folder view, the folder view to switch to.
+  (_src/picshow_0570.py, Includes_Aeon_Showcase.xml, views 540-543 of one view type, so Kodi swaps them itself)
+- The library strip's music overlay, round 2: Previous track | Play / Pause | Artist | Album | Now playing (Next is
+  gone, Album is new), each a labelled cell; under the row the focused control's name and what it does; "Back closes
+  the overlay · the library stays where it was" at its foot (_src/stripplayer_0570.py).
+- Aeon: the music playlist editor and the play queue (music and video) in the four menu styles (Mosaic, Ledger,
+  Bridge, Tab slab) on the Settings-page frame, like the TV channel manager: the library left and the playlist in the
+  body (editor); Shuffle / Repeat / Save / Clear left and the queue in the body (queue); the focused song in the header
+  with its cover as the tile (_src/msplaylist_0570.py, Includes_MenuStyles4.xml). Every other look keeps its page.
+- The playlist editor's empty hint said "press OK"; Kodi 22's editor adds with Add in the context menu. It now says
+  so, in all 23 languages (_src/strings_0570b.py).
+- Strings 32845-32864 in all 23 languages (_src/strings_0570.py). Needs helper 0.3.133.
+
 ## 0.56.61
 - Choose art in Fused Glass and Fusion: a deeper dim behind the picker card (about 88 % black), so the information
   page no longer shows through the see-through card.

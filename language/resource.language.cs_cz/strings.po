@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "Seznam skladeb"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "Prázdné. Vlevo vyberte skladby či alba a přidejte je tlačítkem OK."
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "Prázdné. Vyberte skladby či alba a v místní nabídce zvolte Přidat."
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "Uloženo"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "Žádný obrázek"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "Předchozí skladba"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "Zpět na začátek, znovu na předchozí"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "skladba se zastaví, kde je; OK znovu hraje dál"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "skladba hraje dál, kde se zastavila"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "Hraný interpret v knihovně"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "Hrané album v knihovně"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "Celé okno Právě hraje"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "Zpět zavře panel  ·  knihovna zůstane, kde byla"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "Zobrazení složky ve Výstavce"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "Stěna fotek"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "Filmový pás"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "Obrázky > Výstavka: jak se otevře složka s fotkami. Stěna fotek: každá fotka jako dlaždice. Filmový pás: jedna fotka velká vedle údajů, složka jako pás dole. Mozaika: fotky v jejich vlastním tvaru."
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "složek"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "složka"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "Nahoru  boční lišta   ·   Vlevo / Vpravo  složky   ·   OK  otevřít složku"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  celá obrazovka   ·   Zpět  výstavka"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "Vlevo / Vpravo  fotky   ·   OK  celá obrazovka"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "Fotoaparát"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "Expozice"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "Tato složka"

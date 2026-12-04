@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "Afspilningsliste"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "Tom. Vælg sange eller album til venstre, og tryk OK for at tilføje dem."
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "Tom. Vælg sange eller album, og vælg Tilføj i genvejsmenuen."
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "Gemt"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "Intet billede"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "Forrige nummer"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "Tilbage til start, igen for det forrige"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "sangen stopper, hvor den er; OK igen spiller videre"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "sangen spiller videre, hvor den stoppede"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "Kunstneren, der spiller, i biblioteket"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "Albummet, der spiller, i biblioteket"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "Hele Afspilles nu-vinduet"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "Tilbage lukker panelet  ·  biblioteket bliver, hvor det var"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "Showcase-mappevisning"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "Fotovæg"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "Filmstrimmel"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "Billeder > Showcase: hvordan en mappe med fotos åbner. Fotovæg: hvert foto som en flise. Filmstrimmel: ét foto stort ved siden af dets data, mappen som en strimmel forneden. Mosaik: fotoene i deres egen form."
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "mapper"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "mappe"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "Op  sidebjælken   ·   Venstre / Højre  mapperne   ·   OK  åbn mappen"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  fuld skærm   ·   Tilbage  showcase"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "Venstre / Højre  fotoene   ·   OK  fuld skærm"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "Kamera"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "Eksponering"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "Denne mappe"

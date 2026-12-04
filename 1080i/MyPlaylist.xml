@@ -21,11 +21,16 @@
 	<controls>
 		<include>AG_Background</include>
 		<include content="AG_TopBar">
+			<param name="rule" value="!$EXP[Aeon_MS]"/><!-- 0.57.0 msplaylist -->
 			<param name="index" value="$VAR[Music_QueueIndex]"/>
 			<param name="title" value="$VAR[Music_QueueTitle]"/>
 			<param name="sub" value="$VAR[PL_Container_NumItems_Item]$INFO[Container.TotalTime,  ·  ,]"/>
 		</include>
-		<include condition="!$EXP[FGS]">PL_Classic</include>
+		<include condition="!$EXP[FGS] + !$EXP[Aeon_MS]">PL_Classic</include><!-- 0.57.0 msplaylist -->
+		<include condition="$EXP[Aeon_MS_mosaic]">MS_PLQ_mosaic</include>
+		<include condition="$EXP[Aeon_MS_ledger]">MS_PLQ_ledger</include>
+		<include condition="$EXP[Aeon_MS_bridge]">MS_PLQ_bridge</include>
+		<include condition="$EXP[Aeon_MS_tabslab]">MS_PLQ_tabslab</include>
 		<include condition="$EXP[FGS]">FGS_Playlist3</include><!-- 0.56.53 fgsplaylist -->
 	</controls>
 </window>

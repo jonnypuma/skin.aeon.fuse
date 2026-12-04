@@ -2484,7 +2484,7 @@
 					<onup condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9745)">ClearProperty(aeon.pickrow,home)</onup>
 					<ondown condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9745)">ClearProperty(aeon.pickrow,home)</ondown>
 					<onback condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9745)">ClearProperty(aeon.pickrow,home)</onback>
-					<onup condition="Skin.HasSetting(aeon.libremote)">9506</onup><onup condition="Skin.HasSetting(aeon.libremote)">9505</onup><onup condition="Skin.HasSetting(aeon.libremote)">9504</onup><onup condition="Skin.HasSetting(aeon.libremote)">9503</onup><onup>9502</onup><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</ondown><ondown condition="!$EXP[Aeon_FGlass]">9747</ondown><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9521</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9745) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
+					<onup condition="Skin.HasSetting(aeon.libremote)">9506</onup><onup condition="Skin.HasSetting(aeon.libremote)">9505</onup><onup condition="Skin.HasSetting(aeon.libremote)">9504</onup><onup condition="Skin.HasSetting(aeon.libremote)">9503</onup><onup>9502</onup><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</ondown><ondown condition="!$EXP[Aeon_FGlass]">9747</ondown><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9509</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9745) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
 					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9745) + String.IsEqual(Window(Home).Property(aeon.pick),0)">SetProperty(aeon.pick,1,home)</onright>
 					<onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9745) + String.IsEqual(Window(Home).Property(aeon.pick),1)">SetProperty(aeon.pick,0,home)</onleft>
 					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9745) + String.IsEqual(Window(Home).Property(aeon.pick),1) + System.AddonIsEnabled(script.karmamole.helper)">SetProperty(aeon.pick,2,home)</onright>
@@ -2572,8 +2572,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="541"/>
 					<param name="id" value="9767"/><param name="namew" value="440"/><param name="label" value="$ADDON[skin.aeon.fuse 32608]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="common/aeon_ic_screen.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9767"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9767)">9778</onright>
-					<onup>9745</onup><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</ondown><ondown condition="!$EXP[Aeon_FGlass]">9747</ondown><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9521</ondown>
+				<control type="button" id="9767">
+					<onup>9745</onup><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</ondown><ondown condition="!$EXP[Aeon_FGlass]">9747</ondown><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9509</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9767)">9778</onright>
 					
 					
 					
@@ -2630,7 +2630,7 @@
 					<onup condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9794)">ClearProperty(aeon.pickrow,home)</onup>
 					<ondown condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9794)">ClearProperty(aeon.pickrow,home)</ondown>
 					<onback condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9794)">ClearProperty(aeon.pickrow,home)</onback>
-					<onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</ondown><ondown condition="!$EXP[Aeon_FGlass]">9747</ondown><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9521</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9794) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
+					<onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</ondown><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</ondown><ondown condition="!$EXP[Aeon_FGlass]">9747</ondown><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9509</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9794) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
 					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9794) + String.IsEqual(Window(Home).Property(aeon.pick),0)">SetProperty(aeon.pick,1,home)</onright>
 					<onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9794) + String.IsEqual(Window(Home).Property(aeon.pick),1)">SetProperty(aeon.pick,0,home)</onleft>
 					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9794) + String.IsEqual(Window(Home).Property(aeon.pick),1)">SetProperty(aeon.pick,2,home)</onright>
@@ -2725,7 +2725,7 @@
 					<onup condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9795)">ClearProperty(aeon.pickrow,home)</onup>
 					<ondown condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9795)">ClearProperty(aeon.pickrow,home)</ondown>
 					<onback condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9795)">ClearProperty(aeon.pickrow,home)</onback>
-					<onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</ondown><ondown condition="!$EXP[Aeon_FGlass]">9747</ondown><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9521</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9795) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
+					<onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</ondown><ondown condition="!$EXP[Aeon_FGlass]">9747</ondown><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9509</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9795) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
 					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9795) + String.IsEqual(Window(Home).Property(aeon.pick),0)">SetProperty(aeon.pick,1,home)</onright>
 					<onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9795) + String.IsEqual(Window(Home).Property(aeon.pick),1)">SetProperty(aeon.pick,0,home)</onleft>
 					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9795) + String.IsEqual(Window(Home).Property(aeon.pick),1)">SetProperty(aeon.pick,2,home)</onright>
@@ -2830,7 +2830,7 @@
 					<onup condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9796)">ClearProperty(aeon.pickrow,home)</onup>
 					<ondown condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9796)">ClearProperty(aeon.pickrow,home)</ondown>
 					<onback condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9796)">ClearProperty(aeon.pickrow,home)</onback>
-					<onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="!$EXP[Aeon_FGlass]">9747</ondown><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9521</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9796) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
+					<onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="!$EXP[Aeon_FGlass]">9747</ondown><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9509</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9796) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
 					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9796) + String.IsEqual(Window(Home).Property(aeon.pick),0)">SetProperty(aeon.pick,1,home)</onright>
 					<onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9796) + String.IsEqual(Window(Home).Property(aeon.pick),1)">SetProperty(aeon.pick,0,home)</onleft>
 					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9796) + String.IsEqual(Window(Home).Property(aeon.pick),1)">SetProperty(aeon.pick,2,home)</onright>
@@ -2918,7 +2918,7 @@
 					<onup condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9747)">ClearProperty(aeon.pickrow,home)</onup>
 					<ondown condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9747)">ClearProperty(aeon.pickrow,home)</ondown>
 					<onback condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9747)">ClearProperty(aeon.pickrow,home)</onback>
-					<onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9521</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9747) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
+					<onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="!$EXP[Aeon_FGlass]">9524</ondown><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9509</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9747) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
 					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9747) + String.IsEqual(Window(Home).Property(aeon.pick),0)">SetProperty(aeon.pick,1,home)</onright>
 					<onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9747) + String.IsEqual(Window(Home).Property(aeon.pick),1) + System.AddonIsEnabled(script.karmamole.helper)">SetProperty(aeon.pick,0,home)</onleft>
 					<onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9747) + String.IsEqual(Window(Home).Property(aeon.pick),1) + !System.AddonIsEnabled(script.karmamole.helper)">noop</onleft>
@@ -3020,8 +3020,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9524"/><param name="label" value="$LOCALIZE[31748]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/sidebar.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9524"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9524)">9778</onright>
-					<onup condition="!$EXP[Aeon_FGlass]">9747</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9521</ondown>
+				<control type="button" id="9524">
+					<onup condition="!$EXP[Aeon_FGlass]">9747</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="!$EXP[Aeon_FGlass]">9525</ondown><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9509</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9524)">9778</onright>
 					
 					
 					
@@ -3073,8 +3073,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="562"/>
 					<param name="id" value="9525"/><param name="namew" value="461"/><param name="label" value="$LOCALIZE[31800]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/sidebar.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9525"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9525)">9778</onright>
-					<onup condition="!$EXP[Aeon_FGlass]">9524</onup><onup condition="!$EXP[Aeon_FGlass]">9747</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9521</ondown>
+				<control type="button" id="9525">
+					<onup condition="!$EXP[Aeon_FGlass]">9524</onup><onup condition="!$EXP[Aeon_FGlass]">9747</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown condition="$EXP[Aeon_MS]">9547</ondown><ondown>9509</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9525)">9778</onright>
 					
 					
 					
@@ -3126,8 +3126,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9547"/><param name="label" value="$ADDON[skin.aeon.fuse 32458]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/layers.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9547"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9547)">9778</onright>
-					<onup condition="!$EXP[Aeon_FGlass]">9525</onup><onup condition="!$EXP[Aeon_FGlass]">9524</onup><onup condition="!$EXP[Aeon_FGlass]">9747</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown>9521</ondown>
+				<control type="button" id="9547">
+					<onup condition="!$EXP[Aeon_FGlass]">9525</onup><onup condition="!$EXP[Aeon_FGlass]">9524</onup><onup condition="!$EXP[Aeon_FGlass]">9747</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown>9509</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9547)">9778</onright>
 					
 					
 					
@@ -3158,6 +3158,71 @@
 				<control type="label"><left>728</left><top>13</top><width>132</width><height>44</height><align>center</align><font>st_ui_22</font><textcolor>$VAR[FGS_Aeon_SegUnselF]</textcolor><label>$ADDON[skin.aeon.fuse 32460]</label><visible>[![Skin.HasSetting(aeon.libpanel.box)]] + Control.HasFocus(9547)</visible></control>
 			</control>
 	</control>
+	<control type="group"><!-- row 9509 -->
+		<width>1100</width><height>70</height>
+<control type="group"><left>41</left><top>0</top><visible>Control.HasFocus(9509)</visible>
+				
+				
+				
+				<animation type="Visible"><effect type="fade" start="0" end="100" time="150"/></animation>
+				<include>FG_LandVisible</include><include>FGS_LandGlow</include>
+				<animation type="Hidden"><effect type="fade" start="100" end="0" time="100"/></animation>
+				<control type="image"><left>-40</left><top>-34</top><width>1099</width><height>150</height><texture border="56" colordiffuse="$VAR[FG_ShadowColM]">fg/sh16.png</texture><visible>$EXP[Aeon_FGlass] + $EXP[FGS_ShadowOn]</visible></control>
+<control type="image"><left>0</left><top>0</top><width>1019</width><height>70</height><texture border="20" colordiffuse="$VAR[Aeon_MenuFocusColR]">$VAR[FGS_Aeon_MenuFocusTex]</texture><animation effect="zoom" start="100,100" end="102.355,100.000" center="auto" time="0" condition="$EXP[Aeon_FGlass] + $EXP[FG_FocusFlat]">Conditional</animation></control>
+				<control type="image"><left>0</left><top>0</top><width>1019</width><height>1</height><texture colordiffuse="55ffffff">common/white.png</texture><visible>!$EXP[Aeon_Fused] + !$EXP[Aeon_FGlass]</visible></control>
+			</control>
+<control type="group"><left>160</left><top>0</top>
+				
+				<animation type="Visible" delay="120" condition="!Skin.HasSetting(aeon.reducemotion)"><effect type="fade" start="0" end="100" time="200"/><effect type="slide" start="26,0" end="0,0" time="200" tween="cubic" easing="out"/></animation>
+				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="589"/>
+					<param name="id" value="9509"/><param name="namew" value="488"/><param name="label" value="$ADDON[skin.aeon.fuse 32853]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/image.png"/><param name="labelx" value="46"/>
+				</include>
+				<control type="button" id="9509"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9509)">9775</onright>
+					<!-- 0.56.45 pickmode -->
+					<onup condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509)">ClearProperty(aeon.pickrow,home)</onup>
+					<ondown condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509)">ClearProperty(aeon.pickrow,home)</ondown>
+					<onback condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509)">ClearProperty(aeon.pickrow,home)</onback>
+					<onup condition="$EXP[Aeon_MS]">9547</onup><onup condition="!$EXP[Aeon_FGlass]">9525</onup><onup condition="!$EXP[Aeon_FGlass]">9524</onup><onup condition="!$EXP[Aeon_FGlass]">9747</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown>9521</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
+					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),0)">SetProperty(aeon.pick,1,home)</onright>
+					<onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),1)">SetProperty(aeon.pick,0,home)</onleft>
+					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),1)">SetProperty(aeon.pick,2,home)</onright>
+					<onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),2)">SetProperty(aeon.pick,1,home)</onleft>
+					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),2)">noop</onright>
+					<onclick condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [[String.IsEmpty(Skin.String(aeon.picfolder)) | String.IsEqual(Skin.String(aeon.picfolder),wall)]]">SetProperty(aeon.pick,0,home)</onclick>
+					<onclick condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),film)]">SetProperty(aeon.pick,1,home)</onclick>
+					<onclick condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),mosaic)]">SetProperty(aeon.pick,2,home)</onclick>
+					<onclick condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9509)">SetProperty(aeon.pickrow,9509,home)</onclick>
+					<onclick condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),0) + ![[[String.IsEmpty(Skin.String(aeon.picfolder)) | String.IsEqual(Skin.String(aeon.picfolder),wall)]]]">Skin.Reset(aeon.picfolder)</onclick>
+					<onclick condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),1) + ![[String.IsEqual(Skin.String(aeon.picfolder),film)]]">Skin.SetString(aeon.picfolder,film)</onclick>
+					<onclick condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),2) + ![[String.IsEqual(Skin.String(aeon.picfolder),mosaic)]]">Skin.SetString(aeon.picfolder,mosaic)</onclick>
+					<onclick condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9509)">ClearProperty(aeon.pickrow,home)</onclick>
+					<include>Dlg_SkinRowButton</include>
+					<onback>9566</onback>
+					<onleft condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9509)">SetFocus(9566)</onleft>
+				</control>
+				<control type="image"><left>475</left><top>13</top><width>385</width><height>44</height><texture border="22,0,22,0" colordiffuse="22ffffff">$VAR[Aeon_MenuTexPill]</texture><visible>!Control.HasFocus(9509)</visible></control>
+				<control type="image"><left>475</left><top>13</top><width>385</width><height>44</height><texture border="22,0,22,0" colordiffuse="26000000">$VAR[Aeon_MenuTexPill]</texture><visible>Control.HasFocus(9509)</visible></control>
+				<control type="image"><left>475</left><top>13</top><width>135</width><height>44</height><texture border="22,0,22,0" colordiffuse="$VAR[FGS_PillOn]">$VAR[Aeon_MenuTexPill]</texture><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [[String.IsEmpty(Skin.String(aeon.picfolder)) | String.IsEqual(Skin.String(aeon.picfolder),wall)]]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),0)]] + !Control.HasFocus(9509)</visible></control>
+				<control type="image"><left>475</left><top>13</top><width>135</width><height>44</height><texture border="22,0,22,0" colordiffuse="$VAR[FGS_Aeon_OnBarFill]">$VAR[Aeon_MenuTexPill]</texture><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [[String.IsEmpty(Skin.String(aeon.picfolder)) | String.IsEqual(Skin.String(aeon.picfolder),wall)]]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),0)]] + Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>475</left><top>13</top><width>135</width><height>44</height><align>center</align><font>st_ui_22_bold</font><textcolor>$VAR[Aeon_AccentText]</textcolor><label>$ADDON[skin.aeon.fuse 32854]</label><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [[String.IsEmpty(Skin.String(aeon.picfolder)) | String.IsEqual(Skin.String(aeon.picfolder),wall)]]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),0)]] + !Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>475</left><top>13</top><width>135</width><height>44</height><align>center</align><font>st_ui_22_bold</font><textcolor>$VAR[FGS_Aeon_SegSelTxt]</textcolor><label>$ADDON[skin.aeon.fuse 32854]</label><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [[String.IsEmpty(Skin.String(aeon.picfolder)) | String.IsEqual(Skin.String(aeon.picfolder),wall)]]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),0)]] + Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>475</left><top>13</top><width>135</width><height>44</height><align>center</align><font>st_ui_22</font><textcolor>$VAR[FGS_Dim99]</textcolor><label>$ADDON[skin.aeon.fuse 32854]</label><visible>[![[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [[String.IsEmpty(Skin.String(aeon.picfolder)) | String.IsEqual(Skin.String(aeon.picfolder),wall)]]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),0)]]] + !Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>475</left><top>13</top><width>135</width><height>44</height><align>center</align><font>st_ui_22</font><textcolor>$VAR[FGS_Aeon_SegUnselF]</textcolor><label>$ADDON[skin.aeon.fuse 32854]</label><visible>[![[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [[String.IsEmpty(Skin.String(aeon.picfolder)) | String.IsEqual(Skin.String(aeon.picfolder),wall)]]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),0)]]] + Control.HasFocus(9509)</visible></control>
+				<control type="image"><left>610</left><top>13</top><width>120</width><height>44</height><texture border="22,0,22,0" colordiffuse="$VAR[FGS_PillOn]">$VAR[Aeon_MenuTexPill]</texture><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),film)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),1)]] + !Control.HasFocus(9509)</visible></control>
+				<control type="image"><left>610</left><top>13</top><width>120</width><height>44</height><texture border="22,0,22,0" colordiffuse="$VAR[FGS_Aeon_OnBarFill]">$VAR[Aeon_MenuTexPill]</texture><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),film)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),1)]] + Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>610</left><top>13</top><width>120</width><height>44</height><align>center</align><font>st_ui_22_bold</font><textcolor>$VAR[Aeon_AccentText]</textcolor><label>$ADDON[skin.aeon.fuse 32855]</label><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),film)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),1)]] + !Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>610</left><top>13</top><width>120</width><height>44</height><align>center</align><font>st_ui_22_bold</font><textcolor>$VAR[FGS_Aeon_SegSelTxt]</textcolor><label>$ADDON[skin.aeon.fuse 32855]</label><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),film)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),1)]] + Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>610</left><top>13</top><width>120</width><height>44</height><align>center</align><font>st_ui_22</font><textcolor>$VAR[FGS_Dim99]</textcolor><label>$ADDON[skin.aeon.fuse 32855]</label><visible>[![[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),film)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),1)]]] + !Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>610</left><top>13</top><width>120</width><height>44</height><align>center</align><font>st_ui_22</font><textcolor>$VAR[FGS_Aeon_SegUnselF]</textcolor><label>$ADDON[skin.aeon.fuse 32855]</label><visible>[![[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),film)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),1)]]] + Control.HasFocus(9509)</visible></control>
+				<control type="image"><left>730</left><top>13</top><width>130</width><height>44</height><texture border="22,0,22,0" colordiffuse="$VAR[FGS_PillOn]">$VAR[Aeon_MenuTexPill]</texture><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),mosaic)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),2)]] + !Control.HasFocus(9509)</visible></control>
+				<control type="image"><left>730</left><top>13</top><width>130</width><height>44</height><texture border="22,0,22,0" colordiffuse="$VAR[FGS_Aeon_OnBarFill]">$VAR[Aeon_MenuTexPill]</texture><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),mosaic)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),2)]] + Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>730</left><top>13</top><width>130</width><height>44</height><align>center</align><font>st_ui_22_bold</font><textcolor>$VAR[Aeon_AccentText]</textcolor><label>$ADDON[skin.aeon.fuse 32452]</label><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),mosaic)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),2)]] + !Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>730</left><top>13</top><width>130</width><height>44</height><align>center</align><font>st_ui_22_bold</font><textcolor>$VAR[FGS_Aeon_SegSelTxt]</textcolor><label>$ADDON[skin.aeon.fuse 32452]</label><visible>[[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),mosaic)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),2)]] + Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>730</left><top>13</top><width>130</width><height>44</height><align>center</align><font>st_ui_22</font><textcolor>$VAR[FGS_Dim99]</textcolor><label>$ADDON[skin.aeon.fuse 32452]</label><visible>[![[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),mosaic)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),2)]]] + !Control.HasFocus(9509)</visible></control>
+				<control type="label"><left>730</left><top>13</top><width>130</width><height>44</height><align>center</align><font>st_ui_22</font><textcolor>$VAR[FGS_Aeon_SegUnselF]</textcolor><label>$ADDON[skin.aeon.fuse 32452]</label><visible>[![[!String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + [String.IsEqual(Skin.String(aeon.picfolder),mosaic)]] | [String.IsEqual(Window(Home).Property(aeon.pickrow),9509) + String.IsEqual(Window(Home).Property(aeon.pick),2)]]] + Control.HasFocus(9509)</visible></control>
+				<control type="image"><left>471</left><top>9</top><width>393</width><height>52</height><texture border="26,0,26,0" colordiffuse="$VAR[FGS_Aeon_OnBarInk]">$VAR[Aeon_MenuTexRing]</texture><visible>String.IsEqual(Window(Home).Property(aeon.pickrow),9509)</visible></control>
+			</control>
+	</control>
 <control type="group"><!-- row 9521 -->
 		<width>1100</width><height>70</height>
 <control type="group"><left>41</left><top>0</top><visible>Control.HasFocus(9521)</visible>
@@ -3182,7 +3247,7 @@
 					<onup condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9521)">ClearProperty(aeon.pickrow,home)</onup>
 					<ondown condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9521)">ClearProperty(aeon.pickrow,home)</ondown>
 					<onback condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9521)">ClearProperty(aeon.pickrow,home)</onback>
-					<onup condition="$EXP[Aeon_MS]">9547</onup><onup condition="!$EXP[Aeon_FGlass]">9525</onup><onup condition="!$EXP[Aeon_FGlass]">9524</onup><onup condition="!$EXP[Aeon_FGlass]">9747</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9796</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9795</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9794</onup><onup condition="String.IsEqual(Skin.String(aeon.vbg),fanart)">9767</onup><onup>9745</onup><ondown>9522</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9521) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
+					<onup>9509</onup><ondown>9522</ondown><onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9521) + String.IsEqual(Window(Home).Property(aeon.pick),0)">noop</onleft>
 					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9521) + String.IsEqual(Window(Home).Property(aeon.pick),0)">SetProperty(aeon.pick,1,home)</onright>
 					<onleft condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9521) + String.IsEqual(Window(Home).Property(aeon.pick),1)">SetProperty(aeon.pick,0,home)</onleft>
 					<onright condition="String.IsEqual(Window(Home).Property(aeon.pickrow),9521) + String.IsEqual(Window(Home).Property(aeon.pick),1)">SetProperty(aeon.pick,2,home)</onright>
@@ -3277,8 +3342,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9522"/><param name="label" value="$LOCALIZE[31054]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/play.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9522"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9522)">9778</onright>
-					<onup>9521</onup><ondown>9523</ondown>
+				<control type="button" id="9522">
+					<onup>9521</onup><ondown>9523</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9522)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>
@@ -3320,8 +3385,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9523"/><param name="label" value="$LOCALIZE[31746]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/image.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9523"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9523)">9778</onright>
-					<onup>9522</onup><ondown condition="System.AddonIsEnabled(script.karmamole.helper)">9526</ondown><ondown>9527</ondown>
+				<control type="button" id="9523">
+					<onup>9522</onup><ondown condition="System.AddonIsEnabled(script.karmamole.helper)">9526</ondown><ondown>9527</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9523)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>
@@ -3364,8 +3429,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9526"/><param name="label" value="$LOCALIZE[31803]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/drop.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9526"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9526)">9778</onright>
-					<onup>9523</onup><ondown>9527</ondown>
+				<control type="button" id="9526">
+					<onup>9523</onup><ondown>9527</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9526)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>
@@ -3403,8 +3468,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9527"/><param name="label" value="$LOCALIZE[31891]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/poster.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9527"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9527)">9778</onright>
-					<onup condition="System.AddonIsEnabled(script.karmamole.helper)">9526</onup><onup>9523</onup><ondown>9781</ondown>
+				<control type="button" id="9527">
+					<onup condition="System.AddonIsEnabled(script.karmamole.helper)">9526</onup><onup>9523</onup><ondown>9781</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9527)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>
@@ -3438,8 +3503,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="760"/>
 					<param name="id" value="9781"/><param name="namew" value="680"/><param name="label" value="$ADDON[skin.aeon.fuse 32663]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/tv.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9781"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9781)">9778</onright>
-					<onup>9527</onup><ondown>9723</ondown>
+				<control type="button" id="9781">
+					<onup>9527</onup><ondown>9723</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9781)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>
@@ -3478,8 +3543,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="497"/>
 					<param name="id" value="9723"/><param name="namew" value="396"/><param name="label" value="$LOCALIZE[31784]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/back.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9723"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9723)">9778</onright>
-					<onup>9781</onup><ondown>9726</ondown>
+				<control type="button" id="9723">
+					<onup>9781</onup><ondown>9726</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9723)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>
@@ -3520,8 +3585,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9726"/><param name="label" value="$LOCALIZE[31880]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/lock.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9726"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9726)">9778</onright>
-					<onup>9723</onup><ondown>9502</ondown>
+				<control type="button" id="9726">
+					<onup>9723</onup><ondown>9502</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9726)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>
@@ -3559,8 +3624,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9502"/><param name="label" value="$ADDON[skin.aeon.fuse 32771]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/cloud.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9502"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9502)">9778</onright>
-					<onup>9726</onup><ondown condition="Skin.HasSetting(aeon.libremote)">9503</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9504</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9505</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9506</ondown><ondown>9745</ondown>
+				<control type="button" id="9502">
+					<onup>9726</onup><ondown condition="Skin.HasSetting(aeon.libremote)">9503</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9504</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9505</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9506</ondown><ondown>9745</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9502)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>
@@ -3595,8 +3660,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9503"/><param name="label" value="$ADDON[skin.aeon.fuse 32772]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/cloud.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9503"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9503)">9778</onright>
-					<onup>9502</onup><ondown condition="Skin.HasSetting(aeon.libremote)">9504</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9505</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9506</ondown><ondown>9745</ondown>
+				<control type="button" id="9503">
+					<onup>9502</onup><ondown condition="Skin.HasSetting(aeon.libremote)">9504</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9505</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9506</ondown><ondown>9745</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9503)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>
@@ -3621,8 +3686,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9504"/><param name="label" value="$ADDON[skin.aeon.fuse 32773]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/artist.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9504"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9504)">9778</onright>
-					<onup condition="Skin.HasSetting(aeon.libremote)">9503</onup><onup>9502</onup><ondown condition="Skin.HasSetting(aeon.libremote)">9505</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9506</ondown><ondown>9745</ondown>
+				<control type="button" id="9504">
+					<onup condition="Skin.HasSetting(aeon.libremote)">9503</onup><onup>9502</onup><ondown condition="Skin.HasSetting(aeon.libremote)">9505</ondown><ondown condition="Skin.HasSetting(aeon.libremote)">9506</ondown><ondown>9745</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9504)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>
@@ -3647,8 +3712,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9505"/><param name="label" value="$ADDON[skin.aeon.fuse 32774]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/lock.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9505"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9505)">9778</onright>
-					<onup condition="Skin.HasSetting(aeon.libremote)">9504</onup><onup condition="Skin.HasSetting(aeon.libremote)">9503</onup><onup>9502</onup><ondown condition="Skin.HasSetting(aeon.libremote)">9506</ondown><ondown>9745</ondown>
+				<control type="button" id="9505">
+					<onup condition="Skin.HasSetting(aeon.libremote)">9504</onup><onup condition="Skin.HasSetting(aeon.libremote)">9503</onup><onup>9502</onup><ondown condition="Skin.HasSetting(aeon.libremote)">9506</ondown><ondown>9745</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9505)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>
@@ -3673,8 +3738,8 @@
 				<include content="Dlg_SkinRowChrome"><param name="namefgs" value="621"/>
 					<param name="id" value="9506"/><param name="label" value="$ADDON[skin.aeon.fuse 32775]"/><param name="hint" value=""/><param name="labelTop" value="0"/><param name="labelH" value="70"/><param name="icon" value="aeon/icons/check.png"/><param name="labelx" value="46"/>
 				</include>
-				<control type="button" id="9506"><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9506)">9778</onright>
-					<onup condition="Skin.HasSetting(aeon.libremote)">9505</onup><onup condition="Skin.HasSetting(aeon.libremote)">9504</onup><onup condition="Skin.HasSetting(aeon.libremote)">9503</onup><onup>9502</onup><ondown>9745</ondown>
+				<control type="button" id="9506">
+					<onup condition="Skin.HasSetting(aeon.libremote)">9505</onup><onup condition="Skin.HasSetting(aeon.libremote)">9504</onup><onup condition="Skin.HasSetting(aeon.libremote)">9503</onup><onup>9502</onup><ondown>9745</ondown><onright condition="!String.IsEqual(Window(Home).Property(aeon.pickrow),9506)">9778</onright>
 					<include>Dlg_SkinRowButton</include>
 					<onback>9567</onback>
 					<onleft>SetFocus(9567)</onleft>

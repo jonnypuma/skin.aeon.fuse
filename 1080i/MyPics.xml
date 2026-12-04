@@ -9,7 +9,7 @@
 	<defaultcontrol always="true">50</defaultcontrol>
 	<menucontrol>9000</menucontrol>
 	<backgroundcolor>ff000000</backgroundcolor>
-	<views>519,516,50</views>
+	<views>519,516,50,540,541,542,543</views>
 	<!-- empty folder: Kodi can't focus an empty view, so land on the sub-nav instead (as MyVideoNav/MyMusicNav) -->
 	<onload condition="Integer.IsEqual(Container.NumItems,0) + !Container.IsUpdating">SetFocus(9000)</onload>
 	<include>Anim_WindowOpenClose</include>
@@ -26,5 +26,6 @@
 		</include>
 		<include>Aeon_519_View</include><!-- 0.56.21 pictures -->
 		<include>Aeon_516_View</include>
+		<include>PSC_Views</include><!-- 0.57.0 Showcase -->
 	</controls>
 </window>

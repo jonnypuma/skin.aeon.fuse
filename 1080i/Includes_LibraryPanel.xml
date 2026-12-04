@@ -134,6 +134,7 @@
 	<variable name="LibPanel_MusicNow_31299"><value condition="Container.Content(albums) + String.StartsWith(Container.FolderPath,musicdb://albums/)">$ADDON[skin.aeon.fuse 32290]</value></variable>
 	<variable name="LibPanel_MusicNow_31343"><value condition="Container.Content(songs) + String.StartsWith(Container.FolderPath,musicdb://songs/)">$ADDON[skin.aeon.fuse 32290]</value></variable>
 	<variable name="LibPanel_MusicNow_31344"><value condition="Container.Content(genres) + String.StartsWith(Container.FolderPath,musicdb://genres/)">$ADDON[skin.aeon.fuse 32290]</value></variable>
+	<variable name="PSC_FolderViewName"><value condition="String.IsEqual(Skin.String(aeon.picfolder),film)">$ADDON[skin.aeon.fuse 32855]</value><value condition="String.IsEqual(Skin.String(aeon.picfolder),mosaic)">$ADDON[skin.aeon.fuse 32452]</value><value>$ADDON[skin.aeon.fuse 32854]</value></variable>
 	<include name="LibPanel_Items">
 					<!-- 0.56.15 libpanel_music: music sections, as the top menu -->
 					<item>
@@ -265,6 +266,28 @@
 						<onclick>SetFocus(50)</onclick>
 						<onclick>Container.Update(videodb://movies/sets/)</onclick>
 						<visible>String.IsEmpty(Window(Home).Property(aeon.libmode)) + $EXP[LibPanel_ShowSets]</visible>
+					</item>
+					<!-- 0.57.0 Pictures: a slideshow of the folder, the Showcase's folder view -->
+					<item>
+						<label>$LOCALIZE[31520]</label>
+						<label2>$ADDON[skin.aeon.fuse 32864]</label2>
+						<icon>aeon/icons/play.png</icon>
+						<onclick>Dialog.Close(1160,true)</onclick>
+						<onclick>SlideShow($INFO[Container.FolderPath])</onclick>
+						<visible>String.IsEmpty(Window(Home).Property(aeon.libmode)) + Window.IsActive(pictures) + !String.IsEmpty(Container.FolderPath)</visible>
+					</item>
+					<item>
+						<label>$ADDON[skin.aeon.fuse 32853]</label>
+						<label2>$VAR[PSC_FolderViewName]</label2>
+						<icon>aeon/icons/image.png</icon>
+						<onclick>Dialog.Close(1160,true)</onclick>
+						<onclick condition="Control.IsVisible(541)">Skin.SetString(aeon.picfolder,film)</onclick>
+						<onclick condition="Control.IsVisible(541)">Container.SetViewMode(542)</onclick>
+						<onclick condition="Control.IsVisible(542)">Skin.SetString(aeon.picfolder,mosaic)</onclick>
+						<onclick condition="Control.IsVisible(542)">Container.SetViewMode(543)</onclick>
+						<onclick condition="Control.IsVisible(543)">Skin.Reset(aeon.picfolder)</onclick>
+						<onclick condition="Control.IsVisible(543)">Container.SetViewMode(541)</onclick>
+						<visible>String.IsEmpty(Window(Home).Property(aeon.libmode)) + Window.IsActive(pictures) + [Control.IsVisible(541) | Control.IsVisible(542) | Control.IsVisible(543)]</visible>
 					</item>
 					<item>
 						<label>$LOCALIZE[31302]</label>

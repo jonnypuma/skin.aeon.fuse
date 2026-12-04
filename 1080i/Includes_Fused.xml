@@ -629,6 +629,7 @@
 
 	<!-- the backdrop on screen, for the helper's blurred copy (blurcache.py): the library's fanart -->
 	<variable name="FG_BlurSrc">
+		<value condition="Window.IsActive(pictures)">$VAR[PSC_BlurSrc]</value><!-- 0.57.0 -->
 		<value condition="Window.IsActive(videos) | Window.IsActive(music)">$VAR[Aeon_V_Fan]</value>
 		<value condition="Window.IsActive(1168)">$VAR[FG_PlFanart]</value>
 	</variable>

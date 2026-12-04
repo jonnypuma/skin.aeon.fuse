@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "Λίστα αναπαραγωγής"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "Κενή. Διαλέξτε τραγούδια ή άλμπουμ αριστερά και OK."
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "Κενή. Διαλέξτε τραγούδια ή άλμπουμ και Προσθήκη από το μενού."
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "Αποθηκευμένο"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "Χωρίς εικόνα"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "Προηγούμενο κομμάτι"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "Πίσω στην αρχή, ξανά για το προηγούμενο"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "το τραγούδι σταματά εκεί που είναι· OK ξανά συνεχίζει"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "το τραγούδι συνεχίζει από εκεί που σταμάτησε"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "Ο καλλιτέχνης που παίζει, στη βιβλιοθήκη"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "Το άλμπουμ που παίζει, στη βιβλιοθήκη"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "Ολόκληρο το παράθυρο Αναπαραγωγή τώρα"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "Το Πίσω κλείνει το πάνελ  ·  η βιβλιοθήκη μένει όπου ήταν"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "Προβολή φακέλου Showcase"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "Τοίχος φωτογραφιών"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "Φιλμ"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "Εικόνες > Showcase: πώς ανοίγει ένας φάκελος φωτογραφιών. Τοίχος φωτογραφιών: κάθε φωτογραφία ως πλακίδιο. Φιλμ: μία φωτογραφία μεγάλη δίπλα στα στοιχεία της, ο φάκελος ως λωρίδα κάτω. Μωσαϊκό: οι φωτογραφίες στο δικό τους σχήμα."
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "φάκελοι"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "φάκελος"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "Πάνω  η πλαϊνή μπάρα   ·   Αριστερά / Δεξιά  οι φάκελοι   ·   OK  άνοιγμα φακέλου"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  πλήρης οθόνη   ·   Πίσω  το showcase"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "Αριστερά / Δεξιά  οι φωτογραφίες   ·   OK  πλήρης οθόνη"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "Κάμερα"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "Έκθεση"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "Αυτός ο φάκελος"

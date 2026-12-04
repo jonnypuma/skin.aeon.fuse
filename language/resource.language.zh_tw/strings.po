@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "播放清單"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "空的。在左側選擇歌曲或專輯，按 OK 新增。"
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "空的。選擇歌曲或專輯，然後在操作選單中選擇「新增」。"
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "已儲存"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "無圖片"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "上一首"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "回到開頭,再按一次到上一首"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "歌曲停在原處;再按 OK 繼續播放"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "歌曲從停下的地方繼續"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "媒體庫中正在播放的演出者"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "媒體庫中正在播放的專輯"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "完整的正在播放視窗"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "返回關閉面板  ·  媒體庫維持原位"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "展示櫃資料夾檢視"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "照片牆"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "膠卷條"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "圖片 > 展示櫃:照片資料夾的開啟方式。照片牆:每張照片一個方塊。膠卷條:一張照片大圖顯示在資訊旁,資料夾為底部的條帶。馬賽克:照片保持原始形狀。"
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "個資料夾"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "個資料夾"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "上  側邊欄   ·   左 / 右  資料夾   ·   OK  開啟資料夾"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  全螢幕   ·   返回  展示櫃"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "左 / 右  照片   ·   OK  全螢幕"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "相機"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "曝光"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "此資料夾"

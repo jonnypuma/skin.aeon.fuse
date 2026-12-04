@@ -956,6 +956,7 @@
 	</variable>
 
 	<variable name="Dlg_SkinHelp">
+		<value condition="Control.HasFocus(9509)">$ADDON[skin.aeon.fuse 32856]</value>
 		<value condition="Control.HasFocus(9508)">$ADDON[skin.aeon.fuse 32834]</value>
 		<value condition="Control.HasFocus(9507)">$ADDON[skin.aeon.fuse 32719]</value>
 		<value condition="Control.HasFocus(9506)">$ADDON[skin.aeon.fuse 32779]</value>

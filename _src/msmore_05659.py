@@ -143,7 +143,7 @@ def frame(st, P, y0=SY0):
         ctl.append(P['left'](x0, ly, CW, 11))
         if not foot:
             brows += 2
-        if st == 'ledger':
+        if st == 'ledger' and not P.get('one_body'):     # one_body (0.57.0): a list body in one colour, no column seam
             bg.append(img(bx, by, 560, brows * R, 'x_raised') + img(bx + 560, by, OW - 560, brows * R, 'x_panel'))
         else:
             bg.append(img(bx, by, OW, brows * R, 'x_raised'))

@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "Spellista"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "Tom. Välj låtar eller album till vänster och tryck OK för att lägga till dem."
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "Tom. Välj låtar eller album och välj Lägg till i snabbmenyn."
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "Sparad"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "Ingen bild"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "Föregående spår"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "Tillbaka till början, igen för det föregående"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "låten stannar där den är; OK igen spelar vidare"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "låten spelar vidare där den stannade"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "Artisten som spelas, i biblioteket"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "Albumet som spelas, i biblioteket"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "Hela Spelas nu-fönstret"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "Bakåt stänger panelen  ·  biblioteket stannar där det var"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "Showcase-mappvy"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "Fotovägg"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "Filmremsa"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "Bilder > Showcase: hur en mapp med foton öppnas. Fotovägg: varje foto som en ruta. Filmremsa: ett foto stort bredvid dess uppgifter, mappen som en remsa längst ned. Mosaik: fotona i sin egen form."
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "mappar"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "mapp"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "Upp  sidofältet   ·   Vänster / Höger  mapparna   ·   OK  öppna mappen"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  helskärm   ·   Bakåt  showcase"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "Vänster / Höger  fotona   ·   OK  helskärm"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "Kamera"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "Exponering"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "Den här mappen"

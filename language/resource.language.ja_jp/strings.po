@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "プレイリスト"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "空です。左で曲かアルバムを選び、OKで追加します。"
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "空です。曲かアルバムを選び、コンテキストメニューの「追加」を選びます。"
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "保存済み"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "画像なし"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "前のトラック"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "曲の最初へ、もう一度で前の曲へ"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "曲はその場で止まります。もう一度 OK で再開"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "止まったところから曲を再開"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "再生中のアーティストをライブラリで"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "再生中のアルバムをライブラリで"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "再生中ウィンドウ全体"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "戻るでパネルを閉じる  ·  ライブラリはそのまま"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "ショーケースのフォルダー表示"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "フォトウォール"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "フィルムストリップ"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "ピクチャー > ショーケース: 写真フォルダーの開き方。フォトウォール: 写真をタイルで表示。フィルムストリップ: 1 枚を大きく情報の横に、フォルダーを下の帯で表示。モザイク: 写真を元の形で表示。"
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "フォルダー"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "フォルダー"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "上  サイドバー   ·   左 / 右  フォルダー   ·   OK  フォルダーを開く"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  全画面   ·   戻る  ショーケース"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "左 / 右  写真   ·   OK  全画面"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "カメラ"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "露出"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "このフォルダー"

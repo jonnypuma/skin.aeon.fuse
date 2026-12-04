@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "Afspeellijst"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "Leeg. Kies links nummers of albums en druk op OK om ze toe te voegen."
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "Leeg. Kies nummers of albums en kies Toevoegen in het contextmenu."
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "Opgeslagen"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "Geen afbeelding"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "Vorig nummer"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "Terug naar het begin, nog eens voor het vorige"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "het nummer stopt waar het is; OK opnieuw speelt verder"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "het nummer speelt verder waar het stopte"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "De artiest die speelt, in de bibliotheek"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "Het album dat speelt, in de bibliotheek"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "Het volledige Speelt nu-venster"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "Terug sluit het paneel  ·  de bibliotheek blijft waar hij was"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "Showcase-mapweergave"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "Fotomuur"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "Filmstrip"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "Afbeeldingen > Showcase: hoe een map met foto's opent. Fotomuur: elke foto als tegel. Filmstrip: één foto groot naast de gegevens, de map als strook onderaan. Mozaïek: de foto's in hun eigen vorm."
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "mappen"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "map"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "Omhoog  de zijbalk   ·   Links / Rechts  de mappen   ·   OK  map openen"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  volledig scherm   ·   Terug  de showcase"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "Links / Rechts  de foto's   ·   OK  volledig scherm"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "Camera"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "Belichting"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "Deze map"

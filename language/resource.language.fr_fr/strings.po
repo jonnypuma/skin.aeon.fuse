@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "Liste de lecture"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "Vide. Choisissez des morceaux ou albums à gauche, puis appuyez sur OK."
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "Vide. Choisissez des morceaux ou albums, puis Ajouter dans le menu."
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "Enregistrée"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "Aucune image"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "Piste précédente"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "Retour au début, encore pour la précédente"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "le morceau s’arrête où il est ; OK à nouveau reprend"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "le morceau reprend là où il s’était arrêté"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "L’artiste en cours, dans la médiathèque"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "L’album en cours, dans la médiathèque"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "La fenêtre Lecture en cours complète"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "Retour ferme le panneau  ·  la médiathèque reste où elle était"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "Vue dossier du Showcase"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "Mur de photos"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "Pellicule"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "Images > Showcase : comment s’ouvre un dossier de photos. Mur de photos : chaque photo en vignette. Pellicule : une photo en grand à côté de ses infos, le dossier en bande en bas. Mosaïque : les photos dans leur propre format."
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "dossiers"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "dossier"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "Haut  la barre latérale   ·   Gauche / Droite  les dossiers   ·   OK  ouvrir le dossier"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  plein écran   ·   Retour  le showcase"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "Gauche / Droite  les photos   ·   OK  plein écran"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "Appareil"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "Exposition"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "Ce dossier"

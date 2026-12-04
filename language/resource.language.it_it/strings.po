@@ -537,8 +537,8 @@ msgid "Playlist"
 msgstr "Playlist"
 
 msgctxt "#31250"
-msgid "Empty. Pick songs or albums on the left and press OK to add them."
-msgstr "Vuota. Scegli brani o album a sinistra e premi OK per aggiungerli."
+msgid "Empty. Pick songs or albums, then choose Add in the context menu."
+msgstr "Vuota. Scegli brani o album, poi Aggiungi nel menu contestuale."
 
 msgctxt "#31251"
 msgid "The queue is empty"
@@ -7255,3 +7255,83 @@ msgstr "Salvata"
 msgctxt "#32838"
 msgid "No picture"
 msgstr "Nessuna immagine"
+
+msgctxt "#32845"
+msgid "Previous track"
+msgstr "Traccia precedente"
+
+msgctxt "#32846"
+msgid "Back to the start, again for the one before"
+msgstr "Torna all’inizio, di nuovo per la precedente"
+
+msgctxt "#32847"
+msgid "the song stops where it is; OK again plays on"
+msgstr "il brano si ferma dov’è; OK di nuovo riprende"
+
+msgctxt "#32848"
+msgid "the song plays on from where it stopped"
+msgstr "il brano riprende da dove si era fermato"
+
+msgctxt "#32849"
+msgid "The artist playing, in the library"
+msgstr "L’artista in riproduzione, nella libreria"
+
+msgctxt "#32850"
+msgid "The album playing, in the library"
+msgstr "L’album in riproduzione, nella libreria"
+
+msgctxt "#32851"
+msgid "The full Now playing window"
+msgstr "La finestra In riproduzione completa"
+
+msgctxt "#32852"
+msgid "Back closes the overlay  ·  the library stays where it was"
+msgstr "Indietro chiude il pannello  ·  la libreria resta dov’era"
+
+msgctxt "#32853"
+msgid "Showcase folder view"
+msgstr "Vista cartella dello Showcase"
+
+msgctxt "#32854"
+msgid "Photo wall"
+msgstr "Muro di foto"
+
+msgctxt "#32855"
+msgid "Film strip"
+msgstr "Pellicola"
+
+msgctxt "#32856"
+msgid "Pictures > Showcase: how a folder of photos opens. Photo wall: every photo as a tile. Film strip: one photo large beside its facts, the folder as a strip along the foot. Mosaic: the photos at their own shape."
+msgstr "Immagini > Showcase: come si apre una cartella di foto. Muro di foto: ogni foto come riquadro. Pellicola: una foto grande accanto ai suoi dati, la cartella come striscia in basso. Mosaico: le foto nella loro forma."
+
+msgctxt "#32857"
+msgid "folders"
+msgstr "cartelle"
+
+msgctxt "#32858"
+msgid "folder"
+msgstr "cartella"
+
+msgctxt "#32859"
+msgid "Up  the side strip   ·   Left / Right  the folders   ·   OK  open the folder"
+msgstr "Su  la barra laterale   ·   Sinistra / Destra  le cartelle   ·   OK  apri la cartella"
+
+msgctxt "#32860"
+msgid "OK  full screen   ·   Back  the showcase"
+msgstr "OK  schermo intero   ·   Indietro  lo showcase"
+
+msgctxt "#32861"
+msgid "Left / Right  the photos   ·   OK  full screen"
+msgstr "Sinistra / Destra  le foto   ·   OK  schermo intero"
+
+msgctxt "#32862"
+msgid "Camera"
+msgstr "Fotocamera"
+
+msgctxt "#32863"
+msgid "Exposure"
+msgstr "Esposizione"
+
+msgctxt "#32864"
+msgid "This folder"
+msgstr "Questa cartella"

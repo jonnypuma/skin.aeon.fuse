@@ -25,6 +25,7 @@
 	<include file="Includes_Aeon_Video.xml"/>
 	<include file="Includes_Aeon_Music.xml"/>
 	<include file="Includes_Aeon_Pics.xml"/>
+	<include file="Includes_Aeon_Showcase.xml"/>
 	<include file="Includes_Aeon_MusicLib.xml"/>
 	<include file="Includes_Aeon_Home.xml"/>
 	<include file="Includes_Aeon_Sub.xml"/>
@@ -51,6 +52,7 @@
 	<include file="Includes_MenuStyles.xml"/>
 	<include file="Includes_MenuStyles2.xml"/>
 	<include file="Includes_MenuStyles3.xml"/>
+	<include file="Includes_MenuStyles4.xml"/>
 	<include file="Includes_OptPages.xml"/>
 	<include file="Includes_ArtPick.xml"/>
 	<include file="Includes_CustomMenu.xml"/>

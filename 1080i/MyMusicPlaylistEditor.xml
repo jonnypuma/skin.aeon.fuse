@@ -19,10 +19,15 @@
 	<controls>
 		<include>AG_Background</include>
 		<include content="AG_TopBar">
+			<param name="rule" value="!$EXP[Aeon_MS]"/><!-- 0.57.0 msplaylist -->
 			<param name="index" value="04"/>
 			<param name="title" value="$LOCALIZE[31287]"/>
 		</include>
-		<include condition="!$EXP[FGS]">MPE_Classic</include>
+		<include condition="!$EXP[FGS] + !$EXP[Aeon_MS]">MPE_Classic</include><!-- 0.57.0 msplaylist -->
+		<include condition="$EXP[Aeon_MS_mosaic]">MS_MPE_mosaic</include>
+		<include condition="$EXP[Aeon_MS_ledger]">MS_MPE_ledger</include>
+		<include condition="$EXP[Aeon_MS_bridge]">MS_MPE_bridge</include>
+		<include condition="$EXP[Aeon_MS_tabslab]">MS_MPE_tabslab</include>
 		<include condition="$EXP[FGS]">FGS_PlaylistEditor</include><!-- 0.56.53 fgsplaylisted -->
 	</controls>
 </window>

@@ -7343,3 +7343,215 @@ msgstr "Väärä muoto"
 msgctxt "#32866"
 msgid "Expected"
 msgstr "Odotettu"
+
+msgctxt "#32867"
+msgid "Find a setting"
+msgstr "Etsi asetus"
+
+msgctxt "#32868"
+msgid "No setting matches"
+msgstr "Mikään asetus ei vastaa"
+
+msgctxt "#32869"
+msgid "Find a setting: type part of its name. OK on a result opens its category with the setting in focus."
+msgstr "Etsi asetus: kirjoita osa sen nimestä. OK tuloksessa avaa sen luokan asetus valittuna."
+
+msgctxt "#32870"
+msgid "Reset this category"
+msgstr "Palauta tämä luokka"
+
+msgctxt "#32871"
+msgid "All at default"
+msgstr "Kaikki oletuksina"
+
+msgctxt "#32872"
+msgid "Has changes"
+msgstr "Sisältää muutoksia"
+
+msgctxt "#32873"
+msgid "A dot by a setting's icon means it differs from the skin's default. This puts every dotted setting on this page back to its default. Theme, skin style, colours and fonts stay as they are."
+msgstr "Piste asetuksen kuvakkeen vieressä tarkoittaa, että se poikkeaa ulkoasun oletuksesta. Tämä palauttaa kaikki tämän sivun pisteellä merkityt asetukset oletuksiin. Teema, ulkoasun tyyli, värit ja fontit pysyvät ennallaan."
+
+msgctxt "#32874"
+msgid "Every setting here is at its default."
+msgstr "Kaikki asetukset täällä ovat oletuksia."
+
+msgctxt "#32875"
+msgid "Put these settings back to their defaults?"
+msgstr "Palautetaanko nämä asetukset oletuksiin?"
+
+msgctxt "#32876"
+msgid "What's new"
+msgstr "Mitä uutta"
+
+msgctxt "#32877"
+msgid "What's new in %s"
+msgstr "Mitä uutta: %s"
+
+msgctxt "#32878"
+msgid "Full changelog"
+msgstr "Koko muutosloki"
+
+msgctxt "#32879"
+msgid "What's new after an update"
+msgstr "Mitä uutta päivityksen jälkeen"
+
+msgctxt "#32880"
+msgid "This skin version's notes, with a button for the full changelog."
+msgstr "Tämän ulkoasuversion muistiinpanot ja painike koko muutoslokiin."
+
+msgctxt "#32881"
+msgid "Once after the skin updates, a card on Home tells what changed, with a button for the full changelog."
+msgstr "Kerran ulkoasun päivityksen jälkeen kortti Kotinäkymässä kertoo, mikä muuttui, ja painike avaa koko muutoslokin."
+
+msgctxt "#32882"
+msgid "More in the full changelog."
+msgstr "Lisää koko muutoslokissa."
+
+msgctxt "#32883"
+msgid "Sounds"
+msgstr "Äänet"
+
+msgctxt "#32884"
+msgid "Sound set"
+msgstr "Äänisarja"
+
+msgctxt "#32885"
+msgid "Felt"
+msgstr "Huopa"
+
+msgctxt "#32886"
+msgid "Droplet"
+msgstr "Pisara"
+
+msgctxt "#32887"
+msgid "Marimba"
+msgstr "Marimba"
+
+msgctxt "#32888"
+msgid "Tick"
+msgstr "Tikitys"
+
+msgctxt "#32889"
+msgid "Not while playing"
+msgstr "Ei toiston aikana"
+
+msgctxt "#32890"
+msgid "The sounds Kodi makes when you move, press OK and go back. In the open row Left / Right plays each set; OK keeps it. Kodi is Kodi's own set."
+msgstr "Äänet, joita Kodi soittaa, kun liikut, painat OK:ta ja palaat. Avoimella rivillä Vasen / Oikea soittaa kunkin sarjan; OK pitää sen. Kodi on Kodin oma sarja."
+
+msgctxt "#32891"
+msgid "When the interface sounds play: not while something plays (Kodi's default), always, or never. With Never the set and volume rows are dimmed."
+msgstr "Milloin käyttöliittymän äänet soivat: ei toiston aikana (Kodin oletus), aina tai ei koskaan. Kun valittuna on Ei koskaan, sarja- ja äänenvoimakkuusrivit ovat himmeinä."
+
+msgctxt "#32892"
+msgid "How loud the interface sounds are next to what is playing."
+msgstr "Kuinka kovaa käyttöliittymän äänet soivat toistettavaan nähden."
+
+msgctxt "#32893"
+msgid "This sound set is not installed: %s"
+msgstr "Tätä äänisarjaa ei ole asennettu: %s"
+
+msgctxt "#32894"
+msgid "Person"
+msgstr "Henkilö"
+
+msgctxt "#32895"
+msgid "Born"
+msgstr "Syntynyt"
+
+msgctxt "#32896"
+msgid "Place"
+msgstr "Paikka"
+
+msgctxt "#32897"
+msgid "Died"
+msgstr "Kuollut"
+
+msgctxt "#32898"
+msgid "Known for"
+msgstr "Tunnetuimmat"
+
+msgctxt "#32899"
+msgid "aged %s"
+msgstr "%s-vuotias"
+
+msgctxt "#32900"
+msgid "%s films"
+msgstr "%s elokuvaa"
+
+msgctxt "#32901"
+msgid "%s TV shows"
+msgstr "%s TV-sarjaa"
+
+msgctxt "#32902"
+msgid "%s in your library"
+msgstr "%s kirjastossasi"
+
+msgctxt "#32903"
+msgid "%s watched"
+msgstr "%s katsottu"
+
+msgctxt "#32904"
+msgid "%s in progress"
+msgstr "%s kesken"
+
+msgctxt "#32905"
+msgid "Biography"
+msgstr "Elämäkerta"
+
+msgctxt "#32906"
+msgid "Pictures"
+msgstr "Kuvat"
+
+msgctxt "#32907"
+msgid "More"
+msgstr "Lisää"
+
+msgctxt "#32908"
+msgid "In your library"
+msgstr "Kirjastossasi"
+
+msgctxt "#32909"
+msgid "Not in your library"
+msgstr "Ei kirjastossasi"
+
+msgctxt "#32910"
+msgid "as %s"
+msgstr "roolissa %s"
+
+msgctxt "#32911"
+msgid "Other work"
+msgstr "Muut työt"
+
+msgctxt "#32912"
+msgid "All"
+msgstr "Kaikki"
+
+msgctxt "#32913"
+msgid "Looking up %s…"
+msgstr "Haetaan: %s…"
+
+msgctxt "#32914"
+msgid "TMDb Helper is not installed. The person page needs it for the facts and the credits."
+msgstr "TMDb Helper ei ole asennettu. Henkilösivu tarvitsee sitä tietoihin ja filmografiaan."
+
+msgctxt "#32915"
+msgid "Nothing found on TMDb for %s."
+msgstr "TMDb:stä ei löytynyt mitään haulla %s."
+
+msgctxt "#32916"
+msgid "Acting"
+msgstr "Näytteleminen"
+
+msgctxt "#32917"
+msgid "Directing"
+msgstr "Ohjaus"
+
+msgctxt "#32918"
+msgid "Writing"
+msgstr "Käsikirjoitus"
+
+msgctxt "#32919"
+msgid "Production"
+msgstr "Tuotanto"

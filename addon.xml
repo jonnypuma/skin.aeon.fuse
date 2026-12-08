@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="skin.aeon.fuse" version="0.57.1" name="Aeon Fuse" provider-name="Skippy-McSkipface">
+<addon id="skin.aeon.fuse" version="0.57.7" name="Aeon Fuse" provider-name="Skippy-McSkipface">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="script.skinvariables" version="2.1.21"/>
-		<import addon="script.aeon.helper" version="0.3.135"/>
+		<import addon="script.aeon.helper" version="0.3.142"/>
+		<!-- 0.57.5 Skin settings > Sounds: the five sound sets (Kodi takes interface sounds only from sounds add-ons) -->
+		<import addon="resource.uisounds.aeonfuse.glass" version="1.0.0"/>
+		<import addon="resource.uisounds.aeonfuse.felt" version="1.0.0"/>
+		<import addon="resource.uisounds.aeonfuse.droplet" version="1.0.0"/>
+		<import addon="resource.uisounds.aeonfuse.marimba" version="1.0.0"/>
+		<import addon="resource.uisounds.aeonfuse.tick" version="1.0.0"/>
 		<!-- Optional: borrowed artwork colour (TMDb Helper colour service) and true Next up (embuary). -->
 		<!-- optional: each adds its feature when installed (README.md, "Add-ons", says what and where to get it) -->
 		<import addon="plugin.video.themoviedb.helper" version="4.0.0" optional="true"/>
@@ -30,13 +36,16 @@
 		<license>GPL-2.0-or-later</license>
 		<source>https://github.com/jonnypuma</source>
 		<website>https://jonnypuma.github.io/</website>
-		<news>v0.57.1
-- Choose art warns when a picture has the wrong shape for the art type.
-- Recent searches under the keyboard on the Search page (Aeon menu styles).
-- Live TV (Fused Glass): Next no longer runs under the playing title; Info shows both titles in full.
-- Lyrics style help no longer asks for Estuary MOD V2.
-v0.57.0
-- Pictures Showcase view and strip overlay; playlist editor and play queue in the Aeon menu styles.
+		<news>v0.57.6
+- Cast on the information page: OK opens a person page (facts, biography, your titles on a career time line, other work as a poster wall).
+v0.57.5
+- Interface sounds: five sets (Glass, Felt, Droplet, Marimba, Tick) or Kodi's own, in the new Skin settings category Sounds. Glass is the default.
+v0.57.4
+- A What's new card on Home once after a skin update (Skin settings > System: What's new).
+v0.57.3
+- Skin settings: a dot marks every setting changed from its default; Reset this category on each page.
+v0.57.2
+- Skin settings: Find a setting (search tile in the Categories band).
 Full list: CHANGELOG.md</news>
 		<assets>
 			<icon>resources/icon.png</icon>

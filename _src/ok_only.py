@@ -13,8 +13,9 @@ import sys
 
 PATH = '1080i/SkinSettings.xml'
 ACTION = re.compile(r'[ \t]*<(onleft|onright)((?: [^>]*)?)>([^<]*)</\1>\n?')
-# 0.56.45 pickmode: moving the pick of an open row (SetProperty(aeon.pick,N,home)) changes nothing
-NAV = re.compile(r'^\s*(SetFocus\([^)]*\)|-?\d+|noop|Dialog\.Close\([^)]*\)|Back|Action\(Back\)|SetProperty\(aeon\.pick,\d+,home\))\s*$')
+# 0.56.45 pickmode: moving the pick of an open row (SetProperty(aeon.pick,N,home)) changes nothing; 0.57.5: nor does
+# the sample a Sounds row plays as its pick moves (PlaySFX)
+NAV = re.compile(r'^\s*(SetFocus\([^)]*\)|-?\d+|noop|Dialog\.Close\([^)]*\)|Back|Action\(Back\)|SetProperty\(aeon\.pick,\d+,home\)|PlaySFX\([^)]*\))\s*$')
 
 
 def fix_button(block, stats):

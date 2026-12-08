@@ -7343,3 +7343,215 @@ msgstr "形が違います"
 msgctxt "#32866"
 msgid "Expected"
 msgstr "想定"
+
+msgctxt "#32867"
+msgid "Find a setting"
+msgstr "設定を検索"
+
+msgctxt "#32868"
+msgid "No setting matches"
+msgstr "一致する設定はありません"
+
+msgctxt "#32869"
+msgid "Find a setting: type part of its name. OK on a result opens its category with the setting in focus."
+msgstr "設定を検索: 名前の一部を入力します。結果で OK を押すと、その設定にフォーカスした状態でカテゴリーが開きます。"
+
+msgctxt "#32870"
+msgid "Reset this category"
+msgstr "このカテゴリーをリセット"
+
+msgctxt "#32871"
+msgid "All at default"
+msgstr "すべて既定値"
+
+msgctxt "#32872"
+msgid "Has changes"
+msgstr "変更あり"
+
+msgctxt "#32873"
+msgid "A dot by a setting's icon means it differs from the skin's default. This puts every dotted setting on this page back to its default. Theme, skin style, colours and fonts stay as they are."
+msgstr "設定のアイコンの横の点は、スキンの既定値と異なることを示します。このページで点の付いた設定をすべて既定値に戻します。テーマ、スキンのスタイル、配色、フォントはそのままです。"
+
+msgctxt "#32874"
+msgid "Every setting here is at its default."
+msgstr "ここの設定はすべて既定値です。"
+
+msgctxt "#32875"
+msgid "Put these settings back to their defaults?"
+msgstr "これらの設定を既定値に戻しますか？"
+
+msgctxt "#32876"
+msgid "What's new"
+msgstr "新機能"
+
+msgctxt "#32877"
+msgid "What's new in %s"
+msgstr "%s の新機能"
+
+msgctxt "#32878"
+msgid "Full changelog"
+msgstr "完全な変更履歴"
+
+msgctxt "#32879"
+msgid "What's new after an update"
+msgstr "アップデート後に新機能を表示"
+
+msgctxt "#32880"
+msgid "This skin version's notes, with a button for the full changelog."
+msgstr "このスキンバージョンのノートと、完全な変更履歴を開くボタン。"
+
+msgctxt "#32881"
+msgid "Once after the skin updates, a card on Home tells what changed, with a button for the full changelog."
+msgstr "スキンの更新後に一度だけ、ホームのカードに変更点と完全な変更履歴を開くボタンを表示します。"
+
+msgctxt "#32882"
+msgid "More in the full changelog."
+msgstr "詳しくは完全な変更履歴へ。"
+
+msgctxt "#32883"
+msgid "Sounds"
+msgstr "サウンド"
+
+msgctxt "#32884"
+msgid "Sound set"
+msgstr "サウンドセット"
+
+msgctxt "#32885"
+msgid "Felt"
+msgstr "フェルト"
+
+msgctxt "#32886"
+msgid "Droplet"
+msgstr "しずく"
+
+msgctxt "#32887"
+msgid "Marimba"
+msgstr "マリンバ"
+
+msgctxt "#32888"
+msgid "Tick"
+msgstr "ティック"
+
+msgctxt "#32889"
+msgid "Not while playing"
+msgstr "再生中は鳴らさない"
+
+msgctxt "#32890"
+msgid "The sounds Kodi makes when you move, press OK and go back. In the open row Left / Right plays each set; OK keeps it. Kodi is Kodi's own set."
+msgstr "移動、OK、戻るのときに Kodi が鳴らす音です。開いた行では左右で各セットを試聴し、OK で決定します。Kodi は Kodi 標準のセットです。"
+
+msgctxt "#32891"
+msgid "When the interface sounds play: not while something plays (Kodi's default), always, or never. With Never the set and volume rows are dimmed."
+msgstr "インターフェース音を鳴らすタイミング：再生中は鳴らさない（Kodi の既定）、常に、鳴らさない。鳴らさない設定の間はセットと音量の行が淡く表示されます。"
+
+msgctxt "#32892"
+msgid "How loud the interface sounds are next to what is playing."
+msgstr "再生中の音に対するインターフェース音の大きさです。"
+
+msgctxt "#32893"
+msgid "This sound set is not installed: %s"
+msgstr "このサウンドセットはインストールされていません: %s"
+
+msgctxt "#32894"
+msgid "Person"
+msgstr "人物"
+
+msgctxt "#32895"
+msgid "Born"
+msgstr "生年月日"
+
+msgctxt "#32896"
+msgid "Place"
+msgstr "出身地"
+
+msgctxt "#32897"
+msgid "Died"
+msgstr "没年月日"
+
+msgctxt "#32898"
+msgid "Known for"
+msgstr "代表作"
+
+msgctxt "#32899"
+msgid "aged %s"
+msgstr "%s歳"
+
+msgctxt "#32900"
+msgid "%s films"
+msgstr "映画 %s 本"
+
+msgctxt "#32901"
+msgid "%s TV shows"
+msgstr "テレビ番組 %s 本"
+
+msgctxt "#32902"
+msgid "%s in your library"
+msgstr "ライブラリに %s 本"
+
+msgctxt "#32903"
+msgid "%s watched"
+msgstr "視聴済み %s"
+
+msgctxt "#32904"
+msgid "%s in progress"
+msgstr "視聴中 %s"
+
+msgctxt "#32905"
+msgid "Biography"
+msgstr "経歴"
+
+msgctxt "#32906"
+msgid "Pictures"
+msgstr "画像"
+
+msgctxt "#32907"
+msgid "More"
+msgstr "もっと見る"
+
+msgctxt "#32908"
+msgid "In your library"
+msgstr "ライブラリ内"
+
+msgctxt "#32909"
+msgid "Not in your library"
+msgstr "ライブラリにない作品"
+
+msgctxt "#32910"
+msgid "as %s"
+msgstr "%s 役"
+
+msgctxt "#32911"
+msgid "Other work"
+msgstr "その他の作品"
+
+msgctxt "#32912"
+msgid "All"
+msgstr "すべて"
+
+msgctxt "#32913"
+msgid "Looking up %s…"
+msgstr "%s を検索中…"
+
+msgctxt "#32914"
+msgid "TMDb Helper is not installed. The person page needs it for the facts and the credits."
+msgstr "TMDb Helper がインストールされていません。人物ページの情報と出演作に必要です。"
+
+msgctxt "#32915"
+msgid "Nothing found on TMDb for %s."
+msgstr "TMDb で %s は見つかりませんでした。"
+
+msgctxt "#32916"
+msgid "Acting"
+msgstr "演技"
+
+msgctxt "#32917"
+msgid "Directing"
+msgstr "監督"
+
+msgctxt "#32918"
+msgid "Writing"
+msgstr "脚本"
+
+msgctxt "#32919"
+msgid "Production"
+msgstr "製作"

@@ -7343,3 +7343,215 @@ msgstr "Falsche Form"
 msgctxt "#32866"
 msgid "Expected"
 msgstr "Erwartet"
+
+msgctxt "#32867"
+msgid "Find a setting"
+msgstr "Einstellung suchen"
+
+msgctxt "#32868"
+msgid "No setting matches"
+msgstr "Keine Einstellung passt"
+
+msgctxt "#32869"
+msgid "Find a setting: type part of its name. OK on a result opens its category with the setting in focus."
+msgstr "Einstellung suchen: einen Teil ihres Namens eingeben. OK auf einem Treffer öffnet ihre Kategorie mit der Einstellung im Fokus."
+
+msgctxt "#32870"
+msgid "Reset this category"
+msgstr "Diese Kategorie zurücksetzen"
+
+msgctxt "#32871"
+msgid "All at default"
+msgstr "Alles Standard"
+
+msgctxt "#32872"
+msgid "Has changes"
+msgstr "Hat Änderungen"
+
+msgctxt "#32873"
+msgid "A dot by a setting's icon means it differs from the skin's default. This puts every dotted setting on this page back to its default. Theme, skin style, colours and fonts stay as they are."
+msgstr "Ein Punkt am Symbol einer Einstellung bedeutet, dass sie vom Standard des Skins abweicht. Dies setzt alle markierten Einstellungen dieser Seite auf den Standard zurück. Thema, Skin-Stil, Farben und Schriften bleiben, wie sie sind."
+
+msgctxt "#32874"
+msgid "Every setting here is at its default."
+msgstr "Alle Einstellungen hier sind auf Standard."
+
+msgctxt "#32875"
+msgid "Put these settings back to their defaults?"
+msgstr "Diese Einstellungen auf den Standard zurücksetzen?"
+
+msgctxt "#32876"
+msgid "What's new"
+msgstr "Neuigkeiten"
+
+msgctxt "#32877"
+msgid "What's new in %s"
+msgstr "Neu in %s"
+
+msgctxt "#32878"
+msgid "Full changelog"
+msgstr "Vollständiges Änderungsprotokoll"
+
+msgctxt "#32879"
+msgid "What's new after an update"
+msgstr "Neuigkeiten nach einem Update"
+
+msgctxt "#32880"
+msgid "This skin version's notes, with a button for the full changelog."
+msgstr "Die Hinweise zu dieser Skin-Version, mit einer Schaltfläche für das vollständige Änderungsprotokoll."
+
+msgctxt "#32881"
+msgid "Once after the skin updates, a card on Home tells what changed, with a button for the full changelog."
+msgstr "Einmal nach einem Skin-Update zeigt eine Karte auf der Startseite, was sich geändert hat, mit einer Schaltfläche für das vollständige Änderungsprotokoll."
+
+msgctxt "#32882"
+msgid "More in the full changelog."
+msgstr "Mehr im vollständigen Änderungsprotokoll."
+
+msgctxt "#32883"
+msgid "Sounds"
+msgstr "Klänge"
+
+msgctxt "#32884"
+msgid "Sound set"
+msgstr "Klangset"
+
+msgctxt "#32885"
+msgid "Felt"
+msgstr "Filz"
+
+msgctxt "#32886"
+msgid "Droplet"
+msgstr "Tropfen"
+
+msgctxt "#32887"
+msgid "Marimba"
+msgstr "Marimba"
+
+msgctxt "#32888"
+msgid "Tick"
+msgstr "Ticken"
+
+msgctxt "#32889"
+msgid "Not while playing"
+msgstr "Nicht während der Wiedergabe"
+
+msgctxt "#32890"
+msgid "The sounds Kodi makes when you move, press OK and go back. In the open row Left / Right plays each set; OK keeps it. Kodi is Kodi's own set."
+msgstr "Die Klänge, die Kodi beim Bewegen, bei OK und beim Zurückgehen macht. In der geöffneten Zeile spielt Links / Rechts jedes Set an; OK behält es. Kodi ist Kodis eigenes Set."
+
+msgctxt "#32891"
+msgid "When the interface sounds play: not while something plays (Kodi's default), always, or never. With Never the set and volume rows are dimmed."
+msgstr "Wann die Oberflächenklänge spielen: nicht während einer Wiedergabe (Kodis Standard), immer oder nie. Bei Nie sind die Zeilen für Set und Lautstärke abgeblendet."
+
+msgctxt "#32892"
+msgid "How loud the interface sounds are next to what is playing."
+msgstr "Wie laut die Oberflächenklänge neben der Wiedergabe sind."
+
+msgctxt "#32893"
+msgid "This sound set is not installed: %s"
+msgstr "Dieses Klangset ist nicht installiert: %s"
+
+msgctxt "#32894"
+msgid "Person"
+msgstr "Person"
+
+msgctxt "#32895"
+msgid "Born"
+msgstr "Geboren"
+
+msgctxt "#32896"
+msgid "Place"
+msgstr "Ort"
+
+msgctxt "#32897"
+msgid "Died"
+msgstr "Gestorben"
+
+msgctxt "#32898"
+msgid "Known for"
+msgstr "Bekannt für"
+
+msgctxt "#32899"
+msgid "aged %s"
+msgstr "%s Jahre"
+
+msgctxt "#32900"
+msgid "%s films"
+msgstr "%s Filme"
+
+msgctxt "#32901"
+msgid "%s TV shows"
+msgstr "%s Serien"
+
+msgctxt "#32902"
+msgid "%s in your library"
+msgstr "%s in deiner Bibliothek"
+
+msgctxt "#32903"
+msgid "%s watched"
+msgstr "%s gesehen"
+
+msgctxt "#32904"
+msgid "%s in progress"
+msgstr "%s angefangen"
+
+msgctxt "#32905"
+msgid "Biography"
+msgstr "Biografie"
+
+msgctxt "#32906"
+msgid "Pictures"
+msgstr "Bilder"
+
+msgctxt "#32907"
+msgid "More"
+msgstr "Mehr"
+
+msgctxt "#32908"
+msgid "In your library"
+msgstr "In deiner Bibliothek"
+
+msgctxt "#32909"
+msgid "Not in your library"
+msgstr "Nicht in deiner Bibliothek"
+
+msgctxt "#32910"
+msgid "as %s"
+msgstr "als %s"
+
+msgctxt "#32911"
+msgid "Other work"
+msgstr "Weitere Werke"
+
+msgctxt "#32912"
+msgid "All"
+msgstr "Alle"
+
+msgctxt "#32913"
+msgid "Looking up %s…"
+msgstr "Suche %s …"
+
+msgctxt "#32914"
+msgid "TMDb Helper is not installed. The person page needs it for the facts and the credits."
+msgstr "TMDb Helper ist nicht installiert. Die Personenseite braucht es für Daten und Filmografie."
+
+msgctxt "#32915"
+msgid "Nothing found on TMDb for %s."
+msgstr "Nichts auf TMDb gefunden für %s."
+
+msgctxt "#32916"
+msgid "Acting"
+msgstr "Schauspiel"
+
+msgctxt "#32917"
+msgid "Directing"
+msgstr "Regie"
+
+msgctxt "#32918"
+msgid "Writing"
+msgstr "Drehbuch"
+
+msgctxt "#32919"
+msgid "Production"
+msgstr "Produktion"

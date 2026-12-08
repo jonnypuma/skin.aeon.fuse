@@ -7343,3 +7343,215 @@ msgstr "形状不对"
 msgctxt "#32866"
 msgid "Expected"
 msgstr "应为"
+
+msgctxt "#32867"
+msgid "Find a setting"
+msgstr "查找设置"
+
+msgctxt "#32868"
+msgid "No setting matches"
+msgstr "没有匹配的设置"
+
+msgctxt "#32869"
+msgid "Find a setting: type part of its name. OK on a result opens its category with the setting in focus."
+msgstr "查找设置：输入名称的一部分。在结果上按 OK 会打开其类别并选中该设置。"
+
+msgctxt "#32870"
+msgid "Reset this category"
+msgstr "重置此类别"
+
+msgctxt "#32871"
+msgid "All at default"
+msgstr "全部为默认值"
+
+msgctxt "#32872"
+msgid "Has changes"
+msgstr "有更改"
+
+msgctxt "#32873"
+msgid "A dot by a setting's icon means it differs from the skin's default. This puts every dotted setting on this page back to its default. Theme, skin style, colours and fonts stay as they are."
+msgstr "设置图标旁的圆点表示它与皮肤默认值不同。此操作会把本页所有带圆点的设置恢复为默认值。主题、皮肤样式、配色和字体保持不变。"
+
+msgctxt "#32874"
+msgid "Every setting here is at its default."
+msgstr "这里的所有设置都是默认值。"
+
+msgctxt "#32875"
+msgid "Put these settings back to their defaults?"
+msgstr "将这些设置恢复为默认值？"
+
+msgctxt "#32876"
+msgid "What's new"
+msgstr "新功能"
+
+msgctxt "#32877"
+msgid "What's new in %s"
+msgstr "%s 的新功能"
+
+msgctxt "#32878"
+msgid "Full changelog"
+msgstr "完整更新日志"
+
+msgctxt "#32879"
+msgid "What's new after an update"
+msgstr "更新后显示新功能"
+
+msgctxt "#32880"
+msgid "This skin version's notes, with a button for the full changelog."
+msgstr "此皮肤版本的说明，并附有打开完整更新日志的按钮。"
+
+msgctxt "#32881"
+msgid "Once after the skin updates, a card on Home tells what changed, with a button for the full changelog."
+msgstr "皮肤更新后，主页上的卡片会显示一次更改内容，并附有打开完整更新日志的按钮。"
+
+msgctxt "#32882"
+msgid "More in the full changelog."
+msgstr "更多内容见完整更新日志。"
+
+msgctxt "#32883"
+msgid "Sounds"
+msgstr "声音"
+
+msgctxt "#32884"
+msgid "Sound set"
+msgstr "声音方案"
+
+msgctxt "#32885"
+msgid "Felt"
+msgstr "毛毡"
+
+msgctxt "#32886"
+msgid "Droplet"
+msgstr "水滴"
+
+msgctxt "#32887"
+msgid "Marimba"
+msgstr "马林巴"
+
+msgctxt "#32888"
+msgid "Tick"
+msgstr "嘀嗒"
+
+msgctxt "#32889"
+msgid "Not while playing"
+msgstr "播放时不发声"
+
+msgctxt "#32890"
+msgid "The sounds Kodi makes when you move, press OK and go back. In the open row Left / Right plays each set; OK keeps it. Kodi is Kodi's own set."
+msgstr "移动、按确定和返回时 Kodi 发出的声音。在展开的行中按左 / 右试听每套方案，按确定保留。Kodi 为 Kodi 自带的方案。"
+
+msgctxt "#32891"
+msgid "When the interface sounds play: not while something plays (Kodi's default), always, or never. With Never the set and volume rows are dimmed."
+msgstr "界面声音何时播放：播放时不发声（Kodi 默认）、始终或从不。选择从不时，方案和音量两行会变暗。"
+
+msgctxt "#32892"
+msgid "How loud the interface sounds are next to what is playing."
+msgstr "界面声音相对于正在播放内容的音量。"
+
+msgctxt "#32893"
+msgid "This sound set is not installed: %s"
+msgstr "此声音方案未安装：%s"
+
+msgctxt "#32894"
+msgid "Person"
+msgstr "人物"
+
+msgctxt "#32895"
+msgid "Born"
+msgstr "出生"
+
+msgctxt "#32896"
+msgid "Place"
+msgstr "出生地"
+
+msgctxt "#32897"
+msgid "Died"
+msgstr "去世"
+
+msgctxt "#32898"
+msgid "Known for"
+msgstr "代表作"
+
+msgctxt "#32899"
+msgid "aged %s"
+msgstr "%s 岁"
+
+msgctxt "#32900"
+msgid "%s films"
+msgstr "%s 部电影"
+
+msgctxt "#32901"
+msgid "%s TV shows"
+msgstr "%s 部剧集"
+
+msgctxt "#32902"
+msgid "%s in your library"
+msgstr "媒体库中 %s 部"
+
+msgctxt "#32903"
+msgid "%s watched"
+msgstr "已看 %s 部"
+
+msgctxt "#32904"
+msgid "%s in progress"
+msgstr "在看 %s 部"
+
+msgctxt "#32905"
+msgid "Biography"
+msgstr "简介"
+
+msgctxt "#32906"
+msgid "Pictures"
+msgstr "图片"
+
+msgctxt "#32907"
+msgid "More"
+msgstr "更多"
+
+msgctxt "#32908"
+msgid "In your library"
+msgstr "在媒体库中"
+
+msgctxt "#32909"
+msgid "Not in your library"
+msgstr "不在媒体库中"
+
+msgctxt "#32910"
+msgid "as %s"
+msgstr "饰 %s"
+
+msgctxt "#32911"
+msgid "Other work"
+msgstr "其他作品"
+
+msgctxt "#32912"
+msgid "All"
+msgstr "全部"
+
+msgctxt "#32913"
+msgid "Looking up %s…"
+msgstr "正在查找 %s…"
+
+msgctxt "#32914"
+msgid "TMDb Helper is not installed. The person page needs it for the facts and the credits."
+msgstr "未安装 TMDb Helper。人物页面需要它来获取资料和作品。"
+
+msgctxt "#32915"
+msgid "Nothing found on TMDb for %s."
+msgstr "在 TMDb 上未找到 %s。"
+
+msgctxt "#32916"
+msgid "Acting"
+msgstr "表演"
+
+msgctxt "#32917"
+msgid "Directing"
+msgstr "导演"
+
+msgctxt "#32918"
+msgid "Writing"
+msgstr "编剧"
+
+msgctxt "#32919"
+msgid "Production"
+msgstr "制作"

@@ -7343,3 +7343,215 @@ msgstr "잘못된 비율"
 msgctxt "#32866"
 msgid "Expected"
 msgstr "예상"
+
+msgctxt "#32867"
+msgid "Find a setting"
+msgstr "설정 찾기"
+
+msgctxt "#32868"
+msgid "No setting matches"
+msgstr "일치하는 설정 없음"
+
+msgctxt "#32869"
+msgid "Find a setting: type part of its name. OK on a result opens its category with the setting in focus."
+msgstr "설정 찾기: 이름의 일부를 입력하세요. 결과에서 OK를 누르면 해당 설정에 초점을 둔 채 카테고리가 열립니다."
+
+msgctxt "#32870"
+msgid "Reset this category"
+msgstr "이 카테고리 초기화"
+
+msgctxt "#32871"
+msgid "All at default"
+msgstr "모두 기본값"
+
+msgctxt "#32872"
+msgid "Has changes"
+msgstr "변경 있음"
+
+msgctxt "#32873"
+msgid "A dot by a setting's icon means it differs from the skin's default. This puts every dotted setting on this page back to its default. Theme, skin style, colours and fonts stay as they are."
+msgstr "설정 아이콘 옆의 점은 스킨 기본값과 다르다는 뜻입니다. 이 페이지에서 점이 있는 모든 설정을 기본값으로 되돌립니다. 테마, 스킨 스타일, 색상, 글꼴은 그대로 유지됩니다."
+
+msgctxt "#32874"
+msgid "Every setting here is at its default."
+msgstr "여기의 모든 설정이 기본값입니다."
+
+msgctxt "#32875"
+msgid "Put these settings back to their defaults?"
+msgstr "이 설정들을 기본값으로 되돌릴까요?"
+
+msgctxt "#32876"
+msgid "What's new"
+msgstr "새로운 기능"
+
+msgctxt "#32877"
+msgid "What's new in %s"
+msgstr "%s의 새로운 기능"
+
+msgctxt "#32878"
+msgid "Full changelog"
+msgstr "전체 변경 기록"
+
+msgctxt "#32879"
+msgid "What's new after an update"
+msgstr "업데이트 후 새로운 기능"
+
+msgctxt "#32880"
+msgid "This skin version's notes, with a button for the full changelog."
+msgstr "이 스킨 버전의 노트와 전체 변경 기록 버튼."
+
+msgctxt "#32881"
+msgid "Once after the skin updates, a card on Home tells what changed, with a button for the full changelog."
+msgstr "스킨이 업데이트된 뒤 한 번, 홈의 카드가 바뀐 점을 알려 주고 전체 변경 기록 버튼을 보여 줍니다."
+
+msgctxt "#32882"
+msgid "More in the full changelog."
+msgstr "자세한 내용은 전체 변경 기록에서."
+
+msgctxt "#32883"
+msgid "Sounds"
+msgstr "소리"
+
+msgctxt "#32884"
+msgid "Sound set"
+msgstr "소리 세트"
+
+msgctxt "#32885"
+msgid "Felt"
+msgstr "펠트"
+
+msgctxt "#32886"
+msgid "Droplet"
+msgstr "물방울"
+
+msgctxt "#32887"
+msgid "Marimba"
+msgstr "마림바"
+
+msgctxt "#32888"
+msgid "Tick"
+msgstr "틱"
+
+msgctxt "#32889"
+msgid "Not while playing"
+msgstr "재생 중에는 안 함"
+
+msgctxt "#32890"
+msgid "The sounds Kodi makes when you move, press OK and go back. In the open row Left / Right plays each set; OK keeps it. Kodi is Kodi's own set."
+msgstr "이동하거나 OK를 누르거나 뒤로 갈 때 Kodi가 내는 소리입니다. 열린 행에서 왼쪽 / 오른쪽으로 각 세트를 들어 보고 OK로 정합니다. Kodi는 Kodi 기본 세트입니다."
+
+msgctxt "#32891"
+msgid "When the interface sounds play: not while something plays (Kodi's default), always, or never. With Never the set and volume rows are dimmed."
+msgstr "인터페이스 소리가 나는 때: 재생 중에는 안 함(Kodi 기본값), 항상, 사용 안 함. 사용 안 함이면 세트와 볼륨 행이 흐리게 표시됩니다."
+
+msgctxt "#32892"
+msgid "How loud the interface sounds are next to what is playing."
+msgstr "재생 중인 소리에 비해 인터페이스 소리가 얼마나 큰지 정합니다."
+
+msgctxt "#32893"
+msgid "This sound set is not installed: %s"
+msgstr "이 소리 세트가 설치되어 있지 않습니다: %s"
+
+msgctxt "#32894"
+msgid "Person"
+msgstr "인물"
+
+msgctxt "#32895"
+msgid "Born"
+msgstr "출생"
+
+msgctxt "#32896"
+msgid "Place"
+msgstr "출생지"
+
+msgctxt "#32897"
+msgid "Died"
+msgstr "사망"
+
+msgctxt "#32898"
+msgid "Known for"
+msgstr "대표작"
+
+msgctxt "#32899"
+msgid "aged %s"
+msgstr "%s세"
+
+msgctxt "#32900"
+msgid "%s films"
+msgstr "영화 %s편"
+
+msgctxt "#32901"
+msgid "%s TV shows"
+msgstr "TV 프로그램 %s편"
+
+msgctxt "#32902"
+msgid "%s in your library"
+msgstr "라이브러리에 %s편"
+
+msgctxt "#32903"
+msgid "%s watched"
+msgstr "%s편 시청함"
+
+msgctxt "#32904"
+msgid "%s in progress"
+msgstr "%s편 시청 중"
+
+msgctxt "#32905"
+msgid "Biography"
+msgstr "약력"
+
+msgctxt "#32906"
+msgid "Pictures"
+msgstr "사진"
+
+msgctxt "#32907"
+msgid "More"
+msgstr "더 보기"
+
+msgctxt "#32908"
+msgid "In your library"
+msgstr "내 라이브러리"
+
+msgctxt "#32909"
+msgid "Not in your library"
+msgstr "라이브러리에 없음"
+
+msgctxt "#32910"
+msgid "as %s"
+msgstr "%s 역"
+
+msgctxt "#32911"
+msgid "Other work"
+msgstr "다른 작품"
+
+msgctxt "#32912"
+msgid "All"
+msgstr "전체"
+
+msgctxt "#32913"
+msgid "Looking up %s…"
+msgstr "%s 찾는 중…"
+
+msgctxt "#32914"
+msgid "TMDb Helper is not installed. The person page needs it for the facts and the credits."
+msgstr "TMDb Helper가 설치되어 있지 않습니다. 인물 페이지의 정보와 출연작에 필요합니다."
+
+msgctxt "#32915"
+msgid "Nothing found on TMDb for %s."
+msgstr "TMDb에서 %s을(를) 찾지 못했습니다."
+
+msgctxt "#32916"
+msgid "Acting"
+msgstr "연기"
+
+msgctxt "#32917"
+msgid "Directing"
+msgstr "연출"
+
+msgctxt "#32918"
+msgid "Writing"
+msgstr "각본"
+
+msgctxt "#32919"
+msgid "Production"
+msgstr "제작"

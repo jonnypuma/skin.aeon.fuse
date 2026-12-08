@@ -15,7 +15,9 @@
 <window>
 	<defaultcontrol always="true">3</defaultcontrol>
 	<include condition="!$EXP[Dlg_IsTrackPanel]">Anim_DialogOpenClose</include>
+	<onload condition="$EXP[PP_CastHop]">RunScript(script.aeon.helper,person,cast)</onload><!-- 0.57.6 person -->
 	<controls>
+		<control type="group"><animation effect="fade" start="0" end="0" time="0" condition="$EXP[PP_CastHop]">Conditional</animation><!-- 0.57.6 person -->
 		<include condition="!$EXP[Dlg_IsTrackPanel] + ![$EXP[Aeon_MS] + $EXP[MS_SelPlain]] + ![$EXP[FGS] + String.IsEmpty(Window(Home).Property(aeon.palpick)) + String.IsEmpty(Window(Home).Property(aeon.iconpick))]">Dlg_SelectCentred</include>
 		<include condition="!$EXP[Dlg_IsTrackPanel] + $EXP[FGS] + String.IsEmpty(Window(Home).Property(aeon.palpick)) + String.IsEmpty(Window(Home).Property(aeon.iconpick))">FGS_Select</include><!-- 0.56.32 fgs_dialogs -->
 		<include condition="$EXP[Dlg_IsTrackPanel] + !$EXP[Aeon_MS]">Dlg_SelectPanel</include>
@@ -28,5 +30,6 @@
 		<include condition="!$EXP[Dlg_IsTrackPanel] + $EXP[MS_SelPlain] + $EXP[Aeon_MS_ledger]">MS_Select_ledger</include>
 		<include condition="!$EXP[Dlg_IsTrackPanel] + $EXP[MS_SelPlain] + $EXP[Aeon_MS_bridge]">MS_Select_bridge</include>
 		<include condition="!$EXP[Dlg_IsTrackPanel] + $EXP[MS_SelPlain] + $EXP[Aeon_MS_tabslab]">MS_Select_tabslab</include>
+		</control>
 	</controls>
 </window>

@@ -7343,3 +7343,215 @@ msgstr "Špatný tvar"
 msgctxt "#32866"
 msgid "Expected"
 msgstr "Očekáváno"
+
+msgctxt "#32867"
+msgid "Find a setting"
+msgstr "Najít nastavení"
+
+msgctxt "#32868"
+msgid "No setting matches"
+msgstr "Žádné nastavení neodpovídá"
+
+msgctxt "#32869"
+msgid "Find a setting: type part of its name. OK on a result opens its category with the setting in focus."
+msgstr "Najít nastavení: napište část jeho názvu. OK na výsledku otevře jeho kategorii s nastavením ve fokusu."
+
+msgctxt "#32870"
+msgid "Reset this category"
+msgstr "Obnovit tuto kategorii"
+
+msgctxt "#32871"
+msgid "All at default"
+msgstr "Vše výchozí"
+
+msgctxt "#32872"
+msgid "Has changes"
+msgstr "Má změny"
+
+msgctxt "#32873"
+msgid "A dot by a setting's icon means it differs from the skin's default. This puts every dotted setting on this page back to its default. Theme, skin style, colours and fonts stay as they are."
+msgstr "Tečka u ikony nastavení znamená, že se liší od výchozí hodnoty vzhledu. Toto vrátí všechna nastavení s tečkou na této stránce na výchozí. Motiv, styl vzhledu, barvy a písma zůstanou beze změny."
+
+msgctxt "#32874"
+msgid "Every setting here is at its default."
+msgstr "Všechna nastavení zde jsou výchozí."
+
+msgctxt "#32875"
+msgid "Put these settings back to their defaults?"
+msgstr "Vrátit tato nastavení na výchozí?"
+
+msgctxt "#32876"
+msgid "What's new"
+msgstr "Co je nového"
+
+msgctxt "#32877"
+msgid "What's new in %s"
+msgstr "Co je nového v %s"
+
+msgctxt "#32878"
+msgid "Full changelog"
+msgstr "Celý seznam změn"
+
+msgctxt "#32879"
+msgid "What's new after an update"
+msgstr "Co je nového po aktualizaci"
+
+msgctxt "#32880"
+msgid "This skin version's notes, with a button for the full changelog."
+msgstr "Poznámky k této verzi vzhledu s tlačítkem pro celý seznam změn."
+
+msgctxt "#32881"
+msgid "Once after the skin updates, a card on Home tells what changed, with a button for the full changelog."
+msgstr "Jednou po aktualizaci vzhledu ukáže karta na Domů, co se změnilo, s tlačítkem pro celý seznam změn."
+
+msgctxt "#32882"
+msgid "More in the full changelog."
+msgstr "Více v celém seznamu změn."
+
+msgctxt "#32883"
+msgid "Sounds"
+msgstr "Zvuky"
+
+msgctxt "#32884"
+msgid "Sound set"
+msgstr "Sada zvuků"
+
+msgctxt "#32885"
+msgid "Felt"
+msgstr "Plsť"
+
+msgctxt "#32886"
+msgid "Droplet"
+msgstr "Kapka"
+
+msgctxt "#32887"
+msgid "Marimba"
+msgstr "Marimba"
+
+msgctxt "#32888"
+msgid "Tick"
+msgstr "Tikání"
+
+msgctxt "#32889"
+msgid "Not while playing"
+msgstr "Ne během přehrávání"
+
+msgctxt "#32890"
+msgid "The sounds Kodi makes when you move, press OK and go back. In the open row Left / Right plays each set; OK keeps it. Kodi is Kodi's own set."
+msgstr "Zvuky, které Kodi vydává při pohybu, stisku OK a návratu zpět. V otevřeném řádku přehraje Vlevo / Vpravo každou sadu; OK ji ponechá. Kodi je vlastní sada Kodi."
+
+msgctxt "#32891"
+msgid "When the interface sounds play: not while something plays (Kodi's default), always, or never. With Never the set and volume rows are dimmed."
+msgstr "Kdy se zvuky rozhraní přehrávají: ne během přehrávání (výchozí v Kodi), vždy, nebo nikdy. Při Nikdy jsou řádky sady a hlasitosti ztlumené."
+
+msgctxt "#32892"
+msgid "How loud the interface sounds are next to what is playing."
+msgstr "Jak hlasité jsou zvuky rozhraní vedle toho, co se přehrává."
+
+msgctxt "#32893"
+msgid "This sound set is not installed: %s"
+msgstr "Tato sada zvuků není nainstalovaná: %s"
+
+msgctxt "#32894"
+msgid "Person"
+msgstr "Osobnost"
+
+msgctxt "#32895"
+msgid "Born"
+msgstr "Narození"
+
+msgctxt "#32896"
+msgid "Place"
+msgstr "Místo"
+
+msgctxt "#32897"
+msgid "Died"
+msgstr "Úmrtí"
+
+msgctxt "#32898"
+msgid "Known for"
+msgstr "Známé tituly"
+
+msgctxt "#32899"
+msgid "aged %s"
+msgstr "věk %s"
+
+msgctxt "#32900"
+msgid "%s films"
+msgstr "%s filmů"
+
+msgctxt "#32901"
+msgid "%s TV shows"
+msgstr "%s seriálů"
+
+msgctxt "#32902"
+msgid "%s in your library"
+msgstr "%s v knihovně"
+
+msgctxt "#32903"
+msgid "%s watched"
+msgstr "%s zhlédnuto"
+
+msgctxt "#32904"
+msgid "%s in progress"
+msgstr "%s rozkoukáno"
+
+msgctxt "#32905"
+msgid "Biography"
+msgstr "Životopis"
+
+msgctxt "#32906"
+msgid "Pictures"
+msgstr "Obrázky"
+
+msgctxt "#32907"
+msgid "More"
+msgstr "Více"
+
+msgctxt "#32908"
+msgid "In your library"
+msgstr "V knihovně"
+
+msgctxt "#32909"
+msgid "Not in your library"
+msgstr "Mimo knihovnu"
+
+msgctxt "#32910"
+msgid "as %s"
+msgstr "jako %s"
+
+msgctxt "#32911"
+msgid "Other work"
+msgstr "Další tvorba"
+
+msgctxt "#32912"
+msgid "All"
+msgstr "Vše"
+
+msgctxt "#32913"
+msgid "Looking up %s…"
+msgstr "Vyhledávání: %s…"
+
+msgctxt "#32914"
+msgid "TMDb Helper is not installed. The person page needs it for the facts and the credits."
+msgstr "TMDb Helper není nainstalovaný. Stránka osoby ho potřebuje pro údaje a filmografii."
+
+msgctxt "#32915"
+msgid "Nothing found on TMDb for %s."
+msgstr "Na TMDb nebylo nic nalezeno pro %s."
+
+msgctxt "#32916"
+msgid "Acting"
+msgstr "Herectví"
+
+msgctxt "#32917"
+msgid "Directing"
+msgstr "Režie"
+
+msgctxt "#32918"
+msgid "Writing"
+msgstr "Scénář"
+
+msgctxt "#32919"
+msgid "Production"
+msgstr "Produkce"

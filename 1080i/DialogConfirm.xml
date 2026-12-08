@@ -10,8 +10,9 @@
 	<include>Anim_DialogOpenClose</include>
 	<!-- 0.56.22 splash_b: a dialog held back by the splash opens on the guard button -->
 	<onload condition="$EXP[Aeon_SplHold]">SetFocus(9990)</onload>
+	<onload condition="$EXP[PP_CastHop] + Window.IsActive(okdialog)">RunScript(script.aeon.helper,person,cast)</onload><!-- 0.57.6 person -->
 	<controls>
-		<control type="group">
+		<control type="group"><animation effect="fade" start="0" end="0" time="0" condition="$EXP[PP_CastHop]">Conditional</animation><!-- 0.57.6 person -->
 			<!-- 0.56.22 splash: while the start-up splash is up the dialog waits below the screen (it keeps its buttons and focus) -->
 			<animation effect="slide" end="0,4000" time="0" condition="$EXP[Aeon_SplHold]">Conditional</animation>
 			<include condition="!$EXP[Aeon_MS] + !$EXP[FGS]">Confirm_Classic</include>

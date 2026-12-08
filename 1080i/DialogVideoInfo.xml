@@ -20,6 +20,7 @@
 	<onload>ClearProperty(aeon.trailer,home)</onload>
 	<onload>RunScript(script.aeon.helper,trailer,probe)</onload>
 	<onunload>ClearProperty(aeon.trailer,home)</onunload>
+	<onunload>ClearProperty(aeon.castpick,home)</onunload><!-- 0.57.6 person -->
 	<onunload>ClearProperty(aeon.arttype,home)</onunload>
 	<onunload>Skin.Reset(aeon.artflip)</onunload>
 	<onunload>ClearProperty(aeon.artfanart,home)</onunload>

@@ -44,4 +44,6 @@
 	<!-- Windows -->
 	<expression name="InfoDialogActive">[Window.IsVisible(movieinformation) | Window.IsVisible(musicinformation) | Window.IsVisible(addoninformation)]</expression>
 	<expression name="OSDPanelOpen">[Window.IsVisible(SliderDialog) | Window.IsVisible(osdaudiosettings) | Window.IsVisible(osdvideosettings) | Window.IsVisible(osdsubtitlesettings) | Window.IsVisible(VideoBookmarks) | Window.IsVisible(playerprocessinfo) | Window.IsVisible(osdcmssettings)]</expression>
+	<expression name="PP_CastHop">!String.IsEmpty(Window(Home).Property(aeon.castpick)) + Window.IsVisible(movieinformation) + !Window.IsVisible(1180)</expression><!-- 0.57.6 person -->
+	<expression name="PP_LibCast">!String.IsEmpty(ListItem.DBID) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,episode)]</expression><!-- 0.57.7 castrow -->
 </includes>

@@ -610,6 +610,10 @@
 	<include name="Dlg_HmPanelH"><height>700</height></include>
 	<include name="Dlg_SkinCategory">
 		<param name="onclick">noop</param>
+		<param name="onfocus">noop</param>
+		<!-- 0.57.5 sounds_0575: twelve categories, 64 px apart (the last one 66) -->
+		<param name="h">64</param>
+		<param name="hb">60</param>
 		<param name="corner">false</param>
 		<param name="icon">aeon/icons/settings.png</param>
 		<param name="onright_skip">false</param>
@@ -619,42 +623,42 @@
 				<left>0</left>
 				<top>$PARAM[top]</top>
 				<width>360</width>
-				<height>66</height>
+				<height>$PARAM[hb]</height>
 				<control type="image">
-					<left>0</left><top>-8</top><width>360</width><height>70</height>
+					<left>0</left><top>-8</top><width>360</width><height>$PARAM[h]</height>
 					<texture colordiffuse="x_raised">common/white.png</texture>
 					<visible>!Control.HasFocus($PARAM[id]) + !Skin.HasSetting(aeon.vglass) + !$EXP[Aeon_Fused]</visible>
 				</control>
 				<control type="image">
-					<left>0</left><top>-8</top><width>360</width><height>70</height>
+					<left>0</left><top>-8</top><width>360</width><height>$PARAM[h]</height>
 					<texture colordiffuse="$VAR[Aeon_ParentCol]">common/white.png</texture>
 					<visible>String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key]) + !Control.HasFocus($PARAM[id]) + !$EXP[Aeon_Fused] + !$EXP[Aeon_FGlass] + ![$PARAM[corner] + $EXP[Aeon_VGlass]]</visible>
 				</control>
 				<!-- 0.56.25 corner = true (the last category) in Aeon Glass: the card's bottom-left corner -->
 				<control type="image">
-					<left>0</left><top>-8</top><width>360</width><height>70</height>
-					<texture colordiffuse="$VAR[Aeon_ParentCol]" diffuse="aeon/mask_bl360x70.png">common/white.png</texture>
+					<left>0</left><top>-8</top><width>360</width><height>$PARAM[h]</height>
+					<texture colordiffuse="$VAR[Aeon_ParentCol]" diffuse="aeon/mask_bl360x66.png">common/white.png</texture>
 					<visible>String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key]) + !Control.HasFocus($PARAM[id]) + !$EXP[Aeon_Fused] + !$EXP[Aeon_FGlass] + $PARAM[corner] + $EXP[Aeon_VGlass]</visible>
 				</control>
 				<!-- Fused Glass: the open category is a frosted inset pill (fill 16 %, edge 18 %) -->
-				<control type="image"><left>0</left><top>-8</top><width>360</width><height>70</height><texture border="16" colordiffuse="80ffffff">fg/selrow16.png</texture><visible>String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key]) + !Control.HasFocus($PARAM[id]) + $EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control>
+				<control type="image"><left>0</left><top>-8</top><width>360</width><height>$PARAM[h]</height><texture border="16" colordiffuse="80ffffff">fg/selrow16.png</texture><visible>String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key]) + !Control.HasFocus($PARAM[id]) + $EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control>
 				<!-- 0.56.29 fgs_05629: the Fused Glass style marks the open category with the System bar, dimmed -->
-				<control type="image"><left>0</left><top>-8</top><width>360</width><height>70</height><texture border="20" colordiffuse="40ffffff">fg/fgs_bar.png</texture><visible>String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key]) + !Control.HasFocus($PARAM[id]) + $EXP[FGS]</visible></control>
+				<control type="image"><left>0</left><top>-8</top><width>360</width><height>$PARAM[h]</height><texture border="20" colordiffuse="40ffffff">fg/fgs_bar.png</texture><visible>String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key]) + !Control.HasFocus($PARAM[id]) + $EXP[FGS]</visible></control>
 				<!-- Fuse: categories are cards too; the open one in the parent colour -->
-				<control type="image"><left>0</left><top>-8</top><width>360</width><height>70</height><texture border="20" colordiffuse="12ffffff">aeon/card_menu.png</texture><visible>$EXP[Aeon_Fused] + !Control.HasFocus($PARAM[id]) + !String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key])</visible></control>
-				<control type="image"><left>0</left><top>-8</top><width>360</width><height>70</height><texture border="20" colordiffuse="$VAR[Aeon_ParentCol]">aeon/card_menu.png</texture><visible>$EXP[Aeon_Fused] + !Control.HasFocus($PARAM[id]) + String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key])</visible></control>
+				<control type="image"><left>0</left><top>-8</top><width>360</width><height>$PARAM[h]</height><texture border="20" colordiffuse="12ffffff">aeon/card_menu.png</texture><visible>$EXP[Aeon_Fused] + !Control.HasFocus($PARAM[id]) + !String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key])</visible></control>
+				<control type="image"><left>0</left><top>-8</top><width>360</width><height>$PARAM[h]</height><texture border="20" colordiffuse="$VAR[Aeon_ParentCol]">aeon/card_menu.png</texture><visible>$EXP[Aeon_Fused] + !Control.HasFocus($PARAM[id]) + String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key])</visible></control>
 				<control type="image">
-					<left>22</left><top>13</top><width>30</width><height>30</height>
+					<left>22</left><top>10</top><width>30</width><height>30</height>
 					<texture colordiffuse="$VAR[FGS_Aeon_OnBarIcon]">$PARAM[icon]</texture>
 					<visible>Control.HasFocus($PARAM[id])</visible>
 				</control>
 				<control type="image">
-					<left>22</left><top>13</top><width>30</width><height>30</height>
+					<left>22</left><top>10</top><width>30</width><height>30</height>
 					<texture colordiffuse="$VAR[FGS_Aeon_ParentInk]">$PARAM[icon]</texture>
 					<visible>!Control.HasFocus($PARAM[id]) + String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key])</visible>
 				</control>
 				<control type="image">
-					<left>22</left><top>13</top><width>30</width><height>30</height>
+					<left>22</left><top>10</top><width>30</width><height>30</height>
 					<texture colordiffuse="$VAR[FGS_CatIcon]">$PARAM[icon]</texture>
 					<visible>!Control.HasFocus($PARAM[id]) + !String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key])</visible>
 				</control>
@@ -662,7 +666,7 @@
 					<left>0</left>
 					<top>0</top>
 					<width>4</width>
-					<height>66</height>
+					<height>$PARAM[hb]</height>
 					<texture colordiffuse="00ffffff">common/white.png</texture>
 					<visible>String.IsEqual(Window(Home).Property(aeon.skincat),$PARAM[key]) + !Control.HasFocus($PARAM[id])</visible>
 				</control>
@@ -672,11 +676,12 @@
 					<left>0</left>
 					<top>0</top>
 					<width>360</width>
-					<height>66</height>
+					<height>$PARAM[hb]</height>
 					<label></label>
 					<texturefocus />
 					<texturenofocus />
 					<onfocus>SetProperty(aeon.skincat,$PARAM[key],home)</onfocus>
+					<onfocus>$PARAM[onfocus]</onfocus>
 					<onclick>$PARAM[onclick]</onclick>
 					<onback>ActivateWindow(home)</onback>
 					<onback>ActivateWindow(1151)</onback>
@@ -691,7 +696,7 @@
 					<top>-8</top>
 					<include content="Param_W" condition="$EXP[FGS]"><param name="w" value="290"/></include><include content="Param_W" condition="!$EXP[FGS]"><param name="w" value="284"/></include>
 					<animation effect="slide" start="0,0" end="-4,0" time="0" condition="$EXP[FGS]">Conditional</animation>
-					<height>70</height>
+					<height>$PARAM[h]</height>
 					<include content="Param_F" condition="$EXP[FGS]"><param name="f" value="uc_st_ui_22_bold"/></include><include content="Param_F" condition="![$EXP[FGS]]"><param name="f" value="st_ui_24_bold"/></include>
 					<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor>
 					<label>$PARAM[label]</label><wrapmultiline>true</wrapmultiline>
@@ -702,7 +707,7 @@
 					<top>-8</top>
 					<include content="Param_W" condition="$EXP[FGS]"><param name="w" value="290"/></include><include content="Param_W" condition="!$EXP[FGS]"><param name="w" value="284"/></include>
 					<animation effect="slide" start="0,0" end="-4,0" time="0" condition="$EXP[FGS]">Conditional</animation>
-					<height>70</height>
+					<height>$PARAM[h]</height>
 					<include content="Param_F" condition="$EXP[FGS]"><param name="f" value="uc_st_ui_22_bold"/></include><include content="Param_F" condition="![$EXP[FGS]]"><param name="f" value="st_ui_24_bold"/></include>
 					<textcolor>$VAR[FGS_Aeon_ParentInk]</textcolor>
 					<label>$PARAM[label]</label><wrapmultiline>true</wrapmultiline>
@@ -713,7 +718,7 @@
 					<top>-8</top>
 					<include content="Param_W" condition="$EXP[FGS]"><param name="w" value="290"/></include><include content="Param_W" condition="!$EXP[FGS]"><param name="w" value="284"/></include>
 					<animation effect="slide" start="0,0" end="-4,0" time="0" condition="$EXP[FGS]">Conditional</animation>
-					<height>70</height>
+					<height>$PARAM[h]</height>
 					<include content="Param_F" condition="$EXP[FGS]"><param name="f" value="uc_st_ui_22_semibold"/></include><include content="Param_F" condition="![$EXP[FGS]]"><param name="f" value="st_ui_24_semibold"/></include>
 					<textcolor>$VAR[FGS_CatText]</textcolor>
 					<label>$PARAM[label]</label><wrapmultiline>true</wrapmultiline>
@@ -732,6 +737,7 @@
 	</variable>
 	<include name="Dlg_SkinRowChrome">
 		<param name="enable">true</param>
+		<param name="changed">false</param>
 		<param name="icon"></param>
 		<param name="labelx">16</param>
 		<param name="labelTop">4</param>
@@ -764,6 +770,11 @@
 				<texture colordiffuse="$VAR[FGS_Aeon_OnBarIcon]">$PARAM[icon]</texture>
 				<visible>Control.HasFocus($PARAM[id])</visible>
 			</control>
+			<!-- 0.57.3 changed dot -->
+			<control type="image"><left>25</left><top>11</top><width>16</width><height>16</height><animation effect="slide" start="0,0" end="-101,0" time="0" condition="$EXP[Aeon_FGlass]">Conditional</animation><texture colordiffuse="8c000000">common/aeon_circle_mask.png</texture><visible>$PARAM[changed]</visible></control>
+			<control type="image"><left>28</left><top>14</top><width>10</width><height>10</height><animation effect="slide" start="0,0" end="-101,0" time="0" condition="$EXP[Aeon_FGlass]">Conditional</animation><texture colordiffuse="$VAR[AG_Accent]">common/aeon_circle_mask.png</texture><visible>[$PARAM[changed]] + !Control.HasFocus($PARAM[id])</visible></control>
+			<control type="image"><left>28</left><top>14</top><width>10</width><height>10</height><animation effect="slide" start="0,0" end="-101,0" time="0" condition="$EXP[Aeon_FGlass]">Conditional</animation><texture colordiffuse="$VAR[FGS_Aeon_OnBarIcon]">common/aeon_circle_mask.png</texture><visible>[$PARAM[changed]] + Control.HasFocus($PARAM[id])</visible></control>
+			<!-- 0.57.3 changed dot end -->
 			<control type="label">
 				<left>$PARAM[labelx]</left>
 				<top>$PARAM[labelTop]</top>
@@ -956,6 +967,22 @@
 	</variable>
 
 	<variable name="Dlg_SkinHelp">
+		<value condition="Control.HasFocus(9874)">$ADDON[skin.aeon.fuse 32873]</value>
+		<value condition="Control.HasFocus(9868)">$ADDON[skin.aeon.fuse 32892]</value>
+		<value condition="Control.HasFocus(9867)">$ADDON[skin.aeon.fuse 32891]</value>
+		<value condition="Control.HasFocus(9866)">$ADDON[skin.aeon.fuse 32890]</value>
+		<value condition="Control.HasFocus(9892)">$ADDON[skin.aeon.fuse 32881]</value>
+		<value condition="Control.HasFocus(9891)">$ADDON[skin.aeon.fuse 32880]</value>
+		<value condition="Control.HasFocus(9848)">$ADDON[skin.aeon.fuse 32873]</value>
+		<value condition="Control.HasFocus(9847)">$ADDON[skin.aeon.fuse 32873]</value>
+		<value condition="Control.HasFocus(9846)">$ADDON[skin.aeon.fuse 32873]</value>
+		<value condition="Control.HasFocus(9845)">$ADDON[skin.aeon.fuse 32873]</value>
+		<value condition="Control.HasFocus(9844)">$ADDON[skin.aeon.fuse 32873]</value>
+		<value condition="Control.HasFocus(9843)">$ADDON[skin.aeon.fuse 32873]</value>
+		<value condition="Control.HasFocus(9842)">$ADDON[skin.aeon.fuse 32873]</value>
+		<value condition="Control.HasFocus(9841)">$ADDON[skin.aeon.fuse 32873]</value>
+		<value condition="Control.HasFocus(9840)">$ADDON[skin.aeon.fuse 32873]</value>
+		<value condition="Control.HasFocus(9890)">$ADDON[skin.aeon.fuse 32869]</value>
 		<value condition="Control.HasFocus(9509)">$ADDON[skin.aeon.fuse 32856]</value>
 		<value condition="Control.HasFocus(9508)">$ADDON[skin.aeon.fuse 32834]</value>
 		<value condition="Control.HasFocus(9507)">$ADDON[skin.aeon.fuse 32719]</value>
@@ -1104,4 +1131,138 @@
 	</variable>
 	<!-- 0.56.16 settings_outline: a category has the focus -->
 	<expression name="Aeon_SkinCatFocus">Control.HasFocus(9600) | Control.HasFocus(9551) | Control.HasFocus(9566) | Control.HasFocus(9567) | Control.HasFocus(9552) | Control.HasFocus(9568) | Control.HasFocus(9569) | Control.HasFocus(9601) | Control.HasFocus(9553) | Control.HasFocus(9558) | Control.HasFocus(9559)</expression>
+	<!-- 0.57.3 changedmarks (generated by _src/changedmarks_0573.py) -->
+	<expression name="Chg_9798">!String.IsEmpty(Skin.String(aeon.fgsdlgbg))</expression>
+	<expression name="Chg_9508">Skin.HasSetting(aeon.focusgold)</expression>
+	<expression name="Chg_9529">!String.IsEmpty(Skin.String(aeon.fgshadow)) + !String.IsEqual(Skin.String(aeon.fgshadow),medium)</expression>
+	<expression name="Chg_9749">!String.IsEmpty(Skin.String(aeon.fgfocus)) + !String.IsEqual(Skin.String(aeon.fgfocus),pill)</expression>
+	<expression name="Chg_9515">!String.IsEmpty(Skin.String(aeon.agfocus))</expression>
+	<expression name="Chg_9759">!String.IsEmpty(Skin.String(aeon.fganim)) + !String.IsEqual(Skin.String(aeon.fganim),pop)</expression>
+	<expression name="Chg_9528">Skin.HasSetting(aeon.toastpill)</expression>
+	<expression name="Chg_9791">!String.IsEmpty(Skin.String(aeon.x.pop))</expression>
+	<expression name="Chg_9792">!String.IsEmpty(Skin.String(aeon.x.pblur))</expression>
+	<expression name="Chg_9518">!String.IsEmpty(Skin.String(aeon.agblur))</expression>
+	<expression name="Chg_9793">!String.IsEmpty(Skin.String(aeon.x.ptint))</expression>
+	<expression name="Chg_9760">!String.IsEmpty(Skin.String(aeon.boxaccent))</expression>
+	<expression name="Chg_9746">Skin.HasSetting(aeon.lowmenu)</expression>
+	<expression name="Chg_9546">Skin.HasSetting(aeon.hm.icons)</expression>
+	<expression name="Chg_9766">Skin.HasSetting(aeon.hm.underline)</expression>
+	<expression name="Chg_9764">!String.IsEmpty(Skin.String(aeon.homebar)) + !String.IsEqual(Skin.String(aeon.homebar),off)</expression>
+	<expression name="Chg_9737">Skin.HasSetting(aeon.homeband)</expression>
+	<expression name="Chg_9743">!String.IsEmpty(Skin.String(aeon.npplace)) + !String.IsEqual(Skin.String(aeon.npplace),a)</expression>
+	<expression name="Chg_9517">Skin.HasSetting(aeon.fgnpleft)</expression>
+	<expression name="Chg_9755">Skin.HasSetting(aeon.nostack)</expression>
+	<expression name="Chg_9733">!String.IsEmpty(Skin.String(aeon.vignette)) + !String.IsEqual(Skin.String(aeon.vignette),a)</expression>
+	<expression name="Chg_9765">Skin.HasSetting(aeon.vignette.side)</expression>
+	<expression name="Chg_9516">!String.IsEmpty(Skin.String(aeon.homegrad)) + !String.IsEqual(Skin.String(aeon.homegrad),soft)</expression>
+	<expression name="Chg_9745">!String.IsEmpty(Skin.String(aeon.vbg)) + !String.IsEqual(Skin.String(aeon.vbg),neutral)</expression>
+	<expression name="Chg_9767">!String.IsEmpty(Skin.String(aeon.fanartlook))</expression>
+	<expression name="Chg_9794">!String.IsEmpty(Skin.String(aeon.x.fop))</expression>
+	<expression name="Chg_9795">!String.IsEmpty(Skin.String(aeon.x.fblur))</expression>
+	<expression name="Chg_9796">!String.IsEmpty(Skin.String(aeon.x.ftint)) + !String.IsEqual(Skin.String(aeon.x.ftint),default)</expression>
+	<expression name="Chg_9747">!String.IsEmpty(Skin.String(aeon.boxbg)) + !String.IsEqual(Skin.String(aeon.boxbg),colors)</expression>
+	<expression name="Chg_9524">Skin.HasSetting(aeon.vsbwhite)</expression>
+	<expression name="Chg_9525">Skin.HasSetting(aeon.strip.perm)</expression>
+	<expression name="Chg_9547">Skin.HasSetting(aeon.libpanel.box)</expression>
+	<expression name="Chg_9509">!String.IsEmpty(Skin.String(aeon.picfolder)) + !String.IsEqual(Skin.String(aeon.picfolder),wall)</expression>
+	<expression name="Chg_9521">!String.IsEmpty(Skin.String(aeon.watchedmarkers)) + !String.IsEqual(Skin.String(aeon.watchedmarkers),both)</expression>
+	<expression name="Chg_9520">Skin.HasSetting(aeon.noartcolor) | Skin.HasSetting(TMDbHelper.EnableColors)</expression>
+	<expression name="Chg_9522">Skin.HasSetting(aeon.hidetrailer)</expression>
+	<expression name="Chg_9523">Skin.HasSetting(aeon.nologos)</expression>
+	<expression name="Chg_9526">Skin.HasSetting(aeon.nopalette)</expression>
+	<expression name="Chg_9527">Skin.HasSetting(aeon.progressline)</expression>
+	<expression name="Chg_9781">Skin.HasSetting(aeon.ep.join)</expression>
+	<expression name="Chg_9723">!String.IsEmpty(Skin.String(aeon.backmode)) + !String.IsEqual(Skin.String(aeon.backmode),up)</expression>
+	<expression name="Chg_9726">Skin.HasSetting(aeon.kiosk)</expression>
+	<expression name="Chg_9502">Skin.HasSetting(aeon.libremote)</expression>
+	<expression name="Chg_9503">!String.IsEmpty(Skin.String(aeon.libremote.host))</expression>
+	<expression name="Chg_9504">!String.IsEmpty(Skin.String(aeon.libremote.user))</expression>
+	<expression name="Chg_9505">Skin.HasSetting(aeon.libremote.pwset)</expression>
+	<expression name="Chg_9703">!String.IsEmpty(Skin.String(aeon.plotline)) + !String.IsEqual(Skin.String(aeon.plotline),plot)</expression>
+	<expression name="Chg_9704">Skin.HasSetting(aeon.noautoscroll)</expression>
+	<expression name="Chg_9705">Skin.HasSetting(aeon.nostudio)</expression>
+	<expression name="Chg_9761">Skin.HasSetting(aeon.osd.castphotos)</expression>
+	<expression name="Chg_9709">!String.IsEmpty(Skin.String(aeon.epcode))</expression>
+	<expression name="Chg_9707">Skin.HasSetting(aeon.spoilers)</expression>
+	<expression name="Chg_9706">Skin.HasSetting(aeon.themesongs)</expression>
+	<expression name="Chg_9708">Skin.HasSetting(aeon.artist.offline)</expression>
+	<expression name="Chg_9780">Skin.HasSetting(aeon.hide.res) | Skin.HasSetting(aeon.hide.aspect) | Skin.HasSetting(aeon.hide.hdr) | Skin.HasSetting(aeon.hide.dvp) | Skin.HasSetting(aeon.hide.audio) | Skin.HasSetting(aeon.hide.channels) | Skin.HasSetting(aeon.hide.source) | Skin.HasSetting(aeon.chip.vsource) | Skin.HasSetting(aeon.chip.vcodec) | Skin.HasSetting(aeon.chip.edition) | Skin.HasSetting(aeon.chip.container) | Skin.HasSetting(aeon.chip.bitrate) | Skin.HasSetting(aeon.chip.size) | Skin.HasSetting(aeon.chip.subs) | Skin.HasSetting(aeon.chip.chapters) | Skin.HasSetting(aeon.chip.commentary) | Skin.HasSetting(aeon.chip.3d) | Skin.HasSetting(aeon.chip.fps) | Skin.HasSetting(aeon.chip.bitdepth)</expression>
+	<expression name="Chg_9501">Skin.HasSetting(aeon.chipoff.lib) | Skin.HasSetting(aeon.chipoff.info) | Skin.HasSetting(aeon.chipoff.widgets) | Skin.HasSetting(aeon.chipoff.spot) | Skin.HasSetting(aeon.chipoff.player) | Skin.HasSetting(aeon.chipoff.ss)</expression>
+	<expression name="Chg_9776">Skin.HasSetting(aeon.mi.sidecar)</expression>
+	<expression name="Chg_9768">Skin.HasSetting(aeon.rating.text)</expression>
+	<expression name="Chg_9500">Skin.HasSetting(aeon.rateoff.lib) | Skin.HasSetting(aeon.rateoff.info) | Skin.HasSetting(aeon.rateoff.widgets) | Skin.HasSetting(aeon.rateoff.spot) | Skin.HasSetting(aeon.rateoff.player) | Skin.HasSetting(aeon.rateoff.pvr)</expression>
+	<expression name="Chg_9710">Skin.HasSetting(aeon.ratingcolor)</expression>
+	<expression name="Chg_9711">Skin.HasSetting(aeon.rating.imdb)</expression>
+	<expression name="Chg_9712">Skin.HasSetting(aeon.rating.tmdb)</expression>
+	<expression name="Chg_9713">Skin.HasSetting(aeon.rating.rt)</expression>
+	<expression name="Chg_9714">Skin.HasSetting(aeon.rating.trakt)</expression>
+	<expression name="Chg_9753">!String.IsEmpty(Skin.String(aeon.spbg)) + !String.IsEqual(Skin.String(aeon.spbg),fanart)</expression>
+	<expression name="Chg_9754">!String.IsEmpty(Skin.String(aeon.sptrans)) + !String.IsEqual(Skin.String(aeon.sptrans),fade)</expression>
+	<expression name="Chg_9757">Skin.HasSetting(aeon.sp.recentsets)</expression>
+	<expression name="Chg_9756">!String.IsEmpty(Skin.String(aeon.wsbg)) + !String.IsEqual(Skin.String(aeon.wsbg),fanart)</expression>
+	<expression name="Chg_9758">Skin.HasSetting(aeon.nokb.ws)</expression>
+	<expression name="Chg_9750">Skin.HasSetting(aeon.sp.mediainfo)</expression>
+	<expression name="Chg_9751">Skin.HasSetting(aeon.sp.rating)</expression>
+	<expression name="Chg_9752">Skin.HasSetting(aeon.sp.studio)</expression>
+	<expression name="Chg_9779">!String.IsEmpty(Skin.String(aeon.cinema.country))</expression>
+	<expression name="Chg_9530">!String.IsEmpty(Skin.String(aeon.osdhide)) + !String.IsEqual(Skin.String(aeon.osdhide),5)</expression>
+	<expression name="Chg_9720">!String.IsEmpty(Skin.String(aeon.seektime)) + !String.IsEqual(Skin.String(aeon.seektime),total)</expression>
+	<expression name="Chg_9721">Skin.HasSetting(aeon.osdpause)</expression>
+	<expression name="Chg_9722">!String.IsEmpty(Skin.String(aeon.osdpause.delay)) + !String.IsEqual(Skin.String(aeon.osdpause.delay),1)</expression>
+	<expression name="Chg_9537">!String.IsEmpty(Skin.String(aeon.pausebar))</expression>
+	<expression name="Chg_9724">Skin.HasSetting(aeon.osd.noposter)</expression>
+	<expression name="Chg_9725">!String.IsEmpty(Skin.String(aeon.osd.discart)) + !String.IsEqual(Skin.String(aeon.osd.discart),off)</expression>
+	<expression name="Chg_9531">!String.IsEmpty(Skin.String(aeon.offsetbar)) + !String.IsEqual(Skin.String(aeon.offsetbar),top)</expression>
+	<expression name="Chg_9532">Skin.HasSetting(aeon.osd.noclock)</expression>
+	<expression name="Chg_9533">Skin.HasSetting(aeon.osd.noweather)</expression>
+	<expression name="Chg_9538">Skin.HasSetting(aeon.osd.noflags)</expression>
+	<expression name="Chg_9539">!String.IsEmpty(Skin.String(aeon.cinema))</expression>
+	<expression name="Chg_9727">Skin.HasSetting(aeon.skippy.button)</expression>
+	<expression name="Chg_9728">Skin.HasSetting(aeon.skippy.noline)</expression>
+	<expression name="Chg_9738">!String.IsEmpty(Skin.String(aeon.skippy.aeonstyle))</expression>
+	<expression name="Chg_9739">!String.IsEmpty(Skin.String(aeon.skippy.cardstyle)) + !String.IsEqual(Skin.String(aeon.skippy.cardstyle),tab)</expression>
+	<expression name="Chg_9729">Skin.HasSetting(aeon.skippy.nonext)</expression>
+	<expression name="Chg_9534">Skin.HasSetting(aeon.lyrics.words)</expression>
+	<expression name="Chg_9535">Skin.HasSetting(aeon.lyrics.focus)</expression>
+	<expression name="Chg_9536">Skin.HasSetting(aeon.lyrics.cover)</expression>
+	<expression name="Chg_9550">Skin.HasSetting(aeon.osd.nplogo)</expression>
+	<expression name="Chg_9579">Skin.HasSetting(aeon.smoothprogress.off)</expression>
+	<expression name="Chg_9763">!String.IsEmpty(Skin.String(aeon.smoothprogress.rate))</expression>
+	<expression name="Chg_9732">Skin.HasSetting(aeon.artistslideshow)</expression>
+	<expression name="Chg_9741">Skin.HasSetting(aeon.nobackdrop)</expression>
+	<expression name="Chg_9742">!String.IsEmpty(Skin.String(aeon.backdrop.dim)) + !String.IsEqual(Skin.String(aeon.backdrop.dim),medium)</expression>
+	<expression name="Chg_9736">!String.IsEmpty(Skin.String(aeon.ssbg)) + !String.IsEqual(Skin.String(aeon.ssbg),neutral)</expression>
+	<expression name="Chg_9734">Skin.HasSetting(aeon.ss.weather)</expression>
+	<expression name="Chg_9735">Skin.HasSetting(aeon.ss.clock)</expression>
+	<expression name="Chg_9730">Skin.HasSetting(aeon.extrafanart)</expression>
+	<expression name="Chg_9731">!String.IsEmpty(Skin.String(aeon.extrafanart.interval)) + !String.IsEqual(Skin.String(aeon.extrafanart.interval),10)</expression>
+	<expression name="Chg_9866">!String.IsEmpty(Skin.String(aeon.snd.set))</expression>
+	<expression name="Chg_9867">!String.IsEmpty(Skin.String(aeon.snd.mode))</expression>
+	<expression name="Chg_9868">!String.IsEmpty(Skin.String(aeon.snd.vol))</expression>
+	<expression name="Chg_9540">Skin.HasSetting(aeon.reducemotion)</expression>
+	<expression name="Chg_9548">Skin.HasSetting(aeon.artguard.off)</expression>
+	<expression name="Chg_9543">!String.IsEmpty(Skin.String(aeon.memtrim.mode)) + !String.IsEqual(Skin.String(aeon.memtrim.mode),free)</expression>
+	<expression name="Chg_9544">[!String.IsEmpty(Skin.String(aeon.memtrim.idle)) + !String.IsEqual(Skin.String(aeon.memtrim.idle),5)] | [!String.IsEmpty(Skin.String(aeon.memtrim.free)) + !String.IsEqual(Skin.String(aeon.memtrim.free),1024)]</expression>
+	<expression name="Chg_9892">Skin.HasSetting(aeon.news.off)</expression>
+	<expression name="Chg_page_appearance">[$EXP[Chg_9798] + [$EXP[FGS]]] | [$EXP[Chg_9508] + [$EXP[FGS]]] | [$EXP[Chg_9529] + [Skin.HasSetting(aeon.vglass)]] | [$EXP[Chg_9749] + [$EXP[Aeon_FGlass] + !$EXP[FGS]]] | [$EXP[Chg_9515] + [Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass) + !String.IsEqual(Skin.String(aeon.menutheme),fused)]] | [$EXP[Chg_9759] + [$EXP[Aeon_FGlass]]] | [$EXP[Chg_9528] + [$EXP[Aeon_FGlass]]] | [$EXP[Chg_9791] + [Skin.HasSetting(aeon.vglass)]] | [$EXP[Chg_9792] + [$EXP[Aeon_FGlass] + !String.IsEqual(Skin.String(aeon.fgmat),clear)]] | [$EXP[Chg_9518] + [Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)]] | [$EXP[Chg_9793] + [Skin.HasSetting(aeon.vglass)]] | [$EXP[Chg_9760] + [$EXP[Aeon_AccentOwn]]]</expression>
+	<variable name="Chg_Value_appearance"><value condition="$EXP[Chg_page_appearance]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
+	<expression name="Chg_page_home">$EXP[Chg_9746] | $EXP[Chg_9546] | [$EXP[Chg_9766] + [!$EXP[Aeon_FGlass]]] | [$EXP[Chg_9764] + [$EXP[Aeon_FGlass]]] | $EXP[Chg_9737] | [$EXP[Chg_9743] + [!$EXP[Aeon_FGlass]]] | [$EXP[Chg_9517] + [$EXP[Aeon_FGlass]]] | $EXP[Chg_9755] | $EXP[Chg_9733] | $EXP[Chg_9765] | $EXP[Chg_9516]</expression>
+	<variable name="Chg_Value_home"><value condition="$EXP[Chg_page_home]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
+	<expression name="Chg_page_libraries">$EXP[Chg_9745] | [$EXP[Chg_9767] + [String.IsEqual(Skin.String(aeon.vbg),fanart)]] | [$EXP[Chg_9794] + [String.IsEqual(Skin.String(aeon.vbg),fanart)]] | [$EXP[Chg_9795] + [String.IsEqual(Skin.String(aeon.vbg),fanart)]] | [$EXP[Chg_9796] + [String.IsEqual(Skin.String(aeon.vbg),fanart)]] | [$EXP[Chg_9747] + [!$EXP[Aeon_FGlass]]] | [$EXP[Chg_9524] + [!$EXP[Aeon_FGlass]]] | [$EXP[Chg_9525] + [!$EXP[Aeon_FGlass]]] | [$EXP[Chg_9547] + [$EXP[Aeon_MS]]] | $EXP[Chg_9509] | $EXP[Chg_9521] | [$EXP[Chg_9520] + [false]] | $EXP[Chg_9522] | $EXP[Chg_9523] | [$EXP[Chg_9526] + [System.AddonIsEnabled(script.karmamole.helper)]] | $EXP[Chg_9527] | $EXP[Chg_9781] | $EXP[Chg_9723] | $EXP[Chg_9726] | $EXP[Chg_9502] | [$EXP[Chg_9503] + [Skin.HasSetting(aeon.libremote)]] | [$EXP[Chg_9504] + [Skin.HasSetting(aeon.libremote)]] | [$EXP[Chg_9505] + [Skin.HasSetting(aeon.libremote)]]</expression>
+	<variable name="Chg_Value_libraries"><value condition="$EXP[Chg_page_libraries]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
+	<expression name="Chg_page_details">$EXP[Chg_9703] | $EXP[Chg_9704] | $EXP[Chg_9705] | $EXP[Chg_9761] | $EXP[Chg_9709] | $EXP[Chg_9707] | $EXP[Chg_9706] | $EXP[Chg_9708] | $EXP[Chg_9780] | $EXP[Chg_9501] | $EXP[Chg_9776] | $EXP[Chg_9768] | $EXP[Chg_9500] | $EXP[Chg_9710] | $EXP[Chg_9711] | $EXP[Chg_9712] | $EXP[Chg_9713] | $EXP[Chg_9714]</expression>
+	<variable name="Chg_Value_details"><value condition="$EXP[Chg_page_details]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
+	<expression name="Chg_page_widgets">$EXP[Chg_9753] | $EXP[Chg_9754] | $EXP[Chg_9757] | $EXP[Chg_9756] | $EXP[Chg_9758] | $EXP[Chg_9750] | $EXP[Chg_9751] | $EXP[Chg_9752] | $EXP[Chg_9779]</expression>
+	<variable name="Chg_Value_widgets"><value condition="$EXP[Chg_page_widgets]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
+	<expression name="Chg_page_playback">$EXP[Chg_9530] | $EXP[Chg_9720] | $EXP[Chg_9721] | $EXP[Chg_9722] | $EXP[Chg_9537] | $EXP[Chg_9724] | $EXP[Chg_9725] | $EXP[Chg_9531] | $EXP[Chg_9532] | $EXP[Chg_9533] | $EXP[Chg_9538] | $EXP[Chg_9539] | [$EXP[Chg_9727] + [System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9728] + [System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9738] + [!Skin.HasSetting(aeon.vglass) + System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9739] + [Skin.HasSetting(aeon.vglass) + System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9729] + [System.AddonIsEnabled(service.skippy)]]</expression>
+	<variable name="Chg_Value_playback"><value condition="$EXP[Chg_page_playback]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
+	<expression name="Chg_page_music">$EXP[Chg_9534] | $EXP[Chg_9535] | $EXP[Chg_9536] | $EXP[Chg_9550] | $EXP[Chg_9579] | $EXP[Chg_9763] | $EXP[Chg_9732]</expression>
+	<variable name="Chg_Value_music"><value condition="$EXP[Chg_page_music]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
+	<expression name="Chg_page_backgrounds">$EXP[Chg_9741] | $EXP[Chg_9742] | $EXP[Chg_9736] | $EXP[Chg_9734] | $EXP[Chg_9735] | $EXP[Chg_9730] | $EXP[Chg_9731]</expression>
+	<variable name="Chg_Value_backgrounds"><value condition="$EXP[Chg_page_backgrounds]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
+	<expression name="Chg_page_motion">$EXP[Chg_9540] | $EXP[Chg_9548] | [$EXP[Chg_9543] + [$EXP[Aeon_MemTrimRows]]] | [$EXP[Chg_9544] + [$EXP[Aeon_MemTrimRows]]] | $EXP[Chg_9892]</expression>
+	<variable name="Chg_Value_motion"><value condition="$EXP[Chg_page_motion]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
+	<expression name="Chg_page_sounds">$EXP[Chg_9866] | $EXP[Chg_9867] | $EXP[Chg_9868]</expression>
+	<variable name="Chg_Value_sounds"><value condition="$EXP[Chg_page_sounds]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
+	<!-- 0.57.3 changedmarks end -->
 </includes>

@@ -1,5 +1,116 @@
 # Aeon Fuse changelog
 
+## 0.57.7
+- OK on a cast member of a library film, TV show or episode opens the person page at once: Kodi's own actor search
+  no longer runs first (it took about 20 seconds on a MySQL library; now about half a second, the page fills a few
+  seconds later). The cast row of these information pages is now the skin's own list, filled by the helper from the
+  library, with the same look, order, photos and roles; it sits beside Kodi's list under the same id (50), and Kodi
+  draws whichever one is shown (`_src/castrow_0577.py`, `PP_LibCast`). Sets (their films), music videos, seasons
+  and add-on items keep Kodi's list and the 0.57.6 route. The classic cast card no longer hides itself while the
+  list is still loading.
+- Fused Glass List view: the version chip of a film fits its name (REMASTERED 116 px instead of 260), and the chips
+  after it move up. Kodi list rows cannot size anything to its text, so every name the skin knows (its version names,
+  their written-out forms and Kodi's own English version names) is measured in the chip font of every font set and
+  gets a chip of its own width; other names keep the wide chip (`_src/verfit_0577.py`, `FG_VerB_*`).
+- Fused Glass rows (List, Low list, Episode combined): every chip fits its text, with one rule for all of them (the
+  text in the widest font set, 10 px each side, rounded up to 4): resolution (4K 40 px), HDR (DV 44 instead of 52,
+  HDR10 68, DV P7 FEL 92 instead of 100), audio (AAC 2.0 76 instead of 124; DTS-HD HRA 7.1 132, which no longer
+  touches the chip's edge), aspect (60 / 64) and certificate (R 32 instead of 64, PG-13 64, TV-MA 72); the version
+  chip follows the same rule. The chips after each one move by the difference. Kodi rows cannot
+  measure text, so every text each chip can show is measured beforehand (the 51 certificates, Kodi's 13 aspect
+  names, every codec with every channel layout, each Dolby Vision profile); anything else keeps the old chip
+  (`_src/chipfit_0577.py`, codec table `_src/audfit_0577.py`, `FG_Cf*` / `FG_AuB_*`). Built to keep the List as
+  quick as before (box: each Down 0.12 s before and after; a first build with a chip copy per width took 0.3 s):
+  one label per chip; the resolution, audio, aspect and certificate outlines are drawn pictures, one per width,
+  picked when the row is laid out (`media/fg/chipfit/`, Kodi's own outline drawn at that size); the moves add up
+  in binary steps (about 6 slides instead of 18 for the audio chip).
+- Fused Glass List: the Dolby Vision chip of the focused film no longer shows only "DV" in the profile's wide chip
+  when the profile arrives after the row is drawn (Kodi re-reads a row's labels only when it lays the row out
+  again); each profile now has its own chip with its text written in.
+- Person page: the gold focus ring of the time line posters is no longer cut off at the top.
+- Person page: much quicker for big careers (needs helper 0.3.142). On the box, Samuel L. Jackson (96 library
+  titles) is ready in 2.6 s instead of 12.1 s and his time line posters show at 4.9 s instead of 28.0 s; Peter
+  O'Toole is ready in 1.3 s. The page's four lists read one helper property, `$VAR[PP_SrcLib|Axis|Wall|Pics]`
+  (`_src/person_0576.py`): the helper's empty folder while a person loads, the plugin once the data is written.
+  Before, each list was asked three times per page (once only to empty it, once with half the new values).
+- Fused Glass: the focus ring round actor photos and posters on the information page is gold (the Fused Glass
+  accent) instead of white: the cast row, a set's films, Recommended and Similar, in Fused Glass style and the
+  Fused Glass look; the person page's posters match. Aeon looks keep their accent frames; the reviews row keeps
+  its outline (`_src/ringgold_0577.py`; AG_FocusRing takes a `ring` colour, default as before).
+
+## 0.57.6
+- Cast and crew get a page of their own: OK on a cast member of the information page opens the person page instead
+  of Kodi's library search (window 1180). Page one is the twin of the information page: the photo, birth and death
+  years with the age, born / place / died / known for, the name large, the three best known titles in gold, chips
+  (films, TV shows, in your library, watched, in progress), the biography and a tab row: In your library, Films,
+  TV shows, Biography (the whole text) and Pictures (TMDb photos). Empty tabs are dimmed. Down goes to the career
+  time line: your library titles in year order above an axis of the career (first to last work, at least 30
+  years, spread over 84 columns; archive footage, appearances as oneself and releases more than three years after
+  death don't stretch it), a gold leader line from each poster to its year, a dot per other title under the axis
+  (up to six), the decades under the dots, the focused title's role and watch state under it;
+  OK opens that title's information page. Down again is the poster wall of everything not in your library (All,
+  Films, TV shows), with year, role and TMDb rating of the focused title; Up goes to the filter in use. Back goes up
+  a page. Pictures opens on an opaque backdrop.
+- The facts and credits come from TMDb Helper (needed; without it the page says so): one details call fills its
+  cache, which the helper reads directly (about a second for 140 credits). Library titles match by TMDb id, then
+  title and year, plus library titles that list the person. Directors and writers also get their crew credits.
+- Kodi's list 50 runs no skin action on OK, so the list marks itself while it has the focus; with the mark Kodi's
+  search dialogs draw nothing and hand over to the helper (`PP_CastHop`, DialogSelect / DialogConfirm). Sets keep
+  their own OK (their list holds films).
+- `_src/person_0576.py` (window, `Includes_Person.xml`, mask m128x192, font pp_name_92 in all font sets, hooks),
+  strings 32894-32919 in all languages (`_src/strings_0576_person.py`). Helper 0.3.140.
+
+## 0.57.5
+- Sounds: five interface sound sets made for the skin, Glass (clear taps, OK rings like a small bell; the default),
+  Felt, Droplet, Marimba and Tick, each with sounds for moving, OK, back, notifications and screenshots. Kodi 22
+  takes interface sounds only from sounds add-ons, so each set is one: resource.uisounds.aeonfuse.<set> (the skin
+  needs all five; they also show in Kodi's Settings > Interface > Sounds and work with any skin).
+- Skin settings > Sounds, a new category above System: Sound set (Glass, Felt, Droplet, Marimba, Tick, or Kodi's
+  own set), Play GUI sounds (not while playing, Kodi's default; always; never) and Volume (20 to 100 %), plus Reset
+  this category. In the open Sound set row Left / Right plays each set's OK sound before you choose it. With Never
+  the set and volume rows are dimmed; choosing a set turns the sounds on again. The rows show Kodi's own settings
+  (another sounds add-on picked in Kodi lights no option), and the first start after the update switches Kodi's
+  default set to Glass once; any other choice stays.
+- The category column holds twelve categories now: its rows are 64 px apart instead of 70 (the column keeps its
+  size; the last row is 66 px so it ends on the frame).
+- `_src/sounds_0575.py` (category, page 9869, rows 9866-9868), strings 32883-32893 in all languages
+  (`_src/strings_0575_sounds.py`); the sets are built by `skin.glass/mockups/nav-sounds/make_sounds.py` and
+  `make_addons.py`. Helper 0.3.139.
+
+## 0.57.4
+- What's new: once after the skin updates, a card on Home tells what changed since the version you had (the notes
+  of every version since then, from addon.xml; "More in the full changelog." when they do not all fit), with Full
+  changelog (this file in the text viewer, versions since yours marked "new") and Close. It is each look's own
+  yes / no dialog, so it matches Aeon, the four menu styles, Aeon Glass, Fused Glass and Fusion. It waits until Home
+  is up after the start-up splash, nothing plays and no dialog is open; a fresh install never sees it (the setup
+  wizard stores the version when it finishes). Timer aeonwhatsnew in Timers.xml, Skin.String(aeon.news.seen).
+- Skin settings > System, after Setup wizard: What's new (shows the skin's version; OK opens this version's card)
+  and What's new after an update (On / Off). `_src/whatsnew_0574.py`, strings 32876-32882 in all languages
+  (`_src/strings_0574_news.py`). Helper 0.3.138.
+
+## 0.57.3
+- Skin settings, changed-setting marks: a small accent dot (with a dark halo) by a row's icon means that setting
+  differs from the skin's default (Kodi's own default, the one Reset all skin settings gives). 108 rows in nine
+  categories carry it: Appearance, Home, Libraries, Details, Widgets, Playback, Music, Backgrounds, Motion. Rows that
+  only run something (export, the wizard) have no dot, nor do the look choices (theme, skin style, colours, fonts).
+  A value the skin treats exactly like the empty default counts as default: a Choose row that wrote its default option
+  as a value, or a row that names both the same (Memory hand-back "When free RAM is low" for free and for empty,
+  Minimum free RAM 1 GB for 1024). On a focused row the dot takes the focus bar's icon colour.
+- Reset this category: the last row of each of those nine pages. Its value says All at default or Has changes; OK
+  lists the changed settings and asks before putting them back. Rows hidden in the current look are not touched.
+  Theme, skin style, colours and fonts stay. The media chips and ratings places summaries are worked out again after a
+  reset. `_src/changedmarks_0573.py` (the dots, the rows, the Chg_ expressions in Includes_Settings.xml); the row ->
+  settings map is the helper's (`resources/lib/settingsreset.py`), so a dot and the reset always agree. Strings
+  32870-32875 in all languages (`_src/strings_0573_reset.py`). Helper 0.3.137.
+
+## 0.57.2
+- Skin settings, Find a setting: a search tile at the right end of the CATEGORIES band (Aeon, every menu style, Aeon
+  Glass and Fusion: an 83 px cell flush in the band, the category rows' own focus fill; Fused Glass: a 52 px circle
+  on the category card). OK opens the keyboard; the result list shows every row whose name or help text holds the
+  typed words, with its category; OK on one opens that category with the row in focus. Rows that do not exist in the
+  current look are left out. Up from Theme & style or Down from Context menu reaches the tile.
+  `_src/findsetting_0572.py`, strings 32867-32869 in all languages. Helper 0.3.136.
+
 ## 0.57.1
 - Choose art: the picker warns when the picture in focus has the wrong shape for the art type (a 16:9 picture as a
   poster, a poster as fanart, ...). The NEW frame's outline turns amber and a strip at its foot reads "Wrong shape

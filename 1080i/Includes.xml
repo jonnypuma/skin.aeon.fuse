@@ -60,4 +60,5 @@
 	<include file="Includes_Plural.xml"/>
 	<include file="Includes_UpNext.xml"/>
 	<include file="Includes_VidMgr.xml"/>
+	<include file="Includes_Person.xml"/>
 </includes>

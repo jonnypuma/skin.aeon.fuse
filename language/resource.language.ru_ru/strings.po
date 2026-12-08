@@ -7343,3 +7343,215 @@ msgstr "Неверная форма"
 msgctxt "#32866"
 msgid "Expected"
 msgstr "Ожидается"
+
+msgctxt "#32867"
+msgid "Find a setting"
+msgstr "Найти настройку"
+
+msgctxt "#32868"
+msgid "No setting matches"
+msgstr "Подходящих настроек нет"
+
+msgctxt "#32869"
+msgid "Find a setting: type part of its name. OK on a result opens its category with the setting in focus."
+msgstr "Найти настройку: введите часть её названия. OK на результате открывает её категорию с этой настройкой в фокусе."
+
+msgctxt "#32870"
+msgid "Reset this category"
+msgstr "Сбросить эту категорию"
+
+msgctxt "#32871"
+msgid "All at default"
+msgstr "Всё по умолчанию"
+
+msgctxt "#32872"
+msgid "Has changes"
+msgstr "Есть изменения"
+
+msgctxt "#32873"
+msgid "A dot by a setting's icon means it differs from the skin's default. This puts every dotted setting on this page back to its default. Theme, skin style, colours and fonts stay as they are."
+msgstr "Точка у значка настройки означает, что она отличается от значения скина по умолчанию. Это вернёт все отмеченные точкой настройки на этой странице к значениям по умолчанию. Тема, стиль скина, цвета и шрифты не меняются."
+
+msgctxt "#32874"
+msgid "Every setting here is at its default."
+msgstr "Все настройки здесь по умолчанию."
+
+msgctxt "#32875"
+msgid "Put these settings back to their defaults?"
+msgstr "Вернуть эти настройки к значениям по умолчанию?"
+
+msgctxt "#32876"
+msgid "What's new"
+msgstr "Что нового"
+
+msgctxt "#32877"
+msgid "What's new in %s"
+msgstr "Что нового в %s"
+
+msgctxt "#32878"
+msgid "Full changelog"
+msgstr "Полный список изменений"
+
+msgctxt "#32879"
+msgid "What's new after an update"
+msgstr "Что нового после обновления"
+
+msgctxt "#32880"
+msgid "This skin version's notes, with a button for the full changelog."
+msgstr "Заметки к этой версии скина с кнопкой для полного списка изменений."
+
+msgctxt "#32881"
+msgid "Once after the skin updates, a card on Home tells what changed, with a button for the full changelog."
+msgstr "Один раз после обновления скина карточка на главном экране расскажет, что изменилось, с кнопкой для полного списка изменений."
+
+msgctxt "#32882"
+msgid "More in the full changelog."
+msgstr "Подробнее в полном списке изменений."
+
+msgctxt "#32883"
+msgid "Sounds"
+msgstr "Звуки"
+
+msgctxt "#32884"
+msgid "Sound set"
+msgstr "Набор звуков"
+
+msgctxt "#32885"
+msgid "Felt"
+msgstr "Войлок"
+
+msgctxt "#32886"
+msgid "Droplet"
+msgstr "Капля"
+
+msgctxt "#32887"
+msgid "Marimba"
+msgstr "Маримба"
+
+msgctxt "#32888"
+msgid "Tick"
+msgstr "Тиканье"
+
+msgctxt "#32889"
+msgid "Not while playing"
+msgstr "Не во время воспроизведения"
+
+msgctxt "#32890"
+msgid "The sounds Kodi makes when you move, press OK and go back. In the open row Left / Right plays each set; OK keeps it. Kodi is Kodi's own set."
+msgstr "Звуки, которые Kodi издаёт при перемещении, нажатии OK и возврате. В открытой строке Влево / Вправо проигрывает каждый набор; OK оставляет его. Kodi — собственный набор Kodi."
+
+msgctxt "#32891"
+msgid "When the interface sounds play: not while something plays (Kodi's default), always, or never. With Never the set and volume rows are dimmed."
+msgstr "Когда звучат звуки интерфейса: не во время воспроизведения (по умолчанию в Kodi), всегда или никогда. При «Никогда» строки набора и громкости приглушены."
+
+msgctxt "#32892"
+msgid "How loud the interface sounds are next to what is playing."
+msgstr "Насколько громко звучат звуки интерфейса относительно воспроизводимого."
+
+msgctxt "#32893"
+msgid "This sound set is not installed: %s"
+msgstr "Этот набор звуков не установлен: %s"
+
+msgctxt "#32894"
+msgid "Person"
+msgstr "Персона"
+
+msgctxt "#32895"
+msgid "Born"
+msgstr "Дата рождения"
+
+msgctxt "#32896"
+msgid "Place"
+msgstr "Место"
+
+msgctxt "#32897"
+msgid "Died"
+msgstr "Дата смерти"
+
+msgctxt "#32898"
+msgid "Known for"
+msgstr "Известные работы"
+
+msgctxt "#32899"
+msgid "aged %s"
+msgstr "возраст %s"
+
+msgctxt "#32900"
+msgid "%s films"
+msgstr "Фильмов: %s"
+
+msgctxt "#32901"
+msgid "%s TV shows"
+msgstr "Сериалов: %s"
+
+msgctxt "#32902"
+msgid "%s in your library"
+msgstr "В библиотеке: %s"
+
+msgctxt "#32903"
+msgid "%s watched"
+msgstr "Просмотрено: %s"
+
+msgctxt "#32904"
+msgid "%s in progress"
+msgstr "Начато: %s"
+
+msgctxt "#32905"
+msgid "Biography"
+msgstr "Биография"
+
+msgctxt "#32906"
+msgid "Pictures"
+msgstr "Изображения"
+
+msgctxt "#32907"
+msgid "More"
+msgstr "Ещё"
+
+msgctxt "#32908"
+msgid "In your library"
+msgstr "В вашей библиотеке"
+
+msgctxt "#32909"
+msgid "Not in your library"
+msgstr "Нет в вашей библиотеке"
+
+msgctxt "#32910"
+msgid "as %s"
+msgstr "роль: %s"
+
+msgctxt "#32911"
+msgid "Other work"
+msgstr "Другие работы"
+
+msgctxt "#32912"
+msgid "All"
+msgstr "Все"
+
+msgctxt "#32913"
+msgid "Looking up %s…"
+msgstr "Поиск: %s…"
+
+msgctxt "#32914"
+msgid "TMDb Helper is not installed. The person page needs it for the facts and the credits."
+msgstr "TMDb Helper не установлен. Он нужен странице персоны для сведений и фильмографии."
+
+msgctxt "#32915"
+msgid "Nothing found on TMDb for %s."
+msgstr "На TMDb ничего не найдено: %s."
+
+msgctxt "#32916"
+msgid "Acting"
+msgstr "Актёрская игра"
+
+msgctxt "#32917"
+msgid "Directing"
+msgstr "Режиссура"
+
+msgctxt "#32918"
+msgid "Writing"
+msgstr "Сценарий"
+
+msgctxt "#32919"
+msgid "Production"
+msgstr "Продюсирование"

@@ -806,6 +806,7 @@
 	<include name="AG_FocusRing">
 		<param name="visible">true</param>
 		<param name="r">20</param>
+		<param name="ring">$VAR[AG_Accent]</param>
 		<param name="gap">$VAR[AG_Surface]</param>
 		<definition>
 			<control type="group">
@@ -829,7 +830,7 @@
 					<top>-9</top>
 					<right>-9</right>
 					<bottom>-9</bottom>
-					<texture border="36" colordiffuse="$VAR[AG_Accent]">aeon/ring_$PARAM[r].png</texture>
+					<texture border="36" colordiffuse="$PARAM[ring]">aeon/ring_$PARAM[r].png</texture>
 				</control>
 			</control>
 		</definition>
@@ -838,6 +839,7 @@
 	<include name="AG_FocusRing_L">
 		<param name="visible">true</param>
 		<param name="r">20</param>
+		<param name="ring">$VAR[AG_Accent_L]</param>
 		<param name="gap">$VAR[AG_Surface_L]</param>
 		<definition>
 			<control type="group">
@@ -861,7 +863,7 @@
 					<top>-9</top>
 					<right>-9</right>
 					<bottom>-9</bottom>
-					<texture border="36" colordiffuse="$VAR[AG_Accent_L]">aeon/ring_$PARAM[r].png</texture>
+					<texture border="36" colordiffuse="$PARAM[ring]">aeon/ring_$PARAM[r].png</texture>
 				</control>
 			</control>
 		</definition>

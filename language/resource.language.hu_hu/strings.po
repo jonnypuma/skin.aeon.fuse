@@ -7343,3 +7343,215 @@ msgstr "Rossz alak"
 msgctxt "#32866"
 msgid "Expected"
 msgstr "Várt"
+
+msgctxt "#32867"
+msgid "Find a setting"
+msgstr "Beállítás keresése"
+
+msgctxt "#32868"
+msgid "No setting matches"
+msgstr "Nincs egyező beállítás"
+
+msgctxt "#32869"
+msgid "Find a setting: type part of its name. OK on a result opens its category with the setting in focus."
+msgstr "Beállítás keresése: írja be a neve egy részét. Az OK egy találaton megnyitja a kategóriáját a beállításon állva."
+
+msgctxt "#32870"
+msgid "Reset this category"
+msgstr "Kategória visszaállítása"
+
+msgctxt "#32871"
+msgid "All at default"
+msgstr "Minden alapértelmezett"
+
+msgctxt "#32872"
+msgid "Has changes"
+msgstr "Van változás"
+
+msgctxt "#32873"
+msgid "A dot by a setting's icon means it differs from the skin's default. This puts every dotted setting on this page back to its default. Theme, skin style, colours and fonts stay as they are."
+msgstr "A beállítás ikonja melletti pont azt jelzi, hogy eltér a felszín alapértelmezésétől. Ez az oldal összes ponttal jelölt beállítását visszaállítja alapértelmezettre. A téma, a felszín stílusa, a színek és a betűtípusok változatlanok maradnak."
+
+msgctxt "#32874"
+msgid "Every setting here is at its default."
+msgstr "Itt minden beállítás alapértelmezett."
+
+msgctxt "#32875"
+msgid "Put these settings back to their defaults?"
+msgstr "Visszaállítja ezeket a beállításokat alapértelmezettre?"
+
+msgctxt "#32876"
+msgid "What's new"
+msgstr "Újdonságok"
+
+msgctxt "#32877"
+msgid "What's new in %s"
+msgstr "Újdonságok: %s"
+
+msgctxt "#32878"
+msgid "Full changelog"
+msgstr "Teljes változásnapló"
+
+msgctxt "#32879"
+msgid "What's new after an update"
+msgstr "Újdonságok frissítés után"
+
+msgctxt "#32880"
+msgid "This skin version's notes, with a button for the full changelog."
+msgstr "A felszín ezen verziójának jegyzetei, gombbal a teljes változásnaplóhoz."
+
+msgctxt "#32881"
+msgid "Once after the skin updates, a card on Home tells what changed, with a button for the full changelog."
+msgstr "A felszín frissítése után egyszer egy kártya a Kezdőlapon megmutatja, mi változott, gombbal a teljes változásnaplóhoz."
+
+msgctxt "#32882"
+msgid "More in the full changelog."
+msgstr "Több a teljes változásnaplóban."
+
+msgctxt "#32883"
+msgid "Sounds"
+msgstr "Hangok"
+
+msgctxt "#32884"
+msgid "Sound set"
+msgstr "Hangkészlet"
+
+msgctxt "#32885"
+msgid "Felt"
+msgstr "Filc"
+
+msgctxt "#32886"
+msgid "Droplet"
+msgstr "Csepp"
+
+msgctxt "#32887"
+msgid "Marimba"
+msgstr "Marimba"
+
+msgctxt "#32888"
+msgid "Tick"
+msgstr "Ketyegés"
+
+msgctxt "#32889"
+msgid "Not while playing"
+msgstr "Lejátszás közben nem"
+
+msgctxt "#32890"
+msgid "The sounds Kodi makes when you move, press OK and go back. In the open row Left / Right plays each set; OK keeps it. Kodi is Kodi's own set."
+msgstr "A hangok, amelyeket a Kodi léptetéskor, OK megnyomásakor és visszalépéskor ad. A nyitott sorban a Balra / Jobbra minden készletet lejátszik; az OK megtartja. A Kodi a Kodi saját készlete."
+
+msgctxt "#32891"
+msgid "When the interface sounds play: not while something plays (Kodi's default), always, or never. With Never the set and volume rows are dimmed."
+msgstr "Mikor szólnak a felület hangjai: lejátszás közben nem (a Kodi alapértéke), mindig vagy soha. Soha esetén a készlet és a hangerő sora halványan látszik."
+
+msgctxt "#32892"
+msgid "How loud the interface sounds are next to what is playing."
+msgstr "Milyen hangosak a felület hangjai a lejátszott tartalomhoz képest."
+
+msgctxt "#32893"
+msgid "This sound set is not installed: %s"
+msgstr "Ez a hangkészlet nincs telepítve: %s"
+
+msgctxt "#32894"
+msgid "Person"
+msgstr "Személy"
+
+msgctxt "#32895"
+msgid "Born"
+msgstr "Született"
+
+msgctxt "#32896"
+msgid "Place"
+msgstr "Hely"
+
+msgctxt "#32897"
+msgid "Died"
+msgstr "Elhunyt"
+
+msgctxt "#32898"
+msgid "Known for"
+msgstr "Ismert művei"
+
+msgctxt "#32899"
+msgid "aged %s"
+msgstr "%s éves"
+
+msgctxt "#32900"
+msgid "%s films"
+msgstr "%s film"
+
+msgctxt "#32901"
+msgid "%s TV shows"
+msgstr "%s sorozat"
+
+msgctxt "#32902"
+msgid "%s in your library"
+msgstr "%s a könyvtáradban"
+
+msgctxt "#32903"
+msgid "%s watched"
+msgstr "%s megnézve"
+
+msgctxt "#32904"
+msgid "%s in progress"
+msgstr "%s folyamatban"
+
+msgctxt "#32905"
+msgid "Biography"
+msgstr "Életrajz"
+
+msgctxt "#32906"
+msgid "Pictures"
+msgstr "Képek"
+
+msgctxt "#32907"
+msgid "More"
+msgstr "Több"
+
+msgctxt "#32908"
+msgid "In your library"
+msgstr "A könyvtáradban"
+
+msgctxt "#32909"
+msgid "Not in your library"
+msgstr "Nincs a könyvtáradban"
+
+msgctxt "#32910"
+msgid "as %s"
+msgstr "szerep: %s"
+
+msgctxt "#32911"
+msgid "Other work"
+msgstr "Egyéb munkák"
+
+msgctxt "#32912"
+msgid "All"
+msgstr "Összes"
+
+msgctxt "#32913"
+msgid "Looking up %s…"
+msgstr "%s keresése…"
+
+msgctxt "#32914"
+msgid "TMDb Helper is not installed. The person page needs it for the facts and the credits."
+msgstr "A TMDb Helper nincs telepítve. A személyoldalnak szüksége van rá az adatokhoz és a filmográfiához."
+
+msgctxt "#32915"
+msgid "Nothing found on TMDb for %s."
+msgstr "Nincs találat a TMDb-n: %s."
+
+msgctxt "#32916"
+msgid "Acting"
+msgstr "Színészet"
+
+msgctxt "#32917"
+msgid "Directing"
+msgstr "Rendezés"
+
+msgctxt "#32918"
+msgid "Writing"
+msgstr "Forgatókönyv"
+
+msgctxt "#32919"
+msgid "Production"
+msgstr "Produkció"

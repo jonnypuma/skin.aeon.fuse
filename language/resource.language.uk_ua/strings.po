@@ -7343,3 +7343,215 @@ msgstr "Неправильна форма"
 msgctxt "#32866"
 msgid "Expected"
 msgstr "Очікується"
+
+msgctxt "#32867"
+msgid "Find a setting"
+msgstr "Знайти налаштування"
+
+msgctxt "#32868"
+msgid "No setting matches"
+msgstr "Немає відповідних налаштувань"
+
+msgctxt "#32869"
+msgid "Find a setting: type part of its name. OK on a result opens its category with the setting in focus."
+msgstr "Знайти налаштування: введіть частину назви. OK на результаті відкриває його категорію з цим налаштуванням у фокусі."
+
+msgctxt "#32870"
+msgid "Reset this category"
+msgstr "Скинути цю категорію"
+
+msgctxt "#32871"
+msgid "All at default"
+msgstr "Усе за замовчуванням"
+
+msgctxt "#32872"
+msgid "Has changes"
+msgstr "Є зміни"
+
+msgctxt "#32873"
+msgid "A dot by a setting's icon means it differs from the skin's default. This puts every dotted setting on this page back to its default. Theme, skin style, colours and fonts stay as they are."
+msgstr "Крапка біля значка налаштування означає, що воно відрізняється від значення скіна за замовчуванням. Це поверне всі позначені крапкою налаштування на цій сторінці до значень за замовчуванням. Тема, стиль скіна, кольори й шрифти не зміняться."
+
+msgctxt "#32874"
+msgid "Every setting here is at its default."
+msgstr "Усі налаштування тут за замовчуванням."
+
+msgctxt "#32875"
+msgid "Put these settings back to their defaults?"
+msgstr "Повернути ці налаштування до значень за замовчуванням?"
+
+msgctxt "#32876"
+msgid "What's new"
+msgstr "Що нового"
+
+msgctxt "#32877"
+msgid "What's new in %s"
+msgstr "Що нового в %s"
+
+msgctxt "#32878"
+msgid "Full changelog"
+msgstr "Повний список змін"
+
+msgctxt "#32879"
+msgid "What's new after an update"
+msgstr "Що нового після оновлення"
+
+msgctxt "#32880"
+msgid "This skin version's notes, with a button for the full changelog."
+msgstr "Нотатки до цієї версії скіна з кнопкою для повного списку змін."
+
+msgctxt "#32881"
+msgid "Once after the skin updates, a card on Home tells what changed, with a button for the full changelog."
+msgstr "Один раз після оновлення скіна картка на головному екрані розповість, що змінилося, з кнопкою для повного списку змін."
+
+msgctxt "#32882"
+msgid "More in the full changelog."
+msgstr "Докладніше в повному списку змін."
+
+msgctxt "#32883"
+msgid "Sounds"
+msgstr "Звуки"
+
+msgctxt "#32884"
+msgid "Sound set"
+msgstr "Набір звуків"
+
+msgctxt "#32885"
+msgid "Felt"
+msgstr "Повсть"
+
+msgctxt "#32886"
+msgid "Droplet"
+msgstr "Крапля"
+
+msgctxt "#32887"
+msgid "Marimba"
+msgstr "Маримба"
+
+msgctxt "#32888"
+msgid "Tick"
+msgstr "Цокання"
+
+msgctxt "#32889"
+msgid "Not while playing"
+msgstr "Не під час відтворення"
+
+msgctxt "#32890"
+msgid "The sounds Kodi makes when you move, press OK and go back. In the open row Left / Right plays each set; OK keeps it. Kodi is Kodi's own set."
+msgstr "Звуки, які Kodi видає під час переміщення, натискання OK і повернення. У відкритому рядку Ліворуч / Праворуч відтворює кожен набір; OK залишає його. Kodi — власний набір Kodi."
+
+msgctxt "#32891"
+msgid "When the interface sounds play: not while something plays (Kodi's default), always, or never. With Never the set and volume rows are dimmed."
+msgstr "Коли звучать звуки інтерфейсу: не під час відтворення (типово в Kodi), завжди або ніколи. Із «Ніколи» рядки набору та гучності приглушені."
+
+msgctxt "#32892"
+msgid "How loud the interface sounds are next to what is playing."
+msgstr "Наскільки гучні звуки інтерфейсу порівняно з тим, що відтворюється."
+
+msgctxt "#32893"
+msgid "This sound set is not installed: %s"
+msgstr "Цей набір звуків не встановлено: %s"
+
+msgctxt "#32894"
+msgid "Person"
+msgstr "Персона"
+
+msgctxt "#32895"
+msgid "Born"
+msgstr "Дата народження"
+
+msgctxt "#32896"
+msgid "Place"
+msgstr "Місце"
+
+msgctxt "#32897"
+msgid "Died"
+msgstr "Дата смерті"
+
+msgctxt "#32898"
+msgid "Known for"
+msgstr "Відомі роботи"
+
+msgctxt "#32899"
+msgid "aged %s"
+msgstr "вік %s"
+
+msgctxt "#32900"
+msgid "%s films"
+msgstr "Фільмів: %s"
+
+msgctxt "#32901"
+msgid "%s TV shows"
+msgstr "Серіалів: %s"
+
+msgctxt "#32902"
+msgid "%s in your library"
+msgstr "У бібліотеці: %s"
+
+msgctxt "#32903"
+msgid "%s watched"
+msgstr "Переглянуто: %s"
+
+msgctxt "#32904"
+msgid "%s in progress"
+msgstr "Розпочато: %s"
+
+msgctxt "#32905"
+msgid "Biography"
+msgstr "Біографія"
+
+msgctxt "#32906"
+msgid "Pictures"
+msgstr "Зображення"
+
+msgctxt "#32907"
+msgid "More"
+msgstr "Більше"
+
+msgctxt "#32908"
+msgid "In your library"
+msgstr "У вашій бібліотеці"
+
+msgctxt "#32909"
+msgid "Not in your library"
+msgstr "Немає у вашій бібліотеці"
+
+msgctxt "#32910"
+msgid "as %s"
+msgstr "роль: %s"
+
+msgctxt "#32911"
+msgid "Other work"
+msgstr "Інші роботи"
+
+msgctxt "#32912"
+msgid "All"
+msgstr "Усе"
+
+msgctxt "#32913"
+msgid "Looking up %s…"
+msgstr "Пошук: %s…"
+
+msgctxt "#32914"
+msgid "TMDb Helper is not installed. The person page needs it for the facts and the credits."
+msgstr "TMDb Helper не встановлено. Він потрібен сторінці персони для відомостей і фільмографії."
+
+msgctxt "#32915"
+msgid "Nothing found on TMDb for %s."
+msgstr "На TMDb нічого не знайдено: %s."
+
+msgctxt "#32916"
+msgid "Acting"
+msgstr "Акторська гра"
+
+msgctxt "#32917"
+msgid "Directing"
+msgstr "Режисура"
+
+msgctxt "#32918"
+msgid "Writing"
+msgstr "Сценарій"
+
+msgctxt "#32919"
+msgid "Production"
+msgstr "Продюсування"

@@ -12396,6 +12396,7 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.skincat),music)">$LOCALIZE[31728]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.skincat),backgrounds)">$ADDON[skin.aeon.fuse 32724]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.skincat),widgets)">$LOCALIZE[31730]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.skincat),sounds)">$ADDON[skin.aeon.fuse 32883]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.skincat),motion)">$LOCALIZE[31731]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.skincat),rows)">$LOCALIZE[31940]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.skincat),homemenu)">$LOCALIZE[31732]</value>

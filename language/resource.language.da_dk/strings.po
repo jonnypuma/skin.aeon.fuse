@@ -7343,3 +7343,215 @@ msgstr "Forkert form"
 msgctxt "#32866"
 msgid "Expected"
 msgstr "Forventet"
+
+msgctxt "#32867"
+msgid "Find a setting"
+msgstr "Find en indstilling"
+
+msgctxt "#32868"
+msgid "No setting matches"
+msgstr "Ingen indstilling matcher"
+
+msgctxt "#32869"
+msgid "Find a setting: type part of its name. OK on a result opens its category with the setting in focus."
+msgstr "Find en indstilling: skriv en del af dens navn. OK på et resultat åbner dens kategori med indstillingen i fokus."
+
+msgctxt "#32870"
+msgid "Reset this category"
+msgstr "Nulstil denne kategori"
+
+msgctxt "#32871"
+msgid "All at default"
+msgstr "Alt som standard"
+
+msgctxt "#32872"
+msgid "Has changes"
+msgstr "Har ændringer"
+
+msgctxt "#32873"
+msgid "A dot by a setting's icon means it differs from the skin's default. This puts every dotted setting on this page back to its default. Theme, skin style, colours and fonts stay as they are."
+msgstr "En prik ved en indstillings ikon betyder, at den afviger fra skinnets standard. Dette sætter alle indstillinger med prik på denne side tilbage til standard. Tema, skinstil, farver og skrifttyper forbliver som de er."
+
+msgctxt "#32874"
+msgid "Every setting here is at its default."
+msgstr "Alle indstillinger her er som standard."
+
+msgctxt "#32875"
+msgid "Put these settings back to their defaults?"
+msgstr "Sæt disse indstillinger tilbage til standard?"
+
+msgctxt "#32876"
+msgid "What's new"
+msgstr "Nyheder"
+
+msgctxt "#32877"
+msgid "What's new in %s"
+msgstr "Nyheder i %s"
+
+msgctxt "#32878"
+msgid "Full changelog"
+msgstr "Fuld ændringslog"
+
+msgctxt "#32879"
+msgid "What's new after an update"
+msgstr "Nyheder efter en opdatering"
+
+msgctxt "#32880"
+msgid "This skin version's notes, with a button for the full changelog."
+msgstr "Noterne til denne skinversion med en knap til den fulde ændringslog."
+
+msgctxt "#32881"
+msgid "Once after the skin updates, a card on Home tells what changed, with a button for the full changelog."
+msgstr "Én gang efter at skinnet er opdateret, viser et kort på Hjem, hvad der er ændret, med en knap til den fulde ændringslog."
+
+msgctxt "#32882"
+msgid "More in the full changelog."
+msgstr "Mere i den fulde ændringslog."
+
+msgctxt "#32883"
+msgid "Sounds"
+msgstr "Lyde"
+
+msgctxt "#32884"
+msgid "Sound set"
+msgstr "Lydsæt"
+
+msgctxt "#32885"
+msgid "Felt"
+msgstr "Filt"
+
+msgctxt "#32886"
+msgid "Droplet"
+msgstr "Dråbe"
+
+msgctxt "#32887"
+msgid "Marimba"
+msgstr "Marimba"
+
+msgctxt "#32888"
+msgid "Tick"
+msgstr "Tik"
+
+msgctxt "#32889"
+msgid "Not while playing"
+msgstr "Ikke under afspilning"
+
+msgctxt "#32890"
+msgid "The sounds Kodi makes when you move, press OK and go back. In the open row Left / Right plays each set; OK keeps it. Kodi is Kodi's own set."
+msgstr "Lydene Kodi laver, når du flytter, trykker OK og går tilbage. I den åbne række afspiller Venstre / Højre hvert sæt; OK beholder det. Kodi er Kodis eget sæt."
+
+msgctxt "#32891"
+msgid "When the interface sounds play: not while something plays (Kodi's default), always, or never. With Never the set and volume rows are dimmed."
+msgstr "Hvornår brugerfladens lyde afspilles: ikke mens noget afspilles (Kodis standard), altid eller aldrig. Med Aldrig er rækkerne for sæt og lydstyrke nedtonet."
+
+msgctxt "#32892"
+msgid "How loud the interface sounds are next to what is playing."
+msgstr "Hvor høje brugerfladens lyde er i forhold til det, der afspilles."
+
+msgctxt "#32893"
+msgid "This sound set is not installed: %s"
+msgstr "Dette lydsæt er ikke installeret: %s"
+
+msgctxt "#32894"
+msgid "Person"
+msgstr "Person"
+
+msgctxt "#32895"
+msgid "Born"
+msgstr "Født"
+
+msgctxt "#32896"
+msgid "Place"
+msgstr "Sted"
+
+msgctxt "#32897"
+msgid "Died"
+msgstr "Død"
+
+msgctxt "#32898"
+msgid "Known for"
+msgstr "Kendt for"
+
+msgctxt "#32899"
+msgid "aged %s"
+msgstr "%s år"
+
+msgctxt "#32900"
+msgid "%s films"
+msgstr "%s film"
+
+msgctxt "#32901"
+msgid "%s TV shows"
+msgstr "%s tv-serier"
+
+msgctxt "#32902"
+msgid "%s in your library"
+msgstr "%s i dit bibliotek"
+
+msgctxt "#32903"
+msgid "%s watched"
+msgstr "%s set"
+
+msgctxt "#32904"
+msgid "%s in progress"
+msgstr "%s i gang"
+
+msgctxt "#32905"
+msgid "Biography"
+msgstr "Biografi"
+
+msgctxt "#32906"
+msgid "Pictures"
+msgstr "Billeder"
+
+msgctxt "#32907"
+msgid "More"
+msgstr "Mere"
+
+msgctxt "#32908"
+msgid "In your library"
+msgstr "I dit bibliotek"
+
+msgctxt "#32909"
+msgid "Not in your library"
+msgstr "Ikke i dit bibliotek"
+
+msgctxt "#32910"
+msgid "as %s"
+msgstr "som %s"
+
+msgctxt "#32911"
+msgid "Other work"
+msgstr "Andet arbejde"
+
+msgctxt "#32912"
+msgid "All"
+msgstr "Alle"
+
+msgctxt "#32913"
+msgid "Looking up %s…"
+msgstr "Slår %s op…"
+
+msgctxt "#32914"
+msgid "TMDb Helper is not installed. The person page needs it for the facts and the credits."
+msgstr "TMDb Helper er ikke installeret. Personsiden bruger den til fakta og medvirken."
+
+msgctxt "#32915"
+msgid "Nothing found on TMDb for %s."
+msgstr "Intet fundet på TMDb for %s."
+
+msgctxt "#32916"
+msgid "Acting"
+msgstr "Skuespil"
+
+msgctxt "#32917"
+msgid "Directing"
+msgstr "Instruktion"
+
+msgctxt "#32918"
+msgid "Writing"
+msgstr "Manuskript"
+
+msgctxt "#32919"
+msgid "Production"
+msgstr "Produktion"

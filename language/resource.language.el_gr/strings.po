@@ -7343,3 +7343,215 @@ msgstr "Λάθος σχήμα"
 msgctxt "#32866"
 msgid "Expected"
 msgstr "Αναμενόμενο"
+
+msgctxt "#32867"
+msgid "Find a setting"
+msgstr "Εύρεση ρύθμισης"
+
+msgctxt "#32868"
+msgid "No setting matches"
+msgstr "Καμία ρύθμιση δεν ταιριάζει"
+
+msgctxt "#32869"
+msgid "Find a setting: type part of its name. OK on a result opens its category with the setting in focus."
+msgstr "Εύρεση ρύθμισης: πληκτρολογήστε μέρος του ονόματός της. Το OK σε ένα αποτέλεσμα ανοίγει την κατηγορία του με τη ρύθμιση επιλεγμένη."
+
+msgctxt "#32870"
+msgid "Reset this category"
+msgstr "Επαναφορά αυτής της κατηγορίας"
+
+msgctxt "#32871"
+msgid "All at default"
+msgstr "Όλα στις προεπιλογές"
+
+msgctxt "#32872"
+msgid "Has changes"
+msgstr "Έχει αλλαγές"
+
+msgctxt "#32873"
+msgid "A dot by a setting's icon means it differs from the skin's default. This puts every dotted setting on this page back to its default. Theme, skin style, colours and fonts stay as they are."
+msgstr "Μια τελεία στο εικονίδιο μιας ρύθμισης σημαίνει ότι διαφέρει από την προεπιλογή του skin. Αυτό επαναφέρει όλες τις ρυθμίσεις με τελεία αυτής της σελίδας στις προεπιλογές. Το θέμα, το στυλ του skin, τα χρώματα και οι γραμματοσειρές μένουν ως έχουν."
+
+msgctxt "#32874"
+msgid "Every setting here is at its default."
+msgstr "Όλες οι ρυθμίσεις εδώ είναι στις προεπιλογές."
+
+msgctxt "#32875"
+msgid "Put these settings back to their defaults?"
+msgstr "Επαναφορά αυτών των ρυθμίσεων στις προεπιλογές;"
+
+msgctxt "#32876"
+msgid "What's new"
+msgstr "Τι νέο υπάρχει"
+
+msgctxt "#32877"
+msgid "What's new in %s"
+msgstr "Τι νέο υπάρχει στο %s"
+
+msgctxt "#32878"
+msgid "Full changelog"
+msgstr "Πλήρες αρχείο αλλαγών"
+
+msgctxt "#32879"
+msgid "What's new after an update"
+msgstr "Τι νέο υπάρχει μετά από ενημέρωση"
+
+msgctxt "#32880"
+msgid "This skin version's notes, with a button for the full changelog."
+msgstr "Οι σημειώσεις αυτής της έκδοσης του skin, με ένα κουμπί για το πλήρες αρχείο αλλαγών."
+
+msgctxt "#32881"
+msgid "Once after the skin updates, a card on Home tells what changed, with a button for the full changelog."
+msgstr "Μία φορά μετά την ενημέρωση του skin, μια κάρτα στην Αρχική δείχνει τι άλλαξε, με ένα κουμπί για το πλήρες αρχείο αλλαγών."
+
+msgctxt "#32882"
+msgid "More in the full changelog."
+msgstr "Περισσότερα στο πλήρες αρχείο αλλαγών."
+
+msgctxt "#32883"
+msgid "Sounds"
+msgstr "Ήχοι"
+
+msgctxt "#32884"
+msgid "Sound set"
+msgstr "Σετ ήχων"
+
+msgctxt "#32885"
+msgid "Felt"
+msgstr "Τσόχα"
+
+msgctxt "#32886"
+msgid "Droplet"
+msgstr "Σταγόνα"
+
+msgctxt "#32887"
+msgid "Marimba"
+msgstr "Μαρίμπα"
+
+msgctxt "#32888"
+msgid "Tick"
+msgstr "Τικ"
+
+msgctxt "#32889"
+msgid "Not while playing"
+msgstr "Όχι κατά την αναπαραγωγή"
+
+msgctxt "#32890"
+msgid "The sounds Kodi makes when you move, press OK and go back. In the open row Left / Right plays each set; OK keeps it. Kodi is Kodi's own set."
+msgstr "Οι ήχοι που κάνει το Kodi όταν μετακινείστε, πατάτε OK και επιστρέφετε. Στην ανοιχτή γραμμή το Αριστερά / Δεξιά παίζει κάθε σετ· το OK το κρατά. Το Kodi είναι το δικό σετ του Kodi."
+
+msgctxt "#32891"
+msgid "When the interface sounds play: not while something plays (Kodi's default), always, or never. With Never the set and volume rows are dimmed."
+msgstr "Πότε παίζουν οι ήχοι του περιβάλλοντος: όχι όσο παίζει κάτι (προεπιλογή του Kodi), πάντα ή ποτέ. Με το Ποτέ οι γραμμές σετ και έντασης είναι αχνές."
+
+msgctxt "#32892"
+msgid "How loud the interface sounds are next to what is playing."
+msgstr "Πόσο δυνατά ακούγονται οι ήχοι του περιβάλλοντος σε σχέση με ό,τι παίζει."
+
+msgctxt "#32893"
+msgid "This sound set is not installed: %s"
+msgstr "Αυτό το σετ ήχων δεν είναι εγκατεστημένο: %s"
+
+msgctxt "#32894"
+msgid "Person"
+msgstr "Πρόσωπο"
+
+msgctxt "#32895"
+msgid "Born"
+msgstr "Γέννηση"
+
+msgctxt "#32896"
+msgid "Place"
+msgstr "Τόπος"
+
+msgctxt "#32897"
+msgid "Died"
+msgstr "Θάνατος"
+
+msgctxt "#32898"
+msgid "Known for"
+msgstr "Γνωστά έργα"
+
+msgctxt "#32899"
+msgid "aged %s"
+msgstr "ηλικία %s"
+
+msgctxt "#32900"
+msgid "%s films"
+msgstr "%s ταινίες"
+
+msgctxt "#32901"
+msgid "%s TV shows"
+msgstr "%s σειρές"
+
+msgctxt "#32902"
+msgid "%s in your library"
+msgstr "%s στη βιβλιοθήκη σας"
+
+msgctxt "#32903"
+msgid "%s watched"
+msgstr "%s προβλήθηκαν"
+
+msgctxt "#32904"
+msgid "%s in progress"
+msgstr "%s σε εξέλιξη"
+
+msgctxt "#32905"
+msgid "Biography"
+msgstr "Βιογραφία"
+
+msgctxt "#32906"
+msgid "Pictures"
+msgstr "Εικόνες"
+
+msgctxt "#32907"
+msgid "More"
+msgstr "Περισσότερα"
+
+msgctxt "#32908"
+msgid "In your library"
+msgstr "Στη βιβλιοθήκη σας"
+
+msgctxt "#32909"
+msgid "Not in your library"
+msgstr "Εκτός βιβλιοθήκης"
+
+msgctxt "#32910"
+msgid "as %s"
+msgstr "ως %s"
+
+msgctxt "#32911"
+msgid "Other work"
+msgstr "Άλλα έργα"
+
+msgctxt "#32912"
+msgid "All"
+msgstr "Όλα"
+
+msgctxt "#32913"
+msgid "Looking up %s…"
+msgstr "Αναζήτηση %s…"
+
+msgctxt "#32914"
+msgid "TMDb Helper is not installed. The person page needs it for the facts and the credits."
+msgstr "Το TMDb Helper δεν είναι εγκατεστημένο. Η σελίδα προσώπου το χρειάζεται για τα στοιχεία και τη φιλμογραφία."
+
+msgctxt "#32915"
+msgid "Nothing found on TMDb for %s."
+msgstr "Δεν βρέθηκε τίποτα στο TMDb για %s."
+
+msgctxt "#32916"
+msgid "Acting"
+msgstr "Υποκριτική"
+
+msgctxt "#32917"
+msgid "Directing"
+msgstr "Σκηνοθεσία"
+
+msgctxt "#32918"
+msgid "Writing"
+msgstr "Σενάριο"
+
+msgctxt "#32919"
+msgid "Production"
+msgstr "Παραγωγή"

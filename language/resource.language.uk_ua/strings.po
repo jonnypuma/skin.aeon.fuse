@@ -3381,8 +3381,8 @@ msgid "WORDS"
 msgstr "СЛОВА"
 
 msgctxt "#31836"
-msgid "Lines: the current line between its neighbours. Words: the animated lyrics of Estuary MOD V2 (needs that skin installed for its fonts)."
-msgstr "Рядки: поточний рядок між сусідніми. Слова: анімований текст з Estuary MOD V2 (потрібна встановлена оболонка заради її шрифтів)."
+msgid "Lines: the current line between its neighbours. Words: the lyrics animated word by word."
+msgstr "Рядки: поточний рядок між сусідніми. Слова: текст, анімований слово за словом."
 
 msgctxt "#31837"
 msgid "Off: OK opens the music controls. On: Up / Down pick a line, OK jumps to it; Back lets go of the lines and the lyrics keep running."
@@ -7335,3 +7335,11 @@ msgstr "Експозиція"
 msgctxt "#32864"
 msgid "This folder"
 msgstr "Ця тека"
+
+msgctxt "#32865"
+msgid "Wrong shape"
+msgstr "Неправильна форма"
+
+msgctxt "#32866"
+msgid "Expected"
+msgstr "Очікується"

@@ -1,5 +1,83 @@
 # Aeon Fuse changelog
 
+## 0.57.1
+- Choose art: the picker warns when the picture in focus has the wrong shape for the art type (a 16:9 picture as a
+  poster, a poster as fanart, ...). The NEW frame's outline turns amber and a strip at its foot reads "Wrong shape
+  16:9 · Expected 2:3". Rules: poster / key art 2:3, fanart / landscape / thumb 16:9, banner 5.4:1, disc art 1:1;
+  clear logos, clear art and character art come in any shape and never warn. The helper measures the picture
+  (Kodi's texture cache, else the file's header). `_src/artpick_05660.py`, strings 32865-32866 in all languages.
+- Fused Glass style player panel (Audio and Subtitles): the white focus ring round a track card was cut off at its top
+  (and at the left on the first card); the track list now leaves room for it (`_src/trackring_0571.py`). The cards
+  name the sound as DD+, DD+ Atmos and DD instead of E-AC3 and AC3, like the info page (helper 0.3.135).
+- Audio and subtitle stream lists (and the Fused Glass style select dialog): the track in use, when it had the focus,
+  showed white text on the white focus bar and could not be read. Its text now keeps the row's own colour (Kodi
+  draws a selected item in the list's selected colour, which these lists did not set).
+- Recent searches under the keyboard: in the four Aeon menu styles (Mosaic, Ledger, Bridge, Tab slab), the keyboard
+  opened on the Search page has a strip flush under it with up to ten recent searches (four in view, Left / Right for
+  more). Down from the keyboard's bottom row reaches it, OK types that search and runs it, Up goes back to Space. The
+  helper now keeps ten recent searches (was eight). `_src/mskbrecent_0571.py`, helper 0.3.134.
+- Live TV in Fused Glass: on the OSD the Next programme title ran under the playing title and its LIVE pill; it
+  now starts right of the title row. The Info panel shows the playing title on the whole width (scrolling if even that
+  is short) and Next as its own line under the plot, both in full; the panel is 40 px taller. `_src/ltvnext_0571.py`.
+- Fused Glass list rows: the run time (or time left, or watched / total) and the watched mark sit on the chip line,
+  level with the chips, in List, Low list, Episode list, the season list's episodes and a set's films; titles keep
+  their whole first line. Episode combined has its chips left-aligned under the title. `_src/rowtime_0571.py`.
+- Low list: the SDR chip of the focused row was white on the white bar (a hole between 4K and the audio chip); it
+  takes the Low list's own colours now (`_src/sdr527_0571.py`).
+- Showcase: the status line (subtitles, chapters, commentary) and the media chips end at the info card's left column
+  instead of running into the plot (`_src/showcasew_0571.py`). For films, episodes and music videos the watched mark
+  and status ("Unwatched", time left) move to the end of the year line, so the subtitles, chapters and commentary
+  chips fit on their own line; shows, seasons and sets keep their longer "0 of 176 episodes watched" on the line
+  below (`_src/showstatus_0571.py`).
+- The info panel rule, every Fused Glass library view checked against it on the box (user, 2026-12-06: "fix them
+  all"):
+  - the status line of a film, episode or music video in progress says "53:19 of 58:09 · 0·05 left" (the time left in
+    the rows' style, as asked in 0.56.53) in every panel with room; walls, Showcase and Low list keep "0·05 left"
+    (`_src/statusfull_0571.py`, helper 0.3.135);
+  - one facts line: Showcase, Wall, Landscape wall and views 525 / 526 put year · certificate · run time after the
+    rating sources; the line under it says "Ends 22:01" with the mark and the status (shows: "0 of 176 episodes
+    watched"); their chip lines end at the left column (`_src/showfacts_0571.py`, `_src/wallfacts_0571.py`); the
+    Low list's facts line was too narrow for "Ends 14:20", which now opens its status line (`_src/ends527_0571.py`);
+  - Episode combined: the facts line leads with the rating sources, "Ends" opens the status line; the season block
+    under the poster reads like the other season views: the show, Season 3, "2026 · 8 episodes", "0 of 8 episodes
+    watched", "1 in progress" on a line of its own (the block is narrow), the next airing (`_src/ecfacts_0571.py`,
+    `_src/ecprog_0571.py`); its chips under the plot and the subtitles /
+    chapters after "S3 E3" stay where they were asked for (0.56.53);
+  - counts in lower case as the rule writes them: "10 seasons", "8 episodes", "1 season", in facts lines and row grey
+    lines (the skin's translated count words; `_src/lowercount_0571.py`);
+  - a movie set's facts lead with the years of its first and last film, "1998 – 2005 · 2 films"
+    (`_src/setyears_0571.py`);
+  - music: an artist's albums (513) show the artist as the kicker; the Song list's album says "2000 · 11 tracks ·
+    41 min · Rock" (`_src/musicfacts_0571.py`);
+  - studio: the first studio of the film that has a logo; when none has one, nothing (no name as text).
+- Chips that clipped (user, 2026-12-06: "check the chips for clipping, i see them"): the rows' audio chip is 124 wide
+  (was 112; "DTS-HD MA 5.1" touched its outline) in List, Low list, Episode list, Compact list, the season list's and
+  a set's episodes and Episode combined; right-aligned rows grow to the left, rows whose chips follow the date to the
+  right (`_src/chipw_0571.py`). Showcase, the walls and views 525 / 526: the subtitles / chapters / commentary chips
+  were cut at the bottom by their 32 px line, over the media chips; the line is 34 high and the media chips 4 px lower
+  (`_src/chipclip_0571.py`).
+- Season list combined: a season's plot starts 26 px under "0 of 8 episodes watched" (was 10; its cut top line
+  touched the status line while scrolling, `_src/plotgap512_0571.py`).
+- The canvas notes, all of them (user, 2026-12-06): List rows: a film's chips start under the title again (after the
+  version pill when there is one) and the run time / time left / mark stand in the middle of the row again in List,
+  Low list, Episode list and the season / set episode rows ("left align them and the duration/time left can be
+  vertically aligned again", `_src/rowleft_0571.py`). Showcase, Wall, Landscape wall, 525 / 526: the card's lines
+  (ratings and facts, Ends and status, chip lines) have more room between them, 44 px apart under a clearlogo
+  (`_src/cardspace_0571.py`). Album facts show "11" and the song icon instead of "11 tracks" in every music view
+  (`_src/songicon_0571.py`). Showcase: the posters left of the first titles (the library's last ones, which Kodi
+  loads last) come from helper 0.3.135 at once (`_src/wrapart_0571.py`).
+- Add-on browser in the Aeon styles: the big icon of a menu folder without art (My add-ons, Install from repository,
+  Install from zip, Recently updated, Search, Running, Available updates) was still the old outline drawing (the
+  "mangled" cloud); media/common/aeon_ab_*.png are now the same Font Awesome glyphs as the other styles
+  (`_src/abicons_0571.py`). "All" has an icon in every style (Kodi gives it a plain folder): a grid tile in the rows and
+  the side panel (`_src/addonall_0571.py`).
+- Row chips: the HDR / SDR chip fits its text (DV, SDR, HLG 52 px, HDR10 72, HDR10+ 80, DV with its profile 100; it
+  was always 100, "as wide as the version chip"); the chips after it move up. List, Low list, Episode combined
+  (`_src/hdrw_0571.py`); Episode combined's audio label centred in its wider chip again.
+- addon.xml: the news text is short again (kodi-addon-checker allows 1500 characters).
+- Skin settings > Lyrics style: the help no longer says Words needs Estuary MOD V2 installed; its fonts come with the
+  skin since 0.27.5 (all languages).
+
 ## 0.57.0
 The approved Aeon 2 ideas boards (round 2), built.
 - Pictures > Showcase, a new view: one big card per folder or photo, the neighbours dimmed at both edges. A folder's

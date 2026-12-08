@@ -11571,6 +11571,7 @@
 	<variable name="Aeon_AddonTile">
 		<value condition="!String.IsEmpty(ListItem.Art(thumb)) | !String.IsEmpty(ListItem.Art(poster)) | ListItem.IsParentFolder | !ListItem.IsFolder"></value>
 		<value condition="String.StartsWith(ListItem.Icon,DefaultAddon)"></value>
+		<value condition="[String.StartsWith(ListItem.FolderPath,addons://) + String.EndsWith(ListItem.FolderPath,/all)]"></value>
 		<value condition="String.StartsWith(ListItem.FolderPath,addons://recently_updated)">common/aeon_ab_recent.png</value>
 		<value condition="String.StartsWith(ListItem.FolderPath,addons://repos) | String.StartsWith(ListItem.FolderPath,addons://all)">common/aeon_ab_repo.png</value>
 		<value condition="String.StartsWith(ListItem.FolderPath,addons://install)">common/aeon_ab_zip.png</value>

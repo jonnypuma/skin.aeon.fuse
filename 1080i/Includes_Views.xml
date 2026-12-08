@@ -200,12 +200,17 @@
 		<value condition="ListItem.IsParentFolder">$LOCALIZE[31245]</value>
 		<value>$INFO[ListItem.Label]</value>
 	</variable>
+	<variable name="AG_AddonIcon">
+		<value condition="[String.StartsWith(ListItem.FolderPath,addons://) + String.EndsWith(ListItem.FolderPath,/all)]">DefaultAddonsAll.png</value>
+		<value>$INFO[ListItem.Icon]</value>
+	</variable>
 	<variable name="AG_RowIcon">
 		<value condition="ListItem.IsParentFolder">aeon/icons/back.png</value>
 		<value condition="!String.IsEmpty(ListItem.Art(thumb))">$INFO[ListItem.Art(thumb)]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.fart.dbid),ListItem.DBID) + String.IsEqual(Window(Home).Property(aeon.fart.type),ListItem.DBType) + !String.IsEmpty(Window(Home).Property(aeon.fart.thumb))">$INFO[Window(Home).Property(aeon.fart.thumb)]</value>
 		<value condition="!String.IsEmpty(ListItem.Art(poster))">$INFO[ListItem.Art(poster)]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.fart.dbid),ListItem.DBID) + String.IsEqual(Window(Home).Property(aeon.fart.type),ListItem.DBType) + !String.IsEmpty(Window(Home).Property(aeon.fart.poster))">$INFO[Window(Home).Property(aeon.fart.poster)]</value>
+		<value condition="[String.StartsWith(ListItem.FolderPath,addons://) + String.EndsWith(ListItem.FolderPath,/all)]">DefaultAddonsAll.png</value>
 		<value>$INFO[ListItem.Icon]</value>
 	</variable>
 
@@ -230,10 +235,10 @@
 				<control type="image"><left>448</left><top>0</top><width>5</width><height>70</height><texture>common/white.png</texture></control>
 			</control>
 			<!-- the icon: add-ons square, favourites wide; dim unless in focus -->
-			<control type="image"><left>331</left><top>8</top><width>54</width><height>54</height><aspectratio>keep</aspectratio><texture background="true" diffuse="fg/m72x72.png" colordiffuse="99ffffff">$INFO[ListItem.Icon]</texture><visible>!$PARAM[wide] + ![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
-			<control type="image"><left>331</left><top>8</top><width>54</width><height>54</height><aspectratio>keep</aspectratio><texture background="true" diffuse="fg/m72x72.png">$INFO[ListItem.Icon]</texture><visible>!$PARAM[wide] + $PARAM[focused] + Control.HasFocus(50)</visible><animation type="Focus" condition="!Skin.HasSetting(aeon.reducemotion)"><effect type="zoom" start="85" end="100" center="auto" time="220" tween="back" easing="out"/></animation></control>
-			<control type="image"><left>302</left><top>8</top><width>96</width><height>54</height><aspectratio>keep</aspectratio><texture background="true" diffuse="fg/m128x72.png" colordiffuse="99ffffff">$INFO[ListItem.Icon]</texture><visible>$PARAM[wide] + ![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
-			<control type="image"><left>302</left><top>8</top><width>96</width><height>54</height><aspectratio>keep</aspectratio><texture background="true" diffuse="fg/m128x72.png">$INFO[ListItem.Icon]</texture><visible>$PARAM[wide] + $PARAM[focused] + Control.HasFocus(50)</visible><animation type="Focus" condition="!Skin.HasSetting(aeon.reducemotion)"><effect type="zoom" start="88" end="100" center="auto" time="220" tween="back" easing="out"/></animation></control>
+			<control type="image"><left>331</left><top>8</top><width>54</width><height>54</height><aspectratio>keep</aspectratio><texture background="true" diffuse="fg/m72x72.png" colordiffuse="99ffffff">$VAR[AG_AddonIcon]</texture><visible>!$PARAM[wide] + ![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
+			<control type="image"><left>331</left><top>8</top><width>54</width><height>54</height><aspectratio>keep</aspectratio><texture background="true" diffuse="fg/m72x72.png">$VAR[AG_AddonIcon]</texture><visible>!$PARAM[wide] + $PARAM[focused] + Control.HasFocus(50)</visible><animation type="Focus" condition="!Skin.HasSetting(aeon.reducemotion)"><effect type="zoom" start="85" end="100" center="auto" time="220" tween="back" easing="out"/></animation></control>
+			<control type="image"><left>302</left><top>8</top><width>96</width><height>54</height><aspectratio>keep</aspectratio><texture background="true" diffuse="fg/m128x72.png" colordiffuse="99ffffff">$VAR[AG_AddonIcon]</texture><visible>$PARAM[wide] + ![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
+			<control type="image"><left>302</left><top>8</top><width>96</width><height>54</height><aspectratio>keep</aspectratio><texture background="true" diffuse="fg/m128x72.png">$VAR[AG_AddonIcon]</texture><visible>$PARAM[wide] + $PARAM[focused] + Control.HasFocus(50)</visible><animation type="Focus" condition="!Skin.HasSetting(aeon.reducemotion)"><effect type="zoom" start="88" end="100" center="auto" time="220" tween="back" easing="out"/></animation></control>
 			<!-- the name (capitals) with a second line: the summary, else label2; alone in the middle without one -->
 			<control type="group">
 				<visible>!String.IsEmpty(ListItem.AddonSummary) | !String.IsEmpty(ListItem.Label2)</visible>
@@ -472,6 +477,7 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.fart.dbid),ListItem.DBID) + String.IsEqual(Window(Home).Property(aeon.fart.type),ListItem.DBType) + !String.IsEmpty(Window(Home).Property(aeon.fart.thumb))">$INFO[Window(Home).Property(aeon.fart.thumb)]</value>
 		<value condition="!String.IsEmpty(ListItem.Art(fanart))">$INFO[ListItem.Art(fanart)]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.fart.dbid),ListItem.DBID) + String.IsEqual(Window(Home).Property(aeon.fart.type),ListItem.DBType) + !String.IsEmpty(Window(Home).Property(aeon.fart.fanart))">$INFO[Window(Home).Property(aeon.fart.fanart)]</value>
+		<value condition="[String.StartsWith(ListItem.FolderPath,addons://) + String.EndsWith(ListItem.FolderPath,/all)]">DefaultAddonsAll.png</value>
 		<value>$INFO[ListItem.Icon]</value>
 	</variable>
 

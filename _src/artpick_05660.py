@@ -16,6 +16,9 @@ shows the saved picture (Now) beside the one you are on (New), both in the art t
   frames, the focused row's name under / beside NEW, the buttons (OK 413, Cancel 414, New folder 415, Mirror 416) in
   a row at the bottom.
 Writes 1080i/Includes_ArtPick.xml, registers it and switches FileBrowser.xml. Repeatable.
+0.57.1 (the user, 2026-12-08: "choose art modal should warn when the aspect ratio for a chosen artwork is incorrect for
+the artwork type"): the helper (artpickshape.py) measures the focused picture; when its shape is wrong for the type
+the NEW frame's outline turns amber and a strip at the frame's foot says "Wrong shape 16:9 · Expected 2:3".
 Run from the skin folder: python _src/artpick_05660.py"""
 import io
 import os
@@ -53,6 +56,9 @@ NEW_NONE = 'String.IsEmpty(Container(450).ListItem.Icon) | Container(450).ListIt
 NOW_NONE = 'String.IsEmpty(Window(Home).Property(aeon.artnow))'
 FANART = '$INFO[Window(Home).Property(aeon.artfanart)]'
 FLIP = 'Skin.HasSetting(aeon.artflip)'
+BAD = '!String.IsEmpty(Window(Home).Property(aeon.artbad))'
+AMBER = 'ffffb020'
+S_WRONG, S_EXPECTED = 32865, 32866
 
 
 def img(x, y, w, h, tex, col='', aspect='', vis='', bg=False):
@@ -70,9 +76,10 @@ def lab(x, y, w, h, text, font, col, align='left', vis='', scroll=False, wrap=Fa
                '<scroll>true</scroll>' if scroll else '', text, '<visible>%s</visible>' % vis if vis else ''))
 
 
-def frame_line(x, y, w, h, vis=''):
-    """the NEW frame: a 3 px white outline"""
-    c = 'ffffffff'
+def frame_line(x, y, w, h, vis='', c='ffffffff'):
+    """the NEW frame: a 3 px white outline (amber while the picture has the wrong shape, 0.57.1)"""
+    if vis == '' and c == 'ffffffff':
+        return frame_line(x, y, w, h, '!' + BAD) + frame_line(x, y, w, h, BAD, AMBER)
     return (img(x - 3, y - 3, w + 6, 3, 'common/white.png', c, vis=vis) + img(x - 3, y + h, w + 6, 3, 'common/white.png', c, vis=vis) +
             img(x - 3, y, 3, h, 'common/white.png', c, vis=vis) + img(x + w, y, 3, h, 'common/white.png', c, vis=vis))
 
@@ -91,6 +98,21 @@ def picture(x, y, w, h, info, none_vis, shape, mirror=False):
     else:
         o += img(px, py, pw, ph, info, aspect='keep', bg=True)
     o += lab(x, y, w, h, A % S_NONE, 'ui_22', '80ffffff', align='center', vis=none_vis)
+    if mirror:
+        # 0.57.1: the wrong-shape warning across the frame's foot (a picture of the wrong shape leaves a bar there)
+        # one line in the wide frames; two in the narrow ones (poster, disc), where one line would have to scroll
+        wrong = '%s  $INFO[Window(Home).Property(aeon.artshape)]' % (A % S_WRONG)
+        want = '%s  $INFO[Window(Home).Property(aeon.artwant)]' % (A % S_EXPECTED)
+        sh = 40 if w >= 500 else 66
+        o += ('<control type="group"><visible>%s</visible>' % BAD + img(x, y + h - sh, w, sh, 'common/white.png', 'e6000000') +
+              img(x, y + h - sh, w, 2, 'common/white.png', AMBER))
+        if w >= 500:
+            o += lab(x + 12, y + h - sh + 2, w - 24, sh - 2, '[COLOR %s]%s[/COLOR]   ·   %s' % (AMBER, wrong, want),
+                     'small_20', 'ffffffff', align='center')
+        else:
+            o += (lab(x + 12, y + h - sh + 6, w - 24, 28, wrong, 'small_20', AMBER, align='center') +
+                  lab(x + 12, y + h - sh + 32, w - 24, 28, want, 'small_20', 'ffffffff', align='center'))
+        o += '</control>'
     return o
 
 

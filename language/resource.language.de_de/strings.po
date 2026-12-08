@@ -3381,8 +3381,8 @@ msgid "WORDS"
 msgstr "WÖRTER"
 
 msgctxt "#31836"
-msgid "Lines: the current line between its neighbours. Words: the animated lyrics of Estuary MOD V2 (needs that skin installed for its fonts)."
-msgstr "Zeilen: die aktuelle Zeile zwischen ihren Nachbarn. Wörter: der animierte Liedtext von Estuary MOD V2 (braucht diesen Skin installiert für seine Schriften)."
+msgid "Lines: the current line between its neighbours. Words: the lyrics animated word by word."
+msgstr "Zeilen: die aktuelle Zeile zwischen ihren Nachbarn. Wörter: der Liedtext Wort für Wort animiert."
 
 msgctxt "#31837"
 msgid "Off: OK opens the music controls. On: Up / Down pick a line, OK jumps to it; Back lets go of the lines and the lyrics keep running."
@@ -7335,3 +7335,11 @@ msgstr "Belichtung"
 msgctxt "#32864"
 msgid "This folder"
 msgstr "Dieser Ordner"
+
+msgctxt "#32865"
+msgid "Wrong shape"
+msgstr "Falsche Form"
+
+msgctxt "#32866"
+msgid "Expected"
+msgstr "Erwartet"

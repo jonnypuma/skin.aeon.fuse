@@ -3381,8 +3381,8 @@ msgid "WORDS"
 msgstr "단어"
 
 msgctxt "#31836"
-msgid "Lines: the current line between its neighbours. Words: the animated lyrics of Estuary MOD V2 (needs that skin installed for its fonts)."
-msgstr "줄: 현재 줄을 앞뒤 줄 사이에 표시. 단어: Estuary MOD V2의 애니메이션 가사(글꼴 때문에 그 스킨 설치 필요)."
+msgid "Lines: the current line between its neighbours. Words: the lyrics animated word by word."
+msgstr "줄: 현재 줄을 앞뒤 줄 사이에 표시. 단어: 가사를 단어별로 애니메이션 표시."
 
 msgctxt "#31837"
 msgid "Off: OK opens the music controls. On: Up / Down pick a line, OK jumps to it; Back lets go of the lines and the lyrics keep running."
@@ -7335,3 +7335,11 @@ msgstr "노출"
 msgctxt "#32864"
 msgid "This folder"
 msgstr "이 폴더"
+
+msgctxt "#32865"
+msgid "Wrong shape"
+msgstr "잘못된 비율"
+
+msgctxt "#32866"
+msgid "Expected"
+msgstr "예상"

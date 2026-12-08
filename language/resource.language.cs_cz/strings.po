@@ -3381,8 +3381,8 @@ msgid "WORDS"
 msgstr "SLOVA"
 
 msgctxt "#31836"
-msgid "Lines: the current line between its neighbours. Words: the animated lyrics of Estuary MOD V2 (needs that skin installed for its fonts)."
-msgstr "Řádky: aktuální řádek mezi sousedy. Slova: animované texty z Estuary MOD V2 (vyžaduje nainstalovaný tento vzhled kvůli písmům)."
+msgid "Lines: the current line between its neighbours. Words: the lyrics animated word by word."
+msgstr "Řádky: aktuální řádek mezi sousedy. Slova: text animovaný slovo po slově."
 
 msgctxt "#31837"
 msgid "Off: OK opens the music controls. On: Up / Down pick a line, OK jumps to it; Back lets go of the lines and the lyrics keep running."
@@ -7335,3 +7335,11 @@ msgstr "Expozice"
 msgctxt "#32864"
 msgid "This folder"
 msgstr "Tato složka"
+
+msgctxt "#32865"
+msgid "Wrong shape"
+msgstr "Špatný tvar"
+
+msgctxt "#32866"
+msgid "Expected"
+msgstr "Očekáváno"

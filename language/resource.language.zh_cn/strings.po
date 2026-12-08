@@ -3381,8 +3381,8 @@ msgid "WORDS"
 msgstr "逐词"
 
 msgctxt "#31836"
-msgid "Lines: the current line between its neighbours. Words: the animated lyrics of Estuary MOD V2 (needs that skin installed for its fonts)."
-msgstr "行：当前行位于前后行之间。逐词：Estuary MOD V2 的动画歌词（需要安装该皮肤以使用其字体）。"
+msgid "Lines: the current line between its neighbours. Words: the lyrics animated word by word."
+msgstr "行：当前行位于前后行之间。逐词：歌词逐词动画显示。"
 
 msgctxt "#31837"
 msgid "Off: OK opens the music controls. On: Up / Down pick a line, OK jumps to it; Back lets go of the lines and the lyrics keep running."
@@ -7335,3 +7335,11 @@ msgstr "曝光"
 msgctxt "#32864"
 msgid "This folder"
 msgstr "此文件夹"
+
+msgctxt "#32865"
+msgid "Wrong shape"
+msgstr "形状不对"
+
+msgctxt "#32866"
+msgid "Expected"
+msgstr "应为"

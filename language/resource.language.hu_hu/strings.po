@@ -3381,8 +3381,8 @@ msgid "WORDS"
 msgstr "SZAVAK"
 
 msgctxt "#31836"
-msgid "Lines: the current line between its neighbours. Words: the animated lyrics of Estuary MOD V2 (needs that skin installed for its fonts)."
-msgstr "Sorok: az aktuális sor a szomszédai között. Szavak: az Estuary MOD V2 animált dalszövege (a betűtípusai miatt az a felület is telepítve kell legyen)."
+msgid "Lines: the current line between its neighbours. Words: the lyrics animated word by word."
+msgstr "Sorok: az aktuális sor a szomszédai között. Szavak: a dalszöveg szóról szóra animálva."
 
 msgctxt "#31837"
 msgid "Off: OK opens the music controls. On: Up / Down pick a line, OK jumps to it; Back lets go of the lines and the lyrics keep running."
@@ -7335,3 +7335,11 @@ msgstr "Expozíció"
 msgctxt "#32864"
 msgid "This folder"
 msgstr "Ez a mappa"
+
+msgctxt "#32865"
+msgid "Wrong shape"
+msgstr "Rossz alak"
+
+msgctxt "#32866"
+msgid "Expected"
+msgstr "Várt"

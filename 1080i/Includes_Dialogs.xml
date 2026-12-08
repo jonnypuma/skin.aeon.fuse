@@ -640,7 +640,7 @@
 				<right>150</right>
 				<height>dlg_track_row_h</height>
 				<font>ui_22_semibold</font>
-				<textcolor>$VAR[AG_Ink2]</textcolor>
+				<textcolor>$VAR[AG_Ink2]</textcolor><selectedcolor>$VAR[AG_Ink2]</selectedcolor>
 				<label>$INFO[ListItem.Label]</label>
 				<visible>[!ListItem.IsSelected] + [!$PARAM[focused] | !Control.HasFocus($PARAM[list_id])]</visible>
 			</control>
@@ -650,7 +650,7 @@
 				<right>150</right>
 				<height>dlg_track_row_h</height>
 				<font>ui_22_semibold</font>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 				<label>$INFO[ListItem.Label]</label>
 				<visible>[!ListItem.IsSelected] + $PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 			</control>
@@ -660,7 +660,7 @@
 				<right>150</right>
 				<height>dlg_track_row_h</height>
 				<font>ui_22_bold</font>
-				<textcolor>$VAR[AG_Ink]</textcolor>
+				<textcolor>$VAR[AG_Ink]</textcolor><selectedcolor>$VAR[AG_Ink]</selectedcolor>
 				<label>$INFO[ListItem.Label]</label>
 				<visible>[ListItem.IsSelected] + [!$PARAM[focused] | !Control.HasFocus($PARAM[list_id])]</visible>
 			</control>
@@ -670,7 +670,7 @@
 				<right>150</right>
 				<height>dlg_track_row_h</height>
 				<font>ui_22_bold</font>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 				<label>$INFO[ListItem.Label]</label>
 				<visible>[ListItem.IsSelected] + $PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 			</control>
@@ -681,7 +681,7 @@
 				<height>dlg_track_row_h</height>
 				<align>right</align>
 				<font>cap_20</font>
-				<textcolor>$VAR[AG_Ink3]</textcolor>
+				<textcolor>$VAR[AG_Ink3]</textcolor><selectedcolor>$VAR[AG_Ink3]</selectedcolor>
 				<label>$INFO[ListItem.Label2]</label>
 				<visible>[!$PARAM[focused] | !Control.HasFocus($PARAM[list_id])]</visible>
 			</control>
@@ -692,7 +692,7 @@
 				<height>dlg_track_row_h</height>
 				<align>right</align>
 				<font>cap_20</font>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 				<label>$INFO[ListItem.Label2]</label>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 			</control>
@@ -770,7 +770,7 @@
 				<right>198</right>
 				<height>dlg_track_row_h</height>
 				<font>ui_22_semibold</font>
-				<textcolor>$VAR[AG_Ink2]</textcolor>
+				<textcolor>$VAR[AG_Ink2]</textcolor><selectedcolor>$VAR[AG_Ink2]</selectedcolor>
 				<label>$INFO[ListItem.Label]</label>
 				<visible>[!ListItem.IsSelected] + [!$PARAM[focused] | !Control.HasFocus($PARAM[list_id])]</visible>
 			</control>
@@ -780,7 +780,7 @@
 				<right>198</right>
 				<height>dlg_track_row_h</height>
 				<font>ui_22_semibold</font>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 				<label>$INFO[ListItem.Label]</label>
 				<visible>[!ListItem.IsSelected] + $PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 			</control>
@@ -790,7 +790,7 @@
 				<right>198</right>
 				<height>dlg_track_row_h</height>
 				<font>ui_22_bold</font>
-				<textcolor>$VAR[AG_Ink]</textcolor>
+				<textcolor>$VAR[AG_Ink]</textcolor><selectedcolor>$VAR[AG_Ink]</selectedcolor>
 				<label>$INFO[ListItem.Label]</label>
 				<visible>[ListItem.IsSelected] + [!$PARAM[focused] | !Control.HasFocus($PARAM[list_id])]</visible>
 			</control>
@@ -800,7 +800,7 @@
 				<right>198</right>
 				<height>dlg_track_row_h</height>
 				<font>ui_22_bold</font>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 				<label>$INFO[ListItem.Label]</label>
 				<visible>[ListItem.IsSelected] + $PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 			</control>
@@ -811,7 +811,7 @@
 				<height>dlg_track_row_h</height>
 				<align>right</align>
 				<font>cap_20</font>
-				<textcolor>$VAR[AG_Ink3]</textcolor>
+				<textcolor>$VAR[AG_Ink3]</textcolor><selectedcolor>$VAR[AG_Ink3]</selectedcolor>
 				<label>$INFO[ListItem.Label2]</label>
 				<visible>[!$PARAM[focused] | !Control.HasFocus($PARAM[list_id])]</visible>
 			</control>
@@ -822,7 +822,7 @@
 				<height>dlg_track_row_h</height>
 				<align>right</align>
 				<font>cap_20</font>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 				<label>$INFO[ListItem.Label2]</label>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 			</control>
@@ -1295,7 +1295,7 @@
 				<width>1000</width>
 				<height>24</height>
 				<font>cap_20</font>
-				<textcolor>$VAR[AG_Ink2]</textcolor>
+				<textcolor>$VAR[AG_Ink2]</textcolor><selectedcolor>$VAR[AG_Ink2]</selectedcolor>
 				<label>$VAR[Dlg_PlayState]</label>
 			</control>
 			<control type="label">
@@ -1304,7 +1304,7 @@
 				<width>1000</width>
 				<height>60</height>
 				<font>hd_font45_title</font>
-				<textcolor>$VAR[AG_Ink]</textcolor>
+				<textcolor>$VAR[AG_Ink]</textcolor><selectedcolor>$VAR[AG_Ink]</selectedcolor>
 				<label>$VAR[Dlg_PlayTitle]</label>
 			</control>
 		</control>
@@ -1318,7 +1318,7 @@
 				<top>dlg_panel_top</top>
 				<height>20</height>
 				<font>cap_20</font>
-				<textcolor>$VAR[AG_Accent]</textcolor>
+				<textcolor>$VAR[AG_Accent]</textcolor><selectedcolor>$VAR[AG_Accent]</selectedcolor>
 				<label>$VAR[Dlg_SelectKicker]</label>
 			</control>
 			<control type="label" id="1">
@@ -1370,7 +1370,7 @@
 				<height>dlg_track_row_h</height>
 				<textoffsetx>56</textoffsetx>
 				<font>cap_20</font>
-				<textcolor>$VAR[AG_Ink3]</textcolor>
+				<textcolor>$VAR[AG_Ink3]</textcolor><selectedcolor>$VAR[AG_Ink3]</selectedcolor>
 				<label>$LOCALIZE[31226]</label>
 				<visible>[Control.IsVisible(3) + Integer.IsEqual(Container(3).NumItems,0)] | [Control.IsVisible(6) + Integer.IsEqual(Container(6).NumItems,0)]</visible>
 			</control>

@@ -3382,7 +3382,7 @@ msgid "WORDS"
 msgstr ""
 
 msgctxt "#31836"
-msgid "Lines: the current line between its neighbours. Words: the animated lyrics of Estuary MOD V2 (needs that skin installed for its fonts)."
+msgid "Lines: the current line between its neighbours. Words: the lyrics animated word by word."
 msgstr ""
 
 msgctxt "#31837"
@@ -7335,4 +7335,12 @@ msgstr ""
 
 msgctxt "#32864"
 msgid "This folder"
+msgstr ""
+
+msgctxt "#32865"
+msgid "Wrong shape"
+msgstr ""
+
+msgctxt "#32866"
+msgid "Expected"
 msgstr ""

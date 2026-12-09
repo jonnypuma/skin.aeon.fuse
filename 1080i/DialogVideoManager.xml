@@ -14,6 +14,7 @@
 	<onload>SetProperty(aeon.vm.logo,$ESCINFO[ListItem.Art(clearlogo)],home)</onload>
 	<onunload>ClearProperty(aeon.vm.fanart,home)</onunload>
 	<onunload>ClearProperty(aeon.vm.logo,home)</onunload>
+	<onunload>ClearProperty(aeon.vm.down,home)</onunload><!-- 0.58.1 Down from the list (vidmgrnav_0581.py) -->
 	<include>Anim_DialogOpenClose</include>
 	<controls>
 		<include condition="!$EXP[Aeon_VGlass]">VidMgr_PageAeon</include><!-- 0.56.59 vidmgr -->

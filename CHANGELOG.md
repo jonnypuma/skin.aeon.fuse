@@ -1,5 +1,24 @@
 # Aeon Fuse changelog
 
+## 0.58.1
+- Fused Glass style (Fusion): every focus (buttons, list rows, dialog button rows, versions manager, keyboard,
+  number pad, menus, letter jump, guide) is now frosted glass with the white left edge (option G of
+  mockups/fusion-focus) instead of the faint dark fill, so the focused item is easy to find, also in rows of
+  buttons and on the Video and Music info pages. New texture `fg/fgs_bar_fr.png`. Generator
+  `_src/fgsfocus_0581.py` (run again after any generator that writes Fusion controls).
+- Versions manager (Manage versions / extras from the information page), all four styles: the buttons can be
+  reached again. Two Kodi traps: (1) each button sits in its own group inside the row (grouplist 101), and a
+  grouplist does not link buttons nested in child groups, so Left / Right on Play went nowhere; every button now has
+  its own Left / Right and carries its group's visibility, so hidden buttons are passed over. (2) Kodi's dialog
+  code puts the focus back on the versions list after every Up / Down on it, so Down to the row never stuck; Down
+  now sets a flag and the list's onfocus finishes the move (`_src/vidmgrnav_0581.py`). Tested on the box (Fused
+  Glass style): Down reaches Play, Right walks Add version, Choose art, Choose type, Up goes back to the cards.
+- Version picker on the poster (Left from a film with versions, Fused and Aeon themes): under the version name each
+  version shows its resolution and source, e.g. "4K · WEB-DL" and "1080p · BluRay Remux" for two versions both
+  called "Standard Edition". The resolution is Kodi's own; the source comes from the file name (Remux, WEB-DL,
+  WEBRip, BluRay, BDRip, HDTV, DVD ...). Chevrons above and below the poster show when Up / Down lead to another
+  version (or set film). `_src/versionline_0581.py`; run it again after a generator rewrites panel 5101.
+
 ## 0.58.0
 - List view (Fused Glass themes): the last rows of a big library list show their chips (resolution, HDR, audio
   codec and channels, aspect) at once. Kodi fills a list's details from the top, about 7.5 ms a film from a MySQL

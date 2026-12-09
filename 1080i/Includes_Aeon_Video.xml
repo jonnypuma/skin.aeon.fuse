@@ -13,6 +13,31 @@
 	Library panel (1160) stays reachable with Left when there is no left pane to enter.
 -->
 <includes>
+	<variable name="Aeon_VerSrc"><!-- verline_0581 -->
+		<value condition="[String.Contains(ListItem.FileName,remux)] + [String.Contains(ListItem.FileName,bluray) | String.Contains(ListItem.FileName,blu-ray) | String.Contains(ListItem.FileName,bdremux) | String.Contains(ListItem.FileName,uhd)]">BluRay Remux</value>
+		<value condition="[String.Contains(ListItem.FileName,remux)] + [String.Contains(ListItem.FileName,dvd)]">DVD Remux</value>
+		<value condition="String.Contains(ListItem.FileName,remux)">Remux</value>
+		<value condition="String.Contains(ListItem.FileName,web-dl) | String.Contains(ListItem.FileName,webdl) | String.Contains(ListItem.FileName,web.dl) | String.Contains(ListItem.FileName,web dl)">WEB-DL</value>
+		<value condition="String.Contains(ListItem.FileName,webrip) | String.Contains(ListItem.FileName,web-rip) | String.Contains(ListItem.FileName,web.rip)">WEBRip</value>
+		<value condition="String.Contains(ListItem.FileName,bdrip)">BDRip</value>
+		<value condition="String.Contains(ListItem.FileName,brrip)">BRRip</value>
+		<value condition="String.Contains(ListItem.FileName,bluray) | String.Contains(ListItem.FileName,blu-ray) | String.Contains(ListItem.FileName,bdmv)">BluRay</value>
+		<value condition="String.Contains(ListItem.FileName,hdtv)">HDTV</value>
+		<value condition="String.Contains(ListItem.FileName,dvdrip)">DVDRip</value>
+		<value condition="String.Contains(ListItem.FileName,hdrip)">HDRip</value>
+		<value condition="String.Contains(ListItem.FileName,.web.) | String.Contains(ListItem.FileName,-web.) | String.Contains(ListItem.FileName,.web-)">WEB</value>
+		<value condition="String.Contains(ListItem.FileName,dvd)">DVD</value>
+	</variable>
+	<variable name="Aeon_VerRes"><!-- verline_0581 -->
+		<value condition="String.IsEqual(ListItem.VideoResolution,4K) | String.IsEqual(ListItem.VideoResolution,8K)">$INFO[ListItem.VideoResolution]</value>
+		<value>$INFO[ListItem.VideoResolution,,p]</value>
+	</variable>
+	<expression name="Aeon_VerHasSrc">[[String.Contains(ListItem.FileName,remux)] + [String.Contains(ListItem.FileName,bluray) | String.Contains(ListItem.FileName,blu-ray) | String.Contains(ListItem.FileName,bdremux) | String.Contains(ListItem.FileName,uhd)]] | [[String.Contains(ListItem.FileName,remux)] + [String.Contains(ListItem.FileName,dvd)]] | [String.Contains(ListItem.FileName,remux)] | [String.Contains(ListItem.FileName,web-dl) | String.Contains(ListItem.FileName,webdl) | String.Contains(ListItem.FileName,web.dl) | String.Contains(ListItem.FileName,web dl)] | [String.Contains(ListItem.FileName,webrip) | String.Contains(ListItem.FileName,web-rip) | String.Contains(ListItem.FileName,web.rip)] | [String.Contains(ListItem.FileName,bdrip)] | [String.Contains(ListItem.FileName,brrip)] | [String.Contains(ListItem.FileName,bluray) | String.Contains(ListItem.FileName,blu-ray) | String.Contains(ListItem.FileName,bdmv)] | [String.Contains(ListItem.FileName,hdtv)] | [String.Contains(ListItem.FileName,dvdrip)] | [String.Contains(ListItem.FileName,hdrip)] | [String.Contains(ListItem.FileName,.web.) | String.Contains(ListItem.FileName,-web.) | String.Contains(ListItem.FileName,.web-)] | [String.Contains(ListItem.FileName,dvd)]<!-- verline_0581 --></expression>
+	<variable name="Aeon_VerLine"><!-- verline_0581 -->
+		<value condition="!String.IsEmpty(ListItem.VideoResolution) + $EXP[Aeon_VerHasSrc]">$VAR[Aeon_VerRes]  ·  $VAR[Aeon_VerSrc]</value>
+		<value condition="!String.IsEmpty(ListItem.VideoResolution)">$VAR[Aeon_VerRes]</value>
+		<value>$VAR[Aeon_VerSrc]</value>
+	</variable>
 	<constant name="aeon_list_x">727</constant>
 	<constant name="aeon_list_w">1093</constant>
 	<constant name="aeon_row_h">108</constant>
@@ -681,11 +706,11 @@
 						<control type="group"><left>0</left><top>0</top><width>727</width><height>1080</height><include>Aeon_ProgressLine_L</include></control>
 						<control type="image"><left>0</left><top>0</top><width>727</width><height>1080</height><texture colordiffuse="99000000">common/white.png</texture></control>
 						<control type="textbox"><left>20</left><top>330</top><width>687</width><height>210</height><align>center</align><aligny>bottom</aligny><font>lb_display_60</font><textcolor>ffffffff</textcolor><selectedcolor>ffffffff</selectedcolor><label>[UPPERCASE]$INFO[ListItem.Title][/UPPERCASE]</label></control>
-						<control type="label"><left>20</left><top>560</top><width>687</width><height>50</height><align>center</align><font>lb_ui_28_bold</font><textcolor>99ffffff</textcolor><selectedcolor>99ffffff</selectedcolor><label>[UPPERCASE]$INFO[ListItem.VideoVersionName][/UPPERCASE]</label></control>
+						<control type="label"><left>20</left><top>560</top><width>687</width><height>50</height><align>center</align><font>lb_ui_28_bold</font><textcolor>99ffffff</textcolor><selectedcolor>99ffffff</selectedcolor><label>[UPPERCASE]$INFO[ListItem.VideoVersionName][/UPPERCASE]</label></control><control type="label"><!-- verline_0581 --><left>20</left><top>606</top><width>687</width><height>36</height><align>center</align><aligny>center</aligny><font>lb_small_20_bold</font><textcolor>e6ffffff</textcolor><selectedcolor>e6ffffff</selectedcolor><label>$VAR[Aeon_VerLine]</label><visible>$EXP[Aeon_C_Version]</visible></control>
 						<control type="image"><left>323</left><top>650</top><width>80</width><height>80</height><texture colordiffuse="ccffffff">aeon/ring_circle.png</texture></control>
 						<control type="image"><left>349</left><top>676</top><width>32</width><height>32</height><texture colordiffuse="ffffffff">aeon/icons/play.png</texture></control>
 						<control type="label"><left>0</left><top>890</top><width>727</width><height>40</height><align>center</align><font>lb_small_20_bold</font><textcolor>ccffffff</textcolor><selectedcolor>ccffffff</selectedcolor><label>$VAR[Aeon_TileMeta]</label></control>
-				</focusedlayout>
+				<control type="image"><!-- verline_0581 --><left>343</left><top>266</top><width>40</width><height>40</height><aspectratio>keep</aspectratio><texture colordiffuse="bfffffff">aeon/icons/chevron_up.png</texture><animation effect="slide" start="0,0" end="0,-8" time="900" tween="sine" easing="inout" loop="true" reversible="false" condition="!Skin.HasSetting(aeon.reducemotion)">Conditional</animation><visible>Integer.IsGreater(Container(5101).CurrentItem,1)</visible></control><control type="image"><!-- verline_0581 --><left>343</left><top>948</top><width>40</width><height>40</height><aspectratio>keep</aspectratio><texture colordiffuse="bfffffff">aeon/icons/chevron_down.png</texture><animation effect="slide" start="0,0" end="0,8" time="900" tween="sine" easing="inout" loop="true" reversible="false" condition="!Skin.HasSetting(aeon.reducemotion)">Conditional</animation><visible>Integer.IsLess(Container(5101).CurrentItem,Container(5101).NumItems)</visible></control></focusedlayout>
 			</control>
 			<control type="panel" id="5104">
 				<left>0</left>

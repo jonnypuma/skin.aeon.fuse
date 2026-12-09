@@ -1,5 +1,29 @@
 # Aeon Fuse changelog
 
+## 0.58.2
+- Loading placeholders (shimmer): while a Home row's pictures load after Down, and in every library view while art
+  loads, each tile shows a soft card with a light band sweeping across it instead of a spinner or an empty gap
+  (`_src/shimmer_0582.py` for Home and the Planner, `_src/shimmer_views_0582.py` for 156 art images in the views).
+  Home placeholders only show after Down (the row's own loading is unchanged). A card whose item has none of its art
+  stops shimmering; fanart cards (Cards, Landscape / Wide walls, banners, episode and playlist cards) say "Artwork
+  unavailable" (32925, all languages). No band with Reduce motion.
+- Spotlight on the focused tile (Fused Glass artwork views: walls, Cards, Showcase, Flix, coverflows, Circles): the
+  tile lifts 6 px with an even soft gold glow all round (`media/common/spot_glow.png`, `_src/spotlight_0582.py`).
+  Lists grow to give the glow room; grids keep their size and draw the glow outside, per row and column, so no
+  cut-off rows show. New row Skin settings > library views > Dim the other tiles (9893, `aeon.dimrest`, off;
+  `_src/dimrest_0582.py`).
+- Page build (Fused Glass library views): when a library window opens, after a 0.7 s hold the pieces build in over
+  0.9 s: left panels slide in from the left, tiles rise, right panels slide in from the right, the info card rises
+  last (`_src/pagebuild_0582.py`). The animations sit on wrapper groups: a delayed animation on the list itself left
+  the window without focus. None with Reduce motion.
+- Press feedback: 944 buttons shrink and spring back on OK (`_src/press_0582.py`, timer `aeonpress`); Home Power
+  buttons (93421-93428) grow on focus (`_src/powergrow_0582.py`).
+- Showcase (Fused): side posters at 90 % in a 232 px cell and the list ends before the A-Z rail, so three whole
+  posters show on each side; the wrap-over stand-ins left of the focus follow (`_src/showcase_0582.py`).
+- TV show and season information pages (Fused Glass style) no longer show the video / audio / subtitles / file table;
+  films, episodes and music videos keep it.
+- Generator order: shimmer_views -> spotlight -> showcase -> spotlight -> pagebuild -> press.
+
 ## 0.58.1
 - Fused Glass style (Fusion): every focus (buttons, list rows, dialog button rows, versions manager, keyboard,
   number pad, menus, letter jump, guide) is now frosted glass with the white left edge (option G of

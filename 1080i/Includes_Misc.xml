@@ -1659,12 +1659,12 @@
 					<textoffsetx>16</textoffsetx>
 					<texturefocus border="10" colordiffuse="$VAR[AG_FocusFill]">common/rect_square.png</texturefocus>
 					<texturenofocus border="10" colordiffuse="$VAR[AG_Line2]">common/rect_outline_1.png</texturenofocus>
-					<onclick>ActivateWindow(pvrsettings)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9099,home)</onclick><onclick>ActivateWindow(pvrsettings)</onclick>
 					<onup>9001</onup>
 					<ondown>noop</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9099) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			</control>
 		</definition>
 	</include>
@@ -2162,8 +2162,8 @@
 					<ondown>7</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-					<onclick>ActivateWindow(GamePorts)</onclick>
-				</control>
+					<!--press--><onclick>SetProperty(aeon.press,3,home)</onclick><onclick>ActivateWindow(GamePorts)</onclick>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),3) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="gamecontrollerlist" id="4">
 					<description>Active port list (12 controllers + disconnected indicator)</description>
 					<right>0</right>
@@ -3395,7 +3395,7 @@
 </focusedlayout></control>
 <control type="image"><left>360</left><top>744</top><width>1200</width><height>72</height><texture colordiffuse="x_deep">common/white.png</texture></control>
 <control type="label"><left>392</left><top>744</top><width>876</width><height>72</height><align>left</align><aligny>center</aligny><font>ui_22</font><textcolor>a0ffffff</textcolor><label>$INFO[Container(52).ListItem.Label2,$LOCALIZE[31881]  ,]</label></control>
-<control type="button" id="20"><description>Power menu</description><left>1300</left><top>744</top><width>260</width><height>72</height><label>[UPPERCASE]$LOCALIZE[31022][/UPPERCASE]</label><font>cap_20</font><align>center</align><aligny>center</aligny><textcolor>f0ffffff</textcolor><focusedcolor>aeon_onbar</focusedcolor><texturefocus colordiffuse="aeon_white">common/white.png</texturefocus><texturenofocus colordiffuse="x_raised">common/white.png</texturenofocus><onclick>ActivateWindow(ShutdownMenu)</onclick><onup>52</onup><ondown>noop</ondown><onleft>noop</onleft><onright>noop</onright></control>
+<control type="button" id="20"><description>Power menu</description><left>1300</left><top>744</top><width>260</width><height>72</height><label>[UPPERCASE]$LOCALIZE[31022][/UPPERCASE]</label><font>cap_20</font><align>center</align><aligny>center</aligny><textcolor>f0ffffff</textcolor><focusedcolor>aeon_onbar</focusedcolor><texturefocus colordiffuse="aeon_white">common/white.png</texturefocus><texturenofocus colordiffuse="x_raised">common/white.png</texturenofocus><!--press--><onclick>SetProperty(aeon.press,20,home)</onclick><onclick>ActivateWindow(ShutdownMenu)</onclick><onup>52</onup><ondown>noop</ondown><onleft>noop</onleft><onright>noop</onright><!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),20) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 	</include>
 	<!-- 0.56.59 subsui: Find subtitles' header card ink (white on Aeon's palette box) and the service cells -->
 	<variable name="Subs_Ink"><value condition="!$EXP[Aeon_VGlass]">ffffffff</value><value>$VAR[AG_Ink]</value></variable>

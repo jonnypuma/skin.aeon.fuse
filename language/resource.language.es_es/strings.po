@@ -7567,3 +7567,15 @@ msgstr "Kodi los muestra después de los suyos, en este orden (pueden seguir ele
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Necesita Radarr o Sonarr"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "Atenuar los demás mosaicos"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Vistas de imágenes (muros, Flix, tarjetas): todos los mosaicos menos el seleccionado se atenúan, como un foco."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Imagen no disponible"

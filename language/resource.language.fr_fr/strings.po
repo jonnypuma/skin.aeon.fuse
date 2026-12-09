@@ -7567,3 +7567,15 @@ msgstr "Kodi les affiche après ses propres éléments, dans cet ordre (les él�
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Nécessite Radarr ou Sonarr"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "Assombrir les autres vignettes"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Vues d'images (murs, Flix, cartes) : toutes les vignettes sauf celle choisie s'assombrissent, comme sous un projecteur."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Image indisponible"

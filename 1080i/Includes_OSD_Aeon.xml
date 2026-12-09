@@ -762,7 +762,7 @@
 						<label></label>
 						<texturefocus border="32,0,32,0" colordiffuse="$VAR[AG_Accent]">aeon/pill_64.png</texturefocus>
 						<texturenofocus border="32,0,32,0" colordiffuse="$VAR[AGOSD_SleepRest]">aeon/pill_64.png</texturenofocus>
-						<onclick condition="String.IsEmpty(Window(Home).Property(aeon.sleepafter))">SetProperty(aeon.sleepafter,1,home)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,70060,home)</onclick><onclick condition="String.IsEmpty(Window(Home).Property(aeon.sleepafter))">SetProperty(aeon.sleepafter,1,home)</onclick>
 						<onclick condition="!String.IsEmpty(Window(Home).Property(aeon.sleepafter))">CancelAlarm(aeonsleep,silent)</onclick>
 						<onclick condition="!String.IsEmpty(Window(Home).Property(aeon.sleepafter))">ClearProperty(aeon.sleepafter,home)</onclick>
 						<onleft>70051</onleft>
@@ -770,7 +770,7 @@
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),70060) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image">
 						<left>26</left>
 						<top>20</top>

@@ -674,12 +674,12 @@
 			<texturefocus></texturefocus><texturenofocus></texturenofocus>
 			<onleft>Action(StepBack)</onleft>
 			<onright>Action(StepForward)</onright>
-			<onclick>PlayerControl(Play)</onclick>
+			<!--press--><onclick>SetProperty(aeon.press,87,home)</onclick><onclick>PlayerControl(Play)</onclick>
 			<onup condition="$EXP[FG_SkipAsk]">SetFocus(88)</onup>
 			<onup condition="!$EXP[FG_SkipAsk]">Action(Info,fullscreenvideo)</onup>
 			<ondown>602</ondown>
 			<visible>Player.SeekEnabled</visible>
-		</control>
+		<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),87) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 
 		<!-- Fused Glass (0.39.0): the skip button on the card while Skippy asks about a segment (the skip dialog itself
 		     closes when the OSD opens). Tab: on the card's top edge, right-aligned with the content (1504..1860, 712..776);
@@ -725,12 +725,12 @@
 				<left>1460</left><top>664</top><width>424</width><height>112</height>
 				<label></label>
 				<texturefocus /><texturenofocus />
-				<onclick>RunScript(service.skippy,skip_current)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,88,home)</onclick><onclick>RunScript(service.skippy,skip_current)</onclick>
 				<onup>noop</onup>
 				<ondown>87</ondown>
 				<onleft>noop</onleft>
 				<onright>noop</onright>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),88) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		</control>
 		<!-- Skippy (Skin settings > Behaviour): between the times, the segment playing and the time left, or the next one
 		     (also inside a "Main" segment: the sidecar's mark for the episode itself, between intro and credits) -->

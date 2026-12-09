@@ -22,7 +22,7 @@
 			<include condition="$EXP[FGS]">FGS_TextViewer3</include><!-- 0.56.53 fgstextviewer -->
 		</control>
 		<!-- 0.56.56 splashtv: the guard while the viewer is held: OK or Back ends the splash -->
-		<control type="button" id="9990"><left>0</left><top>0</top><width>1</width><height>1</height><label></label><texturefocus></texturefocus><texturenofocus></texturenofocus><onup>noop</onup><ondown>noop</ondown><onleft>noop</onleft><onright>noop</onright><onclick>ClearProperty(aeon.splash,home)</onclick><onclick>SetFocus(1000)</onclick><onback>ClearProperty(aeon.splash,home)</onback><onback>SetFocus(1000)</onback></control>
+		<control type="button" id="9990"><left>0</left><top>0</top><width>1</width><height>1</height><label></label><texturefocus></texturefocus><texturenofocus></texturenofocus><onup>noop</onup><ondown>noop</ondown><onleft>noop</onleft><onright>noop</onright><!--press--><onclick>SetProperty(aeon.press,9990,home)</onclick><onclick>ClearProperty(aeon.splash,home)</onclick><onclick>SetFocus(1000)</onclick><onback>ClearProperty(aeon.splash,home)</onback><onback>SetFocus(1000)</onback><!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9990) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		<!-- 0.56.56 splashtv: the note on the splash: the viewer's heading, "waits until loading is done" -->
 		<control type="group">
 			<visible>$EXP[Aeon_SplHold]</visible>

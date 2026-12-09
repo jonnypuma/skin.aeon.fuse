@@ -7567,3 +7567,15 @@ msgstr "Kodi показывает их после своих пунктов в �
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Нужен Radarr или Sonarr"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "Затемнять остальные плитки"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Виды с обложками (стены, Flix, карточки): все плитки, кроме выбранной, затемняются, как под прожектором."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Изображение недоступно"

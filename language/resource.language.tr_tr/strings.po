@@ -7567,3 +7567,15 @@ msgstr "Kodi bunları kendi öğelerinden sonra bu sırayla gösterir (diğer ek
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Radarr ya da Sonarr gerekir"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "Diğer kutucukları karart"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Görsel görünümler (duvarlar, Flix, kartlar): seçili olan dışındaki tüm kutucuklar spot ışığı gibi kararır."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Görsel yok"

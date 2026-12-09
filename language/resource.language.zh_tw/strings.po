@@ -7567,3 +7567,15 @@ msgstr "Kodi 依此順序將它們顯示在自己的項目之後（其他附加�
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "需要 Radarr 或 Sonarr"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "調暗其他圖塊"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "圖片檢視（牆、Flix、卡片）：除選取項目外的所有圖塊都會變暗，像聚光燈一樣。"
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "暫無圖片"

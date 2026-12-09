@@ -58,14 +58,14 @@
 				<left>0</left><top>0</top><width>420</width><height>96</height>
 				<label></label>
 				<include>FG_SkipBtnTex</include>
-				<onclick>RunScript(service.skippy,skip_current)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,10,home)</onclick><onclick>RunScript(service.skippy,skip_current)</onclick>
 				<onback>SetProperty(aeon.skippy.hidden,$INFO[Window(Home).Property(Skippy.Segment.Start)],home)</onback>
 				<onback>SetProperty(aeon.skippy.hidfile,$INFO[Player.FilenameAndPath],home)</onback>
 				<onleft>PlayerControl(SmallSkipBackward)</onleft>
 				<onright>PlayerControl(SmallSkipForward)</onright>
 				<onup>ActivateWindow(videoosd)</onup>
 				<ondown>ActivateWindow(videoosd)</ondown>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),10) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="image">
 				<left>28</left><top>28</top><width>40</width><height>40</height>
 				<texture colordiffuse="aeon_onbar">aeon/icons/next.png</texture>

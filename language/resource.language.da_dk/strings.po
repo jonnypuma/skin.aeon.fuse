@@ -7567,3 +7567,15 @@ msgstr "Kodi viser dem efter sine egne elementer, i denne rækkefølge (elemente
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Kræver Radarr eller Sonarr"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "Dæmp de andre felter"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Billedvisninger (vægge, Flix, kort): alle felter undtagen det valgte dæmpes som i et spotlys."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Billede ikke tilgængeligt"

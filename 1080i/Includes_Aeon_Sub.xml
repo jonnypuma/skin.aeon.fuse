@@ -991,8 +991,8 @@
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,movies)">SetProperty(aeon.subsel.movies,1,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,tv)">SetProperty(aeon.subsel.tv,1,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,music)">SetProperty(aeon.subsel.music,1,home)</onfocus>
-					<onclick>$VAR[Aeon_SubAct1]</onclick>
-				</control>
+					<!--press--><onclick>SetProperty(aeon.press,9331,home)</onclick><onclick>$VAR[Aeon_SubAct1]</onclick>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9331) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="label">
 					<left>30</left>
 					<width>570</width>
@@ -1046,8 +1046,8 @@
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,movies)">SetProperty(aeon.subsel.movies,2,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,tv)">SetProperty(aeon.subsel.tv,2,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,music)">SetProperty(aeon.subsel.music,2,home)</onfocus>
-					<onclick>$VAR[Aeon_SubAct2]</onclick>
-				</control>
+					<!--press--><onclick>SetProperty(aeon.press,9332,home)</onclick><onclick>$VAR[Aeon_SubAct2]</onclick>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9332) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="label">
 					<left>30</left>
 					<width>570</width>
@@ -1101,8 +1101,8 @@
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,movies)">SetProperty(aeon.subsel.movies,3,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,tv)">SetProperty(aeon.subsel.tv,3,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,music)">SetProperty(aeon.subsel.music,3,home)</onfocus>
-					<onclick>$VAR[Aeon_SubAct3]</onclick>
-				</control>
+					<!--press--><onclick>SetProperty(aeon.press,9333,home)</onclick><onclick>$VAR[Aeon_SubAct3]</onclick>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9333) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="label">
 					<left>30</left>
 					<width>570</width>
@@ -1156,8 +1156,8 @@
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,movies)">SetProperty(aeon.subsel.movies,4,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,tv)">SetProperty(aeon.subsel.tv,4,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,music)">SetProperty(aeon.subsel.music,4,home)</onfocus>
-					<onclick>$VAR[Aeon_SubAct4]</onclick>
-				</control>
+					<!--press--><onclick>SetProperty(aeon.press,9334,home)</onclick><onclick>$VAR[Aeon_SubAct4]</onclick>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9334) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="label">
 					<left>30</left>
 					<width>570</width>
@@ -1211,8 +1211,8 @@
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,movies)">SetProperty(aeon.subsel.movies,5,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,tv)">SetProperty(aeon.subsel.tv,5,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,music)">SetProperty(aeon.subsel.music,5,home)</onfocus>
-					<onclick>$VAR[Aeon_SubAct5]</onclick>
-				</control>
+					<!--press--><onclick>SetProperty(aeon.press,9335,home)</onclick><onclick>$VAR[Aeon_SubAct5]</onclick>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9335) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="label">
 					<left>30</left>
 					<width>570</width>
@@ -1265,8 +1265,8 @@
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,movies)">SetProperty(aeon.subsel.movies,6,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,tv)">SetProperty(aeon.subsel.tv,6,home)</onfocus>
 				<onfocus condition="String.IsEqual(Container(9000).ListItem.Label2,music)">SetProperty(aeon.subsel.music,6,home)</onfocus>
-					<onclick>$VAR[Aeon_SubAct6]</onclick>
-				</control>
+					<!--press--><onclick>SetProperty(aeon.press,9336,home)</onclick><onclick>$VAR[Aeon_SubAct6]</onclick>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9336) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="label">
 					<left>30</left>
 					<width>570</width>
@@ -2640,7 +2640,7 @@
 				<effect type="fade" start="0" end="100" time="300"/>
 			</animation>
 				<itemlayout width="214" height="340">
-					<control type="image">
+					<!--shv--><control type="group"><left>5</left><top>5</top><control type="image"><width>190</width><height>285</height><texture colordiffuse="1cffffff">common/white.png</texture></control><control type="image"><left>0</left><top>0</top><width>95</width><height>285</height><texture colordiffuse="2effffff">common/shimmer_band.png</texture><visible>!Skin.HasSetting(aeon.reducemotion) + !$EXP[SHV_Miss_15]</visible><animation type="Conditional" condition="true" loop="true" reversible="false"><effect type="slide" start="0,0" end="95,0" time="423"/><effect type="fade" start="0" end="100" time="70"/><effect type="fade" start="100" end="0" time="70" delay="353"/><effect type="fade" start="100" end="0" time="450" delay="423"/></animation></control></control><!--/shv--><control type="image">
 						<left>5</left>
 						<top>5</top>
 						<width>190</width>
@@ -2665,7 +2665,7 @@
 						<texture colordiffuse="aeon_white">common/white.png</texture>
 						<visible>Control.HasFocus(9351)</visible>
 					</control>
-					<control type="image">
+					<!--shv--><control type="group"><left>5</left><top>5</top><control type="image"><width>190</width><height>285</height><texture colordiffuse="1cffffff">common/white.png</texture></control><control type="image"><left>0</left><top>0</top><width>95</width><height>285</height><texture colordiffuse="2effffff">common/shimmer_band.png</texture><visible>!Skin.HasSetting(aeon.reducemotion) + !$EXP[SHV_Miss_15]</visible><animation type="Conditional" condition="true" loop="true" reversible="false"><effect type="slide" start="0,0" end="95,0" time="423"/><effect type="fade" start="0" end="100" time="70"/><effect type="fade" start="100" end="0" time="70" delay="353"/><effect type="fade" start="100" end="0" time="450" delay="423"/></animation></control></control><!--/shv--><control type="image">
 						<left>5</left>
 						<top>5</top>
 						<width>190</width>
@@ -2713,7 +2713,7 @@
 				<effect type="fade" start="0" end="100" time="300"/>
 			</animation>
 				<itemlayout width="214" height="340">
-					<control type="image">
+					<!--shv--><control type="group"><left>5</left><top>5</top><control type="image"><width>190</width><height>285</height><texture colordiffuse="1cffffff">common/white.png</texture></control><control type="image"><left>0</left><top>0</top><width>95</width><height>285</height><texture colordiffuse="2effffff">common/shimmer_band.png</texture><visible>!Skin.HasSetting(aeon.reducemotion) + !$EXP[SHV_Miss_15]</visible><animation type="Conditional" condition="true" loop="true" reversible="false"><effect type="slide" start="0,0" end="95,0" time="423"/><effect type="fade" start="0" end="100" time="70"/><effect type="fade" start="100" end="0" time="70" delay="353"/><effect type="fade" start="100" end="0" time="450" delay="423"/></animation></control></control><!--/shv--><control type="image">
 						<left>5</left>
 						<top>5</top>
 						<width>190</width>
@@ -2738,7 +2738,7 @@
 						<texture colordiffuse="aeon_white">common/white.png</texture>
 						<visible>Control.HasFocus(9352)</visible>
 					</control>
-					<control type="image">
+					<!--shv--><control type="group"><left>5</left><top>5</top><control type="image"><width>190</width><height>285</height><texture colordiffuse="1cffffff">common/white.png</texture></control><control type="image"><left>0</left><top>0</top><width>95</width><height>285</height><texture colordiffuse="2effffff">common/shimmer_band.png</texture><visible>!Skin.HasSetting(aeon.reducemotion) + !$EXP[SHV_Miss_15]</visible><animation type="Conditional" condition="true" loop="true" reversible="false"><effect type="slide" start="0,0" end="95,0" time="423"/><effect type="fade" start="0" end="100" time="70"/><effect type="fade" start="100" end="0" time="70" delay="353"/><effect type="fade" start="100" end="0" time="450" delay="423"/></animation></control></control><!--/shv--><control type="image">
 						<left>5</left>
 						<top>5</top>
 						<width>190</width>
@@ -2786,7 +2786,7 @@
 				<effect type="fade" start="0" end="100" time="300"/>
 			</animation>
 				<itemlayout width="214" height="340">
-					<control type="image">
+					<!--shv--><control type="group"><left>5</left><top>5</top><control type="image"><width>190</width><height>285</height><texture colordiffuse="1cffffff">common/white.png</texture></control><control type="image"><left>0</left><top>0</top><width>95</width><height>285</height><texture colordiffuse="2effffff">common/shimmer_band.png</texture><visible>!Skin.HasSetting(aeon.reducemotion) + !$EXP[SHV_Miss_15]</visible><animation type="Conditional" condition="true" loop="true" reversible="false"><effect type="slide" start="0,0" end="95,0" time="423"/><effect type="fade" start="0" end="100" time="70"/><effect type="fade" start="100" end="0" time="70" delay="353"/><effect type="fade" start="100" end="0" time="450" delay="423"/></animation></control></control><!--/shv--><control type="image">
 						<left>5</left>
 						<top>5</top>
 						<width>190</width>
@@ -2811,7 +2811,7 @@
 						<texture colordiffuse="aeon_white">common/white.png</texture>
 						<visible>Control.HasFocus(9353)</visible>
 					</control>
-					<control type="image">
+					<!--shv--><control type="group"><left>5</left><top>5</top><control type="image"><width>190</width><height>285</height><texture colordiffuse="1cffffff">common/white.png</texture></control><control type="image"><left>0</left><top>0</top><width>95</width><height>285</height><texture colordiffuse="2effffff">common/shimmer_band.png</texture><visible>!Skin.HasSetting(aeon.reducemotion) + !$EXP[SHV_Miss_15]</visible><animation type="Conditional" condition="true" loop="true" reversible="false"><effect type="slide" start="0,0" end="95,0" time="423"/><effect type="fade" start="0" end="100" time="70"/><effect type="fade" start="100" end="0" time="70" delay="353"/><effect type="fade" start="100" end="0" time="450" delay="423"/></animation></control></control><!--/shv--><control type="image">
 						<left>5</left>
 						<top>5</top>
 						<width>190</width>

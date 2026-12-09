@@ -33,40 +33,40 @@
 					<textcolor>ccffffff</textcolor><focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
 					<include>Aeon_TexRowFocus</include>
 					<include>FG_PlBtnNoFocus</include>
-					<onclick>RunScript(script.aeon.helper,planner,view)</onclick><onleft condition="!Skin.HasSetting(aeon.kiosk)">ActivateWindow(1160)</onleft><onleft condition="Skin.HasSetting(aeon.kiosk)">noop</onleft><onright>9402</onright><onup>noop</onup>
+					<!--press--><onclick>SetProperty(aeon.press,9401,home)</onclick><onclick>RunScript(script.aeon.helper,planner,view)</onclick><onleft condition="!Skin.HasSetting(aeon.kiosk)">ActivateWindow(1160)</onleft><onleft condition="Skin.HasSetting(aeon.kiosk)">noop</onleft><onright>9402</onright><onup>noop</onup>
 					<ondown condition="String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + !Integer.IsEqual(Container(9500).NumItems,0) + !Container(9500).IsUpdating">9500</ondown>
 					<ondown condition="[String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + [Integer.IsEqual(Container(9500).NumItems,0) | Container(9500).IsUpdating]] | String.IsEqual(Window(Home).Property(aeon.planner.mode),week)">RunScript(script.aeon.helper,planner,focus)</ondown>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9401) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9402">
 					<width>auto</width><height>56</height><textoffsetx>22</textoffsetx>
 					<label>[UPPERCASE]$LOCALIZE[31895]: $INFO[Window(Home).Property(aeon.planner.weekstart)][/UPPERCASE]</label><font>st_ui_22_bold</font><aligny>center</aligny>
 					<textcolor>ccffffff</textcolor><focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
 					<include>Aeon_TexRowFocus</include>
 					<include>FG_PlBtnNoFocus</include>
-					<onclick>RunScript(script.aeon.helper,planner,weekstart)</onclick><onleft>9401</onleft><onright>9403</onright><onup>noop</onup>
+					<!--press--><onclick>SetProperty(aeon.press,9402,home)</onclick><onclick>RunScript(script.aeon.helper,planner,weekstart)</onclick><onleft>9401</onleft><onright>9403</onright><onup>noop</onup>
 					<ondown condition="String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + !Integer.IsEqual(Container(9500).NumItems,0) + !Container(9500).IsUpdating">9500</ondown>
 					<ondown condition="[String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + [Integer.IsEqual(Container(9500).NumItems,0) | Container(9500).IsUpdating]] | String.IsEqual(Window(Home).Property(aeon.planner.mode),week)">RunScript(script.aeon.helper,planner,focus)</ondown>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9402) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9403">
 					<width>auto</width><height>56</height><textoffsetx>22</textoffsetx>
 					<label>[UPPERCASE]$LOCALIZE[31896]: $INFO[Window(Home).Property(aeon.planner.what)][/UPPERCASE]</label><font>st_ui_22_bold</font><aligny>center</aligny>
 					<textcolor>ccffffff</textcolor><focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
 					<include>Aeon_TexRowFocus</include>
 					<include>FG_PlBtnNoFocus</include>
-					<onclick>RunScript(script.aeon.helper,planner,what)</onclick><onleft>9402</onleft><onright>9404</onright><onup>noop</onup>
+					<!--press--><onclick>SetProperty(aeon.press,9403,home)</onclick><onclick>RunScript(script.aeon.helper,planner,what)</onclick><onleft>9402</onleft><onright>9404</onright><onup>noop</onup>
 					<ondown condition="String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + !Integer.IsEqual(Container(9500).NumItems,0) + !Container(9500).IsUpdating">9500</ondown>
 					<ondown condition="[String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + [Integer.IsEqual(Container(9500).NumItems,0) | Container(9500).IsUpdating]] | String.IsEqual(Window(Home).Property(aeon.planner.mode),week)">RunScript(script.aeon.helper,planner,focus)</ondown>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9403) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9404">
 					<width>auto</width><height>56</height><textoffsetx>22</textoffsetx>
 					<label>[UPPERCASE]$LOCALIZE[31899][/UPPERCASE]</label><font>st_ui_22_bold</font><aligny>center</aligny>
 					<textcolor>ccffffff</textcolor><focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
 					<include>Aeon_TexRowFocus</include>
 					<include>FG_PlBtnNoFocus</include>
-					<onclick>ActivateWindow(1169)</onclick><onleft>9403</onleft><onright condition="String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + Control.IsVisible(9580)">9580</onright><onright condition="![String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + Control.IsVisible(9580)]">noop</onright><onup>noop</onup>
+					<!--press--><onclick>SetProperty(aeon.press,9404,home)</onclick><onclick>ActivateWindow(1169)</onclick><onleft>9403</onleft><onright condition="String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + Control.IsVisible(9580)">9580</onright><onright condition="![String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + Control.IsVisible(9580)]">noop</onright><onup>noop</onup>
 					<ondown condition="String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + !Integer.IsEqual(Container(9500).NumItems,0) + !Container(9500).IsUpdating">9500</ondown>
 					<ondown condition="[String.IsEqual(Window(Home).Property(aeon.planner.mode),day) + [Integer.IsEqual(Container(9500).NumItems,0) | Container(9500).IsUpdating]] | String.IsEqual(Window(Home).Property(aeon.planner.mode),week)">RunScript(script.aeon.helper,planner,focus)</ondown>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9404) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		</control>
 	</include>
 	<include name="Planner_WeekClassic">
@@ -247,7 +247,7 @@
 			</control>
 			<!-- 0.46.3: the Week view's holding button (1 x 1, no texture): the helper parks the focus here while the lists
 			     of a new week load, and leaves it here when the selected day's list is empty -->
-			<control type="button" id="9518"><left>85</left><top>200</top><width>1</width><height>1</height><texturefocus /><texturenofocus /><onleft>RunScript(script.aeon.helper,planner,left)</onleft><onright>RunScript(script.aeon.helper,planner,right)</onright><onup>9400</onup><ondown>RunScript(script.aeon.helper,planner,focus)</ondown><onclick>noop</onclick></control>
+			<control type="button" id="9518"><left>85</left><top>200</top><width>1</width><height>1</height><texturefocus /><texturenofocus /><onleft>RunScript(script.aeon.helper,planner,left)</onleft><onright>RunScript(script.aeon.helper,planner,right)</onright><onup>9400</onup><ondown>RunScript(script.aeon.helper,planner,focus)</ondown><!--press--><onclick>SetProperty(aeon.press,9518,home)</onclick><onclick>noop</onclick><!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9518) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		</control>
 	</include>
 </includes>

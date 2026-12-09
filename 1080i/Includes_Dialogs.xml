@@ -1617,10 +1617,10 @@
 						     hard corners in the card's rounded top -->
 						<include>FG_CtxRowTex</include>
 						<label>$LOCALIZE[31342]</label>
-						<onclick>Dialog.Close(contextmenu)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,990,home)</onclick><onclick>Dialog.Close(contextmenu)</onclick>
 						<onclick>AlarmClock(aeonopen,ActivateWindow(1160),00:00,silent)</onclick>
 						<visible>$EXP[Ctx_ViewRowVis]</visible>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),990) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				</control>
 			</control>
 		</control>
@@ -1927,14 +1927,14 @@
 				<include>Aeon_TexRowFocus</include>
 				<texturenofocus />
 				<label>$VAR[Dlg_AddonNewsLabel]</label>
-				<onclick condition="String.IsEmpty(Window(Home).Property(aeon.addonnews))">SetProperty(aeon.addonnews,1,home)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,9202,home)</onclick><onclick condition="String.IsEmpty(Window(Home).Property(aeon.addonnews))">SetProperty(aeon.addonnews,1,home)</onclick>
 				<onclick condition="!String.IsEmpty(Window(Home).Property(aeon.addonnews))">ClearProperty(aeon.addonnews,home)</onclick>
 				<onup>9000</onup>
 				<ondown>noop</ondown>
 				<onleft>noop</onleft>
 				<onright>noop</onright>
 				<visible>!String.IsEmpty(ListItem.AddonNews)</visible>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9202) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="textbox">
 				<left>40</left>
 				<top>80</top>

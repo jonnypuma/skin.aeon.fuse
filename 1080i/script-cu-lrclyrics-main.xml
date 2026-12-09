@@ -26,7 +26,7 @@
 		<control type="button" id="9900">
 			<left>-20</left><top>-20</top><width>1</width><height>1</height>
 			<label></label><texturefocus /><texturenofocus />
-			<onclick>ActivateWindow(musicosd)</onclick>
+			<!--press--><onclick>SetProperty(aeon.press,9900,home)</onclick><onclick>ActivateWindow(musicosd)</onclick>
 			<onup condition="Skin.HasSetting(aeon.lyrics.focus)">ClearProperty(aeon.lyricsblur,home)</onup>
 			<onup condition="Skin.HasSetting(aeon.lyrics.focus)">SetFocus(110)</onup>
 			<ondown condition="Skin.HasSetting(aeon.lyrics.focus)">ClearProperty(aeon.lyricsblur,home)</ondown>
@@ -37,7 +37,7 @@
 			<onright>PlayerControl(SmallSkipForward)</onright>
 			<onup condition="!Skin.HasSetting(aeon.lyrics.focus)">PlayerControl(BigSkipForward)</onup>
 			<ondown condition="!Skin.HasSetting(aeon.lyrics.focus)">PlayerControl(BigSkipBackward)</ondown>
-		</control>
+		<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9900) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		<control type="list" id="110">
 			<left>3000</left>
 			<top>0</top>

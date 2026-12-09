@@ -7567,3 +7567,15 @@ msgstr "Το Kodi τα δείχνει μετά τα δικά του στοιχε
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Χρειάζεται Radarr ή Sonarr"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "Σκίαση των άλλων πλακιδίων"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Προβολές εικόνων (τοίχοι, Flix, κάρτες): όλα τα πλακίδια εκτός του επιλεγμένου σκιάζονται, σαν προβολέας."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Δεν υπάρχει εικόνα"

@@ -375,4 +375,11 @@
 		<onstart>ClearProperty(aeon.hq.sw.music,home)</onstart>
 	</timer>
 	<!-- 0.57.8 homeq end -->
+	<timer><!--press-->
+		<name>aeonpress</name>
+		<description>Clears the OK press feedback property</description>
+		<start reset="true">!String.IsEmpty(Window(Home).Property(aeon.press))</start>
+		<stop>Integer.IsGreaterOrEqual(Skin.TimerElapsedSecs(aeonpress),1)</stop>
+		<onstop>ClearProperty(aeon.press,home)</onstop>
+	</timer>
 </timers>

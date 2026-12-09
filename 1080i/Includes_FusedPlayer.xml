@@ -182,13 +182,13 @@
 					<control type="button" id="610">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>Action(ChannelDown)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,610,home)</onclick><onclick>Action(ChannelDown)</onclick>
 						<onright condition="[$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">600</onright><onright condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">601</onright><onright condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]">602</onright><onright condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">606</onright><onright condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">611</onright><onright condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">607</onright><onright condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">612</onright><onright condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]]">603</onright>
 						<onleft condition="[System.AddonIsEnabled(script.tinyppi)]">70052</onleft><onleft condition="![System.AddonIsEnabled(script.tinyppi)] + [!System.AddonIsEnabled(script.tinyppi)]">70051</onleft><onleft condition="![System.AddonIsEnabled(script.tinyppi)] + ![!System.AddonIsEnabled(script.tinyppi)]">70043</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),610) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/chevron_down.png</texture><visible>!Control.HasFocus(610)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/chevron_down.png</texture><visible>Control.HasFocus(610)</visible></control>
 					<control type="label">
@@ -205,13 +205,13 @@
 					<control type="button" id="600">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>PlayerControl(Previous)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,600,home)</onclick><onclick>PlayerControl(Previous)</onclick>
 						<onright condition="[Player.SeekEnabled + !$EXP[FG_OSDLive]]">601</onright><onright condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]">602</onright><onright condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">606</onright><onright condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">611</onright><onright condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">607</onright><onright condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">612</onright><onright condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]]">603</onright>
 						<onleft condition="[$EXP[FG_OSDLive]]">610</onleft><onleft condition="![$EXP[FG_OSDLive]] + [System.AddonIsEnabled(script.tinyppi)]">70052</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + [!System.AddonIsEnabled(script.tinyppi)]">70051</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + ![!System.AddonIsEnabled(script.tinyppi)]">70043</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),600) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/prev.png</texture><visible>!Control.HasFocus(600)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/prev.png</texture><visible>Control.HasFocus(600)</visible></control>
 					<control type="label">
@@ -228,13 +228,13 @@
 					<control type="button" id="601">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>PlayerControl(Rewind)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,601,home)</onclick><onclick>PlayerControl(Rewind)</onclick>
 						<onright condition="[[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]">602</onright><onright condition="![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">606</onright><onright condition="![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">611</onright><onright condition="![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">607</onright><onright condition="![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">612</onright><onright condition="![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]]">603</onright>
 						<onleft condition="[$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">600</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">610</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [System.AddonIsEnabled(script.tinyppi)]">70052</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + [!System.AddonIsEnabled(script.tinyppi)]">70051</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + ![!System.AddonIsEnabled(script.tinyppi)]">70043</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),601) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/rewind.png</texture><visible>!Control.HasFocus(601)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/rewind.png</texture><visible>Control.HasFocus(601)</visible></control>
 					<control type="label">
@@ -251,13 +251,13 @@
 					<control type="button" id="602">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>PlayerControl(Play)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,602,home)</onclick><onclick>PlayerControl(Play)</onclick>
 						<onright condition="[Player.SeekEnabled + !$EXP[FG_OSDLive]]">606</onright><onright condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">611</onright><onright condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">607</onright><onright condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">612</onright><onright condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]]">603</onright>
 						<onleft condition="[Player.SeekEnabled + !$EXP[FG_OSDLive]]">601</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">600</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">610</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [System.AddonIsEnabled(script.tinyppi)]">70052</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + [!System.AddonIsEnabled(script.tinyppi)]">70051</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + ![!System.AddonIsEnabled(script.tinyppi)]">70043</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),602) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">$VAR[Aeon_OSD_Play]</texture><visible>!Control.HasFocus(602)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">$VAR[Aeon_OSD_Play]</texture><visible>Control.HasFocus(602)</visible></control>
 					<control type="label">
@@ -274,13 +274,13 @@
 					<control type="button" id="606">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>PlayerControl(Forward)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,606,home)</onclick><onclick>PlayerControl(Forward)</onclick>
 						<onright condition="[$EXP[FG_OSDLive]]">611</onright><onright condition="![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">607</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">612</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]]">603</onright>
 						<onleft condition="[[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]">602</onleft><onleft condition="![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">601</onleft><onleft condition="![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">600</onleft><onleft condition="![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">610</onleft><onleft condition="![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [System.AddonIsEnabled(script.tinyppi)]">70052</onleft><onleft condition="![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + [!System.AddonIsEnabled(script.tinyppi)]">70051</onleft><onleft condition="![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + ![!System.AddonIsEnabled(script.tinyppi)]">70043</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),606) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/forward.png</texture><visible>!Control.HasFocus(606)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/forward.png</texture><visible>Control.HasFocus(606)</visible></control>
 					<control type="label">
@@ -297,13 +297,13 @@
 					<control type="button" id="611">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>Action(ChannelUp)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,611,home)</onclick><onclick>Action(ChannelUp)</onclick>
 						<onright condition="[$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">607</onright><onright condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">612</onright><onright condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]]">603</onright>
 						<onleft condition="[Player.SeekEnabled + !$EXP[FG_OSDLive]]">606</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]">602</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">601</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">600</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">610</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [System.AddonIsEnabled(script.tinyppi)]">70052</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + [!System.AddonIsEnabled(script.tinyppi)]">70051</onleft><onleft condition="![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + ![!System.AddonIsEnabled(script.tinyppi)]">70043</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),611) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/chevron_up.png</texture><visible>!Control.HasFocus(611)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/chevron_up.png</texture><visible>Control.HasFocus(611)</visible></control>
 					<control type="label">
@@ -320,13 +320,13 @@
 					<control type="button" id="607">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>PlayerControl(Next)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,607,home)</onclick><onclick>PlayerControl(Next)</onclick>
 						<onright condition="[$EXP[FG_OSDLive]]">612</onright><onright condition="![$EXP[FG_OSDLive]]">603</onright>
 						<onleft condition="[$EXP[FG_OSDLive]]">611</onleft><onleft condition="![$EXP[FG_OSDLive]] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">606</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]">602</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">601</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">600</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">610</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [System.AddonIsEnabled(script.tinyppi)]">70052</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + [!System.AddonIsEnabled(script.tinyppi)]">70051</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + ![!System.AddonIsEnabled(script.tinyppi)]">70043</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),607) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/next.png</texture><visible>!Control.HasFocus(607)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/next.png</texture><visible>Control.HasFocus(607)</visible></control>
 					<control type="label">
@@ -343,13 +343,13 @@
 					<control type="button" id="612">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>PlayerControl(Record)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,612,home)</onclick><onclick>PlayerControl(Record)</onclick>
 						<onright>603</onright>
 						<onleft condition="[$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">607</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">611</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">606</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]">602</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">601</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">600</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">610</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [System.AddonIsEnabled(script.tinyppi)]">70052</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + [!System.AddonIsEnabled(script.tinyppi)]">70051</onleft><onleft condition="![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + ![!System.AddonIsEnabled(script.tinyppi)]">70043</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),612) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>29</left><top>27</top><width>22</width><height>22</height><aspectratio>keep</aspectratio><texture colordiffuse="ffe5484d">fg/circle.png</texture><visible>!Control.HasFocus(612)</visible></control>
 					<control type="image"><left>29</left><top>27</top><width>22</width><height>22</height><aspectratio>keep</aspectratio><texture colordiffuse="ffe5484d">fg/circle.png</texture><visible>Control.HasFocus(612)</visible></control>
 					<control type="label">
@@ -366,13 +366,13 @@
 					<control type="button" id="603">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>PlayerControl(Stop)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,603,home)</onclick><onclick>PlayerControl(Stop)</onclick>
 						<onright>70046</onright>
 						<onleft condition="[$EXP[FG_OSDLive]]">612</onleft><onleft condition="![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">607</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">611</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">606</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]">602</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">601</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">600</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">610</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [System.AddonIsEnabled(script.tinyppi)]">70052</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + [!System.AddonIsEnabled(script.tinyppi)]">70051</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![System.AddonIsEnabled(script.tinyppi)] + ![!System.AddonIsEnabled(script.tinyppi)]">70043</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),603) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/stop.png</texture><visible>!Control.HasFocus(603)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/stop.png</texture><visible>Control.HasFocus(603)</visible></control>
 					<control type="label">
@@ -393,13 +393,13 @@
 					<control type="button" id="70046">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>ActivateWindow(osdsubtitlesettings)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,70046,home)</onclick><onclick>ActivateWindow(osdsubtitlesettings)</onclick>
 						<onright>70049</onright>
 						<onleft>603</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),70046) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/subtitles.png</texture><visible>!Control.HasFocus(70046)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/subtitles.png</texture><visible>Control.HasFocus(70046)</visible></control>
 					<control type="label">
@@ -416,13 +416,13 @@
 					<control type="button" id="70049">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>ActivateWindow(osdaudiosettings)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,70049,home)</onclick><onclick>ActivateWindow(osdaudiosettings)</onclick>
 						<onright condition="[!$EXP[FG_OSDLive]]">70048</onright><onright condition="![!$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70053</onright><onright condition="![!$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70054</onright><onright condition="![!$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70055</onright><onright condition="![!$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]]">70044</onright><onright condition="![!$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]]">70043</onright>
 						<onleft>70046</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),70049) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/audio.png</texture><visible>!Control.HasFocus(70049)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/audio.png</texture><visible>Control.HasFocus(70049) + ![!Skin.HasSetting(aeon.osd.noflags) + System.AddonIsEnabled(resource.images.languageflags.rounded) + !String.IsEmpty(VideoPlayer.AudioLanguage)]</visible></control><!-- 0.56.53 audio button flag: the rounded flag of the playing audio while the button has focus --><control type="image"><left>18</left><top>16</top><width>44</width><height>44</height><aspectratio>keep</aspectratio><texture>$INFO[VideoPlayer.AudioLanguage,resource://resource.images.languageflags.rounded/,.png]</texture><visible>Control.HasFocus(70049) + !Skin.HasSetting(aeon.osd.noflags) + System.AddonIsEnabled(resource.images.languageflags.rounded) + !String.IsEmpty(VideoPlayer.AudioLanguage)</visible></control>
 					<control type="label">
@@ -439,13 +439,13 @@
 					<control type="button" id="70048">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>ActivateWindow(osdvideosettings)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,70048,home)</onclick><onclick>ActivateWindow(osdvideosettings)</onclick>
 						<onright condition="[$EXP[FG_OSDLive]]">70053</onright><onright condition="![$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70054</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70055</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]]">70044</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]]">70043</onright>
 						<onleft>70049</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),70048) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">common/aeon_ic_screen.png</texture><visible>!Control.HasFocus(70048)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">common/aeon_ic_screen.png</texture><visible>Control.HasFocus(70048)</visible></control>
 					<control type="label">
@@ -462,13 +462,13 @@
 					<control type="button" id="70053">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>SetProperty(aeon.guide.osd,1,home)</onclick><onclick>Dialog.Close(all,true)</onclick><onclick>ActivateWindow(TVGuide)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,70053,home)</onclick><onclick>SetProperty(aeon.guide.osd,1,home)</onclick><onclick>Dialog.Close(all,true)</onclick><onclick>ActivateWindow(TVGuide)</onclick>
 						<onright condition="[$EXP[FG_OSDLive]]">70054</onright><onright condition="![$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70055</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]]">70044</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]]">70043</onright>
 						<onleft condition="[!$EXP[FG_OSDLive]]">70048</onleft><onleft condition="![!$EXP[FG_OSDLive]]">70049</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),70053) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/sidebar.png</texture><visible>!Control.HasFocus(70053)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/sidebar.png</texture><visible>Control.HasFocus(70053)</visible></control>
 					<control type="label">
@@ -485,13 +485,13 @@
 					<control type="button" id="70054">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>ActivateWindow(pvrosdchannels)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,70054,home)</onclick><onclick>ActivateWindow(pvrosdchannels)</onclick>
 						<onright condition="[$EXP[FG_OSDLive]]">70055</onright><onright condition="![$EXP[FG_OSDLive]] + [$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]]">70044</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]]">70043</onright>
 						<onleft condition="[$EXP[FG_OSDLive]]">70053</onleft><onleft condition="![$EXP[FG_OSDLive]] + [!$EXP[FG_OSDLive]]">70048</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![!$EXP[FG_OSDLive]]">70049</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),70054) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/lines.png</texture><visible>!Control.HasFocus(70054)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/lines.png</texture><visible>Control.HasFocus(70054)</visible></control>
 					<control type="label">
@@ -508,13 +508,13 @@
 					<control type="button" id="70055">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>SetProperty(aeon.osdch.groups,1,home)</onclick><onclick>ActivateWindow(pvrosdchannels)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,70055,home)</onclick><onclick>SetProperty(aeon.osdch.groups,1,home)</onclick><onclick>ActivateWindow(pvrosdchannels)</onclick>
 						<onright condition="[$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]]">70044</onright><onright condition="![$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]]">70043</onright>
 						<onleft condition="[$EXP[FG_OSDLive]]">70054</onleft><onleft condition="![$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70053</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [!$EXP[FG_OSDLive]]">70048</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![!$EXP[FG_OSDLive]]">70049</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),70055) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/layers.png</texture><visible>!Control.HasFocus(70055)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/layers.png</texture><visible>Control.HasFocus(70055)</visible></control>
 					<control type="label">
@@ -531,13 +531,13 @@
 					<control type="button" id="70044">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>ActivateWindow(videobookmarks)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,70044,home)</onclick><onclick>ActivateWindow(videobookmarks)</onclick>
 						<onright>70043</onright>
 						<onleft condition="[$EXP[FG_OSDLive]]">70055</onleft><onleft condition="![$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70054</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70053</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [!$EXP[FG_OSDLive]]">70048</onleft><onleft condition="![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![!$EXP[FG_OSDLive]]">70049</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),70044) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/chapters.png</texture><visible>!Control.HasFocus(70044)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/chapters.png</texture><visible>Control.HasFocus(70044)</visible></control>
 					<control type="label">
@@ -554,13 +554,13 @@
 					<control type="button" id="70043">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>Action(Info,fullscreenvideo)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,70043,home)</onclick><onclick>Action(Info,fullscreenvideo)</onclick>
 						<onright condition="[!System.AddonIsEnabled(script.tinyppi)]">70051</onright><onright condition="![!System.AddonIsEnabled(script.tinyppi)] + [System.AddonIsEnabled(script.tinyppi)]">70052</onright><onright condition="![!System.AddonIsEnabled(script.tinyppi)] + ![System.AddonIsEnabled(script.tinyppi)] + [$EXP[FG_OSDLive]]">610</onright><onright condition="![!System.AddonIsEnabled(script.tinyppi)] + ![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">600</onright><onright condition="![!System.AddonIsEnabled(script.tinyppi)] + ![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">601</onright><onright condition="![!System.AddonIsEnabled(script.tinyppi)] + ![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]">602</onright><onright condition="![!System.AddonIsEnabled(script.tinyppi)] + ![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">606</onright><onright condition="![!System.AddonIsEnabled(script.tinyppi)] + ![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">611</onright><onright condition="![!System.AddonIsEnabled(script.tinyppi)] + ![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">607</onright><onright condition="![!System.AddonIsEnabled(script.tinyppi)] + ![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">612</onright><onright condition="![!System.AddonIsEnabled(script.tinyppi)] + ![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]]">603</onright>
 						<onleft condition="[$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]]">70044</onleft><onleft condition="![$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70055</onleft><onleft condition="![$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70054</onleft><onleft condition="![$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">70053</onleft><onleft condition="![$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [!$EXP[FG_OSDLive]]">70048</onleft><onleft condition="![$EXP[OSD_HasChapters] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![!$EXP[FG_OSDLive]]">70049</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),70043) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/info.png</texture><visible>!Control.HasFocus(70043)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/info.png</texture><visible>Control.HasFocus(70043)</visible></control>
 					<control type="label">
@@ -577,13 +577,13 @@
 					<control type="button" id="70051">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>Action(PlayerProcessInfo)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,70051,home)</onclick><onclick>Action(PlayerProcessInfo)</onclick>
 						<onright condition="[System.AddonIsEnabled(script.tinyppi)]">70052</onright><onright condition="![System.AddonIsEnabled(script.tinyppi)] + [$EXP[FG_OSDLive]]">610</onright><onright condition="![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">600</onright><onright condition="![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">601</onright><onright condition="![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]">602</onright><onright condition="![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">606</onright><onright condition="![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">611</onright><onright condition="![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">607</onright><onright condition="![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">612</onright><onright condition="![System.AddonIsEnabled(script.tinyppi)] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]]">603</onright>
 						<onleft>70043</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),70051) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">common/aeon_ic_stats.png</texture><visible>!Control.HasFocus(70051)</visible></control>
 					<control type="image"><left>23</left><top>21</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">common/aeon_ic_stats.png</texture><visible>Control.HasFocus(70051)</visible></control>
 					<control type="label">
@@ -600,13 +600,13 @@
 					<control type="button" id="70052">
 						<left>2</left><top>0</top><width>76</width><height>76</height><label></label>
 						<texturefocus colordiffuse="ffffffff">fg/circle.png</texturefocus><texturenofocus />
-						<onclick>CancelAlarm(osd_timeout,true)</onclick><onclick>RunScript(script.tinyppi,dialog)</onclick>
+						<!--press--><onclick>SetProperty(aeon.press,70052,home)</onclick><onclick>CancelAlarm(osd_timeout,true)</onclick><onclick>RunScript(script.tinyppi,dialog)</onclick>
 						<onright condition="[$EXP[FG_OSDLive]]">610</onright><onright condition="![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">600</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">601</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]">602</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + [Player.SeekEnabled + !$EXP[FG_OSDLive]]">606</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">611</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + [$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]]">607</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + [$EXP[FG_OSDLive]]">612</onright><onright condition="![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![[!$EXP[FG_OSDLive]] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift] + ![Player.SeekEnabled + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]] + ![$EXP[OSD_HasPrevNext] + !$EXP[FG_OSDLive]] + ![$EXP[FG_OSDLive]]">603</onright>
 						<onleft condition="[!System.AddonIsEnabled(script.tinyppi)]">70051</onleft><onleft condition="![!System.AddonIsEnabled(script.tinyppi)]">70043</onleft>
 						<onup condition="Player.SeekEnabled">87</onup>
 						<ondown condition="$EXP[OSD_HasChapters]">ActivateWindow(videobookmarks)</ondown>
 						<ondown condition="!$EXP[OSD_HasChapters]">noop</ondown>
-					</control>
+					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),70052) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 					<control type="image"><left>12</left><top>10</top><width>56</width><height>56</height><aspectratio>keep</aspectratio><texture colordiffuse="ffffffff">aeon/icons/ppi.png</texture><visible>!Control.HasFocus(70052)</visible></control>
 					<control type="image"><left>12</left><top>10</top><width>56</width><height>56</height><aspectratio>keep</aspectratio><texture colordiffuse="aeon_onbar">aeon/icons/ppi.png</texture><visible>Control.HasFocus(70052)</visible></control>
 					<control type="label">
@@ -801,12 +801,12 @@
 			<texturefocus></texturefocus><texturenofocus></texturenofocus>
 			<onleft>Action(StepBack)</onleft>
 			<onright>Action(StepForward)</onright>
-			<onclick>PlayerControl(Play)</onclick>
+			<!--press--><onclick>SetProperty(aeon.press,87,home)</onclick><onclick>PlayerControl(Play)</onclick>
 			<onup condition="$EXP[FG_SkipAsk]">SetFocus(88)</onup>
 			<onup condition="!$EXP[FG_SkipAsk]">Action(Info,fullscreenvideo)</onup>
 			<ondown>602</ondown>
 			<visible>Player.SeekEnabled</visible>
-		</control>
+		<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),87) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		<!-- the seek bar has focus: a soft ring round the marker's bar -->
 		<control type="image"><left>380</left><top>856</top><width>1420</width><height>28</height><texture border="14" colordiffuse="40ffffff">fg/e14.png</texture><visible>Control.HasFocus(87)</visible></control>
 
@@ -832,9 +832,9 @@
 				<left>1400</left><top>672</top><width>424</width><height>112</height>
 				<label></label>
 				<texturefocus /><texturenofocus />
-				<onclick>RunScript(service.skippy,skip_current)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,88,home)</onclick><onclick>RunScript(service.skippy,skip_current)</onclick>
 				<onup>noop</onup><ondown>87</ondown><onleft>noop</onleft><onright>noop</onright>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),88) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		</control>
 	</include>
 	<!-- ============================================================ chapters and bookmarks (VideoOSDBookmarks, 0.41.0):
@@ -1091,8 +1091,8 @@
 			<onleft>StepBack</onleft>
 			<onup condition="!String.IsEmpty(Window(fullscreeninfo).Property(fgpage))">ClearProperty(fgpage,fullscreeninfo)</onup><!-- 0.56.59 info2aeon -->
 			<ondown condition="String.IsEmpty(Window(fullscreeninfo).Property(fgpage))">SetProperty(fgpage,2,fullscreeninfo)</ondown>
-			<onclick>OSD</onclick>
-		</control>
+			<!--press--><onclick>SetProperty(aeon.press,999,home)</onclick><onclick>OSD</onclick>
+		<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),999) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		<control type="group">
 			<visible>!Window.IsVisible(sliderdialog) + !Window.IsVisible(selectdialog) + !Window.IsVisible(osdsubtitlesettings) + !Window.IsVisible(osdaudiosettings) + !Window.IsVisible(osdvideosettings)</visible>
 			<control type="image">
@@ -1427,8 +1427,8 @@
 			<ondown condition="![Skin.HasSetting(aeon.osd.castphotos) + Integer.IsGreater(Container(9504).NumItems,0)]">SetProperty(fgpage,2,fullscreeninfo)</ondown>
 			<ondown condition="![Skin.HasSetting(aeon.osd.castphotos) + Integer.IsGreater(Container(9504).NumItems,0)] + !String.IsEmpty(Window(Home).Property(aeon.pf.seasonpath))">SetFocus(9502)</ondown>
 			<ondown condition="![Skin.HasSetting(aeon.osd.castphotos) + Integer.IsGreater(Container(9504).NumItems,0)] + !!String.IsEmpty(Window(Home).Property(aeon.pf.seasonpath))">SetFocus(9503)</ondown>
-			<onclick>OSD</onclick>
-		</control>
+			<!--press--><onclick>SetProperty(aeon.press,999,home)</onclick><onclick>OSD</onclick>
+		<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),999) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		<!-- the second page's focus when there is no season list (films) -->
 		<control type="button" id="9503">
 			<left>-200</left><top>-200</top><width>10</width><height>10</height><label></label><texturefocus /><texturenofocus />

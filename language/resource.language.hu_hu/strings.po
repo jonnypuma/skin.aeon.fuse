@@ -7567,3 +7567,15 @@ msgstr "A Kodi a saját elemei után mutatja őket ebben a sorrendben (más kieg
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Radarr vagy Sonarr kell"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "A többi csempe elhalványítása"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Képes nézetek (falak, Flix, kártyák): a kijelölt kivételével minden csempe elsötétül, mint egy reflektorfényben."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Nincs elérhető kép"

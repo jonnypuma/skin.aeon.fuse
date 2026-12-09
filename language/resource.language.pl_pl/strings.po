@@ -7567,3 +7567,15 @@ msgstr "Kodi pokazuje je po własnych pozycjach, w tej kolejności (pozycje inny
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Wymaga Radarr lub Sonarr"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "Przyciemnij pozostałe kafelki"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Widoki z grafiką (ściany, Flix, karty): wszystkie kafelki poza zaznaczonym są przyciemnione jak w świetle reflektora."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Obraz niedostępny"

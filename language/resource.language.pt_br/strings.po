@@ -7567,3 +7567,15 @@ msgstr "O Kodi mostra esses itens depois dos próprios, nesta ordem (itens de ou
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Precisa do Radarr ou do Sonarr"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "Escurecer os outros blocos"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Vistas de imagens (paredes, Flix, cartões): todos os blocos exceto o selecionado escurecem, como sob um holofote."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Imagem indisponível"

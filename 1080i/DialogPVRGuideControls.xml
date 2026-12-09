@@ -75,13 +75,13 @@
 					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
-					<onclick>Dialog.Close(pvrguidecontrols)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9701,home)</onclick><onclick>Dialog.Close(pvrguidecontrols)</onclick>
 					<onclick>PVR.EpgGridControl(CurrentProgramme)</onclick>
 					<onup>9710</onup>
 					<ondown>9702</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9701) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9702">
 					<include>FG_EpgToolRow</include>
 					<label>$LOCALIZE[31157]</label>
@@ -90,13 +90,13 @@
 					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
-					<onclick>Dialog.Close(pvrguidecontrols)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9702,home)</onclick><onclick>Dialog.Close(pvrguidecontrols)</onclick>
 					<onclick>PVR.EpgGridControl(PlayingChannel)</onclick>
 					<onup>9701</onup>
 					<ondown>9703</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9702) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9703">
 					<include>FG_EpgToolRow</include>
 					<label>$LOCALIZE[31158]</label>
@@ -106,12 +106,12 @@
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
 					<!-- 0.39.6: the helper closes this card, opens the group list and then goes to the new group's first channel -->
-					<onclick>RunScript(script.aeon.helper,epggroup)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9703,home)</onclick><onclick>RunScript(script.aeon.helper,epggroup)</onclick>
 					<onup>9702</onup>
 					<ondown>9711</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9703) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9711">
 					<!-- 0.39.8: the scroll bar, for a fast way through many channels (Up / Down page; Left / Right / Back: the grid) -->
 					<include>FG_EpgToolRow</include>
@@ -121,13 +121,13 @@
 					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
-					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9711,home)</onclick><onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>SetFocus(60)</onclick>
 					<onup>9703</onup>
 					<ondown>9704</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9711) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9704">
 					<include>FG_EpgToolRow</include>
 					<label>$LOCALIZE[31159]</label>
@@ -136,13 +136,13 @@
 					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
-					<onclick>Dialog.Close(pvrguidecontrols)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9704,home)</onclick><onclick>Dialog.Close(pvrguidecontrols)</onclick>
 					<onclick>PVR.EpgGridControl(SelectDate)</onclick>
 					<onup>9711</onup>
 					<ondown>9705</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9704) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9705">
 					<include>FG_EpgToolRow</include>
 					<label>$LOCALIZE[31160]</label>
@@ -151,13 +151,13 @@
 					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
-					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9705,home)</onclick><onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>ActivateWindow(TVRecordings)</onclick>
 					<onup>9704</onup>
 					<ondown>9706</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9705) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9706">
 					<include>FG_EpgToolRow</include>
 					<label>$LOCALIZE[31161]</label>
@@ -166,13 +166,13 @@
 					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
-					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9706,home)</onclick><onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>ActivateWindow(TVTimers)</onclick>
 					<onup>9705</onup>
 					<ondown>9707</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9706) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9707">
 					<include>FG_EpgToolRow</include>
 					<label>$LOCALIZE[31162]</label>
@@ -181,13 +181,13 @@
 					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
-					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9707,home)</onclick><onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>ActivateWindow(TVTimerRules)</onclick>
 					<onup>9706</onup>
 					<ondown>9708</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9707) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9708">
 					<include>FG_EpgToolRow</include>
 					<label>$LOCALIZE[31163]</label>
@@ -196,13 +196,13 @@
 					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
-					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9708,home)</onclick><onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>ActivateWindow(TVSearch)</onclick>
 					<onup>9707</onup>
 					<ondown>9712</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9708) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9712">
 					<!-- 0.55.2: reload the guide data: the helper restarts the PVR add-on(s) and puts the playing channel back -->
 					<include>FG_EpgToolRow</include>
@@ -212,12 +212,12 @@
 					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
-					<onclick>RunScript(script.aeon.helper,epgreload)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9712,home)</onclick><onclick>RunScript(script.aeon.helper,epgreload)</onclick>
 					<onup>9708</onup>
 					<ondown>9709</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9712) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9709">
 					<include>FG_EpgToolRow</include>
 					<label>$LOCALIZE[31164]</label>
@@ -226,12 +226,12 @@
 					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
-					<onclick>Dialog.Close(pvrguidecontrols)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9709,home)</onclick><onclick>Dialog.Close(pvrguidecontrols)</onclick>
 					<onup>9712</onup>
 					<ondown>9710</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9709) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="button" id="9710">
 					<include>FG_EpgToolRow</include>
 					<label>$LOCALIZE[31165]</label>
@@ -240,13 +240,13 @@
 					<focusedcolor>$VAR[FGS_Aeon_OnBarInk]</focusedcolor>
 					<aligny>center</aligny>
 					<include>PVR_FGSRowFocus</include>
-					<onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9710,home)</onclick><onclick>Dialog.Close(pvrguidecontrols,true)</onclick>
 					<onclick>ActivateWindow(Home)</onclick>
 					<onup>9709</onup>
 					<ondown>9701</ondown>
 					<onleft>noop</onleft>
 					<onright>noop</onright>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9710) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			</control>
 		</control>
 	</controls>

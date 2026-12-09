@@ -18,12 +18,12 @@
 		<control type="button" id="5553">
 			<description>focus holder: OK closes</description>
 			<include>AG_Hidden</include>
-			<onclick>Dialog.Close(playerprocessinfo)</onclick>
+			<!--press--><onclick>SetProperty(aeon.press,5553,home)</onclick><onclick>Dialog.Close(playerprocessinfo)</onclick>
 			<onup>noop</onup>
 			<ondown>noop</ondown>
 			<onleft>noop</onleft>
 			<onright>noop</onright>
-		</control>
+		<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),5553) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 
 		<!-- 0.56.59 msmore: the Aeon menu styles draw their own panel; every other look keeps PPI_Std -->
 		<include condition="!$EXP[Aeon_MS]">PPI_Std</include>

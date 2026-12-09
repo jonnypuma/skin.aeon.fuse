@@ -7567,3 +7567,15 @@ msgstr "Kodi je ukazuje po svých vlastních položkách v tomto pořadí (polo�
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Vyžaduje Radarr nebo Sonarr"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "Ztlumit ostatní dlaždice"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Pohledy s obrázky (stěny, Flix, karty): všechny dlaždice kromě vybrané se ztlumí jako pod reflektorem."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Obrázek není k dispozici"

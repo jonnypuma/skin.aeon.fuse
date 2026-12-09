@@ -7567,3 +7567,15 @@ msgstr "Kodi zeigt sie nach den eigenen Einträgen in dieser Reihenfolge (Eintr�
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Braucht Radarr oder Sonarr"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "Andere Kacheln abdunkeln"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Bildansichten (Wände, Flix, Karten): alle Kacheln außer der gewählten werden abgedunkelt, wie im Scheinwerferlicht."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Kein Bild verfügbar"

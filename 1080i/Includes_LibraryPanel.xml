@@ -440,10 +440,10 @@
 				<include>FG_StripNPBtnFocus</include>
 				<texturenofocus />
 				<onup>100</onup><ondown>noop</ondown><onleft>noop</onleft><onright>Dialog.Close(1160)</onright>
-				<onclick>Dialog.Close(1160,true)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,300,home)</onclick><onclick>Dialog.Close(1160,true)</onclick>
 				<onclick>ActivateWindow(1177)</onclick>
 				<visible>Player.HasAudio + String.IsEmpty(Window(Home).Property(aeon.libclean))</visible>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),300) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="group">
 				<visible>Control.HasFocus(300) + !$EXP[Aeon_FGlass]</visible>
 				<control type="image"><left>19</left><top>1000</top><width>42</width><height>50</height><texture colordiffuse="aeon_onbar">common/aeon_eq_anim.gif</texture><visible>Player.Playing + !Player.Paused + !Skin.HasSetting(aeon.reducemotion) + !$EXP[Aeon_FGlass]</visible></control>

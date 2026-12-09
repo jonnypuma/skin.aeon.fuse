@@ -36,8 +36,8 @@
 				<left>161</left><top>600</top><width>160</width><height>150</height><label></label>
 				<texturefocus /><texturenofocus />
 				<onleft>105</onleft><onright>102</onright><onup>noop</onup><ondown>noop</ondown>
-				<onclick>PlayerControl(Previous)</onclick>
-			</control>
+				<!--press--><onclick>SetProperty(aeon.press,101,home)</onclick><onclick>PlayerControl(Previous)</onclick>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),101) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="image"><left>161</left><top>600</top><width>160</width><height>150</height><texture colordiffuse="ffededed">common/white.png</texture><visible>Control.HasFocus(101) + !$EXP[Aeon_VGlass]</visible></control>
 			<control type="image"><left>161</left><top>600</top><width>160</width><height>150</height><texture colordiffuse="4affffff">common/white.png</texture><visible>Control.HasFocus(101) + $EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control>
 			<control type="image"><left>167</left><top>606</top><width>148</width><height>138</height><texture border="16" colordiffuse="ffffffff">fg/r16.png</texture><visible>Control.HasFocus(101) + $EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control>
@@ -51,8 +51,8 @@
 				<left>321</left><top>600</top><width>160</width><height>150</height><label></label>
 				<texturefocus /><texturenofocus />
 				<onleft>101</onleft><onright>103</onright><onup>noop</onup><ondown>noop</ondown>
-				<onclick>PlayerControl(Play)</onclick>
-			</control>
+				<!--press--><onclick>SetProperty(aeon.press,102,home)</onclick><onclick>PlayerControl(Play)</onclick>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),102) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="image"><left>321</left><top>600</top><width>160</width><height>150</height><texture colordiffuse="ffededed">common/white.png</texture><visible>Control.HasFocus(102) + !$EXP[Aeon_VGlass]</visible></control>
 			<control type="image"><left>321</left><top>600</top><width>160</width><height>150</height><texture colordiffuse="4affffff">common/white.png</texture><visible>Control.HasFocus(102) + $EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control>
 			<control type="image"><left>327</left><top>606</top><width>148</width><height>138</height><texture border="16" colordiffuse="ffffffff">fg/r16.png</texture><visible>Control.HasFocus(102) + $EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control>
@@ -71,9 +71,9 @@
 				<left>481</left><top>600</top><width>160</width><height>150</height><label></label>
 				<texturefocus /><texturenofocus />
 				<onleft>102</onleft><onright>104</onright><onup>noop</onup><ondown>noop</ondown>
-				<onclick>Dialog.Close(1177,true)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,103,home)</onclick><onclick>Dialog.Close(1177,true)</onclick>
 				<onclick>RunScript(script.aeon.helper,npartist)</onclick>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),103) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="image"><left>481</left><top>600</top><width>160</width><height>150</height><texture colordiffuse="ffededed">common/white.png</texture><visible>Control.HasFocus(103) + !$EXP[Aeon_VGlass]</visible></control>
 			<control type="image"><left>481</left><top>600</top><width>160</width><height>150</height><texture colordiffuse="4affffff">common/white.png</texture><visible>Control.HasFocus(103) + $EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control>
 			<control type="image"><left>487</left><top>606</top><width>148</width><height>138</height><texture border="16" colordiffuse="ffffffff">fg/r16.png</texture><visible>Control.HasFocus(103) + $EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control>
@@ -87,9 +87,9 @@
 				<left>641</left><top>600</top><width>160</width><height>150</height><label></label>
 				<texturefocus /><texturenofocus />
 				<onleft>103</onleft><onright>105</onright><onup>noop</onup><ondown>noop</ondown>
-				<onclick>Dialog.Close(1177,true)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,104,home)</onclick><onclick>Dialog.Close(1177,true)</onclick>
 				<onclick>RunScript(script.aeon.helper,npalbum)</onclick>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),104) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="image"><left>641</left><top>600</top><width>160</width><height>150</height><texture colordiffuse="ffededed">common/white.png</texture><visible>Control.HasFocus(104) + !$EXP[Aeon_VGlass]</visible></control>
 			<control type="image"><left>641</left><top>600</top><width>160</width><height>150</height><texture colordiffuse="4affffff">common/white.png</texture><visible>Control.HasFocus(104) + $EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control>
 			<control type="image"><left>647</left><top>606</top><width>148</width><height>138</height><texture border="16" colordiffuse="ffffffff">fg/r16.png</texture><visible>Control.HasFocus(104) + $EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control>
@@ -103,9 +103,9 @@
 				<left>801</left><top>600</top><width>160</width><height>150</height><label></label>
 				<texturefocus /><texturenofocus />
 				<onleft>104</onleft><onright>101</onright><onup>noop</onup><ondown>noop</ondown>
-				<onclick>Dialog.Close(1177,true)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,105,home)</onclick><onclick>Dialog.Close(1177,true)</onclick>
 				<onclick>ActivateWindow(visualisation)</onclick>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),105) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="image"><left>801</left><top>600</top><width>160</width><height>150</height><texture colordiffuse="ffededed">common/white.png</texture><visible>Control.HasFocus(105) + !$EXP[Aeon_VGlass]</visible></control>
 			<control type="image"><left>801</left><top>600</top><width>160</width><height>150</height><texture colordiffuse="4affffff">common/white.png</texture><visible>Control.HasFocus(105) + $EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]</visible></control>
 			<control type="image"><left>807</left><top>606</top><width>148</width><height>138</height><texture border="16" colordiffuse="ffffffff">fg/r16.png</texture><visible>Control.HasFocus(105) + $EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control>

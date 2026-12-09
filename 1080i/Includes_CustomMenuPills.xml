@@ -71,12 +71,12 @@
 					<label></label>
 					<texturefocus />
 					<texturenofocus />
-					<onclick>SetProperty(aeon.custommenu,1,home)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9011,home)</onclick><onclick>SetProperty(aeon.custommenu,1,home)</onclick>
 					<include content="CustomMenu_OnClick"><param name="item" value="1"/></include>
 					<onleft>$PARAM[p]5</onleft>
 					<onright>9012</onright>
 					<ondown>$PARAM[ondown]</ondown>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9011) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="group">
 					<width>120</width>
 					<height>52</height>
@@ -278,12 +278,12 @@
 					<label></label>
 					<texturefocus />
 					<texturenofocus />
-					<onclick>SetProperty(aeon.custommenu,2,home)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9012,home)</onclick><onclick>SetProperty(aeon.custommenu,2,home)</onclick>
 					<include content="CustomMenu_OnClick"><param name="item" value="2"/></include>
 					<onleft>9011</onleft>
 					<onright>9013</onright>
 					<ondown>$PARAM[ondown]</ondown>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9012) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="group">
 					<width>120</width>
 					<height>52</height>
@@ -485,12 +485,12 @@
 					<label></label>
 					<texturefocus />
 					<texturenofocus />
-					<onclick>SetProperty(aeon.custommenu,3,home)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9013,home)</onclick><onclick>SetProperty(aeon.custommenu,3,home)</onclick>
 					<include content="CustomMenu_OnClick"><param name="item" value="3"/></include>
 					<onleft>9012</onleft>
 					<onright>$PARAM[p]6</onright>
 					<ondown>$PARAM[ondown]</ondown>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9013) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="group">
 					<width>120</width>
 					<height>52</height>
@@ -697,12 +697,12 @@
 					<label></label>
 					<texturefocus />
 					<texturenofocus />
-					<onclick>SetProperty(aeon.custommenu,1,home)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9011,home)</onclick><onclick>SetProperty(aeon.custommenu,1,home)</onclick>
 					<include content="CustomMenu_OnClick"><param name="item" value="1"/></include>
 					<onleft>$PARAM[p]5</onleft>
 					<onright>9012</onright>
 					<ondown>$PARAM[ondown]</ondown>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9011) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="group">
 					<width>120</width>
 					<height>52</height>
@@ -904,12 +904,12 @@
 					<label></label>
 					<texturefocus />
 					<texturenofocus />
-					<onclick>SetProperty(aeon.custommenu,2,home)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9012,home)</onclick><onclick>SetProperty(aeon.custommenu,2,home)</onclick>
 					<include content="CustomMenu_OnClick"><param name="item" value="2"/></include>
 					<onleft>9011</onleft>
 					<onright>9013</onright>
 					<ondown>$PARAM[ondown]</ondown>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9012) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="group">
 					<width>120</width>
 					<height>52</height>
@@ -1111,12 +1111,12 @@
 					<label></label>
 					<texturefocus />
 					<texturenofocus />
-					<onclick>SetProperty(aeon.custommenu,3,home)</onclick>
+					<!--press--><onclick>SetProperty(aeon.press,9013,home)</onclick><onclick>SetProperty(aeon.custommenu,3,home)</onclick>
 					<include content="CustomMenu_OnClick"><param name="item" value="3"/></include>
 					<onleft>9012</onleft>
 					<onright>$PARAM[p]6</onright>
 					<ondown>$PARAM[ondown]</ondown>
-				</control>
+				<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9013) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				<control type="group">
 					<width>120</width>
 					<height>52</height>

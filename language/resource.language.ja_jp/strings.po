@@ -7567,3 +7567,15 @@ msgstr "Kodi はこれらを自身の項目の後にこの順番で表示しま�
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "RadarrかSonarrが必要"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "他のタイルを暗くする"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "アートワーク表示 (ウォール、Flix、カード): 選択中以外のタイルを暗くし、スポットライトのように見せます。"
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "画像がありません"

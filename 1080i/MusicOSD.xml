@@ -170,8 +170,8 @@
 				<left>12</left><top>12</top><width>44</width><height>44</height>
 				<label></label><texturefocus /><texturenofocus />
 				<onleft>noop</onleft><onright>703</onright><onup>noop</onup><ondown>701</ondown>
-				<onclick condition="!String.IsEmpty(Window(Home).Property(aeon.osd.alb.prev))">RunScript(script.aeon.helper,osdalbum,prev)</onclick>
-			</control>
+				<!--press--><onclick>SetProperty(aeon.press,702,home)</onclick><onclick condition="!String.IsEmpty(Window(Home).Property(aeon.osd.alb.prev))">RunScript(script.aeon.helper,osdalbum,prev)</onclick>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),702) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="image"><left>22</left><top>22</top><width>24</width><height>24</height><aspectratio>keep</aspectratio><texture colordiffuse="ccffffff">aeon/icons/chevron_left.png</texture><visible>!Control.HasFocus(702) + !String.IsEmpty(Window(Home).Property(aeon.osd.alb.prev))</visible></control>
 			<control type="image"><left>22</left><top>22</top><width>24</width><height>24</height><aspectratio>keep</aspectratio><texture colordiffuse="33ffffff">aeon/icons/chevron_left.png</texture><visible>!Control.HasFocus(702) + !!String.IsEmpty(Window(Home).Property(aeon.osd.alb.prev))</visible></control>
 			<control type="image"><left>22</left><top>22</top><width>24</width><height>24</height><aspectratio>keep</aspectratio><texture colordiffuse="ff0f1115">aeon/icons/chevron_left.png</texture><visible>Control.HasFocus(702)</visible></control>
@@ -180,8 +180,8 @@
 				<left>268</left><top>12</top><width>44</width><height>44</height>
 				<label></label><texturefocus /><texturenofocus />
 				<onleft>702</onleft><onright>noop</onright><onup>noop</onup><ondown>701</ondown>
-				<onclick condition="!String.IsEmpty(Window(Home).Property(aeon.osd.alb.next))">RunScript(script.aeon.helper,osdalbum,next)</onclick>
-			</control>
+				<!--press--><onclick>SetProperty(aeon.press,703,home)</onclick><onclick condition="!String.IsEmpty(Window(Home).Property(aeon.osd.alb.next))">RunScript(script.aeon.helper,osdalbum,next)</onclick>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),703) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="image"><left>278</left><top>22</top><width>24</width><height>24</height><aspectratio>keep</aspectratio><texture colordiffuse="ccffffff">aeon/icons/chevron_right.png</texture><visible>!Control.HasFocus(703) + !String.IsEmpty(Window(Home).Property(aeon.osd.alb.next))</visible></control>
 			<control type="image"><left>278</left><top>22</top><width>24</width><height>24</height><aspectratio>keep</aspectratio><texture colordiffuse="33ffffff">aeon/icons/chevron_right.png</texture><visible>!Control.HasFocus(703) + !!String.IsEmpty(Window(Home).Property(aeon.osd.alb.next))</visible></control>
 			<control type="image"><left>278</left><top>22</top><width>24</width><height>24</height><aspectratio>keep</aspectratio><texture colordiffuse="ff0f1115">aeon/icons/chevron_right.png</texture><visible>Control.HasFocus(703)</visible></control>

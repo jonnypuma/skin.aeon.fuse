@@ -641,41 +641,41 @@
 			<control type="button" id="9323">
 				<include content="VidView_PillFixed"><param name="w" value="128"/></include>
 				<label>$VAR[VidView_InProgressLabel]</label>
-				<onclick condition="$EXP[VidView_IsInProgressTV]">Action(ParentDir)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,9323,home)</onclick><onclick condition="$EXP[VidView_IsInProgressTV]">Action(ParentDir)</onclick>
 				<onclick condition="!$EXP[VidView_IsInProgressTV]">Container.Update(videodb://inprogresstvshows/)</onclick>
 				<visible>$EXP[VidView_IsTVRoot] | $EXP[VidView_IsInProgressTV]</visible>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9323) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="button" id="9322">
 				<include content="VidView_PillFixed"><param name="w" value="176"/></include>
 				<label>$VAR[VidView_FilterLabel]</label>
-				<onclick>SendClick(14)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,9322,home)</onclick><onclick>SendClick(14)</onclick>
 				<visible>$EXP[VidView_IsLibraryVideo] + !$EXP[VidView_IsInProgressTV]</visible>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9322) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="button" id="9324">
 				<include content="VidView_PillFixed"><param name="w" value="200"/></include>
 				<label>$LOCALIZE[31010]: $INFO[Container.SortMethod]</label>
-				<onclick>SendClick(3)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,9324,home)</onclick><onclick>SendClick(3)</onclick>
 				<visible>Control.IsEnabled(3)</visible>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9324) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="button" id="9325">
 				<include content="VidView_PillFixed"><param name="w" value="44"/></include>
 				<label>$VAR[VidView_SortArrow]</label>
-				<onclick>SendClick(4)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,9325,home)</onclick><onclick>SendClick(4)</onclick>
 				<visible>Control.IsEnabled(4)</visible>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9325) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<control type="button" id="9326">
 				<include content="VidView_PillFixed"><param name="w" value="172"/></include>  <!-- 0.9.15: "View: Spotlight" -->
 				<label>$LOCALIZE[31011]: $INFO[Container.Viewmode]</label>
-				<onclick>ActivateWindow(1165)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,9326,home)</onclick><onclick>ActivateWindow(1165)</onclick>
 				<visible>Integer.IsGreater(Container.ViewCount,1) + !Container.Content(episodes)</visible>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9326) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 			<!-- episodes: Episodes / List -->
 			<control type="button" id="9327">
 				<include content="VidView_PillFixed"><param name="w" value="164"/></include>
 				<label>$LOCALIZE[31011]: $INFO[Container.Viewmode]</label>
-				<onclick>ActivateWindow(1165)</onclick>
+				<!--press--><onclick>SetProperty(aeon.press,9327,home)</onclick><onclick>ActivateWindow(1165)</onclick>
 				<visible>Integer.IsGreater(Container.ViewCount,1) + Container.Content(episodes)</visible>
-			</control>
+			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),9327) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		</control>
 		<!-- Kodi media-window buttons the pills click into -->
 		<control type="button" id="3">

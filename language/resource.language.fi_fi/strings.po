@@ -7567,3 +7567,15 @@ msgstr "Kodi näyttää ne omien kohteidensa jälkeen tässä järjestyksessä (
 msgctxt "#32922"
 msgid "Needs Radarr or Sonarr"
 msgstr "Vaatii Radarrin tai Sonarrin"
+
+msgctxt "#32923"
+msgid "Dim the other tiles"
+msgstr "Himmennä muut ruudut"
+
+msgctxt "#32924"
+msgid "Artwork views (walls, Flix, cards): every tile except the focused one dims, like a spotlight."
+msgstr "Kuvanäkymät (seinät, Flix, kortit): kaikki ruudut paitsi valittu himmenevät kuin valokeilassa."
+
+msgctxt "#32925"
+msgid "Artwork unavailable"
+msgstr "Kuvaa ei saatavilla"

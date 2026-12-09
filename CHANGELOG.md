@@ -1,5 +1,19 @@
 # Aeon Fuse changelog
 
+## 0.58.0
+- List view (Fused Glass themes): the last rows of a big library list show their chips (resolution, HDR, audio
+  codec and channels, aspect) at once. Kodi fills a list's details from the top, about 7.5 ms a film from a MySQL
+  library, so after Up from the first of 6,129 films the last rows had empty chips for 46 seconds. The helper
+  (0.3.144) now reads the stream details of the list's last 100 rows (and of the rows around a focus Kodi has not
+  reached, after a letter jump) in one library call and publishes them; on the box they are there about 1 s after
+  the list opens, 0.2 s when it opens again. `_src/endchips_0580.py` rewrites every chip test the List view uses
+  (1,836 of them, in the view and in the variables it reads) to ask the helper's list while the row's own field is
+  still empty, adds the List view's own copies of the two audio variables the info pages share (the info pages are
+  unchanged), and puts the row in an include used by two item layouts that swap when the helper publishes, so rows
+  drawn before that read their texts again. Run it last after any generator that rewrites the List view, or
+  `endchips_0580.py --undo` first. Scrolling measured on the box: 60 rows in 0.68 to 1.19 s (before: 0.70 to 1.13 s).
+  The Aeon themes' List view and the other views are not covered yet.
+
 ## 0.57.9
 - System screen and the other menu lists (Aeon menu rows): the text of the focused row ends 24 px inside the
   focus bar instead of running past its right edge, and a second line longer than the bar (Settings: Player, Media,

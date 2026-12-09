@@ -12115,11 +12115,11 @@
 	<expression name="Aeon_LVSrc_5224">[$EXP[Aeon_RH5224_imdb]] | [$EXP[Aeon_RH5224_tmdb]] | [$EXP[Aeon_RH5224_rt]] | [$EXP[Aeon_RH5224_trakt]]</expression>
 	<!-- short resolution tag for narrow list rows -->
 	<variable name="Aeon_ResChip">
-		<value condition="String.IsEqual(ListItem.VideoResolution,8K)">8K</value>
-		<value condition="String.IsEqual(ListItem.VideoResolution,4K) | String.IsEqual(ListItem.VideoResolution,2160)">4K</value>
-		<value condition="String.IsEqual(ListItem.VideoResolution,1080)">1080</value>
-		<value condition="String.IsEqual(ListItem.VideoResolution,720)">720</value>
-		<value condition="!String.IsEmpty(ListItem.VideoResolution)">SD</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,8K) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.8k),ListItem.FileNameAndPath)]]">8K</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,4K) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.4k),ListItem.FileNameAndPath)]] | [String.IsEqual(ListItem.VideoResolution,2160) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.2160),ListItem.FileNameAndPath)]]">4K</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,1080) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.1080),ListItem.FileNameAndPath)]]">1080</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,720) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.720),ListItem.FileNameAndPath)]]">720</value>
+		<value condition="[!String.IsEmpty(ListItem.VideoResolution) | String.Contains(Window(Home).Property(aeon.tail.videoresolution),ListItem.FileNameAndPath)]">SD</value>
 	</variable>
 	<variable name="Aeon_BarLogo">
 		<value condition="!String.IsEmpty(ListItem.Art(clearlogo))">$INFO[ListItem.Art(clearlogo)]</value>

@@ -80,7 +80,7 @@
 			<control type="label">
 				<left>846</left>
 				<top>30</top>
-				<width>800</width>
+				<width>690</width><!-- 0.57.9: ends 24 px inside the focus bar (360-1560) -->
 				<height>40</height>
 				<font>st_ui_24</font>
 				<textcolor>66ffffff</textcolor><selectedcolor>66ffffff</selectedcolor>
@@ -105,7 +105,7 @@
 				<control type="label">
 					<left>846</left>
 					<top>18</top>
-					<width>800</width>
+					<width>690</width><!-- 0.57.9: ends 24 px inside the focus bar (360-1560) -->
 					<height>36</height>
 					<font>st_ui_24_bold</font>
 					<textcolor>ffffffff</textcolor><selectedcolor>ffffffff</selectedcolor>
@@ -114,11 +114,12 @@
 				<control type="label">
 					<left>846</left>
 					<top>54</top>
-					<width>800</width>
+					<width>690</width><!-- 0.57.9: ends 24 px inside the focus bar (360-1560) -->
 					<height>30</height>
 					<font>st_small_20</font>
 					<textcolor>66ffffff</textcolor><selectedcolor>66ffffff</selectedcolor>
 					<label>[UPPERCASE]$VAR[Aeon_MenuSub][/UPPERCASE]</label>
+						<scroll>true</scroll><scrollsuffix>  •  </scrollsuffix><!-- 0.57.9: a line longer than the bar scrolls instead of ending in "...", joined end to start with the line's own dot -->
 				</control>
 			</control>
 		</definition>

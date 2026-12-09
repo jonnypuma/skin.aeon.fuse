@@ -1,5 +1,10 @@
 # Aeon Fuse changelog
 
+## 0.57.9
+- System screen and the other menu lists (Aeon menu rows): the text of the focused row ends 24 px inside the
+  focus bar instead of running past its right edge, and a second line longer than the bar (Settings: Player, Media,
+  Library, PVR & Live TV, Services, Interface, System) scrolls instead of ending in "SYST...".
+
 ## 0.57.8
 - Home after a video: the row under the focused item is back at once instead of after about 18 seconds. Kodi marks
   most Home lists stale on every play and stop (lists with no sort or sorted by last played, date added, play count

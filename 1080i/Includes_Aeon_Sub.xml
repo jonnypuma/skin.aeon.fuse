@@ -10145,6 +10145,10 @@
 	<variable name="Aeon_SP2Dur_movies">
 		<value condition="!String.IsEmpty(Container(9421).ListItem.Duration(mins))">$INFO[Container(9421).ListItem.Duration(mins)] $ADDON[skin.aeon.fuse 32220]</value>
 	</variable>
+	<variable name="Aeon_SP2End_movies"><!-- 0.57.8 spotend -->
+		<value condition="Container(9421).ListItem.IsResumable">[UPPERCASE]$LOCALIZE[31361]  ·  $LOCALIZE[31702] $INFO[Container(9421).ListItem.EndTimeResume][/UPPERCASE]</value>
+		<value>[UPPERCASE]$LOCALIZE[31702] $INFO[Container(9421).ListItem.EndTime][/UPPERCASE]</value>
+	</variable>
 	<variable name="Aeon_SP2Rated_movies">
 		<value condition="String.StartsWith(Container(9421).ListItem.MPAA,US:NC-17) | String.StartsWith(Container(9421).ListItem.MPAA,Rated NC-17)">$LOCALIZE[31431]</value>
 		<value condition="String.StartsWith(Container(9421).ListItem.MPAA,US:PG-13) | String.StartsWith(Container(9421).ListItem.MPAA,Rated PG-13)">$LOCALIZE[31432]</value>
@@ -10216,6 +10220,10 @@
 	<variable name="Aeon_SP2Dur_tv">
 		<value condition="!String.IsEmpty(Container(9422).ListItem.Duration(mins))">$INFO[Container(9422).ListItem.Duration(mins)] $ADDON[skin.aeon.fuse 32220]</value>
 	</variable>
+	<variable name="Aeon_SP2End_tv"><!-- 0.57.8 spotend -->
+		<value condition="Container(9422).ListItem.IsResumable">[UPPERCASE]$LOCALIZE[31361]  ·  $LOCALIZE[31702] $INFO[Container(9422).ListItem.EndTimeResume][/UPPERCASE]</value>
+		<value>[UPPERCASE]$LOCALIZE[31702] $INFO[Container(9422).ListItem.EndTime][/UPPERCASE]</value>
+	</variable>
 	<variable name="Aeon_SP2Rated_tv">
 		<value condition="String.StartsWith(Container(9422).ListItem.MPAA,US:NC-17) | String.StartsWith(Container(9422).ListItem.MPAA,Rated NC-17)">$LOCALIZE[31431]</value>
 		<value condition="String.StartsWith(Container(9422).ListItem.MPAA,US:PG-13) | String.StartsWith(Container(9422).ListItem.MPAA,Rated PG-13)">$LOCALIZE[31432]</value>
@@ -10286,6 +10294,10 @@
 	</variable>
 	<variable name="Aeon_SP2Dur_music">
 		<value condition="!String.IsEmpty(Container(9423).ListItem.Duration(mins))">$INFO[Container(9423).ListItem.Duration(mins)] $ADDON[skin.aeon.fuse 32220]</value>
+	</variable>
+	<variable name="Aeon_SP2End_music"><!-- 0.57.8 spotend -->
+		<value condition="Container(9423).ListItem.IsResumable">[UPPERCASE]$LOCALIZE[31361]  ·  $LOCALIZE[31702] $INFO[Container(9423).ListItem.EndTimeResume][/UPPERCASE]</value>
+		<value>[UPPERCASE]$LOCALIZE[31702] $INFO[Container(9423).ListItem.EndTime][/UPPERCASE]</value>
 	</variable>
 	<variable name="Aeon_SP2Rated_music">
 		<value condition="String.StartsWith(Container(9423).ListItem.MPAA,US:NC-17) | String.StartsWith(Container(9423).ListItem.MPAA,Rated NC-17)">$LOCALIZE[31431]</value>
@@ -11110,6 +11122,10 @@
 	<variable name="Aeon_SP2Dur_stv">
 		<value condition="!String.IsEmpty(Container(9302).ListItem.Duration(mins))">$INFO[Container(9302).ListItem.Duration(mins)] $ADDON[skin.aeon.fuse 32220]</value>
 	</variable>
+	<variable name="Aeon_SP2End_stv"><!-- 0.57.8 spotend -->
+		<value condition="Container(9302).ListItem.IsResumable">[UPPERCASE]$LOCALIZE[31361]  ·  $LOCALIZE[31702] $INFO[Container(9302).ListItem.EndTimeResume][/UPPERCASE]</value>
+		<value>[UPPERCASE]$LOCALIZE[31702] $INFO[Container(9302).ListItem.EndTime][/UPPERCASE]</value>
+	</variable>
 	<variable name="Aeon_SP2Hdr_stv">
 		<value condition="Skin.HasSetting(aeon.hide.hdr)"></value>
 		<value condition="[String.IsEqual(Container(9302).ListItem.HdrType,dolbyvision) | String.IsEqual(Container(9302).ListItem.HdrType,dv) | String.IsEqual(Container(9302).ListItem.HdrType,dovi)]">$LOCALIZE[31419]</value>
@@ -11191,6 +11207,10 @@
 	</variable>
 	<variable name="Aeon_SP2Dur_smovies">
 		<value condition="!String.IsEmpty(Container(9301).ListItem.Duration(mins))">$INFO[Container(9301).ListItem.Duration(mins)] $ADDON[skin.aeon.fuse 32220]</value>
+	</variable>
+	<variable name="Aeon_SP2End_smovies"><!-- 0.57.8 spotend -->
+		<value condition="Container(9301).ListItem.IsResumable">[UPPERCASE]$LOCALIZE[31361]  ·  $LOCALIZE[31702] $INFO[Container(9301).ListItem.EndTimeResume][/UPPERCASE]</value>
+		<value>[UPPERCASE]$LOCALIZE[31702] $INFO[Container(9301).ListItem.EndTime][/UPPERCASE]</value>
 	</variable>
 	<variable name="Aeon_SP2Hdr_smovies">
 		<value condition="Skin.HasSetting(aeon.hide.hdr)"></value>
@@ -11324,6 +11344,10 @@
 	</variable>
 	<variable name="Aeon_SP2Dur_smusic">
 		<value condition="!String.IsEmpty(Container(9303).ListItem.Duration(mins))">$INFO[Container(9303).ListItem.Duration(mins)] $ADDON[skin.aeon.fuse 32220]</value>
+	</variable>
+	<variable name="Aeon_SP2End_smusic"><!-- 0.57.8 spotend -->
+		<value condition="Container(9303).ListItem.IsResumable">[UPPERCASE]$LOCALIZE[31361]  ·  $LOCALIZE[31702] $INFO[Container(9303).ListItem.EndTimeResume][/UPPERCASE]</value>
+		<value>[UPPERCASE]$LOCALIZE[31702] $INFO[Container(9303).ListItem.EndTime][/UPPERCASE]</value>
 	</variable>
 	<variable name="Aeon_SP2Rated_smusic">
 		<value condition="String.StartsWith(Container(9303).ListItem.MPAA,US:NC-17) | String.StartsWith(Container(9303).ListItem.MPAA,Rated NC-17)">$LOCALIZE[31431]</value>
@@ -12298,13 +12322,16 @@
 		<value>$INFO[System.TotalUptime]</value>
 	</variable>
 	<!-- Skin settings > Context menu: what each of the four places holds (aeon.ctx.pos1-4, empty = default order) -->
+	<!-- 0.57.8 arradd --> the Context menu page: five places (aeon.ctx.pos1-5); a place whose string is empty holds its default item
 	<variable name="Aeon_CtxName1">
 		<value condition="[String.IsEqual(Skin.String(aeon.ctx.pos1),refresh) | String.IsEmpty(Skin.String(aeon.ctx.pos1))]">$ADDON[skin.aeon.fuse 32233]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos1),update)">$LOCALIZE[653]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos1),clean)">$LOCALIZE[14247]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos1),shot)">$ADDON[skin.aeon.fuse 32234]</value>
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos1),arradd)">$ADDON[skin.aeon.fuse 32920]</value>
 	</variable>
 	<variable name="Aeon_CtxState1">
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos1),arradd) + $EXP[Aeon_CtxOn1] + $EXP[Aeon_CtxArrNone]">$ADDON[skin.aeon.fuse 32922]</value>
 		<value condition="$EXP[Aeon_CtxOn1]">$LOCALIZE[31547]</value>
 		<value>$LOCALIZE[31072]</value>
 	</variable>
@@ -12313,8 +12340,10 @@
 		<value condition="[String.IsEqual(Skin.String(aeon.ctx.pos2),update) | String.IsEmpty(Skin.String(aeon.ctx.pos1))]">$LOCALIZE[653]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos2),clean)">$LOCALIZE[14247]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos2),shot)">$ADDON[skin.aeon.fuse 32234]</value>
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos2),arradd)">$ADDON[skin.aeon.fuse 32920]</value>
 	</variable>
 	<variable name="Aeon_CtxState2">
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos2),arradd) + $EXP[Aeon_CtxOn2] + $EXP[Aeon_CtxArrNone]">$ADDON[skin.aeon.fuse 32922]</value>
 		<value condition="$EXP[Aeon_CtxOn2]">$LOCALIZE[31547]</value>
 		<value>$LOCALIZE[31072]</value>
 	</variable>
@@ -12323,8 +12352,10 @@
 		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos3),update)">$LOCALIZE[653]</value>
 		<value condition="[String.IsEqual(Skin.String(aeon.ctx.pos3),clean) | String.IsEmpty(Skin.String(aeon.ctx.pos1))]">$LOCALIZE[14247]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos3),shot)">$ADDON[skin.aeon.fuse 32234]</value>
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos3),arradd)">$ADDON[skin.aeon.fuse 32920]</value>
 	</variable>
 	<variable name="Aeon_CtxState3">
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos3),arradd) + $EXP[Aeon_CtxOn3] + $EXP[Aeon_CtxArrNone]">$ADDON[skin.aeon.fuse 32922]</value>
 		<value condition="$EXP[Aeon_CtxOn3]">$LOCALIZE[31547]</value>
 		<value>$LOCALIZE[31072]</value>
 	</variable>
@@ -12333,9 +12364,23 @@
 		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos4),update)">$LOCALIZE[653]</value>
 		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos4),clean)">$LOCALIZE[14247]</value>
 		<value condition="[String.IsEqual(Skin.String(aeon.ctx.pos4),shot) | String.IsEmpty(Skin.String(aeon.ctx.pos1))]">$ADDON[skin.aeon.fuse 32234]</value>
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos4),arradd)">$ADDON[skin.aeon.fuse 32920]</value>
 	</variable>
 	<variable name="Aeon_CtxState4">
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos4),arradd) + $EXP[Aeon_CtxOn4] + $EXP[Aeon_CtxArrNone]">$ADDON[skin.aeon.fuse 32922]</value>
 		<value condition="$EXP[Aeon_CtxOn4]">$LOCALIZE[31547]</value>
+		<value>$LOCALIZE[31072]</value>
+	</variable>
+	<variable name="Aeon_CtxName5">
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos5),refresh)">$ADDON[skin.aeon.fuse 32233]</value>
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos5),update)">$LOCALIZE[653]</value>
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos5),clean)">$LOCALIZE[14247]</value>
+		<value condition="String.IsEqual(Skin.String(aeon.ctx.pos5),shot)">$ADDON[skin.aeon.fuse 32234]</value>
+		<value condition="[String.IsEqual(Skin.String(aeon.ctx.pos5),arradd) | String.IsEmpty(Skin.String(aeon.ctx.pos5))]">$ADDON[skin.aeon.fuse 32920]</value>
+	</variable>
+	<variable name="Aeon_CtxState5">
+		<value condition="[String.IsEqual(Skin.String(aeon.ctx.pos5),arradd) | String.IsEmpty(Skin.String(aeon.ctx.pos5))] + $EXP[Aeon_CtxOn5] + $EXP[Aeon_CtxArrNone]">$ADDON[skin.aeon.fuse 32922]</value>
+		<value condition="$EXP[Aeon_CtxOn5]">$LOCALIZE[31547]</value>
 		<value>$LOCALIZE[31072]</value>
 	</variable>
 	<variable name="Aeon_CtxSelName">
@@ -12343,16 +12388,20 @@
 		<value condition="String.IsEqual(Window(Home).Property(aeon.ctxslot),2)">$VAR[Aeon_CtxName2]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.ctxslot),3)">$VAR[Aeon_CtxName3]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.ctxslot),4)">$VAR[Aeon_CtxName4]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.ctxslot),5)">$VAR[Aeon_CtxName5]</value>
 	</variable>
-	<expression name="Aeon_CtxOn1">[[String.IsEqual(Skin.String(aeon.ctx.pos1),refresh) | String.IsEmpty(Skin.String(aeon.ctx.pos1))] + Skin.HasSetting(aeon.ctx.refresh)] | [String.IsEqual(Skin.String(aeon.ctx.pos1),update) + Skin.HasSetting(aeon.ctx.update)] | [String.IsEqual(Skin.String(aeon.ctx.pos1),clean) + Skin.HasSetting(aeon.ctx.clean)] | [String.IsEqual(Skin.String(aeon.ctx.pos1),shot) + !Skin.HasSetting(aeon.ctx.noshot)]</expression>
-	<expression name="Aeon_CtxOn2">[String.IsEqual(Skin.String(aeon.ctx.pos2),refresh) + Skin.HasSetting(aeon.ctx.refresh)] | [[String.IsEqual(Skin.String(aeon.ctx.pos2),update) | String.IsEmpty(Skin.String(aeon.ctx.pos1))] + Skin.HasSetting(aeon.ctx.update)] | [String.IsEqual(Skin.String(aeon.ctx.pos2),clean) + Skin.HasSetting(aeon.ctx.clean)] | [String.IsEqual(Skin.String(aeon.ctx.pos2),shot) + !Skin.HasSetting(aeon.ctx.noshot)]</expression>
-	<expression name="Aeon_CtxOn3">[String.IsEqual(Skin.String(aeon.ctx.pos3),refresh) + Skin.HasSetting(aeon.ctx.refresh)] | [String.IsEqual(Skin.String(aeon.ctx.pos3),update) + Skin.HasSetting(aeon.ctx.update)] | [[String.IsEqual(Skin.String(aeon.ctx.pos3),clean) | String.IsEmpty(Skin.String(aeon.ctx.pos1))] + Skin.HasSetting(aeon.ctx.clean)] | [String.IsEqual(Skin.String(aeon.ctx.pos3),shot) + !Skin.HasSetting(aeon.ctx.noshot)]</expression>
-	<expression name="Aeon_CtxOn4">[String.IsEqual(Skin.String(aeon.ctx.pos4),refresh) + Skin.HasSetting(aeon.ctx.refresh)] | [String.IsEqual(Skin.String(aeon.ctx.pos4),update) + Skin.HasSetting(aeon.ctx.update)] | [String.IsEqual(Skin.String(aeon.ctx.pos4),clean) + Skin.HasSetting(aeon.ctx.clean)] | [[String.IsEqual(Skin.String(aeon.ctx.pos4),shot) | String.IsEmpty(Skin.String(aeon.ctx.pos1))] + !Skin.HasSetting(aeon.ctx.noshot)]</expression>
+	<expression name="Aeon_CtxOn1">[[String.IsEqual(Skin.String(aeon.ctx.pos1),refresh) | String.IsEmpty(Skin.String(aeon.ctx.pos1))] + Skin.HasSetting(aeon.ctx.refresh)] | [String.IsEqual(Skin.String(aeon.ctx.pos1),update) + Skin.HasSetting(aeon.ctx.update)] | [String.IsEqual(Skin.String(aeon.ctx.pos1),clean) + Skin.HasSetting(aeon.ctx.clean)] | [String.IsEqual(Skin.String(aeon.ctx.pos1),shot) + !Skin.HasSetting(aeon.ctx.noshot)] | [String.IsEqual(Skin.String(aeon.ctx.pos1),arradd) + !Skin.HasSetting(aeon.ctx.noarr)]</expression>
+	<expression name="Aeon_CtxOn2">[String.IsEqual(Skin.String(aeon.ctx.pos2),refresh) + Skin.HasSetting(aeon.ctx.refresh)] | [[String.IsEqual(Skin.String(aeon.ctx.pos2),update) | String.IsEmpty(Skin.String(aeon.ctx.pos1))] + Skin.HasSetting(aeon.ctx.update)] | [String.IsEqual(Skin.String(aeon.ctx.pos2),clean) + Skin.HasSetting(aeon.ctx.clean)] | [String.IsEqual(Skin.String(aeon.ctx.pos2),shot) + !Skin.HasSetting(aeon.ctx.noshot)] | [String.IsEqual(Skin.String(aeon.ctx.pos2),arradd) + !Skin.HasSetting(aeon.ctx.noarr)]</expression>
+	<expression name="Aeon_CtxOn3">[String.IsEqual(Skin.String(aeon.ctx.pos3),refresh) + Skin.HasSetting(aeon.ctx.refresh)] | [String.IsEqual(Skin.String(aeon.ctx.pos3),update) + Skin.HasSetting(aeon.ctx.update)] | [[String.IsEqual(Skin.String(aeon.ctx.pos3),clean) | String.IsEmpty(Skin.String(aeon.ctx.pos1))] + Skin.HasSetting(aeon.ctx.clean)] | [String.IsEqual(Skin.String(aeon.ctx.pos3),shot) + !Skin.HasSetting(aeon.ctx.noshot)] | [String.IsEqual(Skin.String(aeon.ctx.pos3),arradd) + !Skin.HasSetting(aeon.ctx.noarr)]</expression>
+	<expression name="Aeon_CtxOn4">[String.IsEqual(Skin.String(aeon.ctx.pos4),refresh) + Skin.HasSetting(aeon.ctx.refresh)] | [String.IsEqual(Skin.String(aeon.ctx.pos4),update) + Skin.HasSetting(aeon.ctx.update)] | [String.IsEqual(Skin.String(aeon.ctx.pos4),clean) + Skin.HasSetting(aeon.ctx.clean)] | [[String.IsEqual(Skin.String(aeon.ctx.pos4),shot) | String.IsEmpty(Skin.String(aeon.ctx.pos1))] + !Skin.HasSetting(aeon.ctx.noshot)] | [String.IsEqual(Skin.String(aeon.ctx.pos4),arradd) + !Skin.HasSetting(aeon.ctx.noarr)]</expression>
+	<expression name="Aeon_CtxOn5">[String.IsEqual(Skin.String(aeon.ctx.pos5),refresh) + Skin.HasSetting(aeon.ctx.refresh)] | [String.IsEqual(Skin.String(aeon.ctx.pos5),update) + Skin.HasSetting(aeon.ctx.update)] | [String.IsEqual(Skin.String(aeon.ctx.pos5),clean) + Skin.HasSetting(aeon.ctx.clean)] | [String.IsEqual(Skin.String(aeon.ctx.pos5),shot) + !Skin.HasSetting(aeon.ctx.noshot)] | [[String.IsEqual(Skin.String(aeon.ctx.pos5),arradd) | String.IsEmpty(Skin.String(aeon.ctx.pos5))] + !Skin.HasSetting(aeon.ctx.noarr)]</expression>
+	<expression name="Aeon_CtxArrNone">[String.IsEmpty(Addon.SettingStr(script.aeon.helper,radarr_url)) | String.IsEmpty(Addon.SettingStr(script.aeon.helper,radarr_key))] + [String.IsEmpty(Addon.SettingStr(script.aeon.helper,sonarr_url)) | String.IsEmpty(Addon.SettingStr(script.aeon.helper,sonarr_key))]</expression>
 	<variable name="Aeon_CtxToggleLabel">
 		<value condition="String.IsEqual(Window(Home).Property(aeon.ctxslot),1) + $EXP[Aeon_CtxOn1]">$ADDON[skin.aeon.fuse 32235]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.ctxslot),2) + $EXP[Aeon_CtxOn2]">$ADDON[skin.aeon.fuse 32235]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.ctxslot),3) + $EXP[Aeon_CtxOn3]">$ADDON[skin.aeon.fuse 32235]</value>
 		<value condition="String.IsEqual(Window(Home).Property(aeon.ctxslot),4) + $EXP[Aeon_CtxOn4]">$ADDON[skin.aeon.fuse 32235]</value>
+		<value condition="String.IsEqual(Window(Home).Property(aeon.ctxslot),5) + $EXP[Aeon_CtxOn5]">$ADDON[skin.aeon.fuse 32235]</value>
 		<value>$ADDON[skin.aeon.fuse 32236]</value>
 	</variable>
 	<!-- Skin settings > Motion, memory, reset: memory hand-back (script.aeon.helper, Linux) -->

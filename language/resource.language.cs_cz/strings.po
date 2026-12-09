@@ -7555,3 +7555,15 @@ msgstr "Scénář"
 msgctxt "#32919"
 msgid "Production"
 msgstr "Produkce"
+
+msgctxt "#32920"
+msgid "Add movie / Add TV show"
+msgstr "Přidat film / Přidat seriál"
+
+msgctxt "#32921"
+msgid "Kodi shows these after its own items, in this order (items of other add-ons can follow). Update and Clean library show in the libraries and on Home, Refresh information on films, shows, episodes and music videos, Take screenshot everywhere. Add movie shows in the film library and Add TV show in the TV show library once Radarr or Sonarr is set up (Planner sources)."
+msgstr "Kodi je ukazuje po svých vlastních položkách v tomto pořadí (položky jiných doplňků mohou následovat). Aktualizovat a Vyčistit knihovnu jsou v knihovnách a na Domů, Obnovit informace u filmů, seriálů, epizod a hudebních videí, Pořídit snímek obrazovky všude. Přidat film se zobrazí v knihovně filmů a Přidat seriál v knihovně seriálů, jakmile je nastaven Radarr nebo Sonarr (Zdroje plánovače)."
+
+msgctxt "#32922"
+msgid "Needs Radarr or Sonarr"
+msgstr "Vyžaduje Radarr nebo Sonarr"

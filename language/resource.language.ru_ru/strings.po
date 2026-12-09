@@ -7555,3 +7555,15 @@ msgstr "Сценарий"
 msgctxt "#32919"
 msgid "Production"
 msgstr "Продюсирование"
+
+msgctxt "#32920"
+msgid "Add movie / Add TV show"
+msgstr "Добавить фильм / Добавить сериал"
+
+msgctxt "#32921"
+msgid "Kodi shows these after its own items, in this order (items of other add-ons can follow). Update and Clean library show in the libraries and on Home, Refresh information on films, shows, episodes and music videos, Take screenshot everywhere. Add movie shows in the film library and Add TV show in the TV show library once Radarr or Sonarr is set up (Planner sources)."
+msgstr "Kodi показывает их после своих пунктов в этом порядке (пункты других дополнений могут идти дальше). «Обновить» и «Очистить медиатеку» — в медиатеках и на главной, «Обновить информацию» — у фильмов, сериалов, эпизодов и клипов, «Сделать снимок экрана» — везде. «Добавить фильм» появляется в библиотеке фильмов, а «Добавить сериал» — в библиотеке сериалов, когда настроен Radarr или Sonarr (Источники планировщика)."
+
+msgctxt "#32922"
+msgid "Needs Radarr or Sonarr"
+msgstr "Нужен Radarr или Sonarr"

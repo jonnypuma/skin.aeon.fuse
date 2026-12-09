@@ -7555,3 +7555,15 @@ msgstr "Forgatókönyv"
 msgctxt "#32919"
 msgid "Production"
 msgstr "Produkció"
+
+msgctxt "#32920"
+msgid "Add movie / Add TV show"
+msgstr "Film hozzáadása / Sorozat hozzáadása"
+
+msgctxt "#32921"
+msgid "Kodi shows these after its own items, in this order (items of other add-ons can follow). Update and Clean library show in the libraries and on Home, Refresh information on films, shows, episodes and music videos, Take screenshot everywhere. Add movie shows in the film library and Add TV show in the TV show library once Radarr or Sonarr is set up (Planner sources)."
+msgstr "A Kodi a saját elemei után mutatja őket ebben a sorrendben (más kiegészítők elemei követhetik). A Frissítés és a Könyvtár tisztítása a könyvtárakban és a kezdőlapon jelenik meg, az Információk frissítése filmeknél, sorozatoknál, epizódoknál és zenei videóknál, a Képernyőkép készítése mindenhol. A Film hozzáadása a filmkönyvtárban, a Sorozat hozzáadása a sorozatkönyvtárban jelenik meg, amint a Radarr vagy a Sonarr be van állítva (Tervező forrásai)."
+
+msgctxt "#32922"
+msgid "Needs Radarr or Sonarr"
+msgstr "Radarr vagy Sonarr kell"

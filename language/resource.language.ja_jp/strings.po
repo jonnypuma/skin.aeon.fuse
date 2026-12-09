@@ -7555,3 +7555,15 @@ msgstr "脚本"
 msgctxt "#32919"
 msgid "Production"
 msgstr "製作"
+
+msgctxt "#32920"
+msgid "Add movie / Add TV show"
+msgstr "映画を追加 / TV番組を追加"
+
+msgctxt "#32921"
+msgid "Kodi shows these after its own items, in this order (items of other add-ons can follow). Update and Clean library show in the libraries and on Home, Refresh information on films, shows, episodes and music videos, Take screenshot everywhere. Add movie shows in the film library and Add TV show in the TV show library once Radarr or Sonarr is set up (Planner sources)."
+msgstr "Kodi はこれらを自身の項目の後にこの順番で表示します (他のアドオンの項目が続くこともあります)。「ライブラリーを更新」と「ライブラリーを整理」はライブラリーとホームに、「情報を更新」は映画、番組、エピソード、ミュージックビデオに、「スクリーンショットを撮る」はどこにでも表示されます。RadarrまたはSonarrを設定すると（プランナーのソース）、映画ライブラリに「映画を追加」、TV番組ライブラリに「TV番組を追加」が表示されます。"
+
+msgctxt "#32922"
+msgid "Needs Radarr or Sonarr"
+msgstr "RadarrかSonarrが必要"

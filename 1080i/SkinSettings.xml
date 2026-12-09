@@ -10122,7 +10122,7 @@
 				<animation effect="slide" end="-26,0" time="0" condition="!$EXP[Aeon_FGlass]">Conditional</animation>
 			</control>
 		</control>
-		<!-- Context menu: the four context items of script.aeon.helper, in the order Kodi shows them (aeon.ctx.pos1-4) -->
+		<!-- Context menu: the five context items of script.aeon.helper, in the order Kodi shows them (aeon.ctx.pos1-5; the fifth, Add movie / Add TV show, came in 0.57.8: row 9691) -->
 		<control type="group">
 			<left>600</left>
 			<animation effect="slide" start="0,0" end="20,0" time="0" condition="$EXP[Aeon_FGlass] + !$EXP[FGS]">Conditional</animation>
@@ -10137,7 +10137,7 @@
 				<control type="image"><left>-119</left><top>0</top><width>1019</width><height>70</height><texture border="16" colordiffuse="80ffffff">fg/selrow16.png</texture><visible>[String.IsEqual(Window(Home).Property(aeon.ctxrow),9672) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]] + $EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control><control type="image"><left>-119</left><top>0</top><width>1019</width><height>70</height><texture border="20" colordiffuse="40ffffff">fg/fgs_bar.png</texture><visible>[String.IsEqual(Window(Home).Property(aeon.ctxrow),9672) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]] + $EXP[FGS]</visible></control>
 				<control type="image"><left>-119</left><top>0</top><width>1019</width><height>1</height><texture colordiffuse="12ffffff">common/white.png</texture><visible>$EXP[FGS] + !Control.HasFocus(9672)</visible></control><control type="button" id="9672">
 					<left>-119</left><top>0</top><width>1019</width><height>70</height><label></label><texturefocus /><texturenofocus />
-					<onup>9675</onup><ondown>9673</ondown><onback>9559</onback><onleft>SetFocus(9559)</onleft>
+					<onup>9691</onup><ondown>9673</ondown><onback>9559</onback><onleft>SetFocus(9559)</onleft>
 					<onfocus>SetProperty(aeon.ctxslot,1,home)</onfocus>
 					<onfocus>SetProperty(aeon.ctxrow,9672,home)</onfocus>
 					<onclick>SetFocus(9676)</onclick><onright>SetFocus(9676)</onright>
@@ -10200,7 +10200,7 @@
 				<control type="image"><left>-119</left><top>0</top><width>1019</width><height>70</height><texture border="16" colordiffuse="80ffffff">fg/selrow16.png</texture><visible>[String.IsEqual(Window(Home).Property(aeon.ctxrow),9675) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]] + $EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control><control type="image"><left>-119</left><top>0</top><width>1019</width><height>70</height><texture border="20" colordiffuse="40ffffff">fg/fgs_bar.png</texture><visible>[String.IsEqual(Window(Home).Property(aeon.ctxrow),9675) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]] + $EXP[FGS]</visible></control>
 				<control type="image"><left>-119</left><top>0</top><width>1019</width><height>1</height><texture colordiffuse="12ffffff">common/white.png</texture><visible>$EXP[FGS] + !Control.HasFocus(9675)</visible></control><control type="button" id="9675">
 					<left>-119</left><top>0</top><width>1019</width><height>70</height><label></label><texturefocus /><texturenofocus />
-					<onup>9674</onup><ondown>9672</ondown><onback>9559</onback><onleft>SetFocus(9559)</onleft>
+					<onup>9674</onup><ondown>9691</ondown><onback>9559</onback><onleft>SetFocus(9559)</onleft>
 					<onfocus>SetProperty(aeon.ctxslot,4,home)</onfocus>
 					<onfocus>SetProperty(aeon.ctxrow,9675,home)</onfocus>
 					<onclick>SetFocus(9676)</onclick><onright>SetFocus(9676)</onright>
@@ -10212,7 +10212,28 @@
 				<control type="label"><left>400</left><top>0</top><width>440</width><height>70</height><align>right</align><aligny>center</aligny><font>st_small_20_bold</font><textcolor>$VAR[FGS_Aeon_ParentInk]</textcolor><label>$VAR[Aeon_CtxState4]</label><visible>String.IsEqual(Window(Home).Property(aeon.ctxrow),9675) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]</visible></control>
 				<control type="label"><left>400</left><top>0</top><width>440</width><height>70</height><align>right</align><aligny>center</aligny><font>st_small_20_bold</font><textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><label>$VAR[Aeon_CtxState4]</label><visible>Control.HasFocus(9675)</visible></control>
 			</control>
-			<control type="textbox"><left>0</left><top>491</top><width>860</width><height>120</height><font>st_small_20</font><textcolor>66ffffff</textcolor><label>$ADDON[skin.aeon.fuse 32364]</label></control>
+			<control type="group">
+				<top>471</top><!-- 0.57.8 arradd -->
+				<control type="image"><left>-119</left><top>69</top><width>1019</width><height>1</height><texture colordiffuse="30ffffff">common/white.png</texture><visible>[!$EXP[Aeon_Fused]] + !$EXP[Aeon_FGlass] + !$EXP[Aeon_MS]</visible></control>
+				<control type="image"><left>-159</left><top>-34</top><width>1099</width><height>150</height><texture border="56" colordiffuse="$VAR[FG_ShadowColM]">fg/sh16.png</texture><visible>[Control.HasFocus(9691)] + $EXP[Aeon_FGlass] + $EXP[FGS_ShadowOn]</visible><include>FG_LandShadowVisible</include></control>
+<control type="image"><left>-119</left><top>0</top><width>1019</width><height>70</height><texture border="20" colordiffuse="$VAR[Aeon_MenuFocusColR]">$VAR[FGS_Aeon_MenuFocusTex]</texture><visible>Control.HasFocus(9691)</visible><animation type="Visible"><effect type="fade" start="0" end="100" time="150"/></animation><animation effect="zoom" start="100,100" end="102.355,100.000" center="auto" time="0" condition="$EXP[Aeon_FGlass] + $EXP[FG_FocusFlat]">Conditional</animation></control>
+				<control type="image"><left>-119</left><top>0</top><width>1019</width><height>70</height><texture colordiffuse="$VAR[Aeon_ParentCol]">common/white.png</texture><visible>[String.IsEqual(Window(Home).Property(aeon.ctxrow),9691) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]] + !$EXP[Aeon_FGlass]</visible></control>
+				<control type="image"><left>-119</left><top>0</top><width>1019</width><height>70</height><texture border="16" colordiffuse="80ffffff">fg/selrow16.png</texture><visible>[String.IsEqual(Window(Home).Property(aeon.ctxrow),9691) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]] + $EXP[Aeon_FGlass] + !$EXP[FGS]</visible></control><control type="image"><left>-119</left><top>0</top><width>1019</width><height>70</height><texture border="20" colordiffuse="40ffffff">fg/fgs_bar.png</texture><visible>[String.IsEqual(Window(Home).Property(aeon.ctxrow),9691) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]] + $EXP[FGS]</visible></control>
+				<control type="image"><left>-119</left><top>0</top><width>1019</width><height>1</height><texture colordiffuse="12ffffff">common/white.png</texture><visible>$EXP[FGS] + !Control.HasFocus(9691)</visible></control><control type="button" id="9691">
+					<left>-119</left><top>0</top><width>1019</width><height>70</height><label></label><texturefocus /><texturenofocus />
+					<onup>9675</onup><ondown>9672</ondown><onback>9559</onback><onleft>SetFocus(9559)</onleft>
+					<onfocus>SetProperty(aeon.ctxslot,5,home)</onfocus>
+					<onfocus>SetProperty(aeon.ctxrow,9691,home)</onfocus>
+					<onclick>SetFocus(9676)</onclick><onright>SetFocus(9676)</onright>
+				</control>
+				<control type="label"><left>16</left><top>0</top><width>560</width><height>70</height><aligny>center</aligny><font>st_ui_24_semibold</font><textcolor>ccffffff</textcolor><label>5    $VAR[Aeon_CtxName5]</label><visible>!Control.HasFocus(9691) + ![String.IsEqual(Window(Home).Property(aeon.ctxrow),9691) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]]</visible></control>
+				<control type="label"><left>16</left><top>0</top><width>560</width><height>70</height><aligny>center</aligny><font>st_ui_24_bold</font><textcolor>$VAR[FGS_Aeon_ParentInk]</textcolor><label>5    $VAR[Aeon_CtxName5]</label><visible>String.IsEqual(Window(Home).Property(aeon.ctxrow),9691) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]</visible></control>
+				<control type="label"><left>16</left><top>0</top><width>560</width><height>70</height><aligny>center</aligny><font>st_ui_24_bold</font><textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><label>5    $VAR[Aeon_CtxName5]</label><visible>Control.HasFocus(9691)</visible></control>
+				<control type="label"><left>400</left><top>0</top><width>440</width><height>70</height><align>right</align><aligny>center</aligny><font>st_small_20_semibold</font><textcolor>ccffffff</textcolor><label>$VAR[Aeon_CtxState5]</label><visible>!Control.HasFocus(9691) + ![String.IsEqual(Window(Home).Property(aeon.ctxrow),9691) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]]</visible></control>
+				<control type="label"><left>400</left><top>0</top><width>440</width><height>70</height><align>right</align><aligny>center</aligny><font>st_small_20_bold</font><textcolor>$VAR[FGS_Aeon_ParentInk]</textcolor><label>$VAR[Aeon_CtxState5]</label><visible>String.IsEqual(Window(Home).Property(aeon.ctxrow),9691) + [Control.HasFocus(9676) | Control.HasFocus(9677) | Control.HasFocus(9678)]</visible></control>
+				<control type="label"><left>400</left><top>0</top><width>440</width><height>70</height><align>right</align><aligny>center</aligny><font>st_small_20_bold</font><textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><label>$VAR[Aeon_CtxState5]</label><visible>Control.HasFocus(9691)</visible></control>
+			</control>
+			<control type="textbox"><left>0</left><top>561</top><width>860</width><height>120</height><font>st_small_20</font><textcolor>66ffffff</textcolor><label>$ADDON[skin.aeon.fuse 32921]</label></control>
 		</control>
 		<control type="group">
 			<left>1536</left><top>168</top>
@@ -10222,7 +10243,7 @@
 			<animation effect="slide" end="0,91" time="0" condition="$EXP[Aeon_MS_bridge]">Conditional</animation><animation effect="slide" end="0,34" time="0" condition="$EXP[Aeon_MS] + !$EXP[Aeon_MS_bridge]">Conditional</animation>
 			<include>Anim_FadeVisible</include>
 			<control type="label"><left>24</left><top>0</top><width>240</width><height>40</height><font>st_small_20</font><textcolor>66ffffff</textcolor><label>$LOCALIZE[31719]</label><animation effect="slide" end="0,-40" time="0" condition="$EXP[FGS]">Conditional</animation><animation effect="slide" end="0,-24" time="0" condition="$EXP[FGS]">Conditional</animation></control>
-			<control type="label"><left>24</left><top>34</top><width>260</width><height>44</height><font>st_ui_24_bold</font><textcolor>ffffffff</textcolor><label>$VAR[Aeon_CtxSelName]</label><animation effect="slide" end="0,-40" time="0" condition="$EXP[FGS]">Conditional</animation><animation effect="slide" end="0,-24" time="0" condition="$EXP[FGS]">Conditional</animation></control>
+			<control type="label"><left>24</left><top>34</top><width>260</width><height>44</height><font>st_ui_24_bold</font><textcolor>ffffffff</textcolor><scroll>true</scroll><label>$VAR[Aeon_CtxSelName]</label><animation effect="slide" end="0,-40" time="0" condition="$EXP[FGS]">Conditional</animation><animation effect="slide" end="0,-24" time="0" condition="$EXP[FGS]">Conditional</animation></control>
 			<control type="group"><top>96</top><animation effect="slide" end="0,-73" time="0" condition="$EXP[FGS]">Conditional</animation>
 				<control type="group">
 					<top>0</top><width>256</width><include condition="$EXP[FGS]">FGS_H70</include><include condition="!$EXP[FGS]">FGS_H60_Else</include>
@@ -10230,7 +10251,7 @@
 						<left>0</left><top>0</top><include condition="$EXP[FGS]">FGS_W299</include><include condition="!$EXP[FGS]">FGS_W256_Else</include><include condition="$EXP[FGS]">FGS_H70</include><include condition="!$EXP[FGS]">FGS_H60_Else</include><label></label>
 						<include condition="$EXP[FGS]">FGS_BtnFocus</include><include condition="!$EXP[FGS]">Aeon_TexRowFocus</include><texturenofocus />
 						<onup>9678</onup><ondown>9677</ondown><onright>noop</onright>
-						<onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9672)">9672</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9673)">9673</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9674)">9674</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9675)">9675</onback><onback>9559</onback>
+						<onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9672)">9672</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9673)">9673</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9674)">9674</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9675)">9675</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9691)">9691</onback><onback>9559</onback>
 						<onleft>9559</onleft>
 						<onclick>RunScript(script.aeon.helper,ctx,toggle,$INFO[Window(Home).Property(aeon.ctxslot)])</onclick>
 					</control>
@@ -10243,7 +10264,7 @@
 						<left>0</left><top>0</top><include condition="$EXP[FGS]">FGS_W299</include><include condition="!$EXP[FGS]">FGS_W256_Else</include><include condition="$EXP[FGS]">FGS_H70</include><include condition="!$EXP[FGS]">FGS_H60_Else</include><label></label>
 						<include condition="$EXP[FGS]">FGS_BtnFocus</include><include condition="!$EXP[FGS]">Aeon_TexRowFocus</include><texturenofocus />
 						<onup>9676</onup><ondown>9678</ondown><onright>noop</onright>
-						<onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9672)">9672</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9673)">9673</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9674)">9674</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9675)">9675</onback><onback>9559</onback>
+						<onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9672)">9672</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9673)">9673</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9674)">9674</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9675)">9675</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9691)">9691</onback><onback>9559</onback>
 						<onleft>9559</onleft>
 						<onclick>RunScript(script.aeon.helper,ctx,move,-1,$INFO[Window(Home).Property(aeon.ctxslot)])</onclick>
 						<enable>!String.IsEqual(Window(Home).Property(aeon.ctxslot),1)</enable>
@@ -10258,13 +10279,13 @@
 						<left>0</left><top>0</top><include condition="$EXP[FGS]">FGS_W299</include><include condition="!$EXP[FGS]">FGS_W256_Else</include><include condition="$EXP[FGS]">FGS_H70</include><include condition="!$EXP[FGS]">FGS_H60_Else</include><label></label>
 						<include condition="$EXP[FGS]">FGS_BtnFocus</include><include condition="!$EXP[FGS]">Aeon_TexRowFocus</include><texturenofocus />
 						<onup>9677</onup><ondown>9676</ondown><onright>noop</onright>
-						<onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9672)">9672</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9673)">9673</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9674)">9674</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9675)">9675</onback><onback>9559</onback>
+						<onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9672)">9672</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9673)">9673</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9674)">9674</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9675)">9675</onback><onback condition="String.IsEqual(Window(Home).Property(aeon.ctxrow),9691)">9691</onback><onback>9559</onback>
 						<onleft>9559</onleft>
 						<onclick>RunScript(script.aeon.helper,ctx,move,1,$INFO[Window(Home).Property(aeon.ctxslot)])</onclick>
-						<enable>!String.IsEqual(Window(Home).Property(aeon.ctxslot),4)</enable>
+						<enable>!String.IsEqual(Window(Home).Property(aeon.ctxslot),5)</enable>
 					</control>
-					<control type="label"><left>24</left><top>0</top><width>228</width><include condition="$EXP[FGS]">FGS_H70</include><include condition="!$EXP[FGS]">FGS_H60_Else</include><aligny>center</aligny><font>st_ui_22_semibold</font><textcolor>ccffffff</textcolor><label>$LOCALIZE[31028]</label><visible>!Control.HasFocus(9678) + !String.IsEqual(Window(Home).Property(aeon.ctxslot),4)</visible></control>
-					<control type="label"><left>24</left><top>0</top><width>228</width><include condition="$EXP[FGS]">FGS_H70</include><include condition="!$EXP[FGS]">FGS_H60_Else</include><aligny>center</aligny><font>st_ui_22_semibold</font><textcolor>44ffffff</textcolor><label>$LOCALIZE[31028]</label><visible>!!String.IsEqual(Window(Home).Property(aeon.ctxslot),4)</visible></control>
+					<control type="label"><left>24</left><top>0</top><width>228</width><include condition="$EXP[FGS]">FGS_H70</include><include condition="!$EXP[FGS]">FGS_H60_Else</include><aligny>center</aligny><font>st_ui_22_semibold</font><textcolor>ccffffff</textcolor><label>$LOCALIZE[31028]</label><visible>!Control.HasFocus(9678) + !String.IsEqual(Window(Home).Property(aeon.ctxslot),5)</visible></control>
+					<control type="label"><left>24</left><top>0</top><width>228</width><include condition="$EXP[FGS]">FGS_H70</include><include condition="!$EXP[FGS]">FGS_H60_Else</include><aligny>center</aligny><font>st_ui_22_semibold</font><textcolor>44ffffff</textcolor><label>$LOCALIZE[31028]</label><visible>!!String.IsEqual(Window(Home).Property(aeon.ctxslot),5)</visible></control>
 					<control type="label"><left>24</left><top>0</top><width>228</width><include condition="$EXP[FGS]">FGS_H70</include><include condition="!$EXP[FGS]">FGS_H60_Else</include><aligny>center</aligny><font>st_ui_22_semibold</font><textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><label>$LOCALIZE[31028]</label><visible>Control.HasFocus(9678)</visible></control>
 				</control>
 			</control>

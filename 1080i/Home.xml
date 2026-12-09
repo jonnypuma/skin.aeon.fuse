@@ -14,6 +14,10 @@
 	<!-- Skippy: tell it whether the skin draws the skip button (Skin settings > Behaviour) -->
 	<!-- first run: the setup wizard (dialog 1173) until it is finished or skipped -->
 	<!-- 0.56.3: Flat is gone (_src/fg_noflat.py): a Flat chosen before is the pill now -->
+	<!-- 0.57.8 homeq: the strips start on their first category -->
+	<onload condition="String.IsEmpty(Window(Home).Property(aeon.subsel.movies))">SetProperty(aeon.subsel.movies,1,home)</onload>
+	<onload condition="String.IsEmpty(Window(Home).Property(aeon.subsel.tv))">SetProperty(aeon.subsel.tv,1,home)</onload>
+	<onload condition="String.IsEmpty(Window(Home).Property(aeon.subsel.music))">SetProperty(aeon.subsel.music,1,home)</onload>
 	<onload condition="Skin.HasSetting(aeon.osd.disc) + String.IsEmpty(Skin.String(aeon.osd.discart))">Skin.SetString(aeon.osd.discart,both)</onload>
 	<onload condition="Skin.HasSetting(aeon.osd.disc)">Skin.Reset(aeon.osd.disc)</onload>
 	<onload condition="String.IsEqual(Skin.String(aeon.fgfocus),flat)">Skin.Reset(aeon.fgfocus)</onload>

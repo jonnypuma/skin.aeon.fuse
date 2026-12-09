@@ -7555,3 +7555,15 @@ msgstr "編劇"
 msgctxt "#32919"
 msgid "Production"
 msgstr "製作"
+
+msgctxt "#32920"
+msgid "Add movie / Add TV show"
+msgstr "新增電影 / 新增影集"
+
+msgctxt "#32921"
+msgid "Kodi shows these after its own items, in this order (items of other add-ons can follow). Update and Clean library show in the libraries and on Home, Refresh information on films, shows, episodes and music videos, Take screenshot everywhere. Add movie shows in the film library and Add TV show in the TV show library once Radarr or Sonarr is set up (Planner sources)."
+msgstr "Kodi 依此順序將它們顯示在自己的項目之後（其他附加元件的項目可能隨後出現）。更新和清理媒體櫃顯示在媒體櫃和首頁中，重新整理資訊顯示在電影、影集、單集和音樂影片上，擷取畫面隨處可用。設定好 Radarr 或 Sonarr 後（行程來源），電影媒體櫃中會出現「新增電影」，影集媒體櫃中會出現「新增影集」。"
+
+msgctxt "#32922"
+msgid "Needs Radarr or Sonarr"
+msgstr "需要 Radarr 或 Sonarr"

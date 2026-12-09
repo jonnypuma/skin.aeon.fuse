@@ -379,11 +379,13 @@ def page_w():
           '%s<ondown>5201</ondown><onleft>noop</onleft><onright>noop</onright>'
           '<onback condition="%s">5101</onback><onback condition="!%s">9100</onback>%s</control>'
           % (up, HAS('nlib'), HAS('nlib'), pills))
-    tile = lambda f: (picture(31, 0, 156, 234, '$INFO[ListItem.Art(poster)]', 'fg/m156x234.png', fallback='DefaultVideo.png') +
-                      (focus_ring(31, 0, 156, 234, 'Control.HasFocus(5201)') if f else '') +
-                      lab(0, 248, 219, 32, '$INFO[ListItem.Label]', 'st_ui_22', 'ffffffff' if f else 'a6ffffff', align='center',
-                          scroll=f))
-    t += ('<control type="panel" id="5201"><left>85</left><top>256</top><width>1752</width><height>600</height>'
+    # 0.57.8 (user: "supergirl poster highlight outline there is clipped again"): as the time line in 0.57.7, the tile
+    # 6 px down and the panel 6 px up, so the ring (5 px out) of the top row is inside the panel, which clips
+    tile = lambda f: '<control type="group"><top>6</top>%s</control>' % (
+        picture(31, 0, 156, 234, '$INFO[ListItem.Art(poster)]', 'fg/m156x234.png', fallback='DefaultVideo.png') +
+        (focus_ring(31, 0, 156, 234, 'Control.HasFocus(5201)') if f else '') +
+        lab(0, 248, 219, 32, '$INFO[ListItem.Label]', 'st_ui_22', 'ffffffff' if f else 'a6ffffff', align='center', scroll=f))
+    t += ('<control type="panel" id="5201"><left>85</left><top>250</top><width>1752</width><height>606</height>'
           '<orientation>vertical</orientation><preloaditems>2</preloaditems><scrolltime tween="cubic" easing="out">200</scrolltime>'
           '%s<ondown>noop</ondown><onleft>noop</onleft><onright>noop</onright>'
           '<onback condition="%s">5101</onback><onback condition="!%s">9100</onback>'

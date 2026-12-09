@@ -1038,6 +1038,7 @@
 		<value condition="Control.HasFocus(9673)">$ADDON[skin.aeon.fuse 32326]</value>
 		<value condition="Control.HasFocus(9674)">$ADDON[skin.aeon.fuse 32326]</value>
 		<value condition="Control.HasFocus(9675)">$ADDON[skin.aeon.fuse 32326]</value>
+		<value condition="Control.HasFocus(9691)">$ADDON[skin.aeon.fuse 32326]</value>
 		<value condition="Control.HasFocus(9676)">$ADDON[skin.aeon.fuse 32327]</value>
 		<value condition="Control.HasFocus(9677)">$ADDON[skin.aeon.fuse 32328]</value>
 		<value condition="Control.HasFocus(9678)">$ADDON[skin.aeon.fuse 32329]</value>

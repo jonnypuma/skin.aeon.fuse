@@ -7555,3 +7555,15 @@ msgstr "Senaryo"
 msgctxt "#32919"
 msgid "Production"
 msgstr "Yapım"
+
+msgctxt "#32920"
+msgid "Add movie / Add TV show"
+msgstr "Film ekle / Dizi ekle"
+
+msgctxt "#32921"
+msgid "Kodi shows these after its own items, in this order (items of other add-ons can follow). Update and Clean library show in the libraries and on Home, Refresh information on films, shows, episodes and music videos, Take screenshot everywhere. Add movie shows in the film library and Add TV show in the TV show library once Radarr or Sonarr is set up (Planner sources)."
+msgstr "Kodi bunları kendi öğelerinden sonra bu sırayla gösterir (diğer eklentilerin öğeleri ardından gelebilir). Güncelle ve Kitaplığı temizle kitaplıklarda ve ana sayfada, Bilgileri yenile filmlerde, dizilerde, bölümlerde ve müzik videolarında, Ekran görüntüsü al her yerde görünür. Radarr ya da Sonarr ayarlandığında (Planlayıcı kaynakları) Film ekle film kitaplığında, Dizi ekle dizi kitaplığında görünür."
+
+msgctxt "#32922"
+msgid "Needs Radarr or Sonarr"
+msgstr "Radarr ya da Sonarr gerekir"

@@ -7555,3 +7555,15 @@ msgstr "Σενάριο"
 msgctxt "#32919"
 msgid "Production"
 msgstr "Παραγωγή"
+
+msgctxt "#32920"
+msgid "Add movie / Add TV show"
+msgstr "Προσθήκη ταινίας / Προσθήκη σειράς"
+
+msgctxt "#32921"
+msgid "Kodi shows these after its own items, in this order (items of other add-ons can follow). Update and Clean library show in the libraries and on Home, Refresh information on films, shows, episodes and music videos, Take screenshot everywhere. Add movie shows in the film library and Add TV show in the TV show library once Radarr or Sonarr is set up (Planner sources)."
+msgstr "Το Kodi τα δείχνει μετά τα δικά του στοιχεία, με αυτή τη σειρά (στοιχεία άλλων πρόσθετων μπορεί να ακολουθούν). Η Ενημέρωση και ο Καθαρισμός βιβλιοθήκης εμφανίζονται στις βιβλιοθήκες και στην Αρχική, η Ανανέωση πληροφοριών σε ταινίες, σειρές, επεισόδια και μουσικά βίντεο, η Λήψη στιγμιότυπου παντού. Η Προσθήκη ταινίας εμφανίζεται στη βιβλιοθήκη ταινιών και η Προσθήκη σειράς στη βιβλιοθήκη σειρών μόλις ρυθμιστεί το Radarr ή το Sonarr (Πηγές προγραμματιστή)."
+
+msgctxt "#32922"
+msgid "Needs Radarr or Sonarr"
+msgstr "Χρειάζεται Radarr ή Sonarr"

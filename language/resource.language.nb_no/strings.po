@@ -7555,3 +7555,15 @@ msgstr "Manus"
 msgctxt "#32919"
 msgid "Production"
 msgstr "Produksjon"
+
+msgctxt "#32920"
+msgid "Add movie / Add TV show"
+msgstr "Legg til film / Legg til TV-serie"
+
+msgctxt "#32921"
+msgid "Kodi shows these after its own items, in this order (items of other add-ons can follow). Update and Clean library show in the libraries and on Home, Refresh information on films, shows, episodes and music videos, Take screenshot everywhere. Add movie shows in the film library and Add TV show in the TV show library once Radarr or Sonarr is set up (Planner sources)."
+msgstr "Kodi viser dem etter sine egne elementer, i denne rekkefølgen (elementer fra andre tillegg kan følge). Oppdater og Rydd bibliotek vises i bibliotekene og på Hjem, Oppdater informasjon på filmer, serier, episoder og musikkvideoer, Ta skjermbilde overalt. Legg til film vises i filmbiblioteket og Legg til TV-serie i TV-seriebiblioteket når Radarr eller Sonarr er satt opp (Planleggerkilder)."
+
+msgctxt "#32922"
+msgid "Needs Radarr or Sonarr"
+msgstr "Trenger Radarr eller Sonarr"

@@ -1,5 +1,38 @@
 # Aeon Fuse changelog
 
+## 0.57.8
+- Home after a video: the row under the focused item is back at once instead of after about 18 seconds. Kodi marks
+  most Home lists stale on every play and stop (lists with no sort or sorted by last played, date added, play count
+  or last used) and reloaded all of them together when Home came back, three at a time in file order: 12
+  spotlights, then the 7 submenu lists (script.skinvariables, Python), then the rows, so the one row you wanted came
+  last and sat behind "Loading..." (`_src/homeq_0578.py`):
+  - the submenu lists sort by playlist order (the same order), which Kodi's play / stop rule leaves alone, so they
+    only reload when the Home menu is edited;
+  - from the start of playback the rows and spotlights of the other Home items wait (hidden lists do not reload)
+    until Home has been idle for two minutes, or until their item gets the focus;
+  - a row that refreshes stays on screen and Down goes straight in; "Loading..." and the wait only while a row has
+    no titles yet or has just switched to another category.
+- Home spotlights (the menu item's and the focused row item's): after the running time a chip says when a film,
+  episode or music video ends if you start it now ("ENDS AT 03:10"), and for one you have started
+  "IN PROGRESS · ENDS AT 03:10" (from where it resumes), as the library views do. The spotlight chip rows now run
+  out to the clock's right edge (1680 px instead of 1500), so the last chip of a long row is not cut
+  (`_src/spotend_0578.py`).
+- Radarr and Sonarr (needs helper 0.3.143): OK on a film or show of a person page's "Not in your library" wall asks
+  "Add movie?" / "Add TV show?" and shows where it goes (Radarr · HD-1080p · the root folder, and that the search
+  starts at once). Add sends it to Radarr or Sonarr and starts the search; Cancel is focused first. A title the app
+  has already gets a note ("Already in Radarr · Lawrence of Arabia (1962) · Downloaded"), one it does not know a
+  note with its name. In the film library the context menu has Add movie, in the TV show library Add TV show: type
+  a name, pick from the app's results (posters, year, and whether the app has it), then the same question. They
+  show once that app's address and API key are set in the helper's Planner sources, which now also has Quality
+  profile and Root folder for each app (OK lists the app's own; the folders with their free space; asked at the
+  first add if empty) and Search when added (on by default).
+- Skin settings > Context menu has a fifth row for Add movie / Add TV show (on by default, movable like the others;
+  "Needs Radarr or Sonarr" while neither is set up), and its note says where the two items show; the selected
+  item's name in the right column scrolls when it is long (`_src/arradd_0578.py`, run after `_src/person_0576.py`
+  and `_src/homeedit_05653.py`). New texts in all languages (`_src/strings_0578_arr.py`).
+- Person page: the gold focus ring of the wall's top row is no longer cut off at the top (the wall moved up 6 px and
+  its titles down 6 px, as the time line in 0.57.7).
+
 ## 0.57.7
 - OK on a cast member of a library film, TV show or episode opens the person page at once: Kodi's own actor search
   no longer runs first (it took about 20 seconds on a MySQL library; now about half a second, the page fills a few

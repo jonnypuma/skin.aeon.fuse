@@ -7579,3 +7579,15 @@ msgstr "Προβολές εικόνων (τοίχοι, Flix, κάρτες): όλ
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Δεν υπάρχει εικόνα"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Πληκτρολογήστε με τα πλήκτρα αριστερά. Δεξιά πηγαίνει στα αποτελέσματα."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Πεδίο"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Τελεστής"

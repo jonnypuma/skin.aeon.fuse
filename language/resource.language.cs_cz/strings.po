@@ -7579,3 +7579,15 @@ msgstr "Pohledy s obrázky (stěny, Flix, karty): všechny dlaždice kromě vybr
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Obrázek není k dispozici"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Pište klávesami vlevo. Doprava přejdete na výsledky."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Pole"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Operátor"

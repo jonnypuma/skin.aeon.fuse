@@ -7579,3 +7579,15 @@ msgstr "Widoki z grafiką (ściany, Flix, karty): wszystkie kafelki poza zaznacz
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Obraz niedostępny"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Pisz klawiszami po lewej. W prawo przechodzi do wyników."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Pole"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Operator"

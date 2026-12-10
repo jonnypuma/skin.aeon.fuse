@@ -1,5 +1,23 @@
 {
- "about": "written by _src/endchips_0580.py: the chip tests the List view rows make; script.aeon.helper publishes aeon.tail.<field>.<op>.<test> for them",
+ "about": "written by _src/endchips_0580.py: the chip tests the library views make and the views' list ids; script.aeon.helper publishes aeon.tail.<field>.<op>.<test>",
+ "views": [
+  510,
+  511,
+  512,
+  517,
+  518,
+  520,
+  521,
+  522,
+  523,
+  524,
+  525,
+  526,
+  527,
+  528,
+  529,
+  538
+ ],
  "tests": [
   [
    "AudioChannels",
@@ -60,6 +78,11 @@
    "AudioCodec",
    "eq",
    "dolbydigital"
+  ],
+  [
+   "AudioCodec",
+   "eq",
+   "dts-x"
   ],
   [
    "AudioCodec",

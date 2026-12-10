@@ -7579,3 +7579,15 @@ msgstr "Bildevisninger (vegger, Flix, kort): alle fliser unntatt den valgte demp
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Bilde ikke tilgjengelig"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Skriv med tastene til venstre. Høyre går til resultatene."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Felt"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Operator"

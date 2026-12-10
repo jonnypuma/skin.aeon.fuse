@@ -22,7 +22,8 @@
 	<onload condition="$EXP[OSD_HasChapters]">AlarmClock(aeonchap,SetFocus(11),00:00,silent)</onload>
 	<include>Anim_OSDSlideUp</include>
 	<controls>
-		<include condition="Skin.HasSetting(aeon.fglass)">FG_Bookmarks</include>
+		<include condition="Skin.HasSetting(aeon.fglass) + $EXP[FGS]">FGS_Bookmarks</include>
+		<include condition="Skin.HasSetting(aeon.fglass) + !$EXP[FGS]">FG_Bookmarks</include>
 		<include condition="!Skin.HasSetting(aeon.fglass)">OSD_Bookmarks_Classic</include>
 	</controls>
 </window>

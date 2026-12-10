@@ -7579,3 +7579,15 @@ msgstr "Afbeeldingsweergaven (wanden, Flix, kaarten): alle tegels behalve de gek
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Geen afbeelding beschikbaar"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Typ met de toetsen links. Rechts gaat naar de resultaten."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Veld"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Operator"

@@ -7579,3 +7579,15 @@ msgstr "Képes nézetek (falak, Flix, kártyák): a kijelölt kivételével mind
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Nincs elérhető kép"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Írjon a bal oldali billentyűkkel. Jobbra az eredményekhez lép."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Mező"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Művelet"

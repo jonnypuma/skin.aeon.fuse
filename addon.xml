@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="skin.aeon.fuse" version="0.58.3" name="Aeon Fuse" provider-name="Skippy-McSkipface">
+<addon id="skin.aeon.fuse" version="0.58.4" name="Aeon Fuse" provider-name="Skippy-McSkipface">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="script.skinvariables" version="2.1.21"/>
-		<import addon="script.aeon.helper" version="0.3.144"/>
+		<import addon="script.aeon.helper" version="0.3.145"/>
 		<!-- 0.57.5 Skin settings > Sounds: the five sound sets (Kodi takes interface sounds only from sounds add-ons) -->
 		<import addon="resource.uisounds.aeonfuse.glass" version="1.0.0"/>
 		<import addon="resource.uisounds.aeonfuse.felt" version="1.0.0"/>

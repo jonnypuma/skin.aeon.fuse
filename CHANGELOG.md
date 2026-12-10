@@ -1,5 +1,19 @@
 # Aeon Fuse changelog
 
+## 0.58.4
+- Fused Glass style: the last plain screens now use the connected grid (`_src/fgslast_0584.py`; the other looks keep
+  today's screens, each window picks its version when it loads):
+  - Search: the letter keys and the results as two framed grids, results as rows of 150 under their section heads.
+  - Smart playlist rule: a full-height column on the right; Field, Operator and Value as rows, OK / Cancel at the foot.
+  - TV guide search: today's two columns as one grid with the style's toggles and spin arrows; the field and Search
+    on top, Save / Reset / Cancel below. OK on the field opens Kodi's keyboard.
+  - Chapters and bookmarks: a full-height column on the right, a row per chapter with its picture and time; the rows
+    end on the scroll bar's left line, so the focus bar never covers the scroll bar.
+  - Planner: the options and the seven days as connected cells. Day: rows of 120 with the episode code (or year), the
+    picture, the show and the network. Week: seven connected columns of cells.
+  - Channel list over TV: channels as rows of 100, beside them now / next for the focused channel.
+- End-of-list chips in every library view that draws them (helper 0.3.145).
+
 ## 0.58.3
 - Loading placeholders, smoother: the light band is 45 % of the card's inner width (it was as wide as a Home card, so
   it moved 1-5 px and only blinked), slides at one steady speed over 1.6 s, fades in and out with sine easing and

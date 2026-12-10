@@ -7579,3 +7579,15 @@ msgstr "Vistas de imágenes (muros, Flix, tarjetas): todos los mosaicos menos el
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Imagen no disponible"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Escribe con las teclas de la izquierda. Derecha va a los resultados."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Campo"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Operador"

@@ -7579,3 +7579,15 @@ msgstr "Görsel görünümler (duvarlar, Flix, kartlar): seçili olan dışında
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Görsel yok"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Soldaki tuşlarla yazın. Sağ, sonuçlara gider."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Alan"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "İşleç"

@@ -7579,3 +7579,15 @@ msgstr "Vistas de imagens (paredes, Flix, cartões): todos os blocos exceto o se
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Imagem indisponível"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Escreva com as teclas à esquerda. Direita vai para os resultados."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Campo"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Operador"

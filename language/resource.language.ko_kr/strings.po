@@ -7579,3 +7579,15 @@ msgstr "아트워크 보기(월, Flix, 카드): 선택한 타일을 제외한 �
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "이미지 없음"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "왼쪽 키로 입력하세요. 오른쪽을 누르면 결과로 이동합니다."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "필드"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "연산자"

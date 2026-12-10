@@ -7579,3 +7579,15 @@ msgstr "アートワーク表示 (ウォール、Flix、カード): 選択中以
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "画像がありません"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "左のキーで入力します。右で結果へ移動します。"
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "フィールド"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "演算子"

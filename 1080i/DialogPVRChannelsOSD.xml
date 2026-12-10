@@ -11,7 +11,8 @@
 	<onload>ClearProperty(aeon.osdch.groups,home)</onload>
 	<include>Anim_DialogOpenClose</include>
 	<controls>
-		<include condition="Skin.HasSetting(aeon.fglass)">FG_ChOSD</include>
+		<include condition="$EXP[FGS]">FGS_ChOSD</include>
+		<include condition="Skin.HasSetting(aeon.fglass) + !$EXP[FGS]">FG_ChOSD</include>
 		<include condition="!Skin.HasSetting(aeon.fglass)">ChOSD_Classic</include>
 	</controls>
 </window>

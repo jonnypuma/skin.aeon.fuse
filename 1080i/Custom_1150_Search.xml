@@ -20,7 +20,8 @@
 	<onload condition="Skin.HasSetting(aeon.fglass) + String.IsEmpty(Window(Home).Property(aeon.q.keep))">ClearProperty(aeon.q,home)</onload>
 	<onload>ClearProperty(aeon.q.keep,home)</onload>
 	<controls>
-		<include condition="Skin.HasSetting(aeon.fglass)">FG_SearchWindow</include>
+		<include condition="Skin.HasSetting(aeon.fglass) + $EXP[FGS]">FGS_SearchWindow</include>
+		<include condition="Skin.HasSetting(aeon.fglass) + !$EXP[FGS]">FG_SearchWindow</include>
 		<include condition="!Skin.HasSetting(aeon.fglass)">Search_WindowClassic</include>
 	</controls>
 </window>

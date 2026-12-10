@@ -7579,3 +7579,15 @@ msgstr "圖片檢視（牆、Flix、卡片）：除選取項目外的所有圖�
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "暫無圖片"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "用左側按鍵輸入。按右鍵進入結果。"
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "欄位"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "運算子"

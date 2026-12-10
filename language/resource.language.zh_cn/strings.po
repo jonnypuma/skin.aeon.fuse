@@ -7579,3 +7579,15 @@ msgstr "图片视图（墙、Flix、卡片）：除选中项外的所有图块�
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "暂无图片"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "用左侧按键输入。按右键进入结果。"
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "字段"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "运算符"

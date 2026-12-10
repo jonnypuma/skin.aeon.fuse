@@ -7579,3 +7579,15 @@ msgstr "Viste con immagini (pareti, Flix, schede): tutti i riquadri tranne quell
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Immagine non disponibile"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Scrivi con i tasti a sinistra. Destra porta ai risultati."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Campo"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Operatore"

@@ -7579,3 +7579,15 @@ msgstr "Виды с обложками (стены, Flix, карточки): в�
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Изображение недоступно"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Вводите клавишами слева. Вправо — к результатам."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Поле"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Оператор"

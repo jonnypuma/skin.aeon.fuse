@@ -7579,3 +7579,15 @@ msgstr "Kuvanäkymät (seinät, Flix, kortit): kaikki ruudut paitsi valittu himm
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Kuvaa ei saatavilla"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Kirjoita vasemmalla olevilla näppäimillä. Oikealle pääset tuloksiin."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Kenttä"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Operaattori"

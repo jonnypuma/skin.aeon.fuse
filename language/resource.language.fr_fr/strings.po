@@ -7579,3 +7579,15 @@ msgstr "Vues d'images (murs, Flix, cartes) : toutes les vignettes sauf celle cho
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Image indisponible"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Tapez avec les touches à gauche. Droite mène aux résultats."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Champ"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Opérateur"

@@ -7579,3 +7579,15 @@ msgstr "Billedvisninger (vægge, Flix, kort): alle felter undtagen det valgte d�
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Billede ikke tilgængeligt"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Skriv med tasterne til venstre. Højre går til resultaterne."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Felt"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Operator"

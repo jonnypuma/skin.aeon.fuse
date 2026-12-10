@@ -10344,11 +10344,11 @@
 	</variable>
 	<variable name="Aeon_LVRes">
 		<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-		<value condition="String.IsEqual(ListItem.VideoResolution,4K)">4K</value>
-		<value condition="String.IsEqual(ListItem.VideoResolution,8K)">8K</value>
-		<value condition="String.IsEqual(ListItem.VideoResolution,1080)">$LOCALIZE[31418]</value>
-		<value condition="String.IsEqual(ListItem.VideoResolution,720)">HD</value>
-		<value condition="!String.IsEmpty(ListItem.VideoResolution)">SD</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,4K) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.4k),ListItem.FileNameAndPath)]]">4K</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,8K) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.8k),ListItem.FileNameAndPath)]]">8K</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,1080) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.1080),ListItem.FileNameAndPath)]]">$LOCALIZE[31418]</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,720) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.720),ListItem.FileNameAndPath)]]">HD</value>
+		<value condition="[!String.IsEmpty(ListItem.VideoResolution) | String.Contains(Window(Home).Property(aeon.tail.videoresolution),ListItem.FileNameAndPath)]">SD</value>
 	</variable>
 	<variable name="Aeon_LVHdr">
 		<value condition="Skin.HasSetting(aeon.hide.hdr)"></value>
@@ -10611,11 +10611,11 @@
 	</variable>
 	<variable name="Aeon_LVRes_5241">
 			<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-			<value condition="String.IsEqual(Container(5241).ListItem.VideoResolution,4K)">4K</value>
-			<value condition="String.IsEqual(Container(5241).ListItem.VideoResolution,8K)">8K</value>
-			<value condition="String.IsEqual(Container(5241).ListItem.VideoResolution,1080)">$LOCALIZE[31418]</value>
-			<value condition="String.IsEqual(Container(5241).ListItem.VideoResolution,720)">HD</value>
-			<value condition="!String.IsEmpty(Container(5241).ListItem.VideoResolution)">SD</value>
+			<value condition="[String.IsEqual(Container(5241).ListItem.VideoResolution,4K) | [String.IsEmpty(Container(5241).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.4k),Container(5241).ListItem.FileNameAndPath)]]">4K</value>
+			<value condition="[String.IsEqual(Container(5241).ListItem.VideoResolution,8K) | [String.IsEmpty(Container(5241).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.8k),Container(5241).ListItem.FileNameAndPath)]]">8K</value>
+			<value condition="[String.IsEqual(Container(5241).ListItem.VideoResolution,1080) | [String.IsEmpty(Container(5241).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.1080),Container(5241).ListItem.FileNameAndPath)]]">$LOCALIZE[31418]</value>
+			<value condition="[String.IsEqual(Container(5241).ListItem.VideoResolution,720) | [String.IsEmpty(Container(5241).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.720),Container(5241).ListItem.FileNameAndPath)]]">HD</value>
+			<value condition="[!String.IsEmpty(Container(5241).ListItem.VideoResolution) | String.Contains(Window(Home).Property(aeon.tail.videoresolution),Container(5241).ListItem.FileNameAndPath)]">SD</value>
 		</variable>
 	<variable name="Aeon_LVHdr_5241">
 			<value condition="Skin.HasSetting(aeon.hide.hdr)"></value>
@@ -10686,11 +10686,11 @@
 	<expression name="Aeon_LVSrc_5241">[$EXP[Aeon_RH5241_imdb]] | [$EXP[Aeon_RH5241_tmdb]] | [$EXP[Aeon_RH5241_rt]] | [$EXP[Aeon_RH5241_trakt]]</expression>
 	<variable name="Aeon_LVRes_5221">
 			<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-			<value condition="String.IsEqual(Container(5221).ListItem.VideoResolution,4K)">4K</value>
-			<value condition="String.IsEqual(Container(5221).ListItem.VideoResolution,8K)">8K</value>
-			<value condition="String.IsEqual(Container(5221).ListItem.VideoResolution,1080)">$LOCALIZE[31418]</value>
-			<value condition="String.IsEqual(Container(5221).ListItem.VideoResolution,720)">HD</value>
-			<value condition="!String.IsEmpty(Container(5221).ListItem.VideoResolution)">SD</value>
+			<value condition="[String.IsEqual(Container(5221).ListItem.VideoResolution,4K) | [String.IsEmpty(Container(5221).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.4k),Container(5221).ListItem.FileNameAndPath)]]">4K</value>
+			<value condition="[String.IsEqual(Container(5221).ListItem.VideoResolution,8K) | [String.IsEmpty(Container(5221).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.8k),Container(5221).ListItem.FileNameAndPath)]]">8K</value>
+			<value condition="[String.IsEqual(Container(5221).ListItem.VideoResolution,1080) | [String.IsEmpty(Container(5221).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.1080),Container(5221).ListItem.FileNameAndPath)]]">$LOCALIZE[31418]</value>
+			<value condition="[String.IsEqual(Container(5221).ListItem.VideoResolution,720) | [String.IsEmpty(Container(5221).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.720),Container(5221).ListItem.FileNameAndPath)]]">HD</value>
+			<value condition="[!String.IsEmpty(Container(5221).ListItem.VideoResolution) | String.Contains(Window(Home).Property(aeon.tail.videoresolution),Container(5221).ListItem.FileNameAndPath)]">SD</value>
 		</variable>
 	<variable name="Aeon_LVHdr_5221">
 			<value condition="Skin.HasSetting(aeon.hide.hdr)"></value>
@@ -10850,16 +10850,16 @@
 		<value condition="Skin.HasSetting(aeon.vsbwhite)">ff000000</value>
 		<value>lib_aeon_white</value>
 	</variable>
-	<expression name="Aeon_HasResL">[String.IsEqual(ListItem.VideoResolution,4K) | String.IsEqual(ListItem.VideoResolution,2160) | String.IsEqual(ListItem.VideoResolution,1080) | String.IsEqual(ListItem.VideoResolution,720)]</expression>
+	<expression name="Aeon_HasResL">[[String.IsEqual(ListItem.VideoResolution,4K) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.4k),ListItem.FileNameAndPath)]] | [String.IsEqual(ListItem.VideoResolution,2160) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.2160),ListItem.FileNameAndPath)]] | [String.IsEqual(ListItem.VideoResolution,1080) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.1080),ListItem.FileNameAndPath)]] | [String.IsEqual(ListItem.VideoResolution,720) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.720),ListItem.FileNameAndPath)]]]</expression>
 	<variable name="Aeon_ResL">
-		<value condition="String.IsEqual(ListItem.VideoResolution,4K) | String.IsEqual(ListItem.VideoResolution,2160)">$LOCALIZE[31442]</value>
-		<value condition="String.IsEqual(ListItem.VideoResolution,1080)">$LOCALIZE[31443]</value>
-		<value condition="String.IsEqual(ListItem.VideoResolution,720)">$LOCALIZE[31444]</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,4K) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.4k),ListItem.FileNameAndPath)]] | [String.IsEqual(ListItem.VideoResolution,2160) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.2160),ListItem.FileNameAndPath)]]">$LOCALIZE[31442]</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,1080) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.1080),ListItem.FileNameAndPath)]]">$LOCALIZE[31443]</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,720) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.720),ListItem.FileNameAndPath)]]">$LOCALIZE[31444]</value>
 	</variable>
 	<variable name="Aeon_ResR">
-		<value condition="String.IsEqual(ListItem.VideoResolution,8K)">8K</value>
-		<value condition="String.IsEqual(ListItem.VideoResolution,4K) | String.IsEqual(ListItem.VideoResolution,2160) | String.IsEqual(ListItem.VideoResolution,1080) | String.IsEqual(ListItem.VideoResolution,720)">HD</value>
-		<value condition="!String.IsEmpty(ListItem.VideoResolution)">SD</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,8K) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.8k),ListItem.FileNameAndPath)]]">8K</value>
+		<value condition="[String.IsEqual(ListItem.VideoResolution,4K) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.4k),ListItem.FileNameAndPath)]] | [String.IsEqual(ListItem.VideoResolution,2160) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.2160),ListItem.FileNameAndPath)]] | [String.IsEqual(ListItem.VideoResolution,1080) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.1080),ListItem.FileNameAndPath)]] | [String.IsEqual(ListItem.VideoResolution,720) | [String.IsEmpty(ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.720),ListItem.FileNameAndPath)]]">HD</value>
+		<value condition="[!String.IsEmpty(ListItem.VideoResolution) | String.Contains(Window(Home).Property(aeon.tail.videoresolution),ListItem.FileNameAndPath)]">SD</value>
 	</variable>
 	<variable name="Aeon_SP2E_Bg">
 		<value condition="$EXP[Aeon_Ed_movies] + String.IsEqual(Skin.String(aeon.vbg.movies),neutral)">$LOCALIZE[31549]</value>
@@ -11650,11 +11650,11 @@
 	</variable>
 	<variable name="Aeon_LVRes_5244">
 			<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-			<value condition="String.IsEqual(Container(5244).ListItem.VideoResolution,4K)">4K</value>
-			<value condition="String.IsEqual(Container(5244).ListItem.VideoResolution,8K)">8K</value>
-			<value condition="String.IsEqual(Container(5244).ListItem.VideoResolution,1080)">$LOCALIZE[31418]</value>
-			<value condition="String.IsEqual(Container(5244).ListItem.VideoResolution,720)">HD</value>
-			<value condition="!String.IsEmpty(Container(5244).ListItem.VideoResolution)">SD</value>
+			<value condition="[String.IsEqual(Container(5244).ListItem.VideoResolution,4K) | [String.IsEmpty(Container(5244).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.4k),Container(5244).ListItem.FileNameAndPath)]]">4K</value>
+			<value condition="[String.IsEqual(Container(5244).ListItem.VideoResolution,8K) | [String.IsEmpty(Container(5244).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.8k),Container(5244).ListItem.FileNameAndPath)]]">8K</value>
+			<value condition="[String.IsEqual(Container(5244).ListItem.VideoResolution,1080) | [String.IsEmpty(Container(5244).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.1080),Container(5244).ListItem.FileNameAndPath)]]">$LOCALIZE[31418]</value>
+			<value condition="[String.IsEqual(Container(5244).ListItem.VideoResolution,720) | [String.IsEmpty(Container(5244).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.720),Container(5244).ListItem.FileNameAndPath)]]">HD</value>
+			<value condition="[!String.IsEmpty(Container(5244).ListItem.VideoResolution) | String.Contains(Window(Home).Property(aeon.tail.videoresolution),Container(5244).ListItem.FileNameAndPath)]">SD</value>
 		</variable>
 	<variable name="Aeon_LVHdr_5244">
 			<value condition="Skin.HasSetting(aeon.hide.hdr)"></value>
@@ -11844,11 +11844,11 @@
 	</variable>
 	<variable name="Aeon_LVRes_5104">
 			<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-			<value condition="String.IsEqual(Container(5104).ListItem.VideoResolution,4K)">4K</value>
-			<value condition="String.IsEqual(Container(5104).ListItem.VideoResolution,8K)">8K</value>
-			<value condition="String.IsEqual(Container(5104).ListItem.VideoResolution,1080)">$LOCALIZE[31418]</value>
-			<value condition="String.IsEqual(Container(5104).ListItem.VideoResolution,720)">HD</value>
-			<value condition="!String.IsEmpty(Container(5104).ListItem.VideoResolution)">SD</value>
+			<value condition="[String.IsEqual(Container(5104).ListItem.VideoResolution,4K) | [String.IsEmpty(Container(5104).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.4k),Container(5104).ListItem.FileNameAndPath)]]">4K</value>
+			<value condition="[String.IsEqual(Container(5104).ListItem.VideoResolution,8K) | [String.IsEmpty(Container(5104).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.8k),Container(5104).ListItem.FileNameAndPath)]]">8K</value>
+			<value condition="[String.IsEqual(Container(5104).ListItem.VideoResolution,1080) | [String.IsEmpty(Container(5104).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.1080),Container(5104).ListItem.FileNameAndPath)]]">$LOCALIZE[31418]</value>
+			<value condition="[String.IsEqual(Container(5104).ListItem.VideoResolution,720) | [String.IsEmpty(Container(5104).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.720),Container(5104).ListItem.FileNameAndPath)]]">HD</value>
+			<value condition="[!String.IsEmpty(Container(5104).ListItem.VideoResolution) | String.Contains(Window(Home).Property(aeon.tail.videoresolution),Container(5104).ListItem.FileNameAndPath)]">SD</value>
 		</variable>
 	<variable name="Aeon_LVHdr_5104">
 			<value condition="Skin.HasSetting(aeon.hide.hdr)"></value>
@@ -11939,11 +11939,11 @@
 	</variable>
 	<variable name="Aeon_LVRes_5101">
 			<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-			<value condition="String.IsEqual(Container(5101).ListItem.VideoResolution,4K)">4K</value>
-			<value condition="String.IsEqual(Container(5101).ListItem.VideoResolution,8K)">8K</value>
-			<value condition="String.IsEqual(Container(5101).ListItem.VideoResolution,1080)">$LOCALIZE[31418]</value>
-			<value condition="String.IsEqual(Container(5101).ListItem.VideoResolution,720)">HD</value>
-			<value condition="!String.IsEmpty(Container(5101).ListItem.VideoResolution)">SD</value>
+			<value condition="[String.IsEqual(Container(5101).ListItem.VideoResolution,4K) | [String.IsEmpty(Container(5101).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.4k),Container(5101).ListItem.FileNameAndPath)]]">4K</value>
+			<value condition="[String.IsEqual(Container(5101).ListItem.VideoResolution,8K) | [String.IsEmpty(Container(5101).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.8k),Container(5101).ListItem.FileNameAndPath)]]">8K</value>
+			<value condition="[String.IsEqual(Container(5101).ListItem.VideoResolution,1080) | [String.IsEmpty(Container(5101).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.1080),Container(5101).ListItem.FileNameAndPath)]]">$LOCALIZE[31418]</value>
+			<value condition="[String.IsEqual(Container(5101).ListItem.VideoResolution,720) | [String.IsEmpty(Container(5101).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.720),Container(5101).ListItem.FileNameAndPath)]]">HD</value>
+			<value condition="[!String.IsEmpty(Container(5101).ListItem.VideoResolution) | String.Contains(Window(Home).Property(aeon.tail.videoresolution),Container(5101).ListItem.FileNameAndPath)]">SD</value>
 		</variable>
 	<variable name="Aeon_LVHdr_5101">
 			<value condition="Skin.HasSetting(aeon.hide.hdr)"></value>
@@ -12041,11 +12041,11 @@
 	</variable>
 	<variable name="Aeon_LVRes_5224">
 			<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-			<value condition="String.IsEqual(Container(5224).ListItem.VideoResolution,4K)">4K</value>
-			<value condition="String.IsEqual(Container(5224).ListItem.VideoResolution,8K)">8K</value>
-			<value condition="String.IsEqual(Container(5224).ListItem.VideoResolution,1080)">$LOCALIZE[31418]</value>
-			<value condition="String.IsEqual(Container(5224).ListItem.VideoResolution,720)">HD</value>
-			<value condition="!String.IsEmpty(Container(5224).ListItem.VideoResolution)">SD</value>
+			<value condition="[String.IsEqual(Container(5224).ListItem.VideoResolution,4K) | [String.IsEmpty(Container(5224).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.4k),Container(5224).ListItem.FileNameAndPath)]]">4K</value>
+			<value condition="[String.IsEqual(Container(5224).ListItem.VideoResolution,8K) | [String.IsEmpty(Container(5224).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.8k),Container(5224).ListItem.FileNameAndPath)]]">8K</value>
+			<value condition="[String.IsEqual(Container(5224).ListItem.VideoResolution,1080) | [String.IsEmpty(Container(5224).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.1080),Container(5224).ListItem.FileNameAndPath)]]">$LOCALIZE[31418]</value>
+			<value condition="[String.IsEqual(Container(5224).ListItem.VideoResolution,720) | [String.IsEmpty(Container(5224).ListItem.VideoResolution) + String.Contains(Window(Home).Property(aeon.tail.videoresolution.eq.720),Container(5224).ListItem.FileNameAndPath)]]">HD</value>
+			<value condition="[!String.IsEmpty(Container(5224).ListItem.VideoResolution) | String.Contains(Window(Home).Property(aeon.tail.videoresolution),Container(5224).ListItem.FileNameAndPath)]">SD</value>
 		</variable>
 	<variable name="Aeon_LVHdr_5224">
 			<value condition="Skin.HasSetting(aeon.hide.hdr)"></value>

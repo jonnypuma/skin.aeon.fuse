@@ -7579,3 +7579,15 @@ msgstr "Bildvyer (väggar, Flix, kort): alla rutor utom den valda dämpas, som i
 msgctxt "#32925"
 msgid "Artwork unavailable"
 msgstr "Bild saknas"
+
+msgctxt "#32926"
+msgid "Type with the keys on the left. Right goes to the results."
+msgstr "Skriv med tangenterna till vänster. Höger går till resultaten."
+
+msgctxt "#32927"
+msgid "Field"
+msgstr "Fält"
+
+msgctxt "#32928"
+msgid "Operator"
+msgstr "Operator"

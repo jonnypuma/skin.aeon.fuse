@@ -1,5 +1,14 @@
 # Aeon Fuse changelog
 
+## 0.58.3
+- Loading placeholders, smoother: the light band is 45 % of the card's inner width (it was as wide as a Home card, so
+  it moved 1-5 px and only blinked), slides at one steady speed over 1.6 s, fades in and out with sine easing and
+  rests 0.6 s (`sweep()` in `_src/shimmer_0582.py` and `_src/shimmer_views_0582.py`).
+- Home rows: the placeholder layer no longer draws over the row's pictures after a submenu switch (TV > In progress
+  shows). With the row focused it shows only while the row itself is slid away for loading.
+- "Artwork unavailable" waits until Kodi has filled the item (its thumb is set): after a jump far down a big list,
+  every card said it while Kodi was still loading their art. Until then the card shimmers.
+
 ## 0.58.2
 - Loading placeholders (shimmer): while a Home row's pictures load after Down, and in every library view while art
   loads, each tile shows a soft card with a light band sweeping across it instead of a spinner or an empty gap

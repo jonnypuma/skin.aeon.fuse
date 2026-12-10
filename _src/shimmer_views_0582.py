@@ -31,6 +31,23 @@ IMAGE = re.compile(r'<control type="image">(?:(?!<control\b)(?!</control>).)*?</
 OLD = re.compile(r'<!--shv-->.*?<!--/shv-->', re.S)
 
 
+def sweep(inner, h, glow, cond, delay=0, left=0):
+    """one smooth pass of the light band (user 2026-12-10: "the shimmer is not smooth at all"): the band is 45 % of the
+    card's inner width (it was as wide as the card, so on Home it moved 1-5 px and only blinked), slides at one steady
+    speed over 1.6 s and fades in and out with sine easing over 40 % of the pass each, then 0.6 s of rest"""
+    band = max(24, int(inner * 0.45))
+    travel = max(inner - band, 1)
+    run, edge, rest = 1600, 640, 600
+    return ('<control type="image"><left>%d</left><top>0</top><width>%d</width><height>%d</height>'
+            '<texture colordiffuse="%s">common/shimmer_band.png</texture><visible>%s</visible>'
+            '<animation type="Conditional" condition="true" loop="true" reversible="false">'
+            '<effect type="slide" start="0,0" end="%d,0" time="%d" delay="%d"/>'
+            '<effect type="fade" start="0" end="100" time="%d" delay="%d" tween="sine" easing="out"/>'
+            '<effect type="fade" start="100" end="0" time="%d" delay="%d" tween="sine" easing="in"/>'
+            '<effect type="fade" start="100" end="100" time="%d" delay="%d"/></animation></control>'
+            % (left, band, h, glow, cond, travel, run, delay, edge, delay, edge, delay + run - edge, rest, delay + run))
+
+
 def tag(b, name, default=None):
     m = re.search(r'<%s>\s*(-?\d+)\s*</%s>' % (name, name), b)
     return int(m.group(1)) if m else default
@@ -75,9 +92,18 @@ def uses_fanart(tex):
     return 'fanart' in body.lower()
 
 
+def loaded(c):
+    """Kodi fills a big list's art lazily (after a jump to film 5,200 the art was empty for several seconds, user
+    2026-12-10 saw "Artwork unavailable" on every card); the item's thumb is set in the same fill, so an empty thumb
+    means not filled yet, not no art"""
+    m = re.search(r'(Container\(\d+\)\.)?ListItem\.', c)
+    return '!String.IsEmpty(%sListItem.Art(thumb))' % (m.group(1) or '' if m else '')
+
+
 def miss_name(tex):
     if tex not in MISS:
         c = miss_cond(tex)
+        c = None if c is None else '%s + [%s]' % (loaded(c), c)
         MISS[tex] = None if c is None else ('SHV_Miss_%d' % (len([k for k in MISS.values() if k]) + 1), c)
     return MISS[tex]
 
@@ -100,27 +126,17 @@ def placeholder(b):
     mask = re.search(r'\sdiffuse="([^"]+)"', tex.group(1))
     base_tex = mask.group(1) if mask else 'common/white.png'
     inset = INSET if mask else 0
-    band = min(BAND, max(40, (w - 2 * inset) // 2))
     mn = miss_name(tex.group(2))
     nomiss = ' + !$EXP[%s]' % mn[0] if mn else ''
     label = ('<control type="label"><left>12</left><top>0</top><width>%d</width><height>%d</height><align>center</align>'
              '<aligny>center</aligny><font>lb_small_20_semibold</font><textcolor>a6ffffff</textcolor><label>$ADDON[skin.aeon.fuse 32925]'
              '</label><visible>$EXP[%s]</visible></control>' % (w - 24, h, mn[0])) if mn and w >= 140 and uses_fanart(tex.group(2)) else ''
-    travel = max(w - 2 * inset - band, 1)
-    t_run = int(300 + travel * 1.3)
-    q = min(180, t_run // 6)
     return ('<!--shv--><control type="group"><left>%d</left><top>%d</top>%s%s'
             '<control type="image"><width>%d</width><height>%d</height><texture colordiffuse="%s">%s</texture></control>'
-            '<control type="image"><left>%d</left><top>0</top><width>%d</width><height>%d</height>'
-            '<texture colordiffuse="%s">common/shimmer_band.png</texture><visible>!Skin.HasSetting(aeon.reducemotion)%s</visible>'
-            '<animation type="Conditional" condition="true" loop="true" reversible="false">'
-            '<effect type="slide" start="0,0" end="%d,0" time="%d"/>'
-            '<effect type="fade" start="0" end="100" time="%d"/>'
-            '<effect type="fade" start="100" end="0" time="%d" delay="%d"/>'
-            '<effect type="fade" start="100" end="0" time="450" delay="%d"/></animation></control>%s'
+            '%s%s'
             '</control><!--/shv-->'
-            % (left, top, anims, vis, w, h, BASE, base_tex, inset, band, h, GLOW, nomiss, travel, t_run, q, q, t_run - q,
-               t_run, label))
+            % (left, top, anims, vis, w, h, BASE, base_tex,
+               sweep(w - 2 * inset, h, GLOW, '!Skin.HasSetting(aeon.reducemotion)' + nomiss, 0, inset), label))
 
 
 EXPR = os.path.join(X, 'Includes_Fused.xml')

@@ -41,6 +41,23 @@ def band_png():
     im.save(os.path.join(SKIN, 'media', 'common', 'shimmer_band.png'))
 
 
+def sweep(inner, h, glow, cond, delay=0, left=0):
+    """one smooth pass of the light band (user 2026-12-10: "the shimmer is not smooth at all"): the band is 45 % of the
+    card's inner width (it was as wide as the card, so on Home it moved 1-5 px and only blinked), slides at one steady
+    speed over 1.6 s and fades in and out with sine easing over 40 % of the pass each, then 0.6 s of rest"""
+    band = max(24, int(inner * 0.45))
+    travel = max(inner - band, 1)
+    run, edge, rest = 1600, 640, 600
+    return ('<control type="image"><left>%d</left><top>0</top><width>%d</width><height>%d</height>'
+            '<texture colordiffuse="%s">common/shimmer_band.png</texture><visible>%s</visible>'
+            '<animation type="Conditional" condition="true" loop="true" reversible="false">'
+            '<effect type="slide" start="0,0" end="%d,0" time="%d" delay="%d"/>'
+            '<effect type="fade" start="0" end="100" time="%d" delay="%d" tween="sine" easing="out"/>'
+            '<effect type="fade" start="100" end="0" time="%d" delay="%d" tween="sine" easing="in"/>'
+            '<effect type="fade" start="100" end="100" time="%d" delay="%d"/></animation></control>'
+            % (left, band, h, glow, cond, travel, run, delay, edge, delay, edge, delay + run - edge, rest, delay + run))
+
+
 def card(x, y, w, h, delay, base='1cffffff', glow_fg='2effffff', glow_ae='24ffffff', fg_only=False):
     """one placeholder card at x, y (relative to the enclosing group)"""
     out = ['<control type="group"><left>%d</left><top>%d</top>' % (x, y)]
@@ -53,21 +70,9 @@ def card(x, y, w, h, delay, base='1cffffff', glow_fg='2effffff', glow_ae='24ffff
         if fg_only and inset == 0:
             continue
         # Kodi clips neither a grouplist nor a list around a sliding child (box test 2026-12-09), so the band stays
-        # inside the card: a steady linear slide (user 2026-12-09: eased + long fades looked choppy) with short fades
-        # at both ends and a short rest (fade effects multiply; an effect waiting for its delay holds its start value)
-        travel = max(w - 2 * inset - BAND, 1)
-        t_run = int(300 + travel * 1.3)
-        q = min(180, t_run // 6)
+        # inside the card (sweep())
         cond = '!Skin.HasSetting(aeon.reducemotion)' + ('' if fg_only else ' + ' + vis)
-        out.append('<control type="image"><left>%d</left><top>0</top><width>%d</width><height>%d</height>'
-                   '<texture colordiffuse="%s">common/shimmer_band.png</texture><visible>%s</visible>'
-                   '<animation type="Conditional" condition="true" loop="true" reversible="false">'
-                   '<effect type="slide" start="0,0" end="%d,0" time="%d" delay="%d"/>'
-                   '<effect type="fade" start="0" end="100" time="%d" delay="%d"/>'
-                   '<effect type="fade" start="100" end="0" time="%d" delay="%d"/>'
-                   '<effect type="fade" start="100" end="0" time="%d" delay="%d"/></animation></control>'
-                   % (inset, BAND, h, glow, cond, travel, t_run, delay, q, delay, q, delay + t_run - q,
-                      450, delay + t_run))
+        out.append(sweep(w - 2 * inset, h, glow, cond, delay, inset))
     out.append('</control>')
     return ''.join(out)
 
@@ -117,12 +122,19 @@ def main():
     vis = '<visible>Control.HasFocus(9000) + $EXP[Aeon_H_StripLoad]'
     # also while the row itself has the focus and reloads (a submenu switch, e.g. Music > Recently played: the row is
     # hidden until its new list is in; user 2026-12-09)
-    new_vis = ('<visible>[[Control.HasFocus(9000)%s] | Control.HasFocus(9301) | Control.HasFocus(9302) | '
-               'Control.HasFocus(9303)] + $EXP[Aeon_H_StripLoad]</visible>' % WAIT)
+    # with the row focused, only while the row itself is slid away (Aeon_H_Strip's own rule): the submenu list
+    # refreshing alone left the row's art on screen under the placeholders (user 2026-12-10, TV > In progress shows)
+    own = ' | '.join('[Control.HasFocus({i}) + Container({i}).IsUpdating + [!Integer.IsGreater(Container({i}).NumItems,0) | '
+                     '!String.IsEqual(Window(Home).Property(aeon.subsel.{s}),Window(Home).Property(aeon.hq.sl.{s}))]]'
+                     .format(i=i, s=s) for i, s in ((9301, 'movies'), (9302, 'tv'), (9303, 'music')))
+    new_vis = ('<visible>[[Control.HasFocus(9000)%s + $EXP[Aeon_H_StripLoad]] | %s]</visible>' % (WAIT, own))
     if new_vis not in t:
-        old = vis + WAIT + '</visible>' if vis + WAIT in t else vis + '</visible>'
-        assert t.count(old) == 1
-        t = t.replace(old, new_vis)
+        olds = [vis + WAIT + '</visible>', vis + '</visible>',
+                ('<visible>[[Control.HasFocus(9000)%s] | Control.HasFocus(9301) | Control.HasFocus(9302) | '
+                 'Control.HasFocus(9303)] + $EXP[Aeon_H_StripLoad]</visible>' % WAIT)]
+        old = [o for o in olds if o in t]
+        assert len(old) == 1 and t.count(old[0]) == 1
+        t = t.replace(old[0], new_vis)
     for strip, sec in ((9301, 'movies'), (9302, 'tv'), (9303, 'music')):
         run = '>RunScript(script.aeon.helper,focusstrip,%d)</ondown>' % strip
         setp = '>SetProperty(aeon.stripwait,%s,home)</ondown>' % sec

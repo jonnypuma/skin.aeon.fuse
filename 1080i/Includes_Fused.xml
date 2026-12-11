@@ -882,43 +882,43 @@
 				<left>112</left><top>764</top><width>528</width><height>40</height>
 				<orientation>horizontal</orientation><align>right</align><usecontrolcoords>true</usecontrolcoords>
 				<visible>$EXP[Aeon_SubOn1]</visible>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(0).Label]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel1]</visible></control>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(0).Label]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel1]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$VAR[Aeon_SubLabel1]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel1]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$VAR[Aeon_SubLabel1]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel1]</visible></control>
 			</control>
 			<control type="grouplist">
 				<left>112</left><top>810</top><width>528</width><height>40</height>
 				<orientation>horizontal</orientation><align>right</align><usecontrolcoords>true</usecontrolcoords>
 				<visible>$EXP[Aeon_SubOn2]</visible>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(1).Label]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel2]</visible></control>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(1).Label]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel2]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$VAR[Aeon_SubLabel2]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel2]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$VAR[Aeon_SubLabel2]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel2]</visible></control>
 			</control>
 			<control type="grouplist">
 				<left>112</left><top>856</top><width>528</width><height>40</height>
 				<orientation>horizontal</orientation><align>right</align><usecontrolcoords>true</usecontrolcoords>
 				<visible>$EXP[Aeon_SubOn3]</visible>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(2).Label]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel3]</visible></control>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(2).Label]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel3]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$VAR[Aeon_SubLabel3]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel3]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$VAR[Aeon_SubLabel3]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel3]</visible></control>
 			</control>
 			<control type="grouplist">
 				<left>112</left><top>902</top><width>528</width><height>40</height>
 				<orientation>horizontal</orientation><align>right</align><usecontrolcoords>true</usecontrolcoords>
 				<visible>$EXP[Aeon_SubOn4]</visible>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(3).Label]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel4]</visible></control>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(3).Label]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel4]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$VAR[Aeon_SubLabel4]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel4]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$VAR[Aeon_SubLabel4]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel4]</visible></control>
 			</control>
 			<control type="grouplist">
 				<left>112</left><top>948</top><width>528</width><height>40</height>
 				<orientation>horizontal</orientation><align>right</align><usecontrolcoords>true</usecontrolcoords>
 				<visible>$EXP[Aeon_SubOn5]</visible>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(4).Label]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel5]</visible></control>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(4).Label]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel5]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$VAR[Aeon_SubLabel5]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel5]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$VAR[Aeon_SubLabel5]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel5]</visible></control>
 			</control>
 			<control type="grouplist">
 				<left>112</left><top>994</top><width>528</width><height>40</height>
 				<orientation>horizontal</orientation><align>right</align><usecontrolcoords>true</usecontrolcoords>
 				<visible>$EXP[Aeon_SubOn6]</visible>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(5).Label]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel6]</visible></control>
-				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$INFO[Container(9391).ListItemAbsolute(5).Label]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel6]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22_semibold</font><textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><label>$VAR[Aeon_SubLabel6]</label><texturenofocus border="20" colordiffuse="fg_sel">fg/r20.png</texturenofocus><texturefocus border="20" colordiffuse="fg_sel">fg/r20.png</texturefocus><visible>$EXP[FG_TabSel6]</visible></control>
+				<control type="button"><width min="0" max="528">auto</width><height>40</height><textoffsetx>20</textoffsetx><aligny>center</aligny><font>hm_ui_22</font><textcolor>94ffffff</textcolor><focusedcolor>94ffffff</focusedcolor><label>$VAR[Aeon_SubLabel6]</label><texturenofocus /><texturefocus /><visible>!$EXP[FG_TabSel6]</visible></control>
 			</control>
 		</control>
 	</include>
@@ -8939,7 +8939,7 @@
 		<value>$INFO[Container(510).ListItem.Art(thumb)]</value>
 	</variable>
 	<variable name="FG_L510_Meta">
-		<value condition="String.IsEqual(Container(510).ListItem.DBType,tvshow)">$INFO[Container(510).ListItem.Year]$VAR[FG_L510_Cert]$VAR[FG_L510_Seasons]</value>
+		<value condition="String.IsEqual(Container(510).ListItem.DBType,tvshow)">$INFO[Container(510).ListItem.Year]$VAR[FG_L510_Cert]$VAR[FG_L510_Seasons]$VAR[FG_L510_ShowSt]</value>
 		<value condition="String.IsEqual(Container(510).ListItem.DBType,season)">$INFO[Container(510).ListItem.Year,,  ·  ]$INFO[Container(510).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(510).ListItem.DBType,set) + String.IsEqual(Container(510).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(510).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(510).ListItem.DBType,set)">$INFO[Container(510).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -8954,6 +8954,16 @@
 	<variable name="FG_L510_Seasons">
 		<value condition="Integer.IsEqual(Container(510).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(510).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L510_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(510).ListItem.Status,Continuing) | String.IsEqual(Container(510).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(510).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(510).ListItem.Status,Canceled) | String.IsEqual(Container(510).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(510).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(510).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(510).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(510).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(510).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L510_Run">
 		<value condition="Integer.IsGreater(Container(510).ListItem.Duration(mins),59)">$INFO[Container(510).ListItem.Duration(h)]h $INFO[Container(510).ListItem.Duration(mm)]m</value>
@@ -9084,7 +9094,7 @@
 	</variable>
 	<!-- ===== the item in focus of 520 -->
 	<variable name="FG_L520_Meta">
-		<value condition="String.IsEqual(Container(520).ListItem.DBType,tvshow)">$INFO[Container(520).ListItem.Year]$VAR[FG_L520_Cert]$VAR[FG_L520_Seasons]</value>
+		<value condition="String.IsEqual(Container(520).ListItem.DBType,tvshow)">$INFO[Container(520).ListItem.Year]$VAR[FG_L520_Cert]$VAR[FG_L520_Seasons]$VAR[FG_L520_ShowSt]</value>
 		<value condition="String.IsEqual(Container(520).ListItem.DBType,season)">$INFO[Container(520).ListItem.Year,,  ·  ]$INFO[Container(520).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(520).ListItem.DBType,set) + String.IsEqual(Container(520).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(520).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(520).ListItem.DBType,set)">$INFO[Container(520).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -9093,7 +9103,7 @@
 		<value>$INFO[Container(520).ListItem.Year]$VAR[FG_L520_Cert]$VAR[FG_L520_Run2]$INFO[Container(520).ListItem.EndTimeResume,  ·  $LOCALIZE[31030] ,]</value>
 	</variable>
 	<variable name="FG_L520_Meta1">
-		<value condition="String.IsEqual(Container(520).ListItem.DBType,tvshow)">$INFO[Container(520).ListItem.Year]$VAR[FG_L520_Cert]$VAR[FG_L520_Seasons]</value>
+		<value condition="String.IsEqual(Container(520).ListItem.DBType,tvshow)">$INFO[Container(520).ListItem.Year]$VAR[FG_L520_Cert]$VAR[FG_L520_Seasons]$VAR[FG_L520_ShowSt]</value>
 		<value condition="String.IsEqual(Container(520).ListItem.DBType,season)">$INFO[Container(520).ListItem.Year,,  ·  ]$INFO[Container(520).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(520).ListItem.DBType,set) + String.IsEqual(Container(520).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(520).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(520).ListItem.DBType,set)">$INFO[Container(520).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -9115,6 +9125,16 @@
 	<variable name="FG_L520_Seasons">
 		<value condition="Integer.IsEqual(Container(520).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(520).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L520_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(520).ListItem.Status,Continuing) | String.IsEqual(Container(520).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(520).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(520).ListItem.Status,Canceled) | String.IsEqual(Container(520).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(520).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(520).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(520).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(520).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(520).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L520_Run">
 		<value condition="Integer.IsGreater(Container(520).ListItem.Duration(mins),59)">$INFO[Container(520).ListItem.Duration(h)]h $INFO[Container(520).ListItem.Duration(mm)]m</value>
@@ -9247,7 +9267,7 @@
 	</variable>
 	<!-- ===== the item in focus of 521 -->
 	<variable name="FG_L521_Meta">
-		<value condition="String.IsEqual(Container(521).ListItem.DBType,tvshow)">$INFO[Container(521).ListItem.Year]$VAR[FG_L521_Cert]$VAR[FG_L521_Seasons]</value>
+		<value condition="String.IsEqual(Container(521).ListItem.DBType,tvshow)">$INFO[Container(521).ListItem.Year]$VAR[FG_L521_Cert]$VAR[FG_L521_Seasons]$VAR[FG_L521_ShowSt]</value>
 		<value condition="String.IsEqual(Container(521).ListItem.DBType,season)">$INFO[Container(521).ListItem.Year,,  ·  ]$INFO[Container(521).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(521).ListItem.DBType,set) + String.IsEqual(Container(521).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(521).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(521).ListItem.DBType,set)">$INFO[Container(521).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -9256,7 +9276,7 @@
 		<value>$INFO[Container(521).ListItem.Year]$VAR[FG_L521_Cert]$VAR[FG_L521_Run2]$INFO[Container(521).ListItem.EndTimeResume,  ·  $LOCALIZE[31030] ,]</value>
 	</variable>
 	<variable name="FG_L521_Meta1">
-		<value condition="String.IsEqual(Container(521).ListItem.DBType,tvshow)">$INFO[Container(521).ListItem.Year]$VAR[FG_L521_Cert]$VAR[FG_L521_Seasons]</value>
+		<value condition="String.IsEqual(Container(521).ListItem.DBType,tvshow)">$INFO[Container(521).ListItem.Year]$VAR[FG_L521_Cert]$VAR[FG_L521_Seasons]$VAR[FG_L521_ShowSt]</value>
 		<value condition="String.IsEqual(Container(521).ListItem.DBType,season)">$INFO[Container(521).ListItem.Year,,  ·  ]$INFO[Container(521).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(521).ListItem.DBType,set) + String.IsEqual(Container(521).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(521).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(521).ListItem.DBType,set)">$INFO[Container(521).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -9278,6 +9298,16 @@
 	<variable name="FG_L521_Seasons">
 		<value condition="Integer.IsEqual(Container(521).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(521).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L521_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(521).ListItem.Status,Continuing) | String.IsEqual(Container(521).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(521).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(521).ListItem.Status,Canceled) | String.IsEqual(Container(521).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(521).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(521).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(521).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(521).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(521).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L521_Run">
 		<value condition="Integer.IsGreater(Container(521).ListItem.Duration(mins),59)">$INFO[Container(521).ListItem.Duration(h)]h $INFO[Container(521).ListItem.Duration(mm)]m</value>
@@ -9410,7 +9440,7 @@
 	</variable>
 	<!-- ===== the item in focus of 525 -->
 	<variable name="FG_L525_Meta">
-		<value condition="String.IsEqual(Container(525).ListItem.DBType,tvshow)">$INFO[Container(525).ListItem.Year]$VAR[FG_L525_Cert]$VAR[FG_L525_Seasons]</value>
+		<value condition="String.IsEqual(Container(525).ListItem.DBType,tvshow)">$INFO[Container(525).ListItem.Year]$VAR[FG_L525_Cert]$VAR[FG_L525_Seasons]$VAR[FG_L525_ShowSt]</value>
 		<value condition="String.IsEqual(Container(525).ListItem.DBType,season)">$INFO[Container(525).ListItem.Year,,  ·  ]$INFO[Container(525).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(525).ListItem.DBType,set) + String.IsEqual(Container(525).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(525).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(525).ListItem.DBType,set)">$INFO[Container(525).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -9419,7 +9449,7 @@
 		<value>$INFO[Container(525).ListItem.Year]$VAR[FG_L525_Cert]$VAR[FG_L525_Run2]$INFO[Container(525).ListItem.EndTimeResume,  ·  $LOCALIZE[31030] ,]</value>
 	</variable>
 	<variable name="FG_L525_Meta1">
-		<value condition="String.IsEqual(Container(525).ListItem.DBType,tvshow)">$INFO[Container(525).ListItem.Year]$VAR[FG_L525_Cert]$VAR[FG_L525_Seasons]</value>
+		<value condition="String.IsEqual(Container(525).ListItem.DBType,tvshow)">$INFO[Container(525).ListItem.Year]$VAR[FG_L525_Cert]$VAR[FG_L525_Seasons]$VAR[FG_L525_ShowSt]</value>
 		<value condition="String.IsEqual(Container(525).ListItem.DBType,season)">$INFO[Container(525).ListItem.Year,,  ·  ]$INFO[Container(525).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(525).ListItem.DBType,set) + String.IsEqual(Container(525).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(525).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(525).ListItem.DBType,set)">$INFO[Container(525).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -9441,6 +9471,16 @@
 	<variable name="FG_L525_Seasons">
 		<value condition="Integer.IsEqual(Container(525).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(525).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L525_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(525).ListItem.Status,Continuing) | String.IsEqual(Container(525).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(525).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(525).ListItem.Status,Canceled) | String.IsEqual(Container(525).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(525).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(525).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(525).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(525).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(525).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L525_Run">
 		<value condition="Integer.IsGreater(Container(525).ListItem.Duration(mins),59)">$INFO[Container(525).ListItem.Duration(h)]h $INFO[Container(525).ListItem.Duration(mm)]m</value>
@@ -9574,7 +9614,7 @@
 	</variable>
 	<!-- ===== the item in focus of 526 -->
 	<variable name="FG_L526_Meta">
-		<value condition="String.IsEqual(Container(526).ListItem.DBType,tvshow)">$INFO[Container(526).ListItem.Year]$VAR[FG_L526_Cert]$VAR[FG_L526_Seasons]</value>
+		<value condition="String.IsEqual(Container(526).ListItem.DBType,tvshow)">$INFO[Container(526).ListItem.Year]$VAR[FG_L526_Cert]$VAR[FG_L526_Seasons]$VAR[FG_L526_ShowSt]</value>
 		<value condition="String.IsEqual(Container(526).ListItem.DBType,season)">$INFO[Container(526).ListItem.Year,,  ·  ]$INFO[Container(526).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(526).ListItem.DBType,set) + String.IsEqual(Container(526).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(526).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(526).ListItem.DBType,set)">$INFO[Container(526).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -9583,7 +9623,7 @@
 		<value>$INFO[Container(526).ListItem.Year]$VAR[FG_L526_Cert]$VAR[FG_L526_Run2]$INFO[Container(526).ListItem.EndTimeResume,  ·  $LOCALIZE[31030] ,]</value>
 	</variable>
 	<variable name="FG_L526_Meta1">
-		<value condition="String.IsEqual(Container(526).ListItem.DBType,tvshow)">$INFO[Container(526).ListItem.Year]$VAR[FG_L526_Cert]$VAR[FG_L526_Seasons]</value>
+		<value condition="String.IsEqual(Container(526).ListItem.DBType,tvshow)">$INFO[Container(526).ListItem.Year]$VAR[FG_L526_Cert]$VAR[FG_L526_Seasons]$VAR[FG_L526_ShowSt]</value>
 		<value condition="String.IsEqual(Container(526).ListItem.DBType,season)">$INFO[Container(526).ListItem.Year,,  ·  ]$INFO[Container(526).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(526).ListItem.DBType,set) + String.IsEqual(Container(526).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(526).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(526).ListItem.DBType,set)">$INFO[Container(526).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -9605,6 +9645,16 @@
 	<variable name="FG_L526_Seasons">
 		<value condition="Integer.IsEqual(Container(526).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(526).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L526_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(526).ListItem.Status,Continuing) | String.IsEqual(Container(526).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(526).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(526).ListItem.Status,Canceled) | String.IsEqual(Container(526).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(526).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(526).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(526).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(526).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(526).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L526_Run">
 		<value condition="Integer.IsGreater(Container(526).ListItem.Duration(mins),59)">$INFO[Container(526).ListItem.Duration(h)]h $INFO[Container(526).ListItem.Duration(mm)]m</value>
@@ -9738,7 +9788,7 @@
 	</variable>
 	<!-- ===== the item in focus of 523 -->
 	<variable name="FG_L523_Meta">
-		<value condition="String.IsEqual(Container(523).ListItem.DBType,tvshow)">$INFO[Container(523).ListItem.Year]$VAR[FG_L523_Cert]$VAR[FG_L523_Seasons]</value>
+		<value condition="String.IsEqual(Container(523).ListItem.DBType,tvshow)">$INFO[Container(523).ListItem.Year]$VAR[FG_L523_Cert]$VAR[FG_L523_Seasons]$VAR[FG_L523_ShowSt]</value>
 		<value condition="String.IsEqual(Container(523).ListItem.DBType,season)">$INFO[Container(523).ListItem.Year,,  ·  ]$INFO[Container(523).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(523).ListItem.DBType,set) + String.IsEqual(Container(523).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(523).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(523).ListItem.DBType,set)">$INFO[Container(523).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -9747,7 +9797,7 @@
 		<value>$INFO[Container(523).ListItem.Year]$VAR[FG_L523_Cert]$VAR[FG_L523_Run2]$INFO[Container(523).ListItem.EndTimeResume,  ·  $LOCALIZE[31030] ,]</value>
 	</variable>
 	<variable name="FG_L523_Meta1">
-		<value condition="String.IsEqual(Container(523).ListItem.DBType,tvshow)">$INFO[Container(523).ListItem.Year]$VAR[FG_L523_Cert]$VAR[FG_L523_Seasons]</value>
+		<value condition="String.IsEqual(Container(523).ListItem.DBType,tvshow)">$INFO[Container(523).ListItem.Year]$VAR[FG_L523_Cert]$VAR[FG_L523_Seasons]$VAR[FG_L523_ShowSt]</value>
 		<value condition="String.IsEqual(Container(523).ListItem.DBType,season)">$INFO[Container(523).ListItem.Year,,  ·  ]$INFO[Container(523).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(523).ListItem.DBType,set) + String.IsEqual(Container(523).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(523).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(523).ListItem.DBType,set)">$INFO[Container(523).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -9769,6 +9819,16 @@
 	<variable name="FG_L523_Seasons">
 		<value condition="Integer.IsEqual(Container(523).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(523).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L523_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(523).ListItem.Status,Continuing) | String.IsEqual(Container(523).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(523).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(523).ListItem.Status,Canceled) | String.IsEqual(Container(523).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(523).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(523).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(523).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(523).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(523).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L523_Run">
 		<value condition="Integer.IsGreater(Container(523).ListItem.Duration(mins),59)">$INFO[Container(523).ListItem.Duration(h)]h $INFO[Container(523).ListItem.Duration(mm)]m</value>
@@ -10404,7 +10464,7 @@
 	</variable>
 	<!-- ===== the item in focus of 528 -->
 	<variable name="FG_L528_Meta">
-		<value condition="String.IsEqual(Container(528).ListItem.DBType,tvshow)">$INFO[Container(528).ListItem.Year]$VAR[FG_L528_Cert]$VAR[FG_L528_Seasons]</value>
+		<value condition="String.IsEqual(Container(528).ListItem.DBType,tvshow)">$INFO[Container(528).ListItem.Year]$VAR[FG_L528_Cert]$VAR[FG_L528_Seasons]$VAR[FG_L528_ShowSt]</value>
 		<value condition="String.IsEqual(Container(528).ListItem.DBType,season)">$INFO[Container(528).ListItem.Year,,  ·  ]$INFO[Container(528).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(528).ListItem.DBType,set) + String.IsEqual(Container(528).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(528).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(528).ListItem.DBType,set)">$INFO[Container(528).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -10423,6 +10483,16 @@
 	<variable name="FG_L528_Seasons">
 		<value condition="Integer.IsEqual(Container(528).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(528).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L528_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(528).ListItem.Status,Continuing) | String.IsEqual(Container(528).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(528).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(528).ListItem.Status,Canceled) | String.IsEqual(Container(528).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(528).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(528).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(528).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(528).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(528).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L528_Run">
 		<value condition="Integer.IsGreater(Container(528).ListItem.Duration(mins),59)">$INFO[Container(528).ListItem.Duration(h)]h $INFO[Container(528).ListItem.Duration(mm)]m</value>
@@ -10585,7 +10655,7 @@
 	<variable name="FG_L528_ChipEdge"><value condition="Control.HasFocus(528) + !$EXP[FG_FocusLight]">730f1115</value><value>66ffffff</value></variable>
 	<!-- ===== the item in focus of 536 -->
 	<variable name="FG_L536_Meta">
-		<value condition="String.IsEqual(Container(536).ListItem.DBType,tvshow)">$INFO[Container(536).ListItem.Year]$VAR[FG_L536_Cert]$VAR[FG_L536_Seasons]</value>
+		<value condition="String.IsEqual(Container(536).ListItem.DBType,tvshow)">$INFO[Container(536).ListItem.Year]$VAR[FG_L536_Cert]$VAR[FG_L536_Seasons]$VAR[FG_L536_ShowSt]</value>
 		<value condition="String.IsEqual(Container(536).ListItem.DBType,season)">$INFO[Container(536).ListItem.Year,,  ·  ]$INFO[Container(536).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(536).ListItem.DBType,set) + String.IsEqual(Container(536).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(536).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(536).ListItem.DBType,set)">$INFO[Container(536).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -10604,6 +10674,16 @@
 	<variable name="FG_L536_Seasons">
 		<value condition="Integer.IsEqual(Container(536).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(536).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L536_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(536).ListItem.Status,Continuing) | String.IsEqual(Container(536).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(536).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(536).ListItem.Status,Canceled) | String.IsEqual(Container(536).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(536).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(536).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(536).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(536).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(536).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L536_Run">
 		<value condition="Integer.IsGreater(Container(536).ListItem.Duration(mins),59)">$INFO[Container(536).ListItem.Duration(h)]h $INFO[Container(536).ListItem.Duration(mm)]m</value>
@@ -10766,7 +10846,7 @@
 	<variable name="FG_L536_ChipEdge"><value condition="Control.HasFocus(536) + !$EXP[FG_FocusLight]">730f1115</value><value>66ffffff</value></variable>
 	<!-- ===== the item in focus of 529 -->
 	<variable name="FG_L529_Meta">
-		<value condition="String.IsEqual(Container(529).ListItem.DBType,tvshow)">$INFO[Container(529).ListItem.Year]$VAR[FG_L529_Cert]$VAR[FG_L529_Seasons]</value>
+		<value condition="String.IsEqual(Container(529).ListItem.DBType,tvshow)">$INFO[Container(529).ListItem.Year]$VAR[FG_L529_Cert]$VAR[FG_L529_Seasons]$VAR[FG_L529_ShowSt]</value>
 		<value condition="String.IsEqual(Container(529).ListItem.DBType,season)">$INFO[Container(529).ListItem.Year,,  ·  ]$INFO[Container(529).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(529).ListItem.DBType,set) + String.IsEqual(Container(529).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(529).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(529).ListItem.DBType,set)">$INFO[Container(529).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -10785,6 +10865,16 @@
 	<variable name="FG_L529_Seasons">
 		<value condition="Integer.IsEqual(Container(529).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(529).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L529_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(529).ListItem.Status,Continuing) | String.IsEqual(Container(529).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(529).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(529).ListItem.Status,Canceled) | String.IsEqual(Container(529).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(529).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(529).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(529).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(529).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(529).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L529_Run">
 		<value condition="Integer.IsGreater(Container(529).ListItem.Duration(mins),59)">$INFO[Container(529).ListItem.Duration(h)]h $INFO[Container(529).ListItem.Duration(mm)]m</value>
@@ -10947,7 +11037,7 @@
 	<variable name="FG_L529_ChipEdge"><value condition="Control.HasFocus(529) + !$EXP[FG_FocusLight]">730f1115</value><value>66ffffff</value></variable>
 	<!-- ===== the item in focus of 527 -->
 	<variable name="FG_L527_Meta">
-		<value condition="String.IsEqual(Container(527).ListItem.DBType,tvshow)">$INFO[Container(527).ListItem.Year]$VAR[FG_L527_Cert]$VAR[FG_L527_Seasons]</value>
+		<value condition="String.IsEqual(Container(527).ListItem.DBType,tvshow)">$INFO[Container(527).ListItem.Year]$VAR[FG_L527_Cert]$VAR[FG_L527_Seasons]$VAR[FG_L527_ShowSt]</value>
 		<value condition="String.IsEqual(Container(527).ListItem.DBType,season)">$INFO[Container(527).ListItem.Year,,  ·  ]$INFO[Container(527).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(527).ListItem.DBType,set) + String.IsEqual(Container(527).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(527).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(527).ListItem.DBType,set)">$INFO[Container(527).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -10956,7 +11046,7 @@
 		<value>$INFO[Container(527).ListItem.Year]$VAR[FG_L527_Cert]$VAR[FG_L527_Run2]$INFO[Container(527).ListItem.EndTimeResume,  ·  $LOCALIZE[31030] ,]</value>
 	</variable>
 	<variable name="FG_L527_Meta1">
-		<value condition="String.IsEqual(Container(527).ListItem.DBType,tvshow)">$INFO[Container(527).ListItem.Year]$VAR[FG_L527_Cert]$VAR[FG_L527_Seasons]</value>
+		<value condition="String.IsEqual(Container(527).ListItem.DBType,tvshow)">$INFO[Container(527).ListItem.Year]$VAR[FG_L527_Cert]$VAR[FG_L527_Seasons]$VAR[FG_L527_ShowSt]</value>
 		<value condition="String.IsEqual(Container(527).ListItem.DBType,season)">$INFO[Container(527).ListItem.Year,,  ·  ]$INFO[Container(527).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(527).ListItem.DBType,set) + String.IsEqual(Container(527).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(527).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(527).ListItem.DBType,set)">$INFO[Container(527).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -10978,6 +11068,16 @@
 	<variable name="FG_L527_Seasons">
 		<value condition="Integer.IsEqual(Container(527).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(527).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L527_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(527).ListItem.Status,Continuing) | String.IsEqual(Container(527).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(527).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(527).ListItem.Status,Canceled) | String.IsEqual(Container(527).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(527).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(527).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(527).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(527).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(527).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L527_Run">
 		<value condition="Integer.IsGreater(Container(527).ListItem.Duration(mins),59)">$INFO[Container(527).ListItem.Duration(h)]h $INFO[Container(527).ListItem.Duration(mm)]m</value>
@@ -11139,7 +11239,7 @@
 	<variable name="FG_L527_ChipEdge"><value condition="Control.HasFocus(527) + !$EXP[FG_FocusLight]">730f1115</value><value>66ffffff</value></variable>
 	<!-- ===== the item in focus of 511 -->
 	<variable name="FG_L511_Meta">
-		<value condition="String.IsEqual(Container(511).ListItem.DBType,tvshow)">$INFO[Container(511).ListItem.Year]$VAR[FG_L511_Cert]$VAR[FG_L511_Seasons]</value>
+		<value condition="String.IsEqual(Container(511).ListItem.DBType,tvshow)">$INFO[Container(511).ListItem.Year]$VAR[FG_L511_Cert]$VAR[FG_L511_Seasons]$VAR[FG_L511_ShowSt]</value>
 		<value condition="String.IsEqual(Container(511).ListItem.DBType,season)">$INFO[Container(511).ListItem.Year,,  ·  ]$INFO[Container(511).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(511).ListItem.DBType,set) + String.IsEqual(Container(511).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(511).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(511).ListItem.DBType,set)">$INFO[Container(511).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -11158,6 +11258,16 @@
 	<variable name="FG_L511_Seasons">
 		<value condition="Integer.IsEqual(Container(511).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(511).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L511_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(511).ListItem.Status,Continuing) | String.IsEqual(Container(511).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(511).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(511).ListItem.Status,Canceled) | String.IsEqual(Container(511).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(511).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(511).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(511).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(511).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(511).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L511_Run">
 		<value condition="Integer.IsGreater(Container(511).ListItem.Duration(mins),59)">$INFO[Container(511).ListItem.Duration(h)]h $INFO[Container(511).ListItem.Duration(mm)]m</value>
@@ -11403,7 +11513,7 @@
 	</variable>
 	<!-- ===== the item in focus of 522 -->
 	<variable name="FG_L522_Meta">
-		<value condition="String.IsEqual(Container(522).ListItem.DBType,tvshow)">$INFO[Container(522).ListItem.Year]$VAR[FG_L522_Cert]$VAR[FG_L522_Seasons]</value>
+		<value condition="String.IsEqual(Container(522).ListItem.DBType,tvshow)">$INFO[Container(522).ListItem.Year]$VAR[FG_L522_Cert]$VAR[FG_L522_Seasons]$VAR[FG_L522_ShowSt]</value>
 		<value condition="String.IsEqual(Container(522).ListItem.DBType,season)">$INFO[Container(522).ListItem.Year,,  ·  ]$INFO[Container(522).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(522).ListItem.DBType,set) + String.IsEqual(Container(522).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(522).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(522).ListItem.DBType,set)">$INFO[Container(522).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -11422,6 +11532,16 @@
 	<variable name="FG_L522_Seasons">
 		<value condition="Integer.IsEqual(Container(522).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(522).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L522_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(522).ListItem.Status,Continuing) | String.IsEqual(Container(522).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(522).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(522).ListItem.Status,Canceled) | String.IsEqual(Container(522).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(522).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(522).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(522).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(522).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(522).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L522_Run">
 		<value condition="Integer.IsGreater(Container(522).ListItem.Duration(mins),59)">$INFO[Container(522).ListItem.Duration(h)]h $INFO[Container(522).ListItem.Duration(mm)]m</value>
@@ -11576,7 +11696,7 @@
 	<variable name="FG_L522_ChipEdge"><value condition="Control.HasFocus(522) + !$EXP[FG_FocusLight]">730f1115</value><value>66ffffff</value></variable>
 	<!-- ===== the item in focus of 524 -->
 	<variable name="FG_L524_Meta">
-		<value condition="String.IsEqual(Container(524).ListItem.DBType,tvshow)">$INFO[Container(524).ListItem.Year]$VAR[FG_L524_Cert]$VAR[FG_L524_Seasons]</value>
+		<value condition="String.IsEqual(Container(524).ListItem.DBType,tvshow)">$INFO[Container(524).ListItem.Year]$VAR[FG_L524_Cert]$VAR[FG_L524_Seasons]$VAR[FG_L524_ShowSt]</value>
 		<value condition="String.IsEqual(Container(524).ListItem.DBType,season)">$INFO[Container(524).ListItem.Year,,  ·  ]$INFO[Container(524).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(524).ListItem.DBType,set) + String.IsEqual(Container(524).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(524).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(524).ListItem.DBType,set)">$INFO[Container(524).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -11595,6 +11715,16 @@
 	<variable name="FG_L524_Seasons">
 		<value condition="Integer.IsEqual(Container(524).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(524).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L524_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(524).ListItem.Status,Continuing) | String.IsEqual(Container(524).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(524).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(524).ListItem.Status,Canceled) | String.IsEqual(Container(524).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(524).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(524).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(524).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(524).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(524).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L524_Run">
 		<value condition="Integer.IsGreater(Container(524).ListItem.Duration(mins),59)">$INFO[Container(524).ListItem.Duration(h)]h $INFO[Container(524).ListItem.Duration(mm)]m</value>
@@ -11749,7 +11879,7 @@
 	<variable name="FG_L524_ChipEdge"><value condition="Control.HasFocus(524) + !$EXP[FG_FocusLight]">730f1115</value><value>66ffffff</value></variable>
 	<!-- ===== the item in focus of 512 -->
 	<variable name="FG_L512_Meta">
-		<value condition="String.IsEqual(Container(512).ListItem.DBType,tvshow)">$INFO[Container(512).ListItem.Year]$VAR[FG_L512_Cert]$VAR[FG_L512_Seasons]</value>
+		<value condition="String.IsEqual(Container(512).ListItem.DBType,tvshow)">$INFO[Container(512).ListItem.Year]$VAR[FG_L512_Cert]$VAR[FG_L512_Seasons]$VAR[FG_L512_ShowSt]</value>
 		<value condition="String.IsEqual(Container(512).ListItem.DBType,season)">$INFO[Container(512).ListItem.Year,,  ·  ]$INFO[Container(512).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(512).ListItem.DBType,set) + String.IsEqual(Container(512).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(512).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(512).ListItem.DBType,set)">$INFO[Container(512).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -11768,6 +11898,16 @@
 	<variable name="FG_L512_Seasons">
 		<value condition="Integer.IsEqual(Container(512).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(512).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L512_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(512).ListItem.Status,Continuing) | String.IsEqual(Container(512).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(512).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(512).ListItem.Status,Canceled) | String.IsEqual(Container(512).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(512).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(512).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(512).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(512).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(512).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L512_Run">
 		<value condition="Integer.IsGreater(Container(512).ListItem.Duration(mins),59)">$INFO[Container(512).ListItem.Duration(h)]h $INFO[Container(512).ListItem.Duration(mm)]m</value>
@@ -11922,7 +12062,7 @@
 	<variable name="FG_L512_ChipEdge"><value condition="Control.HasFocus(512) + !$EXP[FG_FocusLight]">730f1115</value><value>66ffffff</value></variable>
 	<!-- ===== the item in focus of 5121 -->
 	<variable name="FG_L5121_Meta">
-		<value condition="String.IsEqual(Container(5121).ListItem.DBType,tvshow)">$INFO[Container(5121).ListItem.Year]$VAR[FG_L5121_Cert]$VAR[FG_L5121_Seasons]</value>
+		<value condition="String.IsEqual(Container(5121).ListItem.DBType,tvshow)">$INFO[Container(5121).ListItem.Year]$VAR[FG_L5121_Cert]$VAR[FG_L5121_Seasons]$VAR[FG_L5121_ShowSt]</value>
 		<value condition="String.IsEqual(Container(5121).ListItem.DBType,season)">$INFO[Container(5121).ListItem.Year,,  ·  ]$INFO[Container(5121).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(5121).ListItem.DBType,set) + String.IsEqual(Container(5121).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(5121).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(5121).ListItem.DBType,set)">$INFO[Container(5121).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -11941,6 +12081,16 @@
 	<variable name="FG_L5121_Seasons">
 		<value condition="Integer.IsEqual(Container(5121).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(5121).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L5121_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(5121).ListItem.Status,Continuing) | String.IsEqual(Container(5121).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(5121).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(5121).ListItem.Status,Canceled) | String.IsEqual(Container(5121).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(5121).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(5121).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(5121).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(5121).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(5121).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L5121_Run">
 		<value condition="Integer.IsGreater(Container(5121).ListItem.Duration(mins),59)">$INFO[Container(5121).ListItem.Duration(h)]h $INFO[Container(5121).ListItem.Duration(mm)]m</value>
@@ -13261,7 +13411,7 @@
 	<!-- ===== Season list combined 1 / 2 (0.52.0) -->
 	<!-- ===== the item in focus of 517 -->
 	<variable name="FG_L517_Meta">
-		<value condition="String.IsEqual(Container(517).ListItem.DBType,tvshow)">$INFO[Container(517).ListItem.Year]$VAR[FG_L517_Cert]$VAR[FG_L517_Seasons]</value>
+		<value condition="String.IsEqual(Container(517).ListItem.DBType,tvshow)">$INFO[Container(517).ListItem.Year]$VAR[FG_L517_Cert]$VAR[FG_L517_Seasons]$VAR[FG_L517_ShowSt]</value>
 		<value condition="String.IsEqual(Container(517).ListItem.DBType,season)">$INFO[Container(517).ListItem.Year,,  ·  ]$INFO[Container(517).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(517).ListItem.DBType,set) + String.IsEqual(Container(517).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(517).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(517).ListItem.DBType,set)">$INFO[Container(517).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -13280,6 +13430,16 @@
 	<variable name="FG_L517_Seasons">
 		<value condition="Integer.IsEqual(Container(517).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(517).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L517_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(517).ListItem.Status,Continuing) | String.IsEqual(Container(517).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(517).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(517).ListItem.Status,Canceled) | String.IsEqual(Container(517).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(517).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(517).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(517).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(517).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(517).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L517_Run">
 		<value condition="Integer.IsGreater(Container(517).ListItem.Duration(mins),59)">$INFO[Container(517).ListItem.Duration(h)]h $INFO[Container(517).ListItem.Duration(mm)]m</value>
@@ -13434,7 +13594,7 @@
 	<variable name="FG_L517_ChipEdge"><value condition="Control.HasFocus(517) + !$EXP[FG_FocusLight]">730f1115</value><value>66ffffff</value></variable>
 	<!-- ===== the item in focus of 5171 -->
 	<variable name="FG_L5171_Meta">
-		<value condition="String.IsEqual(Container(5171).ListItem.DBType,tvshow)">$INFO[Container(5171).ListItem.Year]$VAR[FG_L5171_Cert]$VAR[FG_L5171_Seasons]</value>
+		<value condition="String.IsEqual(Container(5171).ListItem.DBType,tvshow)">$INFO[Container(5171).ListItem.Year]$VAR[FG_L5171_Cert]$VAR[FG_L5171_Seasons]$VAR[FG_L5171_ShowSt]</value>
 		<value condition="String.IsEqual(Container(5171).ListItem.DBType,season)">$INFO[Container(5171).ListItem.Year,,  ·  ]$INFO[Container(5171).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(5171).ListItem.DBType,set) + String.IsEqual(Container(5171).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(5171).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(5171).ListItem.DBType,set)">$INFO[Container(5171).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -13453,6 +13613,16 @@
 	<variable name="FG_L5171_Seasons">
 		<value condition="Integer.IsEqual(Container(5171).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(5171).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L5171_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(5171).ListItem.Status,Continuing) | String.IsEqual(Container(5171).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(5171).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(5171).ListItem.Status,Canceled) | String.IsEqual(Container(5171).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(5171).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(5171).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(5171).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(5171).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(5171).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L5171_Run">
 		<value condition="Integer.IsGreater(Container(5171).ListItem.Duration(mins),59)">$INFO[Container(5171).ListItem.Duration(h)]h $INFO[Container(5171).ListItem.Duration(mm)]m</value>
@@ -13615,7 +13785,7 @@
 	<variable name="FG_L5171_ChipEdge"><value condition="Control.HasFocus(5171) + !$EXP[FG_FocusLight]">730f1115</value><value>66ffffff</value></variable>
 	<!-- ===== the item in focus of 518 -->
 	<variable name="FG_L518_Meta">
-		<value condition="String.IsEqual(Container(518).ListItem.DBType,tvshow)">$INFO[Container(518).ListItem.Year]$VAR[FG_L518_Cert]$VAR[FG_L518_Seasons]</value>
+		<value condition="String.IsEqual(Container(518).ListItem.DBType,tvshow)">$INFO[Container(518).ListItem.Year]$VAR[FG_L518_Cert]$VAR[FG_L518_Seasons]$VAR[FG_L518_ShowSt]</value>
 		<value condition="String.IsEqual(Container(518).ListItem.DBType,season)">$INFO[Container(518).ListItem.Year,,  ·  ]$INFO[Container(518).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(518).ListItem.DBType,set) + String.IsEqual(Container(518).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(518).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(518).ListItem.DBType,set)">$INFO[Container(518).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -13634,6 +13804,16 @@
 	<variable name="FG_L518_Seasons">
 		<value condition="Integer.IsEqual(Container(518).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(518).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L518_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(518).ListItem.Status,Continuing) | String.IsEqual(Container(518).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(518).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(518).ListItem.Status,Canceled) | String.IsEqual(Container(518).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(518).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(518).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(518).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(518).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(518).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L518_Run">
 		<value condition="Integer.IsGreater(Container(518).ListItem.Duration(mins),59)">$INFO[Container(518).ListItem.Duration(h)]h $INFO[Container(518).ListItem.Duration(mm)]m</value>
@@ -13788,7 +13968,7 @@
 	<variable name="FG_L518_ChipEdge"><value condition="Control.HasFocus(518) + !$EXP[FG_FocusLight]">730f1115</value><value>66ffffff</value></variable>
 	<!-- ===== the item in focus of 5181 -->
 	<variable name="FG_L5181_Meta">
-		<value condition="String.IsEqual(Container(5181).ListItem.DBType,tvshow)">$INFO[Container(5181).ListItem.Year]$VAR[FG_L5181_Cert]$VAR[FG_L5181_Seasons]</value>
+		<value condition="String.IsEqual(Container(5181).ListItem.DBType,tvshow)">$INFO[Container(5181).ListItem.Year]$VAR[FG_L5181_Cert]$VAR[FG_L5181_Seasons]$VAR[FG_L5181_ShowSt]</value>
 		<value condition="String.IsEqual(Container(5181).ListItem.DBType,season)">$INFO[Container(5181).ListItem.Year,,  ·  ]$INFO[Container(5181).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(5181).ListItem.DBType,set) + String.IsEqual(Container(5181).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(5181).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(5181).ListItem.DBType,set)">$INFO[Container(5181).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -13807,6 +13987,16 @@
 	<variable name="FG_L5181_Seasons">
 		<value condition="Integer.IsEqual(Container(5181).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(5181).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L5181_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(5181).ListItem.Status,Continuing) | String.IsEqual(Container(5181).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(5181).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(5181).ListItem.Status,Canceled) | String.IsEqual(Container(5181).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(5181).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(5181).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(5181).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(5181).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(5181).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L5181_Run">
 		<value condition="Integer.IsGreater(Container(5181).ListItem.Duration(mins),59)">$INFO[Container(5181).ListItem.Duration(h)]h $INFO[Container(5181).ListItem.Duration(mm)]m</value>
@@ -14106,7 +14296,7 @@
 	</variable>
 	<!-- ===== the item in focus of 538 -->
 	<variable name="FG_L538_Meta">
-		<value condition="String.IsEqual(Container(538).ListItem.DBType,tvshow)">$INFO[Container(538).ListItem.Year]$VAR[FG_L538_Cert]$VAR[FG_L538_Seasons]</value>
+		<value condition="String.IsEqual(Container(538).ListItem.DBType,tvshow)">$INFO[Container(538).ListItem.Year]$VAR[FG_L538_Cert]$VAR[FG_L538_Seasons]$VAR[FG_L538_ShowSt]</value>
 		<value condition="String.IsEqual(Container(538).ListItem.DBType,season)">$INFO[Container(538).ListItem.Year,,  ·  ]$INFO[Container(538).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(538).ListItem.DBType,set) + String.IsEqual(Container(538).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(538).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(538).ListItem.DBType,set)">$INFO[Container(538).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -14115,7 +14305,7 @@
 		<value>$INFO[Container(538).ListItem.Year]$VAR[FG_L538_Cert]$VAR[FG_L538_Run2]$INFO[Container(538).ListItem.EndTimeResume,  ·  $LOCALIZE[31030] ,]</value>
 	</variable>
 	<variable name="FG_L538_Meta1">
-		<value condition="String.IsEqual(Container(538).ListItem.DBType,tvshow)">$INFO[Container(538).ListItem.Year]$VAR[FG_L538_Cert]$VAR[FG_L538_Seasons]</value>
+		<value condition="String.IsEqual(Container(538).ListItem.DBType,tvshow)">$INFO[Container(538).ListItem.Year]$VAR[FG_L538_Cert]$VAR[FG_L538_Seasons]$VAR[FG_L538_ShowSt]</value>
 		<value condition="String.IsEqual(Container(538).ListItem.DBType,season)">$INFO[Container(538).ListItem.Year,,  ·  ]$INFO[Container(538).ListItem.Property(TotalEpisodes),, $ADDON[skin.aeon.fuse 32319]]</value>
 		<value condition="String.IsEqual(Container(538).ListItem.DBType,set) + String.IsEqual(Container(538).ListItem.DBID,Window(Home).Property(aeon.pf.setid))">$INFO[Window(Home).Property(aeon.pf.setyears),,  ·  ]$INFO[Container(538).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
 		<value condition="String.IsEqual(Container(538).ListItem.DBType,set)">$INFO[Container(538).ListItem.Property(Total),, $LOCALIZE[31114]]</value>
@@ -14137,6 +14327,16 @@
 	<variable name="FG_L538_Seasons">
 		<value condition="Integer.IsEqual(Container(538).ListItem.Property(TotalSeasons),1)">  ·  1 $ADDON[skin.aeon.fuse 32343]</value>
 		<value>$INFO[Container(538).ListItem.Property(TotalSeasons),  ·  , $ADDON[skin.aeon.fuse 32344]]</value>
+	</variable>
+	<variable name="FG_L538_ShowSt"><!-- 0.58.5 showstatus_0585.py -->
+		<value condition="String.IsEqual(Container(538).ListItem.Status,Continuing) | String.IsEqual(Container(538).ListItem.Status,Returning Series)">  ·  $ADDON[skin.aeon.fuse 32390]</value>
+		<value condition="String.IsEqual(Container(538).ListItem.Status,Ended)">  ·  $ADDON[skin.aeon.fuse 32391]</value>
+		<value condition="String.IsEqual(Container(538).ListItem.Status,Canceled) | String.IsEqual(Container(538).ListItem.Status,Cancelled)">  ·  $ADDON[skin.aeon.fuse 32392]</value>
+		<value condition="String.IsEqual(Container(538).ListItem.Status,In Production)">  ·  $ADDON[skin.aeon.fuse 32393]</value>
+		<value condition="String.IsEqual(Container(538).ListItem.Status,Planned)">  ·  $ADDON[skin.aeon.fuse 32394]</value>
+		<value condition="String.IsEqual(Container(538).ListItem.Status,Upcoming)">  ·  $ADDON[skin.aeon.fuse 32395]</value>
+		<value condition="String.IsEqual(Container(538).ListItem.Status,Pilot)">  ·  $ADDON[skin.aeon.fuse 32396]</value>
+		<value>$INFO[Container(538).ListItem.Status,  ·  ,]</value>
 	</variable>
 	<variable name="FG_L538_Run">
 		<value condition="Integer.IsGreater(Container(538).ListItem.Duration(mins),59)">$INFO[Container(538).ListItem.Duration(h)]h $INFO[Container(538).ListItem.Duration(mm)]m</value>

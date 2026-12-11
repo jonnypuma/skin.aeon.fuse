@@ -1,5 +1,16 @@
 # Aeon Fuse changelog
 
+## 0.58.5
+- Home: the categories under Movies, TV shows, Music and Power (Recently added episodes, In progress shows ...) show
+  at once, together with the row's pictures. They came from one shared submenu list that Kodi reloaded through
+  script.skinvariables on every move along the Home menu (0.7 s for TV shows, 2 s for Music on the CoreELEC box). Each
+  of these items now reads its own list, which reloads only when its submenu is changed in the settings
+  (`_src/subfast_0585.py`; Power got its own list 93914). Items without their own list keep the shared one.
+
+- Fused Glass TV show views (both styles): the show's status (Continuing, Ended, Cancelled, In production, Planned,
+  Upcoming, Pilot) at the end of the facts line, "1984 · TV-PG · 10 seasons · Ended", in List, Poster wall, Landscape
+  wall, Square wall, Cards, Showcase, Banner list, Compact list, Low list, Flix and Combined
+  (`_src/showstatus_0585.py`). The logo Grid has no facts line. Aeon and Aeon Glass already showed it.
 ## 0.58.4
 - Fused Glass style: the last plain screens now use the connected grid (`_src/fgslast_0584.py`; the other looks keep
   today's screens, each window picks its version when it loads):

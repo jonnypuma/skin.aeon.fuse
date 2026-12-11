@@ -553,6 +553,7 @@
 		<param name="target">videos</param>
 		<param name="left">660</param>
 		<param name="sec">movies</param>
+		<param name="subid">93911</param>
 		<definition>
 			<control type="fixedlist" id="$PARAM[id]"><onfocus>ClearProperty(aeon.stripwait,home)</onfocus>
 				<left>$PARAM[left]</left>
@@ -567,29 +568,29 @@
 				<onclick condition="!String.IsEmpty(ListItem.Property(aeon.missing))">noop</onclick>
 				<onup condition="[String.IsEmpty(Window(Home).Property(aeon.subsel.$PARAM[sec])) | String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),1)]">9000</onup>
 				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),2)">SetProperty(aeon.subsel.$PARAM[sec],1,home)</onup>
-				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),2)">SetProperty(aeon.stripart,$INFO[Container(9391).ListItemAbsolute(0).Property(art)],home)</onup>
+				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),2)">SetProperty(aeon.stripart,$INFO[Container($PARAM[subid]).ListItemAbsolute(0).Property(art)],home)</onup>
 				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),3)">SetProperty(aeon.subsel.$PARAM[sec],2,home)</onup>
-				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),3)">SetProperty(aeon.stripart,$INFO[Container(9391).ListItemAbsolute(1).Property(art)],home)</onup>
+				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),3)">SetProperty(aeon.stripart,$INFO[Container($PARAM[subid]).ListItemAbsolute(1).Property(art)],home)</onup>
 				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),4)">SetProperty(aeon.subsel.$PARAM[sec],3,home)</onup>
-				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),4)">SetProperty(aeon.stripart,$INFO[Container(9391).ListItemAbsolute(2).Property(art)],home)</onup>
+				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),4)">SetProperty(aeon.stripart,$INFO[Container($PARAM[subid]).ListItemAbsolute(2).Property(art)],home)</onup>
 				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),5)">SetProperty(aeon.subsel.$PARAM[sec],4,home)</onup>
-				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),5)">SetProperty(aeon.stripart,$INFO[Container(9391).ListItemAbsolute(3).Property(art)],home)</onup>
+				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),5)">SetProperty(aeon.stripart,$INFO[Container($PARAM[subid]).ListItemAbsolute(3).Property(art)],home)</onup>
 				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),6)">SetProperty(aeon.subsel.$PARAM[sec],5,home)</onup>
-				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),6)">SetProperty(aeon.stripart,$INFO[Container(9391).ListItemAbsolute(4).Property(art)],home)</onup>
+				<onup condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),6)">SetProperty(aeon.stripart,$INFO[Container($PARAM[subid]).ListItemAbsolute(4).Property(art)],home)</onup>
 				<ondown condition="[String.IsEmpty(Window(Home).Property(aeon.subsel.$PARAM[sec])) | String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),1)] + $EXP[Aeon_SubOn2]">SetProperty(aeon.subsel.$PARAM[sec],2,home)</ondown>
-				<ondown condition="[String.IsEmpty(Window(Home).Property(aeon.subsel.$PARAM[sec])) | String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),1)] + $EXP[Aeon_SubOn2]">SetProperty(aeon.stripart,$INFO[Container(9391).ListItemAbsolute(1).Property(art)],home)</ondown>
+				<ondown condition="[String.IsEmpty(Window(Home).Property(aeon.subsel.$PARAM[sec])) | String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),1)] + $EXP[Aeon_SubOn2]">SetProperty(aeon.stripart,$INFO[Container($PARAM[subid]).ListItemAbsolute(1).Property(art)],home)</ondown>
 				<ondown condition="[String.IsEmpty(Window(Home).Property(aeon.subsel.$PARAM[sec])) | String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),1)] + !$EXP[Aeon_SubOn2]">$VAR[Aeon_H_DownToRows]</ondown>
 				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),2) + $EXP[Aeon_SubOn3]">SetProperty(aeon.subsel.$PARAM[sec],3,home)</ondown>
-				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),2) + $EXP[Aeon_SubOn3]">SetProperty(aeon.stripart,$INFO[Container(9391).ListItemAbsolute(2).Property(art)],home)</ondown>
+				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),2) + $EXP[Aeon_SubOn3]">SetProperty(aeon.stripart,$INFO[Container($PARAM[subid]).ListItemAbsolute(2).Property(art)],home)</ondown>
 				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),2) + !$EXP[Aeon_SubOn3]">$VAR[Aeon_H_DownToRows]</ondown>
 				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),3) + $EXP[Aeon_SubOn4]">SetProperty(aeon.subsel.$PARAM[sec],4,home)</ondown>
-				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),3) + $EXP[Aeon_SubOn4]">SetProperty(aeon.stripart,$INFO[Container(9391).ListItemAbsolute(3).Property(art)],home)</ondown>
+				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),3) + $EXP[Aeon_SubOn4]">SetProperty(aeon.stripart,$INFO[Container($PARAM[subid]).ListItemAbsolute(3).Property(art)],home)</ondown>
 				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),3) + !$EXP[Aeon_SubOn4]">$VAR[Aeon_H_DownToRows]</ondown>
 				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),4) + $EXP[Aeon_SubOn5]">SetProperty(aeon.subsel.$PARAM[sec],5,home)</ondown>
-				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),4) + $EXP[Aeon_SubOn5]">SetProperty(aeon.stripart,$INFO[Container(9391).ListItemAbsolute(4).Property(art)],home)</ondown>
+				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),4) + $EXP[Aeon_SubOn5]">SetProperty(aeon.stripart,$INFO[Container($PARAM[subid]).ListItemAbsolute(4).Property(art)],home)</ondown>
 				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),4) + !$EXP[Aeon_SubOn5]">$VAR[Aeon_H_DownToRows]</ondown>
 				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),5) + $EXP[Aeon_SubOn6]">SetProperty(aeon.subsel.$PARAM[sec],6,home)</ondown>
-				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),5) + $EXP[Aeon_SubOn6]">SetProperty(aeon.stripart,$INFO[Container(9391).ListItemAbsolute(5).Property(art)],home)</ondown>
+				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),5) + $EXP[Aeon_SubOn6]">SetProperty(aeon.stripart,$INFO[Container($PARAM[subid]).ListItemAbsolute(5).Property(art)],home)</ondown>
 				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),5) + !$EXP[Aeon_SubOn6]">$VAR[Aeon_H_DownToRows]</ondown>
 				<ondown condition="String.IsEqual(Window(Home).Property(aeon.subsel.$PARAM[sec]),6)">$VAR[Aeon_H_DownToRows]</ondown>
 				<animation effect="fade" end="0" time="200" condition="$EXP[Aeon_RowFocus]">Conditional</animation>
@@ -597,7 +598,7 @@
 				<visible>$PARAM[visible]</visible>
 				<include>Anim_FadeVisible</include>
 				<onback>SetProperty(aeon.subsel.$PARAM[sec],1,home)</onback>
-				<onback>SetProperty(aeon.stripart,$INFO[Container(9391).ListItemAbsolute(0).Property(art)],home)</onback>
+				<onback>SetProperty(aeon.stripart,$INFO[Container($PARAM[subid]).ListItemAbsolute(0).Property(art)],home)</onback>
 				<onback>9000</onback>
 				<itemlayout width="257" height="330">
 					<control type="group"><left>14</left><top>14</top>
@@ -4168,6 +4169,12 @@
 			<left>2000</left><top>60</top><width>10</width><height>10</height>
 			<itemlayout width="10" height="10"/><focusedlayout width="10" height="10"/>
 			<content sortby="playlist">$VAR[Aeon_H_NodeFix_music]</content>
+		</control>
+		<!-- 0.58.5: Power's own submenu list (_src/subfast_0585.py) -->
+		<control type="list" id="93914">
+			<left>2000</left><top>80</top><width>10</width><height>10</height>
+			<itemlayout width="10" height="10"/><focusedlayout width="10" height="10"/>
+			<content sortby="playlist">plugin://script.skinvariables/?info=get_shortcuts_node&amp;menu=aeonmenu&amp;skin=skin.aeon.fuse&amp;mode=submenu&amp;guid=guid-aeon0004$INFO[Window(Home).Property(SkinVariables.ShortcutsNode.Reload),&amp;reload=,]</content>
 		</control>
 		<include>Aeon_H_Weather</include>
 		<include>Aeon_H_Pictures</include><!-- 0.56.21 pictures -->
@@ -9260,6 +9267,7 @@
 		<include>Aeon_LowSubZoom</include>
 		<include content="Aeon_H_Strip">
 			<param name="id" value="9301"/>
+			<param name="subid" value="93911"/>
 			<param name="sec" value="movies"/>
 			<param name="visible" value="$EXP[Aeon_HQ_movies]"/>
 			<param name="path" value="$VAR[Aeon_StripPath_movies]"/>
@@ -9267,6 +9275,7 @@
 		</include>
 		<include content="Aeon_H_Strip">
 			<param name="id" value="9302"/>
+			<param name="subid" value="93912"/>
 			<param name="sec" value="tv"/>
 			<param name="visible" value="$EXP[Aeon_HQ_tv]"/>
 			<param name="path" value="$VAR[Aeon_StripPath_tv]"/>
@@ -9274,6 +9283,7 @@
 		</include>
 		<include content="Aeon_H_Strip">
 			<param name="id" value="9303"/>
+			<param name="subid" value="93913"/>
 			<param name="sec" value="music"/>
 						<param name="visible" value="$EXP[Aeon_HQ_music]"/>
 			<param name="path" value="$VAR[Aeon_StripPath_music]"/>

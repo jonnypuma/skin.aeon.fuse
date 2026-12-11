@@ -1,5 +1,14 @@
 # Aeon Fuse changelog
 
+## 0.58.6
+- Player information, page 2 (Down) in Aeon, Aeon Glass and Fused Glass: the film's or show's fanart behind the card
+  and the poster on its right, as in the Fused Glass style; the Dynamic range row names the Dolby Vision profile once
+  ("DOLBY VISION · P7 MEL", was "DV P7 MEL · P7 MEL") (`_src/info2art_0586.py`).
+- Video information in Aeon, Aeon Glass and Fused Glass: each Down step shows whole cards - the section above the
+  focused one at the top and the focused one under it, nothing cut at the foot and no leftovers of the screen before;
+  the next section's name and the chevron share one line at the foot. The Ending at card shows the resume progress
+  of a film or episode (`_src/infosteps_0586.py`).
+
 ## 0.58.5
 - Home: the categories under Movies, TV shows, Music and Power (Recently added episodes, In progress shows ...) show
   at once, together with the row's pictures. They came from one shared submenu list that Kodi reloaded through

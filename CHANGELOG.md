@@ -1,5 +1,11 @@
 # Aeon Fuse changelog
 
+## 0.58.7
+- Fused Glass style: Left and Right work again in the button rows that were stuck on their first button - More on the
+  film and show information page (My rating, Choose art, Choose fanart, Refresh), the music information page, the
+  settings panel in the player, the channel and group managers, timers and timer rules, the login screen, music files, the smart
+  playlist editor, media sources and game controllers (`_src/fgsrownav_0587.py`).
+
 ## 0.58.6
 - Player information, page 2 (Down) in Aeon, Aeon Glass and Fused Glass: the film's or show's fanart behind the card
   and the poster on its right, as in the Fused Glass style; the Dynamic range row names the Dolby Vision profile once

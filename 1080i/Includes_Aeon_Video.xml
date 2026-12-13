@@ -2102,6 +2102,10 @@
 
 	<variable name="Aeon_Ep5121Ch">
 		<value condition="String.IsEqual(Container(5121).ListItem.AudioChannels,8)">7.1</value>
+		<value condition="String.IsEqual(Container(5121).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+		<value condition="String.IsEqual(Container(5121).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(5121).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(5121).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 		<value condition="String.IsEqual(Container(5121).ListItem.AudioChannels,6)">5.1</value>
 		<value condition="String.IsEqual(Container(5121).ListItem.AudioChannels,2)">2.0</value>
 		<value condition="String.IsEqual(Container(5121).ListItem.AudioChannels,1)">1.0</value>
@@ -2129,6 +2133,10 @@
 	</variable>
 	<variable name="Aeon_Ep511Ch">
 		<value condition="String.IsEqual(Container(511).ListItem.AudioChannels,8)">7.1</value>
+		<value condition="String.IsEqual(Container(511).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+		<value condition="String.IsEqual(Container(511).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(511).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(511).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 		<value condition="String.IsEqual(Container(511).ListItem.AudioChannels,6)">5.1</value>
 		<value condition="String.IsEqual(Container(511).ListItem.AudioChannels,2)">2.0</value>
 		<value condition="String.IsEqual(Container(511).ListItem.AudioChannels,1)">1.0</value>

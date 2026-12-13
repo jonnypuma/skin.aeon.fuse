@@ -159,6 +159,10 @@
 	</variable>
 	<variable name="OSD_AudioChannels">
 		<value condition="String.IsEqual(VideoPlayer.AudioChannels,8)">7.1</value>
+		<value condition="String.IsEqual(VideoPlayer.AudioChannels,16)">9.1.6</value><!--ch+-->
+		<value condition="String.IsEqual(VideoPlayer.AudioChannels,14)">9.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(VideoPlayer.AudioChannels,12)">7.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(VideoPlayer.AudioChannels,10)">5.1.4</value><!--ch+-->
 		<value condition="String.IsEqual(VideoPlayer.AudioChannels,7)">6.1</value>
 		<value condition="String.IsEqual(VideoPlayer.AudioChannels,6)">5.1</value>
 		<value condition="String.IsEqual(VideoPlayer.AudioChannels,5)">4.1</value>

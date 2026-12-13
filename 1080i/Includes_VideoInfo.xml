@@ -123,6 +123,10 @@
 	</variable>
 	<variable name="VidInfo_AudioChannels">
 		<value condition="Integer.IsEqual(ListItem.AudioChannels,8)"> 7.1</value>
+		<value condition="Integer.IsEqual(ListItem.AudioChannels,16)"> 9.1.6</value><!--ch+-->
+		<value condition="Integer.IsEqual(ListItem.AudioChannels,14)"> 9.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(ListItem.AudioChannels,12)"> 7.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(ListItem.AudioChannels,10)"> 5.1.4</value><!--ch+-->
 		<value condition="Integer.IsEqual(ListItem.AudioChannels,7)"> 6.1</value>
 		<value condition="Integer.IsEqual(ListItem.AudioChannels,6)"> 5.1</value>
 		<value condition="Integer.IsEqual(ListItem.AudioChannels,3)"> 2.1</value>

@@ -1,5 +1,18 @@
 # Aeon Fuse changelog
 
+## 0.58.8
+- Home spotlight: a film's version (International Cut, Director's Cut ...) shows as a chip after the video codec, in the
+  Movies spotlight, the poster strip under it and the films of a set. It was only part of the title text, so a film
+  with a logo never showed it (`_src/spotver_0588.py`).
+- Home: the rotating Movies spotlight shows the film's year and genres under its logo, as the poster strip under it
+  already did (`_src/spotline_0588.py`).
+- Home, the films of a set: the chip row has the full width, and the plot's second line no longer lies behind the posters
+  (`_src/setrow_0588.py`).
+- Sound with more than 8 channels shows its layout (12 = 7.1.4, 10 = 5.1.4, 14 = 9.1.4, 16 = 9.1.6); such a film had an
+  empty chip after the codec (`_src/channels_0588.py`).
+- Fused Glass style, media sources: Left from Browse, Add and Remove goes back to the paths (or the name while there
+  are none); it went to a hidden scroll bar and stayed (`_src/msnav_0588.py`).
+
 ## 0.58.7
 - Fused Glass style: Left and Right work again in the button rows that were stuck on their first button - More on the
   film and show information page (My rating, Choose art, Choose fanart, Refresh), the music information page, the

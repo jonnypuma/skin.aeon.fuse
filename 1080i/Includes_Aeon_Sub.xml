@@ -10212,6 +10212,10 @@
 	<variable name="Aeon_SP2Ch_movies">
 		<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 		<value condition="String.IsEqual(Container(9421).ListItem.AudioChannels,8)">7.1</value>
+		<value condition="String.IsEqual(Container(9421).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9421).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9421).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9421).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 		<value condition="String.IsEqual(Container(9421).ListItem.AudioChannels,7)">6.1</value>
 		<value condition="String.IsEqual(Container(9421).ListItem.AudioChannels,6)">5.1</value>
 		<value condition="String.IsEqual(Container(9421).ListItem.AudioChannels,5)">5.0</value>
@@ -10287,6 +10291,10 @@
 	<variable name="Aeon_SP2Ch_tv">
 		<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 		<value condition="String.IsEqual(Container(9422).ListItem.AudioChannels,8)">7.1</value>
+		<value condition="String.IsEqual(Container(9422).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9422).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9422).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9422).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 		<value condition="String.IsEqual(Container(9422).ListItem.AudioChannels,7)">6.1</value>
 		<value condition="String.IsEqual(Container(9422).ListItem.AudioChannels,6)">5.1</value>
 		<value condition="String.IsEqual(Container(9422).ListItem.AudioChannels,5)">5.0</value>
@@ -10362,6 +10370,10 @@
 	<variable name="Aeon_SP2Ch_music">
 		<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 		<value condition="String.IsEqual(Container(9423).ListItem.AudioChannels,8)">7.1</value>
+		<value condition="String.IsEqual(Container(9423).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9423).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9423).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9423).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 		<value condition="String.IsEqual(Container(9423).ListItem.AudioChannels,7)">6.1</value>
 		<value condition="String.IsEqual(Container(9423).ListItem.AudioChannels,6)">5.1</value>
 		<value condition="String.IsEqual(Container(9423).ListItem.AudioChannels,5)">5.0</value>
@@ -10461,6 +10473,10 @@
 	<variable name="Aeon_LVCh">
 		<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 		<value condition="String.IsEqual(ListItem.AudioChannels,8)">7.1</value>
+		<value condition="String.IsEqual(ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+		<value condition="String.IsEqual(ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 		<value condition="String.IsEqual(ListItem.AudioChannels,7)">6.1</value>
 		<value condition="String.IsEqual(ListItem.AudioChannels,6)">5.1</value>
 		<value condition="String.IsEqual(ListItem.AudioChannels,5)">5.0</value>
@@ -10728,6 +10744,10 @@
 	<variable name="Aeon_LVCh_5241">
 			<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 			<value condition="String.IsEqual(Container(5241).ListItem.AudioChannels,8)">7.1</value>
+			<value condition="String.IsEqual(Container(5241).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5241).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5241).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5241).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 			<value condition="String.IsEqual(Container(5241).ListItem.AudioChannels,7)">6.1</value>
 			<value condition="String.IsEqual(Container(5241).ListItem.AudioChannels,6)">5.1</value>
 			<value condition="String.IsEqual(Container(5241).ListItem.AudioChannels,5)">5.0</value>
@@ -10803,6 +10823,10 @@
 	<variable name="Aeon_LVCh_5221">
 			<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 			<value condition="String.IsEqual(Container(5221).ListItem.AudioChannels,8)">7.1</value>
+			<value condition="String.IsEqual(Container(5221).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5221).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5221).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5221).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 			<value condition="String.IsEqual(Container(5221).ListItem.AudioChannels,7)">6.1</value>
 			<value condition="String.IsEqual(Container(5221).ListItem.AudioChannels,6)">5.1</value>
 			<value condition="String.IsEqual(Container(5221).ListItem.AudioChannels,5)">5.0</value>
@@ -11185,6 +11209,10 @@
 	<variable name="Aeon_SP2Ch_stv">
 		<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 		<value condition="String.IsEqual(Container(9302).ListItem.AudioChannels,8)">7.1</value>
+		<value condition="String.IsEqual(Container(9302).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9302).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9302).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9302).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 		<value condition="String.IsEqual(Container(9302).ListItem.AudioChannels,7)">6.1</value>
 		<value condition="String.IsEqual(Container(9302).ListItem.AudioChannels,6)">5.1</value>
 		<value condition="String.IsEqual(Container(9302).ListItem.AudioChannels,5)">5.0</value>
@@ -11271,6 +11299,10 @@
 	<variable name="Aeon_SP2Ch_smovies">
 		<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 		<value condition="String.IsEqual(Container(9301).ListItem.AudioChannels,8)">7.1</value>
+		<value condition="String.IsEqual(Container(9301).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9301).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9301).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9301).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 		<value condition="String.IsEqual(Container(9301).ListItem.AudioChannels,7)">6.1</value>
 		<value condition="String.IsEqual(Container(9301).ListItem.AudioChannels,6)">5.1</value>
 		<value condition="String.IsEqual(Container(9301).ListItem.AudioChannels,5)">5.0</value>
@@ -11367,6 +11399,14 @@
 		<value condition="String.IsEqual(Container(9302).ListItem.DBType,tvshow)">[UPPERCASE]$VAR[Aeon_NSeasons9302]$INFO[Container(9302).ListItem.Property(TotalEpisodes),  ·  , $LOCALIZE[20360]][/UPPERCASE]</value>
 		<value>[UPPERCASE]$INFO[Container(9302).ListItem.Label][/UPPERCASE]</value>
 	</variable>
+	<!-- 0.58.8 year and genre of the Movies spotlight (_src/spotline_0588.py) -->
+	<variable name="Aeon_SIDLabel9421">
+		<value condition="String.IsEmpty(Container(9421).ListItem.Year) + $EXP[Aeon_FGlass]">$INFO[Container(9421).ListItem.Genre]</value>
+		<value condition="String.IsEmpty(Container(9421).ListItem.Year)">[UPPERCASE]$INFO[Container(9421).ListItem.Genre][/UPPERCASE]</value>
+		<value condition="$EXP[Aeon_FGlass]">$INFO[Container(9421).ListItem.Year]$INFO[Container(9421).ListItem.Genre,  ·  ,]</value>
+		<value>[UPPERCASE]$INFO[Container(9421).ListItem.Year]$INFO[Container(9421).ListItem.Genre,  ·  ,][/UPPERCASE]</value>
+	</variable>
+	<!-- /0.58.8 year and genre -->
 	<variable name="Aeon_SIDLabel9301">
 		<value condition="$EXP[Aeon_FGlass]">$INFO[Container(9301).ListItem.Year]$INFO[Container(9301).ListItem.Genre,  ·  ,]</value>
 		<value>[UPPERCASE]$INFO[Container(9301).ListItem.Year]$INFO[Container(9301).ListItem.Genre,  ·  ,][/UPPERCASE]</value>
@@ -11412,6 +11452,10 @@
 	<variable name="Aeon_SP2Ch_smusic">
 		<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 		<value condition="String.IsEqual(Container(9303).ListItem.AudioChannels,8)">7.1</value>
+		<value condition="String.IsEqual(Container(9303).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9303).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9303).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+		<value condition="String.IsEqual(Container(9303).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 		<value condition="String.IsEqual(Container(9303).ListItem.AudioChannels,7)">6.1</value>
 		<value condition="String.IsEqual(Container(9303).ListItem.AudioChannels,6)">5.1</value>
 		<value condition="String.IsEqual(Container(9303).ListItem.AudioChannels,5)">5.0</value>
@@ -11767,6 +11811,10 @@
 	<variable name="Aeon_LVCh_5244">
 			<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 			<value condition="String.IsEqual(Container(5244).ListItem.AudioChannels,8)">7.1</value>
+			<value condition="String.IsEqual(Container(5244).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5244).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5244).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5244).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 			<value condition="String.IsEqual(Container(5244).ListItem.AudioChannels,7)">6.1</value>
 			<value condition="String.IsEqual(Container(5244).ListItem.AudioChannels,6)">5.1</value>
 			<value condition="String.IsEqual(Container(5244).ListItem.AudioChannels,5)">5.0</value>
@@ -11862,6 +11910,10 @@
 	<variable name="Aeon_LVCh_9441">
 			<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 			<value condition="String.IsEqual(Container(9441).ListItem.AudioChannels,8)">7.1</value>
+			<value condition="String.IsEqual(Container(9441).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+			<value condition="String.IsEqual(Container(9441).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(9441).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(9441).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 			<value condition="String.IsEqual(Container(9441).ListItem.AudioChannels,7)">6.1</value>
 			<value condition="String.IsEqual(Container(9441).ListItem.AudioChannels,6)">5.1</value>
 			<value condition="String.IsEqual(Container(9441).ListItem.AudioChannels,5)">5.0</value>
@@ -11961,6 +12013,10 @@
 	<variable name="Aeon_LVCh_5104">
 			<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 			<value condition="String.IsEqual(Container(5104).ListItem.AudioChannels,8)">7.1</value>
+			<value condition="String.IsEqual(Container(5104).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5104).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5104).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5104).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 			<value condition="String.IsEqual(Container(5104).ListItem.AudioChannels,7)">6.1</value>
 			<value condition="String.IsEqual(Container(5104).ListItem.AudioChannels,6)">5.1</value>
 			<value condition="String.IsEqual(Container(5104).ListItem.AudioChannels,5)">5.0</value>
@@ -12056,6 +12112,10 @@
 	<variable name="Aeon_LVCh_5101">
 			<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 			<value condition="String.IsEqual(Container(5101).ListItem.AudioChannels,8)">7.1</value>
+			<value condition="String.IsEqual(Container(5101).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5101).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5101).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5101).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 			<value condition="String.IsEqual(Container(5101).ListItem.AudioChannels,7)">6.1</value>
 			<value condition="String.IsEqual(Container(5101).ListItem.AudioChannels,6)">5.1</value>
 			<value condition="String.IsEqual(Container(5101).ListItem.AudioChannels,5)">5.0</value>
@@ -12158,6 +12218,10 @@
 	<variable name="Aeon_LVCh_5224">
 			<value condition="Skin.HasSetting(aeon.hide.audio)"></value>
 			<value condition="String.IsEqual(Container(5224).ListItem.AudioChannels,8)">7.1</value>
+			<value condition="String.IsEqual(Container(5224).ListItem.AudioChannels,16)">9.1.6</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5224).ListItem.AudioChannels,14)">9.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5224).ListItem.AudioChannels,12)">7.1.4</value><!--ch+-->
+			<value condition="String.IsEqual(Container(5224).ListItem.AudioChannels,10)">5.1.4</value><!--ch+-->
 			<value condition="String.IsEqual(Container(5224).ListItem.AudioChannels,7)">6.1</value>
 			<value condition="String.IsEqual(Container(5224).ListItem.AudioChannels,6)">5.1</value>
 			<value condition="String.IsEqual(Container(5224).ListItem.AudioChannels,5)">5.0</value>
@@ -12619,6 +12683,17 @@
 	<variable name="Aeon_Ver9421">
 		<value condition="String.IsEqual(Container(9421).ListItem.DBType,movie) + !String.IsEmpty(Container(9421).ListItem.VideoVersionName) + !String.IsEqual(Container(9421).ListItem.VideoVersionName,$LOCALIZE[40400]) + [System.GetBool(videolibrary.flattenversions) | !Container(9421).ListItem.HasVideoVersions]">$INFO[Container(9421).ListItem.VideoVersionName,  ·  ,]</value>
 	</variable>
+	<!-- 0.58.8 version chip of the Home spotlight rows (_src/spotver_0588.py) -->
+	<expression name="Aeon_VerName_9301">String.IsEqual(Container(9301).ListItem.DBType,movie) + !String.IsEmpty(Container(9301).ListItem.VideoVersionName) + !String.StartsWith(Container(9301).ListItem.VideoVersionName,Standard) + !String.IsEqual(Container(9301).ListItem.VideoVersionName,$LOCALIZE[40400]) + !String.IsEqual(Container(9301).ListItem.VideoVersionName,NONE)</expression>
+	<expression name="Aeon_VerChip_9301">[$EXP[Aeon_VerName_9301] + ![![$EXP[Aeon_SIDHasLogo9301]] + [System.GetBool(videolibrary.flattenversions) | !Container(9301).ListItem.HasVideoVersions]]] | [![$EXP[Aeon_VerName_9301]] + String.IsEqual(Container(9301).ListItem.DBType,movie) + Skin.HasSetting(aeon.chip.edition) + Skin.HasSetting(aeon.mi.sidecar) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(9301).ListItem.FileNameAndPath) + !String.IsEmpty(Window(Home).Property(aeon.mi.edition))]</expression>
+	<variable name="Aeon_VerChipL_9301"><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,DIRECTORS_CUT)">Director's Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,DIRECTOR_S_CUT)">Director's Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,UNRATED_DIRECTORS_CUT)">Unrated Director's Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,EXTENDED_CUT)">Extended Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,EXTENDED_EDITION)">Extended Edition</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,EXTENDED)">Extended</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,THEATRICAL_CUT)">Theatrical Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,THEATRICAL)">Theatrical</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,UNRATED)">Unrated</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,UNCUT)">Uncut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,UNCUT_VERSION)">Uncut Version</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,SPECIAL_EDITION)">Special Edition</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,ULTIMATE_EDITION)">Ultimate Edition</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,ULTIMATE_CUT)">Ultimate Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,FINAL_CUT)">Final Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,IMAX)">IMAX</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,IMAX_EDITION)">IMAX Edition</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,REMASTERED)">Remastered</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,REMASTER)">Remaster</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,CRITERION)">Criterion</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,CRITERION_COLLECTION)">Criterion Collection</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,ANNIVERSARY_EDITION)">Anniversary Edition</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,COLLECTORS_EDITION)">Collector's Edition</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,ROGUE_CUT)">Rogue Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,OPEN_MATTE)">Open Matte</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,ALTERNATE_CUT)">Alternate Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,ALTERNATE_ENDING)">Alternate Ending</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,REDUX)">Redux</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,LIMITED_EDITION)">Limited Edition</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,RESTORED)">Restored</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,RESTORED_EDITION)">Restored Edition</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,INTERNATIONAL_CUT)">International Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,EUROPEAN_CUT)">European Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,TELEVISION_CUT)">Television Cut</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,WORKPRINT)">Workprint</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,BLACK_AND_WHITE)">Black and White</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,CHROME)">Chrome</value><value condition="String.IsEqual(Container(9301).ListItem.VideoVersionName,3D)">3D</value><value condition="$EXP[Aeon_VerName_9301]">$INFO[Container(9301).ListItem.VideoVersionName]</value><value>$INFO[Window(Home).Property(aeon.mi.edition)]</value></variable>
+	<expression name="Aeon_VerName_9421">String.IsEqual(Container(9421).ListItem.DBType,movie) + !String.IsEmpty(Container(9421).ListItem.VideoVersionName) + !String.StartsWith(Container(9421).ListItem.VideoVersionName,Standard) + !String.IsEqual(Container(9421).ListItem.VideoVersionName,$LOCALIZE[40400]) + !String.IsEqual(Container(9421).ListItem.VideoVersionName,NONE)</expression>
+	<expression name="Aeon_VerChip_9421">[$EXP[Aeon_VerName_9421] + ![[Skin.HasSetting(aeon.nologos) | String.IsEmpty(Container(9421).ListItem.Art(clearlogo)) | [!String.IsEmpty(Window(Home).Property(aeon.sp2.nologo)) + String.IsEqual(Container(9421).ListItem.Art(clearlogo),Window(Home).Property(aeon.sp2.nologo))]] + [System.GetBool(videolibrary.flattenversions) | !Container(9421).ListItem.HasVideoVersions]]] | [![$EXP[Aeon_VerName_9421]] + String.IsEqual(Container(9421).ListItem.DBType,movie) + Skin.HasSetting(aeon.chip.edition) + Skin.HasSetting(aeon.mi.sidecar) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(9421).ListItem.FileNameAndPath) + !String.IsEmpty(Window(Home).Property(aeon.mi.edition))]</expression>
+	<variable name="Aeon_VerChipL_9421"><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,DIRECTORS_CUT)">Director's Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,DIRECTOR_S_CUT)">Director's Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,UNRATED_DIRECTORS_CUT)">Unrated Director's Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,EXTENDED_CUT)">Extended Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,EXTENDED_EDITION)">Extended Edition</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,EXTENDED)">Extended</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,THEATRICAL_CUT)">Theatrical Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,THEATRICAL)">Theatrical</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,UNRATED)">Unrated</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,UNCUT)">Uncut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,UNCUT_VERSION)">Uncut Version</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,SPECIAL_EDITION)">Special Edition</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,ULTIMATE_EDITION)">Ultimate Edition</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,ULTIMATE_CUT)">Ultimate Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,FINAL_CUT)">Final Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,IMAX)">IMAX</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,IMAX_EDITION)">IMAX Edition</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,REMASTERED)">Remastered</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,REMASTER)">Remaster</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,CRITERION)">Criterion</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,CRITERION_COLLECTION)">Criterion Collection</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,ANNIVERSARY_EDITION)">Anniversary Edition</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,COLLECTORS_EDITION)">Collector's Edition</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,ROGUE_CUT)">Rogue Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,OPEN_MATTE)">Open Matte</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,ALTERNATE_CUT)">Alternate Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,ALTERNATE_ENDING)">Alternate Ending</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,REDUX)">Redux</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,LIMITED_EDITION)">Limited Edition</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,RESTORED)">Restored</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,RESTORED_EDITION)">Restored Edition</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,INTERNATIONAL_CUT)">International Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,EUROPEAN_CUT)">European Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,TELEVISION_CUT)">Television Cut</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,WORKPRINT)">Workprint</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,BLACK_AND_WHITE)">Black and White</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,CHROME)">Chrome</value><value condition="String.IsEqual(Container(9421).ListItem.VideoVersionName,3D)">3D</value><value condition="$EXP[Aeon_VerName_9421]">$INFO[Container(9421).ListItem.VideoVersionName]</value><value>$INFO[Window(Home).Property(aeon.mi.edition)]</value></variable>
+	<expression name="Aeon_VerName_9441">String.IsEqual(Container(9441).ListItem.DBType,movie) + !String.IsEmpty(Container(9441).ListItem.VideoVersionName) + !String.StartsWith(Container(9441).ListItem.VideoVersionName,Standard) + !String.IsEqual(Container(9441).ListItem.VideoVersionName,$LOCALIZE[40400]) + !String.IsEqual(Container(9441).ListItem.VideoVersionName,NONE)</expression>
+	<expression name="Aeon_VerChip_9441">[$EXP[Aeon_VerName_9441]] | [![$EXP[Aeon_VerName_9441]] + String.IsEqual(Container(9441).ListItem.DBType,movie) + Skin.HasSetting(aeon.chip.edition) + Skin.HasSetting(aeon.mi.sidecar) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(9441).ListItem.FileNameAndPath) + !String.IsEmpty(Window(Home).Property(aeon.mi.edition))]</expression>
+	<variable name="Aeon_VerChipL_9441"><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,DIRECTORS_CUT)">Director's Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,DIRECTOR_S_CUT)">Director's Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,UNRATED_DIRECTORS_CUT)">Unrated Director's Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,EXTENDED_CUT)">Extended Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,EXTENDED_EDITION)">Extended Edition</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,EXTENDED)">Extended</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,THEATRICAL_CUT)">Theatrical Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,THEATRICAL)">Theatrical</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,UNRATED)">Unrated</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,UNCUT)">Uncut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,UNCUT_VERSION)">Uncut Version</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,SPECIAL_EDITION)">Special Edition</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,ULTIMATE_EDITION)">Ultimate Edition</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,ULTIMATE_CUT)">Ultimate Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,FINAL_CUT)">Final Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,IMAX)">IMAX</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,IMAX_EDITION)">IMAX Edition</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,REMASTERED)">Remastered</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,REMASTER)">Remaster</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,CRITERION)">Criterion</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,CRITERION_COLLECTION)">Criterion Collection</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,ANNIVERSARY_EDITION)">Anniversary Edition</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,COLLECTORS_EDITION)">Collector's Edition</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,ROGUE_CUT)">Rogue Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,OPEN_MATTE)">Open Matte</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,ALTERNATE_CUT)">Alternate Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,ALTERNATE_ENDING)">Alternate Ending</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,REDUX)">Redux</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,LIMITED_EDITION)">Limited Edition</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,RESTORED)">Restored</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,RESTORED_EDITION)">Restored Edition</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,INTERNATIONAL_CUT)">International Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,EUROPEAN_CUT)">European Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,TELEVISION_CUT)">Television Cut</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,WORKPRINT)">Workprint</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,BLACK_AND_WHITE)">Black and White</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,CHROME)">Chrome</value><value condition="String.IsEqual(Container(9441).ListItem.VideoVersionName,3D)">3D</value><value condition="$EXP[Aeon_VerName_9441]">$INFO[Container(9441).ListItem.VideoVersionName]</value><value>$INFO[Window(Home).Property(aeon.mi.edition)]</value></variable>
+	<!-- /0.58.8 version chip -->
 	<variable name="Aeon_Ver9411">
 		<value condition="String.IsEqual(Container(9411).ListItem.DBType,movie) + !String.IsEmpty(Container(9411).ListItem.VideoVersionName) + !String.IsEqual(Container(9411).ListItem.VideoVersionName,$LOCALIZE[40400]) + [System.GetBool(videolibrary.flattenversions) | !Container(9411).ListItem.HasVideoVersions]">$INFO[Container(9411).ListItem.VideoVersionName,  ·  ,]</value>
 	</variable>

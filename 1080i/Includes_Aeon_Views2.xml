@@ -2464,6 +2464,10 @@
 	</variable>
 	<variable name="VidInfo_AudioChannels_5101">
 		<value condition="[Integer.IsEqual(Container(5101).ListItem.AudioChannels,8) | [String.IsEmpty(Container(5101).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.8),Container(5101).ListItem.FileNameAndPath)]]"> 7.1</value>
+		<value condition="Integer.IsEqual(Container(5101).ListItem.AudioChannels,16)"> 9.1.6</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5101).ListItem.AudioChannels,14)"> 9.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5101).ListItem.AudioChannels,12)"> 7.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5101).ListItem.AudioChannels,10)"> 5.1.4</value><!--ch+-->
 		<value condition="[Integer.IsEqual(Container(5101).ListItem.AudioChannels,7) | [String.IsEmpty(Container(5101).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.7),Container(5101).ListItem.FileNameAndPath)]]"> 6.1</value>
 		<value condition="[Integer.IsEqual(Container(5101).ListItem.AudioChannels,6) | [String.IsEmpty(Container(5101).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.6),Container(5101).ListItem.FileNameAndPath)]]"> 5.1</value>
 		<value condition="[Integer.IsEqual(Container(5101).ListItem.AudioChannels,3) | [String.IsEmpty(Container(5101).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.3),Container(5101).ListItem.FileNameAndPath)]]"> 2.1</value>
@@ -2702,6 +2706,10 @@
 	</variable>
 	<variable name="VidInfo_AudioChannels_5104">
 		<value condition="[Integer.IsEqual(Container(5104).ListItem.AudioChannels,8) | [String.IsEmpty(Container(5104).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.8),Container(5104).ListItem.FileNameAndPath)]]"> 7.1</value>
+		<value condition="Integer.IsEqual(Container(5104).ListItem.AudioChannels,16)"> 9.1.6</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5104).ListItem.AudioChannels,14)"> 9.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5104).ListItem.AudioChannels,12)"> 7.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5104).ListItem.AudioChannels,10)"> 5.1.4</value><!--ch+-->
 		<value condition="[Integer.IsEqual(Container(5104).ListItem.AudioChannels,7) | [String.IsEmpty(Container(5104).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.7),Container(5104).ListItem.FileNameAndPath)]]"> 6.1</value>
 		<value condition="[Integer.IsEqual(Container(5104).ListItem.AudioChannels,6) | [String.IsEmpty(Container(5104).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.6),Container(5104).ListItem.FileNameAndPath)]]"> 5.1</value>
 		<value condition="[Integer.IsEqual(Container(5104).ListItem.AudioChannels,3) | [String.IsEmpty(Container(5104).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.3),Container(5104).ListItem.FileNameAndPath)]]"> 2.1</value>
@@ -2903,6 +2911,10 @@
 	</variable>
 	<variable name="VidInfo_AudioChannels_5221">
 		<value condition="[Integer.IsEqual(Container(5221).ListItem.AudioChannels,8) | [String.IsEmpty(Container(5221).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.8),Container(5221).ListItem.FileNameAndPath)]]"> 7.1</value>
+		<value condition="Integer.IsEqual(Container(5221).ListItem.AudioChannels,16)"> 9.1.6</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5221).ListItem.AudioChannels,14)"> 9.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5221).ListItem.AudioChannels,12)"> 7.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5221).ListItem.AudioChannels,10)"> 5.1.4</value><!--ch+-->
 		<value condition="[Integer.IsEqual(Container(5221).ListItem.AudioChannels,7) | [String.IsEmpty(Container(5221).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.7),Container(5221).ListItem.FileNameAndPath)]]"> 6.1</value>
 		<value condition="[Integer.IsEqual(Container(5221).ListItem.AudioChannels,6) | [String.IsEmpty(Container(5221).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.6),Container(5221).ListItem.FileNameAndPath)]]"> 5.1</value>
 		<value condition="[Integer.IsEqual(Container(5221).ListItem.AudioChannels,3) | [String.IsEmpty(Container(5221).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.3),Container(5221).ListItem.FileNameAndPath)]]"> 2.1</value>
@@ -3094,6 +3106,10 @@
 	</variable>
 	<variable name="VidInfo_AudioChannels_5224">
 		<value condition="[Integer.IsEqual(Container(5224).ListItem.AudioChannels,8) | [String.IsEmpty(Container(5224).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.8),Container(5224).ListItem.FileNameAndPath)]]"> 7.1</value>
+		<value condition="Integer.IsEqual(Container(5224).ListItem.AudioChannels,16)"> 9.1.6</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5224).ListItem.AudioChannels,14)"> 9.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5224).ListItem.AudioChannels,12)"> 7.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5224).ListItem.AudioChannels,10)"> 5.1.4</value><!--ch+-->
 		<value condition="[Integer.IsEqual(Container(5224).ListItem.AudioChannels,7) | [String.IsEmpty(Container(5224).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.7),Container(5224).ListItem.FileNameAndPath)]]"> 6.1</value>
 		<value condition="[Integer.IsEqual(Container(5224).ListItem.AudioChannels,6) | [String.IsEmpty(Container(5224).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.6),Container(5224).ListItem.FileNameAndPath)]]"> 5.1</value>
 		<value condition="[Integer.IsEqual(Container(5224).ListItem.AudioChannels,3) | [String.IsEmpty(Container(5224).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.3),Container(5224).ListItem.FileNameAndPath)]]"> 2.1</value>
@@ -3295,6 +3311,10 @@
 	</variable>
 	<variable name="VidInfo_AudioChannels_5241">
 		<value condition="[Integer.IsEqual(Container(5241).ListItem.AudioChannels,8) | [String.IsEmpty(Container(5241).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.8),Container(5241).ListItem.FileNameAndPath)]]"> 7.1</value>
+		<value condition="Integer.IsEqual(Container(5241).ListItem.AudioChannels,16)"> 9.1.6</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5241).ListItem.AudioChannels,14)"> 9.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5241).ListItem.AudioChannels,12)"> 7.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5241).ListItem.AudioChannels,10)"> 5.1.4</value><!--ch+-->
 		<value condition="[Integer.IsEqual(Container(5241).ListItem.AudioChannels,7) | [String.IsEmpty(Container(5241).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.7),Container(5241).ListItem.FileNameAndPath)]]"> 6.1</value>
 		<value condition="[Integer.IsEqual(Container(5241).ListItem.AudioChannels,6) | [String.IsEmpty(Container(5241).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.6),Container(5241).ListItem.FileNameAndPath)]]"> 5.1</value>
 		<value condition="[Integer.IsEqual(Container(5241).ListItem.AudioChannels,3) | [String.IsEmpty(Container(5241).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.3),Container(5241).ListItem.FileNameAndPath)]]"> 2.1</value>
@@ -3486,6 +3506,10 @@
 	</variable>
 	<variable name="VidInfo_AudioChannels_5244">
 		<value condition="[Integer.IsEqual(Container(5244).ListItem.AudioChannels,8) | [String.IsEmpty(Container(5244).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.8),Container(5244).ListItem.FileNameAndPath)]]"> 7.1</value>
+		<value condition="Integer.IsEqual(Container(5244).ListItem.AudioChannels,16)"> 9.1.6</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5244).ListItem.AudioChannels,14)"> 9.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5244).ListItem.AudioChannels,12)"> 7.1.4</value><!--ch+-->
+		<value condition="Integer.IsEqual(Container(5244).ListItem.AudioChannels,10)"> 5.1.4</value><!--ch+-->
 		<value condition="[Integer.IsEqual(Container(5244).ListItem.AudioChannels,7) | [String.IsEmpty(Container(5244).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.7),Container(5244).ListItem.FileNameAndPath)]]"> 6.1</value>
 		<value condition="[Integer.IsEqual(Container(5244).ListItem.AudioChannels,6) | [String.IsEmpty(Container(5244).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.6),Container(5244).ListItem.FileNameAndPath)]]"> 5.1</value>
 		<value condition="[Integer.IsEqual(Container(5244).ListItem.AudioChannels,3) | [String.IsEmpty(Container(5244).ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.3),Container(5244).ListItem.FileNameAndPath)]]"> 2.1</value>

@@ -1,5 +1,15 @@
 # Aeon Fuse changelog
 
+## 0.58.9
+- The skin's images come packed in `media/Textures.xbt`, as Kodi skins usually ship them: Kodi reads them straight
+  into memory instead of decoding 5,197 PNG files, and stops looking for a missing bundle on every image. Menu icons,
+  setup wizard pictures and the few images the helper opens by path stay as files. The zip is about the same size
+  (packed by `skin.glass/tools/packtex.py`, release builds only; the source keeps the PNG files).
+- 56 images nothing used any more were removed (1.6 MB).
+- Home spotlight: a set or film whose logo file is gone but still in Kodi's texture cache showed its logo with the title
+  text on top of it (Psycho Collection in Fused Glass). The helper (0.3.146) now counts a cached logo as there, and the
+  logo and the title never show together (`_src/logotitle_0589.py`).
+
 ## 0.58.8
 - Home spotlight: a film's version (International Cut, Director's Cut ...) shows as a chip after the video codec, in the
   Movies spotlight, the poster strip under it and the films of a set. It was only part of the title text, so a film

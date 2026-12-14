@@ -323,7 +323,7 @@
 			<animation effect="slide" end="0,-16" time="0" condition="$PARAM[yearline] + String.IsEqual(ListItem.DBType,movie)">Conditional</animation>
 			<aspectratio align="left" aligny="bottom">keep</aspectratio>
 			<texture background="true">$VAR[Aeon_SP2Logo]</texture>
-			<visible>!String.IsEqual(ListItem.DBType,album) + !Skin.HasSetting(aeon.nologos) + [!String.IsEmpty(ListItem.Art(clearlogo)) | !String.IsEmpty(ListItem.Art(tvshow.clearlogo)) | !String.IsEmpty(ListItem.Art(artist.clearlogo))]</visible>
+			<visible>!String.IsEqual(ListItem.DBType,album) + !Skin.HasSetting(aeon.nologos) + [!String.IsEmpty(ListItem.Art(clearlogo)) | !String.IsEmpty(ListItem.Art(tvshow.clearlogo)) | !String.IsEmpty(ListItem.Art(artist.clearlogo))] + ![!String.IsEmpty(Window(Home).Property(aeon.sp2.nologo)) + [String.IsEqual(ListItem.Art(clearlogo),Window(Home).Property(aeon.sp2.nologo)) | String.IsEqual(ListItem.Art(tvshow.clearlogo),Window(Home).Property(aeon.sp2.nologo))]]</visible><!-- 0.58.9 logotitle -->
 		</control>
 		<control type="image">
 			<include>Aeon_LowBand</include>

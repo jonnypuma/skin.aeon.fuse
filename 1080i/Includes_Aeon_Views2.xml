@@ -2196,7 +2196,7 @@
 		<value condition="[[String.IsEqual(ListItem.HdrType,hdr10) | [String.IsEmpty(ListItem.HdrType) + String.Contains(Window(Home).Property(aeon.tail.hdrtype.eq.hdr10),ListItem.FileNameAndPath)]] | [String.IsEqual(ListItem.HdrType,hdr) | [String.IsEmpty(ListItem.HdrType) + String.Contains(Window(Home).Property(aeon.tail.hdrtype.eq.hdr),ListItem.FileNameAndPath)]]]">HDR10</value>
 		<value condition="[String.IsEqual(ListItem.HdrType,hlg) | [String.IsEmpty(ListItem.HdrType) + String.Contains(Window(Home).Property(aeon.tail.hdrtype.eq.hlg),ListItem.FileNameAndPath)]]">HLG</value>
 	</variable>
-	<variable name="Aeon_TxAspB"><value condition="$EXP[Aeon_TxHasRes] + !Skin.HasSetting(aeon.hide.aspect) + [!String.IsEmpty(ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),ListItem.FileNameAndPath)]">  •  $INFO[ListItem.VideoAspect,,:1]</value></variable>
+	<variable name="Aeon_TxAspB"><value condition="$EXP[Aeon_TxHasRes] + !Skin.HasSetting(aeon.hide.aspect) + [!String.IsEmpty(ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),ListItem.FileNameAndPath)]">  •  $VAR[Aeon_RA_LI_r]</value></variable>
 	<variable name="Aeon_TxHdrB"><value condition="$EXP[Aeon_TxHasRes] + !Skin.HasSetting(aeon.hide.hdr) + [!String.IsEmpty(ListItem.HdrType) | String.Contains(Window(Home).Property(aeon.tail.hdrtype),ListItem.FileNameAndPath)]">  •  [UPPERCASE]$VAR[Aeon_TxHdr][/UPPERCASE]</value></variable>
 	<variable name="Aeon_TxResB"><value condition="$EXP[Aeon_TxHasRes]">  •  [UPPERCASE]$VAR[Aeon_LVRes][/UPPERCASE]</value></variable>
 	<!-- 0.56.53 sidecar text -->
@@ -2222,7 +2222,7 @@
 	<variable name="Aeon_VerStat"><value condition="!String.IsEmpty(ListItem.VideoVersionName) + !String.StartsWith(ListItem.VideoVersionName,Standard) + !String.IsEqual(ListItem.VideoVersionName,NONE)">$INFO[ListItem.VideoVersionName]</value><value condition="String.IsEqual(ListItem.DBType,movie) + Skin.HasSetting(aeon.chip.edition) + Skin.HasSetting(aeon.mi.sidecar) + String.IsEqual(Window(Home).Property(aeon.mi.path),ListItem.FileNameAndPath) + !String.IsEmpty(Window(Home).Property(aeon.mi.edition))">$INFO[Window(Home).Property(aeon.mi.edition)]</value></variable>
 	<variable name="Aeon_TxMedia">
 		<value condition="$EXP[Aeon_TxHasAud]">[UPPERCASE]$VAR[Aeon_TxAudio][/UPPERCASE]$VAR[Aeon_TxAspB]$VAR[Aeon_TxHdrB]$VAR[Aeon_TxResB]</value>
-		<value condition="$EXP[Aeon_TxHasRes] + [!String.IsEmpty(ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),ListItem.FileNameAndPath)] + !Skin.HasSetting(aeon.hide.aspect)">$INFO[ListItem.VideoAspect,,:1]$VAR[Aeon_TxHdrB]$VAR[Aeon_TxResB]</value>
+		<value condition="$EXP[Aeon_TxHasRes] + [!String.IsEmpty(ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),ListItem.FileNameAndPath)] + !Skin.HasSetting(aeon.hide.aspect)">$VAR[Aeon_RA_LI_r]$VAR[Aeon_TxHdrB]$VAR[Aeon_TxResB]</value>
 		<value condition="$EXP[Aeon_TxHasRes]">[UPPERCASE]$VAR[Aeon_LVRes][/UPPERCASE]</value>
 	</variable>
 	<!-- the status where the facts carry the time left: IN PROGRESS rather than the time left twice -->
@@ -2387,7 +2387,7 @@
 		<value condition="String.IsEqual(Container(5101).ListItem.Status,Pilot)">$ADDON[skin.aeon.fuse 32396]</value>
 		<value>$INFO[Container(5101).ListItem.Status]</value>
 	</variable>
-	<variable name="Aeon_TxAspB_5101"><value condition="$EXP[Aeon_TxHasRes_5101] + [!String.IsEmpty(Container(5101).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5101).ListItem.FileNameAndPath)]">  •  $INFO[Container(5101).ListItem.VideoAspect,,:1]</value></variable>
+	<variable name="Aeon_TxAspB_5101"><value condition="$EXP[Aeon_TxHasRes_5101] + [!String.IsEmpty(Container(5101).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5101).ListItem.FileNameAndPath)]">  •  $VAR[Aeon_RA_5101_r]</value></variable>
 	<variable name="Aeon_TxDurB_5101"><value condition="Integer.IsGreater(Container(5101).ListItem.Duration(mins),0)">  •  $VAR[Aeon_LVDur_5101]</value></variable>
 	<variable name="Aeon_TxEndsB_5101"><value condition="!String.IsEmpty(Container(5101).ListItem.EndTimeResume) + [String.IsEqual(Container(5101).ListItem.DBType,movie) | String.IsEqual(Container(5101).ListItem.DBType,episode) | String.IsEqual(Container(5101).ListItem.DBType,musicvideo)]">  •  [UPPERCASE]$LOCALIZE[31030][/UPPERCASE] $INFO[Container(5101).ListItem.EndTimeResume]</value></variable>
 	<variable name="Aeon_TxFactsNY_5101">
@@ -2444,7 +2444,7 @@
 	</variable>
 	<variable name="Aeon_TxMedia_5101">
 		<value condition="$EXP[Aeon_TxHasAud_5101]">[UPPERCASE]$VAR[FG_EcAudio_5101][/UPPERCASE]$VAR[Aeon_TxAspB_5101]$VAR[Aeon_TxHdrB_5101]$VAR[Aeon_TxResB_5101]</value>
-		<value condition="$EXP[Aeon_TxHasRes_5101] + [!String.IsEmpty(Container(5101).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5101).ListItem.FileNameAndPath)]">$INFO[Container(5101).ListItem.VideoAspect,,:1]$VAR[Aeon_TxHdrB_5101]$VAR[Aeon_TxResB_5101]</value>
+		<value condition="$EXP[Aeon_TxHasRes_5101] + [!String.IsEmpty(Container(5101).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5101).ListItem.FileNameAndPath)]">$VAR[Aeon_RA_5101_r]$VAR[Aeon_TxHdrB_5101]$VAR[Aeon_TxResB_5101]</value>
 		<value condition="$EXP[Aeon_TxHasRes_5101]">[UPPERCASE]$VAR[Aeon_LVRes_5101][/UPPERCASE]</value>
 	</variable>
 	<variable name="Aeon_TxResB_5101"><value condition="$EXP[Aeon_TxHasRes_5101]">  •  [UPPERCASE]$VAR[Aeon_LVRes_5101][/UPPERCASE]</value></variable>
@@ -2629,7 +2629,7 @@
 		<value condition="String.IsEqual(Container(5104).ListItem.Status,Pilot)">$ADDON[skin.aeon.fuse 32396]</value>
 		<value>$INFO[Container(5104).ListItem.Status]</value>
 	</variable>
-	<variable name="Aeon_TxAspB_5104"><value condition="$EXP[Aeon_TxHasRes_5104] + [!String.IsEmpty(Container(5104).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5104).ListItem.FileNameAndPath)]">  •  $INFO[Container(5104).ListItem.VideoAspect,,:1]</value></variable>
+	<variable name="Aeon_TxAspB_5104"><value condition="$EXP[Aeon_TxHasRes_5104] + [!String.IsEmpty(Container(5104).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5104).ListItem.FileNameAndPath)]">  •  $VAR[Aeon_RA_5104_r]</value></variable>
 	<variable name="Aeon_TxDurB_5104"><value condition="Integer.IsGreater(Container(5104).ListItem.Duration(mins),0)">  •  $VAR[Aeon_LVDur_5104]</value></variable>
 	<variable name="Aeon_TxEndsB_5104"><value condition="!String.IsEmpty(Container(5104).ListItem.EndTimeResume) + [String.IsEqual(Container(5104).ListItem.DBType,movie) | String.IsEqual(Container(5104).ListItem.DBType,episode) | String.IsEqual(Container(5104).ListItem.DBType,musicvideo)]">  •  [UPPERCASE]$LOCALIZE[31030][/UPPERCASE] $INFO[Container(5104).ListItem.EndTimeResume]</value></variable>
 	<variable name="Aeon_TxFactsNY_5104">
@@ -2686,7 +2686,7 @@
 	</variable>
 	<variable name="Aeon_TxMedia_5104">
 		<value condition="$EXP[Aeon_TxHasAud_5104]">[UPPERCASE]$VAR[FG_EcAudio_5104][/UPPERCASE]$VAR[Aeon_TxAspB_5104]$VAR[Aeon_TxHdrB_5104]$VAR[Aeon_TxResB_5104]</value>
-		<value condition="$EXP[Aeon_TxHasRes_5104] + [!String.IsEmpty(Container(5104).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5104).ListItem.FileNameAndPath)]">$INFO[Container(5104).ListItem.VideoAspect,,:1]$VAR[Aeon_TxHdrB_5104]$VAR[Aeon_TxResB_5104]</value>
+		<value condition="$EXP[Aeon_TxHasRes_5104] + [!String.IsEmpty(Container(5104).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5104).ListItem.FileNameAndPath)]">$VAR[Aeon_RA_5104_r]$VAR[Aeon_TxHdrB_5104]$VAR[Aeon_TxResB_5104]</value>
 		<value condition="$EXP[Aeon_TxHasRes_5104]">[UPPERCASE]$VAR[Aeon_LVRes_5104][/UPPERCASE]</value>
 	</variable>
 	<variable name="Aeon_TxResB_5104"><value condition="$EXP[Aeon_TxHasRes_5104]">  •  [UPPERCASE]$VAR[Aeon_LVRes_5104][/UPPERCASE]</value></variable>
@@ -2827,7 +2827,7 @@
 		<value condition="String.IsEqual(Container(5221).ListItem.Status,Pilot)">$ADDON[skin.aeon.fuse 32396]</value>
 		<value>$INFO[Container(5221).ListItem.Status]</value>
 	</variable>
-	<variable name="Aeon_TxAspB_5221"><value condition="$EXP[Aeon_TxHasRes_5221] + [!String.IsEmpty(Container(5221).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5221).ListItem.FileNameAndPath)]">  •  $INFO[Container(5221).ListItem.VideoAspect,,:1]</value></variable>
+	<variable name="Aeon_TxAspB_5221"><value condition="$EXP[Aeon_TxHasRes_5221] + [!String.IsEmpty(Container(5221).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5221).ListItem.FileNameAndPath)]">  •  $VAR[Aeon_RA_5221_r]</value></variable>
 	<variable name="Aeon_TxDurB_5221"><value condition="Integer.IsGreater(Container(5221).ListItem.Duration(mins),0)">  •  $VAR[Aeon_LVDur_5221]</value></variable>
 	<variable name="Aeon_TxEndsB_5221"><value condition="!String.IsEmpty(Container(5221).ListItem.EndTimeResume) + [String.IsEqual(Container(5221).ListItem.DBType,movie) | String.IsEqual(Container(5221).ListItem.DBType,episode) | String.IsEqual(Container(5221).ListItem.DBType,musicvideo)]">  •  [UPPERCASE]$LOCALIZE[31030][/UPPERCASE] $INFO[Container(5221).ListItem.EndTimeResume]</value></variable>
 	<variable name="Aeon_TxFactsG_5221">
@@ -2890,7 +2890,7 @@
 	</variable>
 	<variable name="Aeon_TxMedia_5221">
 		<value condition="$EXP[Aeon_TxHasAud_5221]">[UPPERCASE]$VAR[FG_EcAudio_5221][/UPPERCASE]$VAR[Aeon_TxAspB_5221]$VAR[Aeon_TxHdrB_5221]$VAR[Aeon_TxResB_5221]</value>
-		<value condition="$EXP[Aeon_TxHasRes_5221] + [!String.IsEmpty(Container(5221).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5221).ListItem.FileNameAndPath)]">$INFO[Container(5221).ListItem.VideoAspect,,:1]$VAR[Aeon_TxHdrB_5221]$VAR[Aeon_TxResB_5221]</value>
+		<value condition="$EXP[Aeon_TxHasRes_5221] + [!String.IsEmpty(Container(5221).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5221).ListItem.FileNameAndPath)]">$VAR[Aeon_RA_5221_r]$VAR[Aeon_TxHdrB_5221]$VAR[Aeon_TxResB_5221]</value>
 		<value condition="$EXP[Aeon_TxHasRes_5221]">[UPPERCASE]$VAR[Aeon_LVRes_5221][/UPPERCASE]</value>
 	</variable>
 	<variable name="Aeon_TxRatedB_5221"><value condition="!String.IsEmpty(Container(5221).ListItem.MPAA)">  •  $VAR[Aeon_LVRated_5221]</value></variable>
@@ -3022,7 +3022,7 @@
 		<value condition="String.IsEqual(Container(5224).ListItem.Status,Pilot)">$ADDON[skin.aeon.fuse 32396]</value>
 		<value>$INFO[Container(5224).ListItem.Status]</value>
 	</variable>
-	<variable name="Aeon_TxAspB_5224"><value condition="$EXP[Aeon_TxHasRes_5224] + [!String.IsEmpty(Container(5224).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5224).ListItem.FileNameAndPath)]">  •  $INFO[Container(5224).ListItem.VideoAspect,,:1]</value></variable>
+	<variable name="Aeon_TxAspB_5224"><value condition="$EXP[Aeon_TxHasRes_5224] + [!String.IsEmpty(Container(5224).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5224).ListItem.FileNameAndPath)]">  •  $VAR[Aeon_RA_5224_r]</value></variable>
 	<variable name="Aeon_TxDurB_5224"><value condition="Integer.IsGreater(Container(5224).ListItem.Duration(mins),0)">  •  $VAR[Aeon_LVDur_5224]</value></variable>
 	<variable name="Aeon_TxEndsB_5224"><value condition="!String.IsEmpty(Container(5224).ListItem.EndTimeResume) + [String.IsEqual(Container(5224).ListItem.DBType,movie) | String.IsEqual(Container(5224).ListItem.DBType,episode) | String.IsEqual(Container(5224).ListItem.DBType,musicvideo)]">  •  [UPPERCASE]$LOCALIZE[31030][/UPPERCASE] $INFO[Container(5224).ListItem.EndTimeResume]</value></variable>
 	<variable name="Aeon_TxFactsG_5224">
@@ -3085,7 +3085,7 @@
 	</variable>
 	<variable name="Aeon_TxMedia_5224">
 		<value condition="$EXP[Aeon_TxHasAud_5224]">[UPPERCASE]$VAR[FG_EcAudio_5224][/UPPERCASE]$VAR[Aeon_TxAspB_5224]$VAR[Aeon_TxHdrB_5224]$VAR[Aeon_TxResB_5224]</value>
-		<value condition="$EXP[Aeon_TxHasRes_5224] + [!String.IsEmpty(Container(5224).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5224).ListItem.FileNameAndPath)]">$INFO[Container(5224).ListItem.VideoAspect,,:1]$VAR[Aeon_TxHdrB_5224]$VAR[Aeon_TxResB_5224]</value>
+		<value condition="$EXP[Aeon_TxHasRes_5224] + [!String.IsEmpty(Container(5224).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5224).ListItem.FileNameAndPath)]">$VAR[Aeon_RA_5224_r]$VAR[Aeon_TxHdrB_5224]$VAR[Aeon_TxResB_5224]</value>
 		<value condition="$EXP[Aeon_TxHasRes_5224]">[UPPERCASE]$VAR[Aeon_LVRes_5224][/UPPERCASE]</value>
 	</variable>
 	<variable name="Aeon_TxRatedB_5224"><value condition="!String.IsEmpty(Container(5224).ListItem.MPAA)">  •  $VAR[Aeon_LVRated_5224]</value></variable>
@@ -3227,7 +3227,7 @@
 		<value condition="String.IsEqual(Container(5241).ListItem.Status,Pilot)">$ADDON[skin.aeon.fuse 32396]</value>
 		<value>$INFO[Container(5241).ListItem.Status]</value>
 	</variable>
-	<variable name="Aeon_TxAspB_5241"><value condition="$EXP[Aeon_TxHasRes_5241] + [!String.IsEmpty(Container(5241).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5241).ListItem.FileNameAndPath)]">  •  $INFO[Container(5241).ListItem.VideoAspect,,:1]</value></variable>
+	<variable name="Aeon_TxAspB_5241"><value condition="$EXP[Aeon_TxHasRes_5241] + [!String.IsEmpty(Container(5241).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5241).ListItem.FileNameAndPath)]">  •  $VAR[Aeon_RA_5241_r]</value></variable>
 	<variable name="Aeon_TxDurB_5241"><value condition="Integer.IsGreater(Container(5241).ListItem.Duration(mins),0)">  •  $VAR[Aeon_LVDur_5241]</value></variable>
 	<variable name="Aeon_TxEndsB_5241"><value condition="!String.IsEmpty(Container(5241).ListItem.EndTimeResume) + [String.IsEqual(Container(5241).ListItem.DBType,movie) | String.IsEqual(Container(5241).ListItem.DBType,episode) | String.IsEqual(Container(5241).ListItem.DBType,musicvideo)]">  •  [UPPERCASE]$LOCALIZE[31030][/UPPERCASE] $INFO[Container(5241).ListItem.EndTimeResume]</value></variable>
 	<variable name="Aeon_TxFactsG_5241">
@@ -3290,7 +3290,7 @@
 	</variable>
 	<variable name="Aeon_TxMedia_5241">
 		<value condition="$EXP[Aeon_TxHasAud_5241]">[UPPERCASE]$VAR[FG_EcAudio_5241][/UPPERCASE]$VAR[Aeon_TxAspB_5241]$VAR[Aeon_TxHdrB_5241]$VAR[Aeon_TxResB_5241]</value>
-		<value condition="$EXP[Aeon_TxHasRes_5241] + [!String.IsEmpty(Container(5241).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5241).ListItem.FileNameAndPath)]">$INFO[Container(5241).ListItem.VideoAspect,,:1]$VAR[Aeon_TxHdrB_5241]$VAR[Aeon_TxResB_5241]</value>
+		<value condition="$EXP[Aeon_TxHasRes_5241] + [!String.IsEmpty(Container(5241).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5241).ListItem.FileNameAndPath)]">$VAR[Aeon_RA_5241_r]$VAR[Aeon_TxHdrB_5241]$VAR[Aeon_TxResB_5241]</value>
 		<value condition="$EXP[Aeon_TxHasRes_5241]">[UPPERCASE]$VAR[Aeon_LVRes_5241][/UPPERCASE]</value>
 	</variable>
 	<variable name="Aeon_TxRatedB_5241"><value condition="!String.IsEmpty(Container(5241).ListItem.MPAA)">  •  $VAR[Aeon_LVRated_5241]</value></variable>
@@ -3422,7 +3422,7 @@
 		<value condition="String.IsEqual(Container(5244).ListItem.Status,Pilot)">$ADDON[skin.aeon.fuse 32396]</value>
 		<value>$INFO[Container(5244).ListItem.Status]</value>
 	</variable>
-	<variable name="Aeon_TxAspB_5244"><value condition="$EXP[Aeon_TxHasRes_5244] + [!String.IsEmpty(Container(5244).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5244).ListItem.FileNameAndPath)]">  •  $INFO[Container(5244).ListItem.VideoAspect,,:1]</value></variable>
+	<variable name="Aeon_TxAspB_5244"><value condition="$EXP[Aeon_TxHasRes_5244] + [!String.IsEmpty(Container(5244).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5244).ListItem.FileNameAndPath)]">  •  $VAR[Aeon_RA_5244_r]</value></variable>
 	<variable name="Aeon_TxDurB_5244"><value condition="Integer.IsGreater(Container(5244).ListItem.Duration(mins),0)">  •  $VAR[Aeon_LVDur_5244]</value></variable>
 	<variable name="Aeon_TxEndsB_5244"><value condition="!String.IsEmpty(Container(5244).ListItem.EndTimeResume) + [String.IsEqual(Container(5244).ListItem.DBType,movie) | String.IsEqual(Container(5244).ListItem.DBType,episode) | String.IsEqual(Container(5244).ListItem.DBType,musicvideo)]">  •  [UPPERCASE]$LOCALIZE[31030][/UPPERCASE] $INFO[Container(5244).ListItem.EndTimeResume]</value></variable>
 	<variable name="Aeon_TxFactsG_5244">
@@ -3485,7 +3485,7 @@
 	</variable>
 	<variable name="Aeon_TxMedia_5244">
 		<value condition="$EXP[Aeon_TxHasAud_5244]">[UPPERCASE]$VAR[FG_EcAudio_5244][/UPPERCASE]$VAR[Aeon_TxAspB_5244]$VAR[Aeon_TxHdrB_5244]$VAR[Aeon_TxResB_5244]</value>
-		<value condition="$EXP[Aeon_TxHasRes_5244] + [!String.IsEmpty(Container(5244).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5244).ListItem.FileNameAndPath)]">$INFO[Container(5244).ListItem.VideoAspect,,:1]$VAR[Aeon_TxHdrB_5244]$VAR[Aeon_TxResB_5244]</value>
+		<value condition="$EXP[Aeon_TxHasRes_5244] + [!String.IsEmpty(Container(5244).ListItem.VideoAspect) | String.Contains(Window(Home).Property(aeon.tail.videoaspect),Container(5244).ListItem.FileNameAndPath)]">$VAR[Aeon_RA_5244_r]$VAR[Aeon_TxHdrB_5244]$VAR[Aeon_TxResB_5244]</value>
 		<value condition="$EXP[Aeon_TxHasRes_5244]">[UPPERCASE]$VAR[Aeon_LVRes_5244][/UPPERCASE]</value>
 	</variable>
 	<variable name="Aeon_TxRatedB_5244"><value condition="!String.IsEmpty(Container(5244).ListItem.MPAA)">  •  $VAR[Aeon_LVRated_5244]</value></variable>

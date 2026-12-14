@@ -1,10 +1,20 @@
 # Aeon Fuse changelog
 
+## 0.58.10
+- The aspect ratio chip and text show a film's or episode's real ratio when Curator Media Manager measured it. Kodi only knows the
+  shape of the encoded frame, so a 2.39 film stored in a 16:9 frame with black bars said 1.78. Curator 5.1.8 finds the
+  black bars (or takes the ratio you type in its Edit window) and writes `<real_aspect>` into the video's
+  `.cmm_mediainfo.xml`; the skin shows it (2.40) for the item in
+  focus, and both ratios for an IMAX film that switches (2.40 / 1.90). Needs Skin settings > Details > Media info from
+  sidecars; videos Curator has not measured yet keep Kodi's ratio. Rows not in focus also keep Kodi's ratio, like every
+  other sidecar chip. The small chips in a list row show the main ratio only and take the chip width of the real ratio
+  (helper 0.3.147, `_src/realaspect_05810.py`, run after `endchips_0580.py` and the 0.57.7 chipfit).
+
 ## 0.58.9
 - The skin's images come packed in `media/Textures.xbt`, as Kodi skins usually ship them: Kodi reads them straight
   into memory instead of decoding 5,197 PNG files, and stops looking for a missing bundle on every image. Menu icons,
-  setup wizard pictures and the few images the helper opens by path stay as files. The zip is about the same size
-  (packed by `skin.glass/tools/packtex.py`, release builds only; the source keeps the PNG files).
+  setup wizard pictures and the few images the helper opens by path stay as files. The zip is a little smaller
+  (45 MB, was 49 MB; packed by `skin.glass/tools/packtex.py`, release builds only; the source keeps the PNG files).
 - 56 images nothing used any more were removed (1.6 MB).
 - Home spotlight: a set or film whose logo file is gone but still in Kodi's texture cache showed its logo with the title
   text on top of it (Psycho Collection in Fused Glass). The helper (0.3.146) now counts a cached logo as there, and the

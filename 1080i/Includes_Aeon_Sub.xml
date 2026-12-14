@@ -11949,7 +11949,7 @@
 	<expression name="Aeon_LVSrc_9441">[$EXP[Aeon_RH9441_imdb]] | [$EXP[Aeon_RH9441_tmdb]] | [$EXP[Aeon_RH9441_rt]] | [$EXP[Aeon_RH9441_trakt]]</expression>
 	<variable name="Aeon_LVAsp_9441">
 		<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-		<value condition="!String.IsEmpty(Container(9441).ListItem.VideoAspect)">$INFO[Container(9441).ListItem.VideoAspect,,:1]</value>
+		<value condition="!String.IsEmpty(Container(9441).ListItem.VideoAspect)">$VAR[Aeon_RA_9441_r]</value>
 	</variable>
 	<!-- List view, pane 5104: generated copy of the 5244 set -->
 	<expression name="Aeon_RH5104_imdb">[!String.IsEmpty(Container(5104).ListItem.Rating(imdb)) | !String.IsEmpty(Window(Home).Property(aeon.r.5104.imdb))]</expression>
@@ -12151,11 +12151,11 @@
 	<expression name="Aeon_LVSrc_5101">[$EXP[Aeon_RH5101_imdb]] | [$EXP[Aeon_RH5101_tmdb]] | [$EXP[Aeon_RH5101_rt]] | [$EXP[Aeon_RH5101_trakt]]</expression>
 	<variable name="Aeon_LVAsp_5104">
 		<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-		<value condition="!String.IsEmpty(Container(5104).ListItem.VideoAspect)">$INFO[Container(5104).ListItem.VideoAspect,,:1]</value>
+		<value condition="!String.IsEmpty(Container(5104).ListItem.VideoAspect)">$VAR[Aeon_RA_5104_r]</value>
 	</variable>
 	<variable name="Aeon_LVAsp_5101">
 		<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-		<value condition="!String.IsEmpty(Container(5101).ListItem.VideoAspect)">$INFO[Container(5101).ListItem.VideoAspect,,:1]</value>
+		<value condition="!String.IsEmpty(Container(5101).ListItem.VideoAspect)">$VAR[Aeon_RA_5101_r]</value>
 	</variable>
 	<expression name="Aeon_RH5224_imdb">[!String.IsEmpty(Container(5224).ListItem.Rating(imdb)) | !String.IsEmpty(Window(Home).Property(aeon.r.5224.imdb))]</expression>
 	<variable name="Aeon_R5224_imdb">
@@ -12418,23 +12418,23 @@
 	<!-- aspect ratio chip (2.39:1, 1.85:1 ...), beside the resolution chip -->
 	<variable name="Aeon_LVAsp">
 		<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-		<value condition="!String.IsEmpty(ListItem.VideoAspect)">$INFO[ListItem.VideoAspect,,:1]</value>
+		<value condition="!String.IsEmpty(ListItem.VideoAspect)">$VAR[Aeon_RA_LI_r]</value>
 	</variable>
 	<variable name="Aeon_LVAsp_5221">
 		<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-		<value condition="!String.IsEmpty(Container(5221).ListItem.VideoAspect)">$INFO[Container(5221).ListItem.VideoAspect,,:1]</value>
+		<value condition="!String.IsEmpty(Container(5221).ListItem.VideoAspect)">$VAR[Aeon_RA_5221_r]</value>
 	</variable>
 	<variable name="Aeon_LVAsp_5241">
 		<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-		<value condition="!String.IsEmpty(Container(5241).ListItem.VideoAspect)">$INFO[Container(5241).ListItem.VideoAspect,,:1]</value>
+		<value condition="!String.IsEmpty(Container(5241).ListItem.VideoAspect)">$VAR[Aeon_RA_5241_r]</value>
 	</variable>
 	<variable name="Aeon_LVAsp_5224">
 		<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-		<value condition="!String.IsEmpty(Container(5224).ListItem.VideoAspect)">$INFO[Container(5224).ListItem.VideoAspect,,:1]</value>
+		<value condition="!String.IsEmpty(Container(5224).ListItem.VideoAspect)">$VAR[Aeon_RA_5224_r]</value>
 	</variable>
 	<variable name="Aeon_LVAsp_5244">
 		<value condition="Skin.HasSetting(aeon.hide.res)"></value>
-		<value condition="!String.IsEmpty(Container(5244).ListItem.VideoAspect)">$INFO[Container(5244).ListItem.VideoAspect,,:1]</value>
+		<value condition="!String.IsEmpty(Container(5244).ListItem.VideoAspect)">$VAR[Aeon_RA_5244_r]</value>
 	</variable>
 	<variable name="Aeon_VignetteCol">
 		<value condition="String.IsEqual(Skin.String(aeon.vignette),b)">55ffffff</value>
@@ -12761,4 +12761,131 @@
 		<value condition="Container.Content(artists)">[UPPERCASE]$INFO[ListItem.Property(Artist_YearsActive)][/UPPERCASE]</value>
 		<value>[UPPERCASE]$INFO[ListItem.Artist]$INFO[ListItem.Album,  ·  ,]$INFO[ListItem.Year,  ·  ,][/UPPERCASE]</value>
 	</variable>
+	<!-- realaspect_05810 start -->
+	<expression name="Aeon_RAOn_LI">Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect.main)) + String.IsEqual(Window(Home).Property(aeon.mi.path),ListItem.FileNameAndPath)</expression>
+	<variable name="Aeon_RA_510_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(510).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(510).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_5101_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(5101).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[Container(5101).ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_5104_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(5104).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[Container(5104).ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_511_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(511).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(511).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_512_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(512).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(512).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_5121_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(5121).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(5121).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_5171_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(5171).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(5171).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_5181_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(5181).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(5181).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_520_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(520).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(520).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_521_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(521).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(521).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_522_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(522).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(522).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_5221_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(5221).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[Container(5221).ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_5224_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(5224).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[Container(5224).ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_523_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(523).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(523).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_524_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(524).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(524).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_5241_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(5241).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[Container(5241).ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_5244_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(5244).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[Container(5244).ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_525_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(525).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(525).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_526_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(526).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(526).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_527_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(527).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(527).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_528_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(528).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(528).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_529_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(529).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(529).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_538_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(538).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect)]</value>
+		<value>$INFO[Container(538).ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_9301_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(9301).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[Container(9301).ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_9302_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(9302).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[Container(9302).ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_9421_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(9421).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[Container(9421).ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_9422_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(9422).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[Container(9422).ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_9441_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),Container(9441).ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[Container(9441).ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_LI_b">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect.main)]</value>
+		<value>$INFO[ListItem.VideoAspect,,]</value>
+	</variable>
+	<variable name="Aeon_RA_LI_d">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),  ·  ,:1]</value>
+		<value>$INFO[ListItem.VideoAspect,  ·  ,:1]</value>
+	</variable>
+	<variable name="Aeon_RA_LI_r">
+		<value condition="Skin.HasSetting(aeon.mi.sidecar) + !String.IsEmpty(Window(Home).Property(aeon.mi.aspect)) + String.IsEqual(Window(Home).Property(aeon.mi.path),ListItem.FileNameAndPath)">$INFO[Window(Home).Property(aeon.mi.aspect),,:1]</value>
+		<value>$INFO[ListItem.VideoAspect,,:1]</value>
+	</variable>
+	<!-- realaspect_05810 end -->
 </includes>

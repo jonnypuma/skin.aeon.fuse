@@ -10,7 +10,7 @@
 <includes>
 	<!-- endchips_0580 -->
 	<variable name="EP_VideoAspect"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(ListItem.VideoAspect)">$INFO[ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(ListItem.VideoAspect)">$VAR[Aeon_RA_LI_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),ListItem.FileNameAndPath)">1.33</value>
@@ -28,7 +28,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_510"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(510).ListItem.VideoAspect)">$INFO[Container(510).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(510).ListItem.VideoAspect)">$VAR[Aeon_RA_510_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(510).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(510).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(510).ListItem.FileNameAndPath)">1.33</value>
@@ -46,7 +46,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(510).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_511"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(511).ListItem.VideoAspect)">$INFO[Container(511).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(511).ListItem.VideoAspect)">$VAR[Aeon_RA_511_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(511).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(511).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(511).ListItem.FileNameAndPath)">1.33</value>
@@ -64,7 +64,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(511).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_512"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(512).ListItem.VideoAspect)">$INFO[Container(512).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(512).ListItem.VideoAspect)">$VAR[Aeon_RA_512_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(512).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(512).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(512).ListItem.FileNameAndPath)">1.33</value>
@@ -82,7 +82,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(512).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_5121"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(5121).ListItem.VideoAspect)">$INFO[Container(5121).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(5121).ListItem.VideoAspect)">$VAR[Aeon_RA_5121_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(5121).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(5121).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(5121).ListItem.FileNameAndPath)">1.33</value>
@@ -100,7 +100,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(5121).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_5171"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(5171).ListItem.VideoAspect)">$INFO[Container(5171).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(5171).ListItem.VideoAspect)">$VAR[Aeon_RA_5171_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(5171).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(5171).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(5171).ListItem.FileNameAndPath)">1.33</value>
@@ -118,7 +118,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(5171).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_5181"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(5181).ListItem.VideoAspect)">$INFO[Container(5181).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(5181).ListItem.VideoAspect)">$VAR[Aeon_RA_5181_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(5181).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(5181).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(5181).ListItem.FileNameAndPath)">1.33</value>
@@ -136,7 +136,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(5181).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_520"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(520).ListItem.VideoAspect)">$INFO[Container(520).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(520).ListItem.VideoAspect)">$VAR[Aeon_RA_520_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(520).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(520).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(520).ListItem.FileNameAndPath)">1.33</value>
@@ -154,7 +154,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(520).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_521"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(521).ListItem.VideoAspect)">$INFO[Container(521).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(521).ListItem.VideoAspect)">$VAR[Aeon_RA_521_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(521).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(521).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(521).ListItem.FileNameAndPath)">1.33</value>
@@ -172,7 +172,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(521).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_522"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(522).ListItem.VideoAspect)">$INFO[Container(522).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(522).ListItem.VideoAspect)">$VAR[Aeon_RA_522_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(522).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(522).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(522).ListItem.FileNameAndPath)">1.33</value>
@@ -190,7 +190,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(522).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_523"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(523).ListItem.VideoAspect)">$INFO[Container(523).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(523).ListItem.VideoAspect)">$VAR[Aeon_RA_523_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(523).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(523).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(523).ListItem.FileNameAndPath)">1.33</value>
@@ -208,7 +208,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(523).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_524"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(524).ListItem.VideoAspect)">$INFO[Container(524).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(524).ListItem.VideoAspect)">$VAR[Aeon_RA_524_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(524).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(524).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(524).ListItem.FileNameAndPath)">1.33</value>
@@ -226,7 +226,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(524).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_525"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(525).ListItem.VideoAspect)">$INFO[Container(525).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(525).ListItem.VideoAspect)">$VAR[Aeon_RA_525_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(525).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(525).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(525).ListItem.FileNameAndPath)">1.33</value>
@@ -244,7 +244,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(525).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_526"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(526).ListItem.VideoAspect)">$INFO[Container(526).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(526).ListItem.VideoAspect)">$VAR[Aeon_RA_526_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(526).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(526).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(526).ListItem.FileNameAndPath)">1.33</value>
@@ -262,7 +262,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(526).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_527"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(527).ListItem.VideoAspect)">$INFO[Container(527).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(527).ListItem.VideoAspect)">$VAR[Aeon_RA_527_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(527).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(527).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(527).ListItem.FileNameAndPath)">1.33</value>
@@ -280,7 +280,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(527).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_528"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(528).ListItem.VideoAspect)">$INFO[Container(528).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(528).ListItem.VideoAspect)">$VAR[Aeon_RA_528_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(528).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(528).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(528).ListItem.FileNameAndPath)">1.33</value>
@@ -298,7 +298,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(528).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_529"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(529).ListItem.VideoAspect)">$INFO[Container(529).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(529).ListItem.VideoAspect)">$VAR[Aeon_RA_529_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(529).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(529).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(529).ListItem.FileNameAndPath)">1.33</value>
@@ -316,7 +316,7 @@
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),Container(529).ListItem.FileNameAndPath)">2.76</value>
 	</variable>
 <variable name="EP_VideoAspect_538"><!-- endchips_0580: never rewritten -->
-		<value condition="!String.IsEmpty(Container(538).ListItem.VideoAspect)">$INFO[Container(538).ListItem.VideoAspect]</value>
+		<value condition="!String.IsEmpty(Container(538).ListItem.VideoAspect)">$VAR[Aeon_RA_538_b]</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),Container(538).ListItem.FileNameAndPath)">1.00</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),Container(538).ListItem.FileNameAndPath)">1.19</value>
 		<value condition="String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),Container(538).ListItem.FileNameAndPath)">1.33</value>
@@ -18453,8 +18453,8 @@
 	<expression name="FG_AuB_128">[$EXP[FG_AuX_7] + [[Integer.IsEqual(ListItem.AudioChannels,2) | [String.IsEmpty(ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.2),ListItem.FileNameAndPath)]]]]</expression><!-- 0.57.7 chipfit -->
 	<expression name="FG_AuB_132">[$EXP[FG_AuX_8] + [[Integer.IsEqual(ListItem.AudioChannels,8) | [String.IsEmpty(ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.8),ListItem.FileNameAndPath)]] | [Integer.IsEqual(ListItem.AudioChannels,7) | [String.IsEmpty(ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.7),ListItem.FileNameAndPath)]] | [Integer.IsEqual(ListItem.AudioChannels,6) | [String.IsEmpty(ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.6),ListItem.FileNameAndPath)]] | [Integer.IsEqual(ListItem.AudioChannels,3) | [String.IsEmpty(ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.3),ListItem.FileNameAndPath)]] | [Integer.IsEqual(ListItem.AudioChannels,2) | [String.IsEmpty(ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.2),ListItem.FileNameAndPath)]] | [Integer.IsEqual(ListItem.AudioChannels,1) | [String.IsEmpty(ListItem.AudioChannels) + String.Contains(Window(Home).Property(aeon.tail.audiochannels.eq.1),ListItem.FileNameAndPath)]]]] | [$EXP[FG_AuX_4] + [Integer.IsEqual(ListItem.AudioChannels,16) | Integer.IsEqual(ListItem.AudioChannels,14) | Integer.IsEqual(ListItem.AudioChannels,12) | Integer.IsEqual(ListItem.AudioChannels,10)]] | [$EXP[FG_AuX_7] + [Integer.IsEqual(ListItem.AudioChannels,16) | Integer.IsEqual(ListItem.AudioChannels,14) | Integer.IsEqual(ListItem.AudioChannels,12) | Integer.IsEqual(ListItem.AudioChannels,10)]] | [$EXP[FG_AuX_8] + [Integer.IsEqual(ListItem.AudioChannels,16) | Integer.IsEqual(ListItem.AudioChannels,14) | Integer.IsEqual(ListItem.AudioChannels,12) | Integer.IsEqual(ListItem.AudioChannels,10)]]</expression><!-- 0.57.7 chipfit -->
 	<expression name="FG_AuKnown">$EXP[FG_AuP_19]</expression><!-- 0.57.7 chipfit -->
-	<expression name="FG_CfAspR_64">[[String.IsEqual(ListItem.VideoAspect,2.00) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_00),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,2.20) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_20),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,2.35) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_35),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,2.40) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_40),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,2.55) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_55),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,2.76) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),ListItem.FileNameAndPath)]]]</expression><!-- 0.57.7 chipfit -->
-	<expression name="FG_CfAspR_60">[[String.IsEqual(ListItem.VideoAspect,1.00) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.19) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.33) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.37) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_37),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.66) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_66),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.78) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_78),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.85) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_85),ListItem.FileNameAndPath)]]]</expression><!-- 0.57.7 chipfit -->
+	<expression name="FG_CfAspR_64">[![$EXP[Aeon_RAOn_LI]] + [[[String.IsEqual(ListItem.VideoAspect,2.00) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_00),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,2.20) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_20),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,2.35) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_35),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,2.40) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_40),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,2.55) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_55),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,2.76) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.2_76),ListItem.FileNameAndPath)]]]]] | [$EXP[Aeon_RAOn_LI] + String.StartsWith(Window(Home).Property(aeon.mi.aspect.main),2)]</expression><!-- 0.57.7 chipfit -->
+	<expression name="FG_CfAspR_60">[![$EXP[Aeon_RAOn_LI]] + [[[String.IsEqual(ListItem.VideoAspect,1.00) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_00),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.19) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_19),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.33) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_33),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.37) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_37),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.66) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_66),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.78) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_78),ListItem.FileNameAndPath)]]] | [[String.IsEqual(ListItem.VideoAspect,1.85) | [String.IsEmpty(ListItem.VideoAspect) + String.Contains(Window(Home).Property(aeon.tail.videoaspect.eq.1_85),ListItem.FileNameAndPath)]]]]] | [$EXP[Aeon_RAOn_LI] + String.StartsWith(Window(Home).Property(aeon.mi.aspect.main),1)]</expression><!-- 0.57.7 chipfit -->
 	<expression name="FG_CfAspB_64">$EXP[FG_CfAspR_64]</expression><!-- 0.57.7 chipfit -->
 	<expression name="FG_CfAspB_60">$EXP[FG_CfAspR_60] + ![$EXP[FG_CfAspR_64]]</expression><!-- 0.57.7 chipfit -->
 	<expression name="FG_CfAspKnown">$EXP[FG_CfAspR_64] | $EXP[FG_CfAspR_60]</expression><!-- 0.57.7 chipfit -->

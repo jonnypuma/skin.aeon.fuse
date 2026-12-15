@@ -101,7 +101,7 @@ def overview(top, h, poster_w, poster_h, mask, col, plot_lines, photos):
 				<ondown condition="!String.IsEmpty(Window(Home).Property(aeon.pf.seasonpath))">SetFocus(9502)</ondown>
 				<ondown condition="!!String.IsEmpty(Window(Home).Property(aeon.pf.seasonpath))">SetFocus(9503)</ondown>
 				<onleft>noop</onleft><onright>noop</onright>
-				<onclick>noop</onclick>
+				<onclick>RunScript(script.aeon.helper,person,player)</onclick><!-- 0.58.11 person page from playback -->
 				<content>$VAR[FG_InfoCastPath]</content>
 				<itemlayout width="182" height="240"><include>FG_CastItem</include></itemlayout>
 				<focusedlayout width="182" height="240"><include content="FG_CastItem"><param name="focused" value="true"/></include></focusedlayout>

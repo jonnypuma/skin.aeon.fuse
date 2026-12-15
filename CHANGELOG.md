@@ -1,5 +1,23 @@
 # Aeon Fuse changelog
 
+## 0.58.11
+- Player information screen (Fused Glass and the Fused Glass style): OK on a cast photo opens the person page (photo,
+  facts, time line, poster wall), as on the library information page. It did nothing during playback (helper 0.3.148).
+- The File and season page opens with the episode playing in focus instead of the season's first episode.
+- Episodes you started show a gold resume bar under their picture, and watched episodes have a tick in every look (the
+  page of the other looks had none).
+- The season list keeps the episodes in their order (sorted by number; E8 came before E7), the watched tick is a
+  picture (the fonts have no check mark: it showed as a box), and the focused episode playing keeps dark text on the
+  white bar (Kodi drew the playing row in white, so its text vanished).
+- Chevrons: one at the foot of the overview (there is a page below), left and right at the ends of the cast row while
+  it scrolls, and up and down on the season list when it has more episodes than fit. The Fused Glass style page also
+  names its keys at the foot (Up Overview, OK Play, Back Close), and the overview adds OK Person while the cast row has
+  the focus (`_src/fullinfonav_05811.py`, run after `fg_fullinfo.py` and `fgsfileseason_05653.py`).
+- Fused Glass: the player's Audio and Subtitle settings take the Fused Glass style's layout, drawn rounded: an offset
+  card at the top (the offset in gold on a ruler from -0.5 to +0.5 s, with the note that offsets apply to this film
+  only), the streams as cards with round flags under it (OK switches; the one playing is outlined), then the options
+  and Close. The Video tab keeps its heading and list (`_src/fgosdpanel_05811.py`).
+
 ## 0.58.10
 - The aspect ratio chip and text show a film's or episode's real ratio when Curator Media Manager measured it. Kodi only knows the
   shape of the encoded frame, so a 2.39 film stored in a 16:9 frame with black bars said 1.78. Curator 5.1.8 finds the

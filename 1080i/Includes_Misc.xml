@@ -3388,7 +3388,7 @@
 <control type="image"><left>24</left><top>48</top><width>192</width><height>192</height><texture colordiffuse="x_raised">common/white.png</texture></control>
 <control type="image"><left>72</left><top>96</top><width>96</width><height>96</height><texture colordiffuse="ccffffff">common/aeon_mi_person.png</texture></control>
 <control type="image"><left>24</left><top>48</top><width>192</width><height>192</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Icon]</texture></control>
-<control type="image"><left>18</left><top>42</top><width>204</width><height>204</height><texture border="8" colordiffuse="aeon_white">common/aeon_outline_sq.png</texture><visible>Control.HasFocus(52)</visible></control>
+<control type="image"><left>18</left><top>42</top><width>204</width><height>204</height><texture border="8" colordiffuse="$VAR[Aeon_FrameAccent]">common/aeon_outline_sq.png</texture><visible>Control.HasFocus(52)</visible></control>
 <control type="image"><left>0</left><top>256</top><width>240</width><height>72</height><texture colordiffuse="aeon_white">common/white.png</texture><visible>Control.HasFocus(52)</visible></control>
 <control type="label"><left>8</left><top>256</top><width>224</width><height>72</height><align>center</align><aligny>center</aligny><font>ui_24_semibold</font><textcolor>aeon_onbar</textcolor><label>$INFO[ListItem.Label]</label><visible>Control.HasFocus(52)</visible></control>
 <control type="label"><left>8</left><top>256</top><width>224</width><height>72</height><align>center</align><aligny>center</aligny><font>ui_24_semibold</font><textcolor>ffffffff</textcolor><label>$INFO[ListItem.Label]</label><visible>!Control.HasFocus(52)</visible></control>

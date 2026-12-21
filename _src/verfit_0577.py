@@ -14,7 +14,8 @@ label) and its own slide for the chips after it (the slot is 22 + w + 10, so the
                words, the last word's end (Kodi conditions break on spaces in a literal; an apostrophe ends the word)
   FG_VerB_<w>  that bucket and no wider one (a longer name that shares the words wins: no cut-off text)
   FG_VerKnown  any bucket; the 260 chip and its -149 slides stay for every other name (other languages, own names).
-Run after rowsver_05653.py (and the other List row generators). Repeatable: takes out its own controls first."""
+Run after rowsver_05653.py (and the other List row generators) and BEFORE chipfit: once chipfit has run, the undo
+takes chipfit's own slides with it (2026-12-17: SDR on top of a 1080 chip). Never re-run it alone on a finished file."""
 import io
 import math
 import os
@@ -37,6 +38,8 @@ KODI_NAMES = ['Extended Edition', 'Unrated Version', 'Uncut Version', 'Remastere
               "Collector's Edition", "Ultimate Collector's Edition", 'Criterion Collection Edition', 'Fan Edit',
               'Black and White Edition', '10th Anniversary Edition', '20th Anniversary Edition', '25th Anniversary Edition',
               '30th Anniversary Edition', '40th Anniversary Edition', '50th Anniversary Edition']
+# 0.58.12: quality names ("4K", "1080p DV/HDR": Metadata Updatarr names versions by quality when a film has no
+# edition) are not measured here: qualver_05812.py hides them from the chip (run it after this script).
 VOK = ('[!String.IsEmpty(ListItem.VideoVersionName) + !String.IsEqual(ListItem.VideoVersionName,$LOCALIZE[40400]) + '
        '!String.IsEqual(ListItem.VideoVersionName,NONE)]')
 SOURCES = (('ListItem.VideoVersionName', VOK), ('Window(Home).Property(aeon.mi.edition)', '!' + VOK))

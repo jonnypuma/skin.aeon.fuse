@@ -675,6 +675,7 @@
 	</include>
 
 	<!-- ============================================================ the player card -->
+	<variable name="FG_SeekRing"><value>fg_mark</value></variable><!-- 0.58.12 osdgold -->
 	<include name="FG_OSD2">
 		<!-- scrims, card -->
 		<control type="image"><left>0</left><top>560</top><width>1920</width><height>520</height><texture colordiffuse="b3000000">fg/scrim_b.png</texture></control>
@@ -808,7 +809,7 @@
 			<visible>Player.SeekEnabled</visible>
 		<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),87) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		<!-- the seek bar has focus: a soft ring round the marker's bar -->
-		<control type="image"><left>380</left><top>856</top><width>1420</width><height>28</height><texture border="14" colordiffuse="40ffffff">fg/e14.png</texture><visible>Control.HasFocus(87)</visible></control>
+		<control type="image"><left>380</left><top>856</top><width>1420</width><height>28</height><texture border="14" colordiffuse="$VAR[FG_SeekRing]">fg/e14.png</texture><visible>Control.HasFocus(87)</visible></control>
 
 		<!-- Skippy's skip button on the card (the skip dialog itself closes while the card is up). Tab: on the card's top
 		     edge, right-aligned with the content (1436..1792); Glass: above the card's right edge (1400..1824). Up from the
@@ -897,7 +898,7 @@
 			<focusedlayout width="336" height="290">
 				<include content="OSD_BookmarkItem"><param name="label_color" value="ffffffff"/></include>
 				<include>FG_BookmarkNow</include>
-				<control type="image"><left>5</left><top>9</top><width>326</width><height>186</height><texture border="19" colordiffuse="ffffffff">fg/ring16.png</texture><visible>Control.HasFocus(11)</visible></control>
+				<control type="image"><left>5</left><top>9</top><width>326</width><height>186</height><texture border="19" colordiffuse="fg_mark">fg/ring16.png</texture><visible>Control.HasFocus(11)</visible></control>
 			</focusedlayout>
 		</control>
 		<include content="FG_SeekBar"><param name="left" value="136"/><param name="top" value="954"/><param name="width" value="1648"/></include>
@@ -1026,8 +1027,8 @@
 					<height>189</height>
 					<visible>Control.HasFocus(11)</visible>
 					<control type="image"><left>-4</left><top>-4</top><width>344</width><height>197</height><texture border="8" colordiffuse="$VAR[AG_Accent]">common/aeon_outline_sq.png</texture><visible>Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)</visible></control><!-- 0.56.58 bookmarks: Aeon Glass hard edges -->
-					<control type="image"><left>-3</left><top>-3</top><width>326</width><height>186</height><texture border="19" colordiffuse="ffffffff">fg/ring16.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
-					<control type="image"><left>-4</left><top>-4</top><width>344</width><height>197</height><texture border="8" colordiffuse="aeon_white">common/aeon_outline_sq.png</texture><visible>!Skin.HasSetting(aeon.vglass)</visible><include>Aeon_RowFade</include></control>
+					<control type="image"><left>-3</left><top>-3</top><width>326</width><height>186</height><texture border="19" colordiffuse="fg_mark">fg/ring16.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
+					<control type="image"><left>-4</left><top>-4</top><width>344</width><height>197</height><texture border="8" colordiffuse="$VAR[Aeon_FrameAccent]">common/aeon_outline_sq.png</texture><visible>!Skin.HasSetting(aeon.vglass)</visible><include>Aeon_RowFade</include></control>
 				</control>
 			</focusedlayout>
 		</control>
@@ -1397,7 +1398,7 @@
 			<control type="group">
 				<left>18</left><top>14</top><width>146</width><height>146</height>
 				<animation type="Conditional" condition="$PARAM[focused] + Control.HasFocus(9504) + !Skin.HasSetting(aeon.reducemotion)" reversible="true"><effect type="zoom" start="100" end="108" center="auto" time="160" tween="cubic" easing="out"/></animation>
-				<control type="image"><left>-6</left><top>-6</top><width>158</width><height>158</height><texture colordiffuse="$VAR[Aeon_Accent]">aeon/ring_cast.png</texture><visible>$PARAM[focused] + Control.HasFocus(9504)</visible></control>
+				<control type="image"><left>-6</left><top>-6</top><width>158</width><height>158</height><texture colordiffuse="fg_mark">aeon/ring_cast.png</texture><visible>$PARAM[focused] + Control.HasFocus(9504)</visible></control>
 				<control type="image"><width>146</width><height>146</height><texture colordiffuse="1fffffff">fg/circle.png</texture></control>
 				<control type="image"><left>48</left><top>48</top><width>50</width><height>50</height><texture colordiffuse="66ffffff">aeon/icons/info.png</texture><visible>String.IsEmpty(ListItem.Art(thumb))</visible></control>
 				<control type="image"><left>0</left><top>-15</top><width>146</width><height>219</height><aspectratio scalediffuse="false">scale</aspectratio><fadetime>160</fadetime><texture background="true" diffuse="aeon/mask_cast.png">$INFO[ListItem.Art(thumb)]</texture></control>

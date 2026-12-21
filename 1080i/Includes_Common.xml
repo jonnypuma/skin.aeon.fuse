@@ -876,7 +876,7 @@
 				<top>focus_out</top>
 				<right>focus_out</right>
 				<bottom>focus_out</bottom>
-				<texture border="16" colordiffuse="$VAR[AG_Accent]">focus/outline_3_round.png</texture>
+				<texture border="16" colordiffuse="$VAR[AG_FrameAlways]">focus/outline_3_round.png</texture>
 				<visible>$PARAM[visible]</visible>
 			</control>
 		</definition>

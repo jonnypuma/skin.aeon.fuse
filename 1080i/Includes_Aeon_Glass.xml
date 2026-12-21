@@ -515,6 +515,8 @@
 		<value>lib_aeon_white</value>
 	</variable>
 	<!-- 0.56.59 focusgold: Fusion's focus bar and main-action mark, white or the gold accent -->
+	<variable name="Aeon_FrameAccent"><value condition="$EXP[Aeon_VGlass]">$VAR[AG_Accent]</value><value>aeon_accent</value></variable><!-- 0.58.12 focussweep -->
+	<variable name="AG_FrameAlways"><value condition="$EXP[Aeon_FGlass]">fg_mark</value><value>$VAR[AG_Accent]</value></variable><!-- 0.58.12 focussweep: colour picker frame -->
 	<variable name="FGS_FocusTint"><value condition="Skin.HasSetting(aeon.focusgold)">fg_mark</value><value>ffffffff</value></variable>
 	<variable name="FGS_PrimaryTint"><value condition="Skin.HasSetting(aeon.focusgold)">24e8b04b</value><value>24ffffff</value></variable>
 	<variable name="FGS_MarkTint"><value condition="Skin.HasSetting(aeon.focusgold)">fg_mark</value><value>ffffffff</value></variable>

@@ -1,5 +1,44 @@
 # Aeon Fuse changelog
 
+## 0.58.12
+- Fused Glass style: the Power menu is a full-screen page like the context menu and Yes / No (POWER at the top, the
+  power sign, rows with the Edge + Frost focus and white text) instead of the small glass card with a white bar and
+  Home showing through. The other looks keep their card (`_src/fgspower_05812.py`).
+- Information page in Aeon, Aeon Glass and Fused Glass: the plot is no longer a focus stop and "In this file" no longer
+  gets a white focus bar; Down from the buttons goes straight to the cast row, which shows "In this file" above it
+  (classicnav_05812.py). "In this file" is a stop only for a film without a cast row.
+- Fused Glass List view: a version named by quality ("4K", "4K DV/HDR", "1080p"; Metadata Updatarr names versions
+  that way when the files carry no edition) no longer gets a version chip: the resolution and HDR chips already say it,
+  and the chip was 260 px wide. Real editions keep their chip; the Curator edition shows instead when there is one
+  (qualver_05812.py). The same in the Aeon and Aeon Glass views (rows, info line, bar); the version pickers on the
+  poster keep every name.
+- Fused Glass style: the seek bar of the player controls gets a gold ring when it has the focus (it was a faint white
+  one).
+- Player information screen (Fused Glass and the Fused Glass style): the focused cast photo has a gold ring, as on the
+  library information pages (`_src/osdgold_05812.py`, run after `fg_fullinfo.py`).
+- One focus colour rule in every look (`_src/focussweep_05812.py`, run last):
+  - Fused Glass and the Fused Glass style: the focus frame round a picture or card is gold everywhere. White frames
+    turned gold on the Music information page, Recordings, channel group manager, colour and font pickers, versions
+    manager, Audio / Subtitle stream cards, Pictures Showcase (it followed Gold focus accent), Home strip tiles,
+    Pictures and Favourites tiles, library tiles and banner rows, Planner week, profile login, Search window, bookmarks,
+    the video information Videos row and reviews, the person page time line, and the seek bar in plain Fused Glass too.
+    The canvas reshoot found four more, now gold as well: the big Showcase card, the Fused Glass style login photo, the
+    plain Fused Glass colour picker swatch and the story card on the film and album information pages.
+  - Fused Glass style: the season list of the player information screen and the Search results rows use the Edge +
+    Frost bar with white text and follow Gold focus accent, like every other bar of the style.
+  - Aeon and Aeon Glass: square focus frames use the look's accent instead of plain white (Music information artists,
+    profile login, Planner week, bookmarks, versions manager, video information Videos row and reviews, person page,
+    Pictures Showcase).
+- Focus frames are no longer cut off at the edge of their list (Kodi clips a list's items to the list): the top of
+  the big Showcase card ring (the ring now sits just inside the card), the top edge of the versions manager frame in
+  Fused Glass, Aeon and Aeon Glass, the left side in the channel group manager and Recordings, the bottom of the
+  Showcase film strip ring, the top of the cast ring on the Fused Glass style information page, and the first dot of
+  the person page timeline. Nothing moves on screen: the list grows by the frame's overhang and the items shift back
+  in (`_src/clipfix_05812.py`, run last). `_src/clip_audit.py` finds these (it must report no open hits).
+- Fused Glass style information page: the plot is no longer a focus stop. Down from the buttons goes straight to the
+  cast and file section, and Up from there returns to the button you left (`_src/plotnav_05812.py`). The plot still
+  scrolls through by itself.
+
 ## 0.58.11
 - Player information screen (Fused Glass and the Fused Glass style): OK on a cast photo opens the person page (photo,
   facts, time line, poster wall), as on the library information page. It did nothing during playback (helper 0.3.148).

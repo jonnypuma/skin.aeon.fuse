@@ -255,7 +255,7 @@ BODY = '''	<!-- FG_FULLINFO:begin (written by _src/fg_fullinfo.py) =============
 			<control type="group">
 				<left>18</left><top>14</top><width>146</width><height>146</height>
 				<animation type="Conditional" condition="$PARAM[focused] + Control.HasFocus(9504) + !Skin.HasSetting(aeon.reducemotion)" reversible="true"><effect type="zoom" start="100" end="108" center="auto" time="160" tween="cubic" easing="out"/></animation>
-				<control type="image"><left>-6</left><top>-6</top><width>158</width><height>158</height><texture colordiffuse="$VAR[Aeon_Accent]">aeon/ring_cast.png</texture><visible>$PARAM[focused] + Control.HasFocus(9504)</visible></control>
+				<control type="image"><left>-6</left><top>-6</top><width>158</width><height>158</height><texture colordiffuse="fg_mark">aeon/ring_cast.png</texture><visible>$PARAM[focused] + Control.HasFocus(9504)</visible></control>
 				<control type="image"><width>146</width><height>146</height><texture colordiffuse="1fffffff">fg/circle.png</texture></control>
 				<control type="image"><left>48</left><top>48</top><width>50</width><height>50</height><texture colordiffuse="66ffffff">aeon/icons/info.png</texture><visible>String.IsEmpty(ListItem.Art(thumb))</visible></control>
 				<control type="image"><left>0</left><top>-15</top><width>146</width><height>219</height><aspectratio scalediffuse="false">scale</aspectratio><fadetime>160</fadetime><texture background="true" diffuse="aeon/mask_cast.png">$INFO[ListItem.Art(thumb)]</texture></control>

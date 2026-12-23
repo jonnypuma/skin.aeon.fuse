@@ -4,6 +4,7 @@ The Aeon / Aeon Glass views already show it (Aeon_ShowStatus_<id>); the Fused Gl
 Fused Glass view builds its TV show facts line from FG_L<id>_Seasons ("1984 · TV-PG · 10 seasons"); this adds
 FG_L<id>_ShowSt (the translated words of Aeon_ShowStatus, read from that view's container) and puts it at the end of
 the line: "1984 · TV-PG · 10 seasons · Ended". The logo grid (515) has no facts line and stays as it is.
+0.59.0: the walls and the Low list have no room for it there; textfix_0590.py moves it to the watched line (run it after this).
 Re-runnable."""
 import os
 import re

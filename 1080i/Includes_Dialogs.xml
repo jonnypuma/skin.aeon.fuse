@@ -486,6 +486,7 @@
 				<label>$LOCALIZE[13012]</label>
 				<label2></label2>
 				<property name="index">[UPPERCASE]01[/UPPERCASE]</property>
+				<onclick>SetProperty(aeon.press,power,home)</onclick>
 				<onclick>Quit()</onclick>
 				<visible>System.ShowExitButton</visible>
 			</item>
@@ -493,6 +494,7 @@
 				<label>$LOCALIZE[13016]</label>
 				<label2></label2>
 				<property name="index">[UPPERCASE]02[/UPPERCASE]</property>
+				<onclick>SetProperty(aeon.press,power,home)</onclick>
 				<onclick>Powerdown()</onclick>
 				<visible>System.CanPowerDown</visible>
 			</item>
@@ -500,6 +502,7 @@
 				<label>$LOCALIZE[13011]</label>
 				<label2></label2>
 				<property name="index">[UPPERCASE]03[/UPPERCASE]</property>
+				<onclick>SetProperty(aeon.press,power,home)</onclick>
 				<onclick>Dialog.Close(shutdownmenu)</onclick>
 				<onclick>Suspend()</onclick>
 				<visible>System.CanSuspend</visible>
@@ -508,6 +511,7 @@
 				<label>$LOCALIZE[13010]</label>
 				<label2></label2>
 				<property name="index">[UPPERCASE]04[/UPPERCASE]</property>
+				<onclick>SetProperty(aeon.press,power,home)</onclick>
 				<onclick>Dialog.Close(shutdownmenu)</onclick>
 				<onclick>Hibernate()</onclick>
 				<visible>System.CanHibernate</visible>
@@ -516,6 +520,7 @@
 				<label>$LOCALIZE[13013]</label>
 				<label2></label2>
 				<property name="index">[UPPERCASE]05[/UPPERCASE]</property>
+				<onclick>SetProperty(aeon.press,power,home)</onclick>
 				<onclick>Reset()</onclick>
 				<visible>System.CanReboot</visible>
 			</item>
@@ -523,6 +528,7 @@
 				<label>$LOCALIZE[20150]</label>
 				<label2>$LOCALIZE[31209]</label2>
 				<property name="index">[UPPERCASE]06[/UPPERCASE]</property>
+				<onclick>SetProperty(aeon.press,power,home)</onclick>
 				<onclick>AlarmClock(shutdowntimer,Shutdown())</onclick>
 				<visible>!System.HasAlarm(shutdowntimer)</visible>
 				<visible>System.CanPowerDown | System.CanSuspend | System.CanHibernate</visible>
@@ -531,6 +537,7 @@
 				<label>$LOCALIZE[20151]</label>
 				<label2>$INFO[System.AlarmPos]</label2>
 				<property name="index">[UPPERCASE]07[/UPPERCASE]</property>
+				<onclick>SetProperty(aeon.press,power,home)</onclick>
 				<onclick>CancelAlarm(shutdowntimer)</onclick>
 				<visible>System.HasAlarm(shutdowntimer)</visible>
 			</item>
@@ -538,6 +545,7 @@
 				<label>$LOCALIZE[20126]</label>
 				<label2>$INFO[System.ProfileName]</label2>
 				<property name="index">[UPPERCASE]08[/UPPERCASE]</property>
+				<onclick>SetProperty(aeon.press,power,home)</onclick>
 				<onclick>Dialog.Close(all,true)</onclick>
 				<onclick>System.LogOff</onclick>
 				<visible>System.HasLoginScreen | Integer.IsGreater(System.ProfileCount,1)</visible>
@@ -1030,7 +1038,7 @@
 				<width>240</width>
 				<height>60</height>
 				<font>small_20_semibold</font>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 				<label>$INFO[ListItem.Label]</label>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id])</visible>
 			</control>
@@ -1052,7 +1060,7 @@
 				<height>60</height>
 				<align>right</align>
 				<font>ui_22_semibold</font>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 				<scroll>true</scroll>
 				<label>$INFO[ListItem.Label2]</label>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id])</visible>

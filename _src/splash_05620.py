@@ -87,7 +87,7 @@ def status(top):
 
 def hint():
     return ('\t\t\t\t<control type="label"><left>120</left><top>1000</top><width>1680</width><height>34</height><aligny>center</aligny>'
-            '<font>hm_ui_20</font><textcolor>73ffffff</textcolor><label>$ADDON[skin.aeon.fuse 32624]</label></control>\n')
+            '<font>hm_small_20</font><textcolor>73ffffff</textcolor><label>$ADDON[skin.aeon.fuse 32624]</label></control>\n')
 
 
 def build():

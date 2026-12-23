@@ -325,7 +325,7 @@
 				<height>40</height>
 				<font>ui_24_semibold</font>
 				<label>$INFO[ListItem.Label]</label>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 				<visible>$PARAM[focused] + Control.HasFocus(15100)</visible>
 			</control>
 			<control type="label">
@@ -345,7 +345,7 @@
 				<height>32</height>
 				<font>small_20</font>
 				<label>$VAR[AG_WeatherWordItem]</label>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 				<visible>$PARAM[focused] + Control.HasFocus(15100)</visible>
 			</control>
 			<control type="label">
@@ -367,7 +367,7 @@
 				<align>right</align>
 				<font>ui_22_semibold</font>
 				<label>$INFO[ListItem.Label2]</label>
-				<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 				<visible>$PARAM[focused] + Control.HasFocus(15100)</visible>
 			</control>
 			<control type="image">
@@ -631,7 +631,7 @@
 					<right>56</right>
 					<height>dialog_row_h</height>
 					<font>ui_24_bold</font>
-					<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+					<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 					<scroll>true</scroll>
 					<label>$PARAM[label]</label>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
@@ -1322,7 +1322,7 @@
 					<width>84</width>
 					<height>list_row_h</height>
 					<font>num_20</font>
-					<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor>
+					<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[FGS_Aeon_OnBarInk]</selectedcolor>
 					<label>[UPPERCASE]$PARAM[number][/UPPERCASE]</label>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
@@ -1343,7 +1343,7 @@
 					<right>440</right>
 					<height>list_row_h</height>
 					<font>ui_24_bold</font>
-					<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor>
+					<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[FGS_Aeon_OnBarInk]</selectedcolor>
 					<scroll>true</scroll>
 					<label>$PARAM[label]</label>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
@@ -1366,7 +1366,7 @@
 					<height>list_row_h</height>
 					<align>right</align>
 					<font>num_20</font>
-					<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor>
+					<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[FGS_Aeon_OnBarInk]</selectedcolor>
 					<label>$PARAM[label2]</label>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
@@ -1388,7 +1388,7 @@
 					<height>list_row_h</height>
 					<align>right</align>
 					<font>cap_20</font>
-					<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor>
+					<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[FGS_Aeon_OnBarInk]</selectedcolor>
 					<label>$VAR[Misc_PVRStatus]</label>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
@@ -1458,26 +1458,26 @@
 		<param name="focused">false</param>
 		<definition>
 			<control type="label"><left>12</left><top>0</top><width>60</width><height>66</height><aligny>center</aligny><font>num_20</font><textcolor>$VAR[AG_Ink3]</textcolor><label>$INFO[ListItem.ChannelNumberLabel]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
-			<control type="label"><left>12</left><top>0</top><width>60</width><height>66</height><aligny>center</aligny><font>num_20</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><label>$INFO[ListItem.ChannelNumberLabel]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="label"><left>12</left><top>0</top><width>60</width><height>66</height><aligny>center</aligny><font>num_20</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><selectedcolor>$VAR[Misc_EpgOnInk]</selectedcolor><label>$INFO[ListItem.ChannelNumberLabel]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
 			<control type="image"><left>68</left><top>9</top><width>56</width><height>48</height><aspectratio>keep</aspectratio><texture background="true">$INFO[ListItem.Icon]</texture></control>
 			<control type="label"><left>140</left><top>0</top><width>440</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[AG_Ink]</textcolor><label>$INFO[ListItem.ChannelName]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
-			<control type="label"><left>140</left><top>0</top><width>440</width><height>66</height><aligny>center</aligny><font>un_ui_22_bold</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><scroll>true</scroll><label>$INFO[ListItem.ChannelName]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="label"><left>140</left><top>0</top><width>440</width><height>66</height><aligny>center</aligny><font>un_ui_22_bold</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><selectedcolor>$VAR[Misc_EpgOnInk]</selectedcolor><scroll>true</scroll><label>$INFO[ListItem.ChannelName]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
 			<control type="label"><left>600</left><top>0</top><width>560</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[AG_Ink2]</textcolor><label>$INFO[ListItem.Title]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
-			<control type="label"><left>600</left><top>0</top><width>560</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><label>$INFO[ListItem.Title]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="label"><left>600</left><top>0</top><width>560</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><selectedcolor>$VAR[Misc_EpgOnInk]</selectedcolor><label>$INFO[ListItem.Title]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
 			<control type="progress"><left>600</left><top>54</top><width>560</width><height>2</height><info>ListItem.Progress</info><visible>ListItem.HasEpg + !ListItem.IsRecording</visible></control>
 			<control type="label"><left>1190</left><top>0</top><width>478</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[AG_Ink3]</textcolor><label>$INFO[ListItem.NextStartTime,,   ]$INFO[ListItem.NextTitle]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
-			<control type="label"><left>1190</left><top>0</top><width>478</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><label>$INFO[ListItem.NextStartTime,,   ]$INFO[ListItem.NextTitle]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="label"><left>1190</left><top>0</top><width>478</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><selectedcolor>$VAR[Misc_EpgOnInk]</selectedcolor><label>$INFO[ListItem.NextStartTime,,   ]$INFO[ListItem.NextTitle]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
 		</definition>
 	</include>
 	<include name="Misc_PVRGuideRow_recordings">
 		<param name="focused">false</param>
 		<definition>
 			<control type="label"><left>12</left><top>0</top><width>850</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[AG_Ink]</textcolor><label>$INFO[ListItem.Label]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
-			<control type="label"><left>12</left><top>0</top><width>850</width><height>66</height><aligny>center</aligny><font>un_ui_22_bold</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><scroll>true</scroll><label>$INFO[ListItem.Label]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="label"><left>12</left><top>0</top><width>850</width><height>66</height><aligny>center</aligny><font>un_ui_22_bold</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><selectedcolor>$VAR[Misc_EpgOnInk]</selectedcolor><scroll>true</scroll><label>$INFO[ListItem.Label]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
 			<control type="label"><left>880</left><top>0</top><width>420</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[AG_Ink2]</textcolor><label>$INFO[ListItem.ChannelName]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
-			<control type="label"><left>880</left><top>0</top><width>420</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><label>$INFO[ListItem.ChannelName]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="label"><left>880</left><top>0</top><width>420</width><height>66</height><aligny>center</aligny><font>un_ui_22</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><selectedcolor>$VAR[Misc_EpgOnInk]</selectedcolor><label>$INFO[ListItem.ChannelName]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
 			<control type="label"><left>1320</left><top>0</top><width>348</width><height>66</height><align>right</align><aligny>center</aligny><font>small_20</font><textcolor>$VAR[AG_Ink3]</textcolor><label>$INFO[ListItem.Label2]</label><visible>![$PARAM[focused] + Control.HasFocus(50)]</visible></control>
-			<control type="label"><left>1320</left><top>0</top><width>348</width><height>66</height><align>right</align><aligny>center</aligny><font>small_20</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><label>$INFO[ListItem.Label2]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
+			<control type="label"><left>1320</left><top>0</top><width>348</width><height>66</height><align>right</align><aligny>center</aligny><font>small_20</font><textcolor>$VAR[Misc_EpgOnInk]</textcolor><selectedcolor>$VAR[Misc_EpgOnInk]</selectedcolor><label>$INFO[ListItem.Label2]</label><visible>$PARAM[focused] + Control.HasFocus(50)</visible></control>
 		</definition>
 	</include>
 	<include name="Misc_PVRGuideList">
@@ -2023,7 +2023,7 @@
 						<width>700</width>
 						<height>96</height>
 						<font>ui_24_bold</font>
-						<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+						<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 						<label>$INFO[ListItem.Label]</label>
 						<visible>Control.HasFocus(3)</visible>
 					</control>
@@ -2045,7 +2045,7 @@
 						<height>96</height>
 						<align>right</align>
 						<font>num_20</font>
-						<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+						<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 						<label>$INFO[ListItem.Label2]</label>
 						<visible>Control.HasFocus(3)</visible>
 					</control>
@@ -2418,7 +2418,7 @@
 				<width>20</width>
 				<height>66</height>
 				<font>small_20_bold</font>
-				<textcolor>$VAR[Misc_EpgOnInk]</textcolor>
+				<textcolor>$VAR[Misc_EpgOnInk]</textcolor><selectedcolor>$VAR[Misc_EpgOnInk]</selectedcolor>
 				<label>$INFO[ListItem.Label]</label>
 				<visible>Control.HasFocus(50)</visible>
 			</control>
@@ -3390,7 +3390,7 @@
 <control type="image"><left>24</left><top>48</top><width>192</width><height>192</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Icon]</texture></control>
 <control type="image"><left>18</left><top>42</top><width>204</width><height>204</height><texture border="8" colordiffuse="$VAR[Aeon_FrameAccent]">common/aeon_outline_sq.png</texture><visible>Control.HasFocus(52)</visible></control>
 <control type="image"><left>0</left><top>256</top><width>240</width><height>72</height><texture colordiffuse="aeon_white">common/white.png</texture><visible>Control.HasFocus(52)</visible></control>
-<control type="label"><left>8</left><top>256</top><width>224</width><height>72</height><align>center</align><aligny>center</aligny><font>ui_24_semibold</font><textcolor>aeon_onbar</textcolor><label>$INFO[ListItem.Label]</label><visible>Control.HasFocus(52)</visible></control>
+<control type="label"><left>8</left><top>256</top><width>224</width><height>72</height><align>center</align><aligny>center</aligny><font>ui_24_semibold</font><textcolor>aeon_onbar</textcolor><selectedcolor>aeon_onbar</selectedcolor><label>$INFO[ListItem.Label]</label><visible>Control.HasFocus(52)</visible></control>
 <control type="label"><left>8</left><top>256</top><width>224</width><height>72</height><align>center</align><aligny>center</aligny><font>ui_24_semibold</font><textcolor>ffffffff</textcolor><label>$INFO[ListItem.Label]</label><visible>!Control.HasFocus(52)</visible></control>
 </focusedlayout></control>
 <control type="image"><left>360</left><top>744</top><width>1200</width><height>72</height><texture colordiffuse="x_deep">common/white.png</texture></control>

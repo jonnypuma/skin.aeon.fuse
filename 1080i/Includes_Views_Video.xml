@@ -427,7 +427,7 @@
 				<height>40</height>
 				<align>center</align>
 				<font>lb_small_20_bold</font>
-				<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+				<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 				<label>$INFO[ListItem.Property(UnWatchedEpisodes)]</label>
 			</control>
 		</control>
@@ -451,7 +451,7 @@
 				<height>40</height>
 				<align>center</align>
 				<font>lb_small_20_bold</font>
-				<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+				<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 				<label>$INFO[ListItem.Property(UnWatchedEpisodes)]</label>
 			</control>
 		</control>

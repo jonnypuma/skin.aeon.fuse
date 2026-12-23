@@ -109,7 +109,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label1]</label>
 						<visible>Control.HasFocus(9011)</visible>
 					</control>
@@ -146,7 +146,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label1]</label>
 						<visible>Control.HasFocus(9011)</visible>
 					</control>
@@ -183,7 +183,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label1]</label>
 						<visible>Control.HasFocus(9011)</visible>
 					</control>
@@ -220,7 +220,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label1]</label>
 						<visible>Control.HasFocus(9011)</visible>
 					</control>
@@ -257,7 +257,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label1]</label>
 						<visible>Control.HasFocus(9011)</visible>
 					</control>
@@ -316,7 +316,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label2]</label>
 						<visible>Control.HasFocus(9012)</visible>
 					</control>
@@ -353,7 +353,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label2]</label>
 						<visible>Control.HasFocus(9012)</visible>
 					</control>
@@ -390,7 +390,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label2]</label>
 						<visible>Control.HasFocus(9012)</visible>
 					</control>
@@ -427,7 +427,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label2]</label>
 						<visible>Control.HasFocus(9012)</visible>
 					</control>
@@ -464,7 +464,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label2]</label>
 						<visible>Control.HasFocus(9012)</visible>
 					</control>
@@ -523,7 +523,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label3]</label>
 						<visible>Control.HasFocus(9013)</visible>
 					</control>
@@ -560,7 +560,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label3]</label>
 						<visible>Control.HasFocus(9013)</visible>
 					</control>
@@ -597,7 +597,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label3]</label>
 						<visible>Control.HasFocus(9013)</visible>
 					</control>
@@ -634,7 +634,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label3]</label>
 						<visible>Control.HasFocus(9013)</visible>
 					</control>
@@ -671,7 +671,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[CustomMenu_Label3]</label>
 						<visible>Control.HasFocus(9013)</visible>
 					</control>
@@ -735,7 +735,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label1]</label>
 						<visible>Control.HasFocus(9011)</visible>
 					</control>
@@ -772,7 +772,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label1]</label>
 						<visible>Control.HasFocus(9011)</visible>
 					</control>
@@ -809,7 +809,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label1]</label>
 						<visible>Control.HasFocus(9011)</visible>
 					</control>
@@ -846,7 +846,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label1]</label>
 						<visible>Control.HasFocus(9011)</visible>
 					</control>
@@ -883,7 +883,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label1]</label>
 						<visible>Control.HasFocus(9011)</visible>
 					</control>
@@ -942,7 +942,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label2]</label>
 						<visible>Control.HasFocus(9012)</visible>
 					</control>
@@ -979,7 +979,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label2]</label>
 						<visible>Control.HasFocus(9012)</visible>
 					</control>
@@ -1016,7 +1016,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label2]</label>
 						<visible>Control.HasFocus(9012)</visible>
 					</control>
@@ -1053,7 +1053,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label2]</label>
 						<visible>Control.HasFocus(9012)</visible>
 					</control>
@@ -1090,7 +1090,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label2]</label>
 						<visible>Control.HasFocus(9012)</visible>
 					</control>
@@ -1149,7 +1149,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label3]</label>
 						<visible>Control.HasFocus(9013)</visible>
 					</control>
@@ -1186,7 +1186,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label3]</label>
 						<visible>Control.HasFocus(9013)</visible>
 					</control>
@@ -1223,7 +1223,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label3]</label>
 						<visible>Control.HasFocus(9013)</visible>
 					</control>
@@ -1260,7 +1260,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label3]</label>
 						<visible>Control.HasFocus(9013)</visible>
 					</control>
@@ -1297,7 +1297,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>hm_ui_22_semibold</font>
-						<textcolor>$VAR[AG_OnAccent_L]</textcolor>
+						<textcolor>$VAR[AG_OnAccent_L]</textcolor><selectedcolor>$VAR[AG_OnAccent_L]</selectedcolor>
 						<label>$VAR[CustomMenu_Label3]</label>
 						<visible>Control.HasFocus(9013)</visible>
 					</control>

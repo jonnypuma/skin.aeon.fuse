@@ -7591,3 +7591,23 @@ msgstr "필드"
 msgctxt "#32928"
 msgid "Operator"
 msgstr "연산자"
+
+msgctxt "#32929"
+msgid "Rate this film"
+msgstr "이 영화 평가"
+
+msgctxt "#32930"
+msgid "Rate this season"
+msgstr "이 시즌 평가"
+
+msgctxt "#32931"
+msgid "Not now"
+msgstr "나중에"
+
+msgctxt "#32932"
+msgid "Rating card at the end"
+msgstr "끝날 때 평가 카드"
+
+msgctxt "#32933"
+msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
+msgstr "영화나 시즌의 마지막 에피소드가 끝나면 작은 카드가 내 평점(1~10)을 묻습니다. 카드는 저절로 사라지며, 이미 평가한 작품은 묻지 않습니다."

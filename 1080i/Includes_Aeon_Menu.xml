@@ -214,6 +214,7 @@
 		<param name="fgs">false</param>
 		<param name="pre"></param>
 		<param name="fgswidth">1058</param>
+		<param name="sliderwidth">220</param>
 		<definition>
 			<control type="button" id="7">
 				<include content="Aeon_SettingRow"><param name="width" value="$PARAM[width]"/><param name="fgs" value="$PARAM[fgs]"/><param name="pre" value="$PARAM[pre]"/><param name="fgswidth" value="$PARAM[fgswidth]"/></include>
@@ -240,7 +241,7 @@
 			</control>
 			<control type="sliderex" id="13">
 				<include content="Aeon_SettingRow"><param name="width" value="$PARAM[width]"/><param name="fgs" value="$PARAM[fgs]"/><param name="pre" value="$PARAM[pre]"/><param name="fgswidth" value="$PARAM[fgswidth]"/></include>
-				<sliderwidth>220</sliderwidth>
+				<sliderwidth>$PARAM[sliderwidth]</sliderwidth>
 				<sliderheight>24</sliderheight>
 			</control>
 			<control type="label" id="14">

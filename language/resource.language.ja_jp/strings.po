@@ -7591,3 +7591,23 @@ msgstr "フィールド"
 msgctxt "#32928"
 msgid "Operator"
 msgstr "演算子"
+
+msgctxt "#32929"
+msgid "Rate this film"
+msgstr "この映画を評価"
+
+msgctxt "#32930"
+msgid "Rate this season"
+msgstr "このシーズンを評価"
+
+msgctxt "#32931"
+msgid "Not now"
+msgstr "今はしない"
+
+msgctxt "#32932"
+msgid "Rating card at the end"
+msgstr "終了時の評価カード"
+
+msgctxt "#32933"
+msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
+msgstr "映画またはシーズン最終話のあと、小さなカードで自分の評価（1～10）をたずねます。カードは自動的に消え、評価済みの作品についてはたずねません。"

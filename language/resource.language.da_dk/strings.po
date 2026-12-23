@@ -7591,3 +7591,23 @@ msgstr "Felt"
 msgctxt "#32928"
 msgid "Operator"
 msgstr "Operator"
+
+msgctxt "#32929"
+msgid "Rate this film"
+msgstr "Bedøm denne film"
+
+msgctxt "#32930"
+msgid "Rate this season"
+msgstr "Bedøm denne sæson"
+
+msgctxt "#32931"
+msgid "Not now"
+msgstr "Ikke nu"
+
+msgctxt "#32932"
+msgid "Rating card at the end"
+msgstr "Bedømmelseskort til sidst"
+
+msgctxt "#32933"
+msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
+msgstr "Efter en film eller sæsonens sidste afsnit spørger et lille kort om din egen bedømmelse, 1 til 10. Det forsvinder af sig selv, og titler, du allerede har bedømt, spørges der ikke om."

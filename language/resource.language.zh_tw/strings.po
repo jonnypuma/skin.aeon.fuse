@@ -7591,3 +7591,23 @@ msgstr "欄位"
 msgctxt "#32928"
 msgid "Operator"
 msgstr "運算子"
+
+msgctxt "#32929"
+msgid "Rate this film"
+msgstr "為這部電影評分"
+
+msgctxt "#32930"
+msgid "Rate this season"
+msgstr "為這一季評分"
+
+msgctxt "#32931"
+msgid "Not now"
+msgstr "以後再說"
+
+msgctxt "#32932"
+msgid "Rating card at the end"
+msgstr "結束時的評分卡片"
+
+msgctxt "#32933"
+msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
+msgstr "電影或一季的最後一集結束後，會出現一張小卡片，請您給出自己的評分（1 到 10）。卡片會自動消失，已評分的影片不會再詢問。"

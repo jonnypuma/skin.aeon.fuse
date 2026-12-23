@@ -8,9 +8,9 @@ import os
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '1080i', 'Includes_Fused.xml')
 MARK = '<!-- 0.56.50 splash version -->'
 HINT = ('\t\t\t<control type="label"><left>0</left><top>1000</top><width>1920</width><height>34</height><align>center</align>'
-        '<aligny>center</aligny><font>hm_ui_20</font><textcolor>66ffffff</textcolor><label>$ADDON[skin.aeon.fuse 32624]</label></control>\n')
+        '<aligny>center</aligny><font>hm_small_20</font><textcolor>66ffffff</textcolor><label>$ADDON[skin.aeon.fuse 32624]</label></control>\n')
 VER = ('\t\t\t' + MARK + '<control type="label"><left>1260</left><top>1000</top><width>600</width><height>34</height><align>right</align>'
-       '<aligny>center</aligny><font>hm_ui_20</font><textcolor>4dffffff</textcolor>'
+       '<aligny>center</aligny><font>hm_small_20</font><textcolor>4dffffff</textcolor>'
        '<label>$INFO[System.AddonVersion(skin.aeon.fuse),v]</label></control>\n')
 
 

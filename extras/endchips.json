@@ -27,6 +27,26 @@
   [
    "AudioChannels",
    "eq",
+   "10"
+  ],
+  [
+   "AudioChannels",
+   "eq",
+   "12"
+  ],
+  [
+   "AudioChannels",
+   "eq",
+   "14"
+  ],
+  [
+   "AudioChannels",
+   "eq",
+   "16"
+  ],
+  [
+   "AudioChannels",
+   "eq",
    "2"
   ],
   [

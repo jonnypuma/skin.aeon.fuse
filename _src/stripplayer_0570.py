@@ -36,7 +36,7 @@ FG = '$EXP[Aeon_FGlass]'
 
 def button(n, cid, icon, action, name, what):
     """one cell of the row: 160 x 150, the icon over its name; focused: white (Aeon), frosted (Aeon Glass), a white
-    rounded fill (Fused Glass), the grey ring with white ink (Fusion)"""
+    rounded fill (Fused Glass), Fusion's frosted bar over the whole cell with white ink"""
     x = L + n * CW
     out = ['\t\t\t<control type="button" id="%d">' % cid,
            '\t\t\t\t<left>%d</left><top>%d</top><width>%d</width><height>%d</height><label></label>' % (x, RY, CW, CH),
@@ -51,8 +51,8 @@ def button(n, cid, icon, action, name, what):
     for tex, col, cond, border in (('common/white.png', 'ffededed', '!$EXP[Aeon_VGlass]', 0),
                                    ('common/white.png', '4affffff', '$EXP[Aeon_VGlass] + !' + FG, 0),
                                    ('fg/r16.png', 'ffffffff', FG + ' + !' + FGS, 16),
-                                   ('fg/fgs_bar.png', '$VAR[FGS_FocusTint]', FGS, 20)):
-        inset = 6 if border else 0
+                                   ('fg/fgs_bar_fr.png', '$VAR[FGS_FocusTint]', FGS, 20)):
+        inset = 6 if border and cond != FGS else 0        # Fusion: the bar fills its cell (0.59.0)
         out.append('\t\t\t<control type="image"><left>%d</left><top>%d</top><width>%d</width><height>%d</height>'
                    '<texture%s colordiffuse="%s">%s</texture><visible>%s + %s</visible></control>'
                    % (x + inset, RY + inset, CW - 2 * inset, CH - 2 * inset, ' border="%d"' % border if border else '', col, tex, has, cond))
@@ -127,11 +127,11 @@ def window():
          '\t\t\t<control type="image"><left>%d</left><top>254</top><width>268</width><height>268</height><texture colordiffuse="66000000" border="20">fg/sh16.png</texture></control>' % (X + 626),
          '\t\t\t<control type="image"><left>%d</left><top>268</top><width>240</width><height>240</height><aspectratio>scale</aspectratio>'
          '<texture background="true">$VAR[Aeon_NP_Cover]</texture></control>' % (X + 640)]
-    # the row's ground: one band of five cells (rounded in Fused Glass)
+    # the row's ground: one band of five cells (rounded in Fused Glass, square in Fusion)
     o.append('\t\t\t<control type="image"><left>%d</left><top>%d</top><width>%d</width><height>%d</height>'
-             '<texture colordiffuse="0fffffff">common/white.png</texture><visible>!%s</visible></control>' % (L, RY, CW * 5, CH, FG))
+             '<texture colordiffuse="0fffffff">common/white.png</texture><visible>!%s | %s</visible></control>' % (L, RY, CW * 5, CH, FG, FGS))
     o.append('\t\t\t<control type="image"><left>%d</left><top>%d</top><width>%d</width><height>%d</height>'
-             '<texture border="16" colordiffuse="0fffffff">fg/r16.png</texture><visible>%s</visible></control>' % (L, RY, CW * 5, CH, FG))
+             '<texture border="16" colordiffuse="0fffffff">fg/r16.png</texture><visible>%s + !%s</visible></control>' % (L, RY, CW * 5, CH, FG, FGS))
     for n, (cid, icon, action, name, what) in enumerate(BTN):
         o.append(button(n, cid, icon, action, name, what))
     o += ['\t\t\t<!-- the song\'s progress and its times -->',

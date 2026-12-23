@@ -262,7 +262,7 @@
 					<height>button_h</height>
 					<align>$PARAM[align]</align>
 					<font>lb_ui_22_bold</font>
-					<textcolor>$VAR[AG_FocusInk]</textcolor>
+					<textcolor>$VAR[AG_FocusInk]</textcolor><selectedcolor>$VAR[AG_FocusInk]</selectedcolor>
 					<label>$PARAM[label]</label>
 					<visible>Control.HasFocus($PARAM[id])</visible>
 				</control>
@@ -1272,7 +1272,6 @@
 		<!-- top line: mood line and text clock in Glass; the common header and the clock box in Aeon -->
 		<control type="group"><visible>Skin.HasSetting(aeon.vglass)</visible><include>AG_MoodLine</include></control>
 		<control type="group"><visible>!Skin.HasSetting(aeon.vglass) + ![Control.HasFocus(9309) | Control.HasFocus(50) | Control.HasFocus(9301) | Control.HasFocus(9302) | Control.HasFocus(9303)]</visible><include content="Aeon_MenuHeader"><param name="lead" value="$LOCALIZE[31573]"/><param name="label" value="$VAR[VidInfo_TypeName]"/></include></control>
-		<include>Aeon_ClockBox</include>
 		<control type="group">
 			<description>page (slides up while the cast row has focus)</description>
 			<!-- 60 px up: the top card's right corner meets the clock box (1820, 108); every card ends at 1820 -->
@@ -1302,6 +1301,7 @@
 			</control></control>
 		</control>
 		<!-- 0.56.59 chevclassic --><control type="group"><visible>[![Control.HasFocus(9309) | Control.HasFocus(50) | Control.HasFocus(9301) | Control.HasFocus(9302) | Control.HasFocus(9303)] + $EXP[VidInfo_HasMedia]] | [[![Control.HasFocus(9309) | Control.HasFocus(50) | Control.HasFocus(9301) | Control.HasFocus(9302) | Control.HasFocus(9303)] | Control.HasFocus(9309)] + Integer.IsGreater(Container(50).NumItems,0)] | [[![Control.HasFocus(9309) | Control.HasFocus(50) | Control.HasFocus(9301) | Control.HasFocus(9302) | Control.HasFocus(9303)] | Control.HasFocus(9309) | Control.HasFocus(50)] + Integer.IsGreater(Container(9301).NumItems,0)] | [[![Control.HasFocus(9309) | Control.HasFocus(50) | Control.HasFocus(9301) | Control.HasFocus(9302) | Control.HasFocus(9303)] | Control.HasFocus(9309) | Control.HasFocus(50) | Control.HasFocus(9301)] + Integer.IsGreater(Container(9302).NumItems,0)] | [!Control.HasFocus(9303) + Integer.IsGreater(Container(9303).NumItems,0)]</visible><animation effect="fade" time="250">VisibleChange</animation><!-- 0.58.6 infosteps --><control type="image"><left>0</left><top>1000</top><width>1920</width><height>80</height><texture colordiffuse="$VAR[VidInfo_C_Fade]">common/aeon_fade_up.png</texture></control><control type="grouplist"><left>0</left><top>1022</top><width>1920</width><height>40</height><orientation>horizontal</orientation><align>center</align><itemgap>10</itemgap><usecontrolcoords>true</usecontrolcoords><control type="label"><width>auto</width><height>40</height><aligny>center</aligny><font>st_cap_16</font><textcolor>bfffffff</textcolor><label>[UPPERCASE]$VAR[VidInfo_C_Next][/UPPERCASE]</label></control><control type="image"><top>6</top><width>28</width><height>28</height><aspectratio>keep</aspectratio><texture colordiffuse="bfffffff">aeon/icons/chevron_down.png</texture><animation effect="slide" start="0,0" end="0,5" time="900" tween="sine" easing="inout" loop="true" reversible="false" condition="!Skin.HasSetting(aeon.reducemotion)">Conditional</animation></control></control></control><control type="group"><visible>[Control.HasFocus(9309) | Control.HasFocus(50) | Control.HasFocus(9301) | Control.HasFocus(9302) | Control.HasFocus(9303)]</visible><animation effect="fade" time="250">VisibleChange</animation><control type="image"><left>0</left><top>0</top><width>1920</width><height>100</height><texture colordiffuse="$VAR[VidInfo_C_Fade]" flipy="true">common/aeon_fade_up.png</texture></control><control type="image"><left>940</left><top>14</top><width>40</width><height>40</height><aspectratio>keep</aspectratio><texture colordiffuse="bfffffff">aeon/icons/chevron_up.png</texture><animation effect="slide" start="0,0" end="0,-8" time="900" tween="sine" easing="inout" loop="true" reversible="false" condition="!Skin.HasSetting(aeon.reducemotion)">Conditional</animation></control><control type="label"><left>0</left><top>58</top><width>1920</width><height>30</height><align>center</align><aligny>center</aligny><font>st_cap_16</font><textcolor>bfffffff</textcolor><label>[UPPERCASE]$VAR[VidInfo_C_Prev][/UPPERCASE]</label></control></control><!-- 0.56.59 chevclassic -->
+		<include>Aeon_ClockBox</include><!-- 0.59.0 textfix -->
 		<include>VidInfo_FullPlot</include>
 	</include>
 	

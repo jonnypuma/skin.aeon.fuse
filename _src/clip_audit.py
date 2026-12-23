@@ -133,6 +133,22 @@ def audit(path, show_all):
     return out
 
 
+# a button's texture FILE takes no $VAR / $INFO (its colour does): the control then has no focus bar at all. It happened
+# in 0.23.0 (100 buttons) and again with the rating card (0.59.0), so it is checked here. Use a load-time include.
+BUTTON_VAR_OK = {
+    ('Includes_Settings.xml', '$VAR[Aeon_FuseBox12]'): 'settings level button: only its resting box, never drawn; its focus bar is an include',
+}
+
+
+def button_textures(files):
+    import io
+    import re
+    for path in files:
+        text = io.open(path, encoding='utf-8').read()
+        for m in re.finditer(r'<texture(?:no)?focus\b[^>]*>\s*(\$(?:VAR|INFO)\[[^<]*)<', text):
+            yield os.path.basename(path), text.count('\n', 0, m.start()) + 1, m.group(1)
+
+
 def main():
     a = [x for x in sys.argv[1:] if not x.startswith('--')]
     show_all = '--all' in sys.argv
@@ -148,6 +164,12 @@ def main():
     for k in sorted({(r[2], r[4]) for r in seen}):
         print('reviewed %s list %s: %s' % (k[0], k[1], REVIEWED[k]))
     from collections import Counter
+    for name, line, var in button_textures(files):
+        if (name, var) in BUTTON_VAR_OK:
+            print('reviewed %s line %d: %s' % (name, line, BUTTON_VAR_OK[(name, var)]))
+        else:
+            rows.append(('BUTTON', '$VAR'))
+            print('BUTTON $VAR %s line %d: %s is not read in a button texture' % (name, line, var))
     print('--', dict(Counter((r[0], r[1]) for r in rows)) or 'no open hits', '| reviewed', len(seen))
 
 

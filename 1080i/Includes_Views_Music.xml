@@ -129,6 +129,7 @@
 		<param name="focused">false</param>
 		<param name="ink">$VAR[AG_Ink]</param>
 		<param name="ink2">$VAR[AG_Ink2]</param>
+		<param name="sel">$VAR[AG_Ink]</param>
 		<definition>
 			<control type="image">
 				<left>4</left>
@@ -145,7 +146,7 @@
 				<height>76</height>
 				<align>right</align>
 				<font>lb_num_20</font>
-				<textcolor>$PARAM[ink2]</textcolor>
+				<textcolor>$PARAM[ink2]</textcolor><selectedcolor>$PARAM[sel]</selectedcolor>
 				<label>$INFO[ListItem.TrackNumber]</label>
 			</control>
 			<control type="label">
@@ -154,7 +155,7 @@
 				<width>640</width>
 				<height>76</height>
 				<font>lb_ui_24</font>
-				<textcolor>$PARAM[ink]</textcolor>
+				<textcolor>$PARAM[ink]</textcolor><selectedcolor>$PARAM[sel]</selectedcolor>
 				<label>$VAR[MusicView_Title]</label>
 			</control>
 			<control type="label">
@@ -163,7 +164,7 @@
 				<width>190</width>
 				<height>76</height>
 				<font>lb_small_20</font>
-				<textcolor>$PARAM[ink2]</textcolor>
+				<textcolor>$PARAM[ink2]</textcolor><selectedcolor>$PARAM[sel]</selectedcolor>
 				<label>$INFO[ListItem.Artist]</label>
 			</control>
 			<control type="label">
@@ -173,7 +174,7 @@
 				<height>76</height>
 				<align>right</align>
 				<font>lb_num_20</font>
-				<textcolor>$PARAM[ink2]</textcolor>
+				<textcolor>$PARAM[ink2]</textcolor><selectedcolor>$PARAM[sel]</selectedcolor>
 				<label>$INFO[ListItem.Duration]</label>
 			</control>
 		</definition>
@@ -208,7 +209,7 @@
 				<include>MusicView_SongRow</include>
 			</itemlayout>
 			<focusedlayout width="1076" height="76" condition="Container.Content(songs)">
-				<include content="MusicView_SongRow"><param name="focused" value="true"/><param name="ink" value="$VAR[MusicView_FocusInk]"/><param name="ink2" value="$VAR[MusicView_FocusInk2]"/></include>
+				<include content="MusicView_SongRow"><param name="focused" value="true"/><param name="ink" value="$VAR[MusicView_FocusInk]"/><param name="ink2" value="$VAR[MusicView_FocusInk2]"/><param name="sel" value="$VAR[MusicView_FocusInk]"/></include>
 			</focusedlayout>
 			<itemlayout width="1076" height="76" condition="!Container.Content(songs)">
 				<include>AG_LibListRow_L</include>

@@ -41,7 +41,7 @@
 				</control>
 				<control type="label">
 					<left>316</left><top>4</top><width>80</width><height>88</height><align>right</align><aligny>center</aligny>
-					<font>pl_small_20_semibold</font><textcolor>990f1115</textcolor>
+					<font>pl_small_20_semibold</font><textcolor>990f1115</textcolor><selectedcolor>990f1115</selectedcolor>
 					<label>$INFO[Window(Home).Property(Skippy.Segment.Remaining)]</label>
 				</control>
 			</control>
@@ -73,13 +73,13 @@
 			</control>
 			<control type="label">
 				<left>88</left><top>0</top><width>210</width><height>96</height><aligny>center</aligny>
-				<font>pl_ui_26</font><textcolor>aeon_onbar</textcolor>
+				<font>pl_ui_26</font><textcolor>aeon_onbar</textcolor><selectedcolor>aeon_onbar</selectedcolor>
 				<label>[B][UPPERCASE]$LOCALIZE[31964] $INFO[Window(Home).Property(Skippy.Segment.Type)][/UPPERCASE][/B]</label>
 				<visible>Skin.HasSetting(aeon.vglass) + !$EXP[Aeon_FGlass]</visible>
 			</control>
 			<control type="label">
 				<left>300</left><top>0</top><width>96</width><height>96</height><align>right</align><aligny>center</aligny>
-				<font>pl_small_20_bold</font><textcolor>aeon_onbar_99</textcolor>
+				<font>pl_small_20_bold</font><textcolor>aeon_onbar_99</textcolor><selectedcolor>aeon_onbar_99</selectedcolor>
 				<label>$INFO[Window(Home).Property(Skippy.Segment.Remaining)]</label>
 				<visible>Skin.HasSetting(aeon.vglass) + !$EXP[Aeon_FGlass]</visible>
 			</control>

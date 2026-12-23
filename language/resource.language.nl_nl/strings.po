@@ -7591,3 +7591,23 @@ msgstr "Veld"
 msgctxt "#32928"
 msgid "Operator"
 msgstr "Operator"
+
+msgctxt "#32929"
+msgid "Rate this film"
+msgstr "Beoordeel deze film"
+
+msgctxt "#32930"
+msgid "Rate this season"
+msgstr "Beoordeel dit seizoen"
+
+msgctxt "#32931"
+msgid "Not now"
+msgstr "Niet nu"
+
+msgctxt "#32932"
+msgid "Rating card at the end"
+msgstr "Beoordelingskaart aan het eind"
+
+msgctxt "#32933"
+msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
+msgstr "Na een film of de laatste aflevering van een seizoen vraagt een kleine kaart om je eigen beoordeling, 1 tot 10. De kaart verdwijnt vanzelf en vraagt niet naar titels die je al hebt beoordeeld."

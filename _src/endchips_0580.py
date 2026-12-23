@@ -22,6 +22,10 @@ List view. The views are found by their include (a 5xx list or panel inside), fo
 $VAR / $EXP; lists whose rows draw chips get the flip pair of item layouts; extras/endchips.json lists the views' ids
 for the helper (it reads the one on screen).
 
+0.59.0: a TV show, season or set has no file: its FileNameAndPath is empty, and String.Contains(anything,<empty>) is true in
+Kodi, so every show had an "8K" chip in Aeon's List view and "TRUEHD ATMOS . . DV . 4K" in its facts. Every test on
+aeon.tail now asks for a path first (!String.IsEmpty(<path>) + String.Contains(...)).
+
 Idempotent: the wrappers are taken off before they are put on again. Run it after every generator that rewrites the
 Fused List view or the chip variables (fg_lib*, chipw_0571, chipclip_0571, rowleft_0571 ...). EP_ variables are never
 rewritten (a self-referencing $VAR crashes Kodi 22 on window load)."""
@@ -62,15 +66,15 @@ def prop(field, op=None, test=None):
 P = r'Window\(Home\)\.Property\(aeon\.tail\.[a-z0-9_.]+\)'
 C = r'(?P<c>(?:Container\(\d+\)\.)?)'
 UNWRAP = [
-    (re.compile(r'\[String\.IsEmpty\(%sListItem\.(?P<f>%s)\) \+ !String\.Contains\(%s,(?P=c)ListItem\.FileNameAndPath\)\]' % (C, F_RE, P)),
+    (re.compile(r'\[String\.IsEmpty\(%sListItem\.(?P<f>%s)\) \+ (?P<n>\[String\.IsEmpty\((?P=c)ListItem\.FileNameAndPath\) \| )?!String\.Contains\(%s,(?P=c)ListItem\.FileNameAndPath\)(?(n)\])\]' % (C, F_RE, P)),
      lambda m: 'String.IsEmpty(%sListItem.%s)' % (m.group('c'), m.group('f'))),
-    (re.compile(r'\[!String\.IsEmpty\(%sListItem\.(?P<f>%s)\) \| String\.Contains\(%s,(?P=c)ListItem\.FileNameAndPath\)\]' % (C, F_RE, P)),
+    (re.compile(r'\[!String\.IsEmpty\(%sListItem\.(?P<f>%s)\) \| (?P<n>\[!String\.IsEmpty\((?P=c)ListItem\.FileNameAndPath\) \+ )?String\.Contains\(%s,(?P=c)ListItem\.FileNameAndPath\)(?(n)\])\]' % (C, F_RE, P)),
      lambda m: '!String.IsEmpty(%sListItem.%s)' % (m.group('c'), m.group('f'))),
     (re.compile(r'\[(?P<a>(?:String|Integer)\.\w+\(%sListItem\.(?:%s),[^)]*\)) \| \[String\.IsEmpty\((?P=c)ListItem\.(?:%s)\) \+ '
-                r'String\.Contains\(%s,(?P=c)ListItem\.FileNameAndPath\)\]\]' % (C, F_RE, F_RE, P)),
+                r'(?:!String\.IsEmpty\((?P=c)ListItem\.FileNameAndPath\) \+ )?String\.Contains\(%s,(?P=c)ListItem\.FileNameAndPath\)\]\]' % (C, F_RE, F_RE, P)),
      lambda m: m.group('a')),
     (re.compile(r'\[!(?P<a>(?:String|Integer)\.\w+\(%sListItem\.(?:%s),[^)]*\)) \+ \[!String\.IsEmpty\((?P=c)ListItem\.(?:%s)\) \| '
-                r'!String\.Contains\(%s,(?P=c)ListItem\.FileNameAndPath\)\]\]' % (C, F_RE, F_RE, P)),
+                r'(?:String\.IsEmpty\((?P=c)ListItem\.FileNameAndPath\) \| )?!String\.Contains\(%s,(?P=c)ListItem\.FileNameAndPath\)\]\]' % (C, F_RE, F_RE, P)),
      lambda m: '!' + m.group('a')),
 ]
 ATOM = re.compile(r'(!?)((?:String|Integer)\.\w+)\(((?:Container\(\d+\)\.)?)ListItem\.(%s)(?:,([^)]*))?\)' % F_RE)
@@ -100,8 +104,8 @@ def wrap(text, tests, skipped):
         atom = '%s(%sListItem.%s%s)' % (fn, c, field, (',' + arg) if arg is not None else '')
         if fn == 'String.IsEmpty':
             if neg:
-                return '[!%s | String.Contains(%s,%s)]' % (atom, prop(field), path)
-            return '[%s + !String.Contains(%s,%s)]' % (atom, prop(field), path)
+                return '[!%s | [!String.IsEmpty(%s) + String.Contains(%s,%s)]]' % (atom, path, prop(field), path)
+            return '[%s + [String.IsEmpty(%s) | !String.Contains(%s,%s)]]' % (atom, path, prop(field), path)
         op = OPS.get(fn)
         if op is None or arg is None:
             skipped.add(m.group(0))
@@ -109,8 +113,8 @@ def wrap(text, tests, skipped):
         tests.add((field, op, arg.strip()))
         key = prop(field, op, arg.strip())
         if neg:
-            return '[!%s + [!String.IsEmpty(%sListItem.%s) | !String.Contains(%s,%s)]]' % (atom, c, field, key, path)
-        return '[%s | [String.IsEmpty(%sListItem.%s) + String.Contains(%s,%s)]]' % (atom, c, field, key, path)
+            return '[!%s + [!String.IsEmpty(%sListItem.%s) | String.IsEmpty(%s) | !String.Contains(%s,%s)]]' % (atom, c, field, path, key, path)
+        return '[%s | [String.IsEmpty(%sListItem.%s) + !String.IsEmpty(%s) + String.Contains(%s,%s)]]' % (atom, c, field, path, key, path)
     text = ATOM.sub(one, text)
     return ASPECT_INFO.sub(lambda m: aspect_var(m.group(1)), text)
 
@@ -319,7 +323,7 @@ def main():
         ep.append('<variable name="EP_VideoAspect%s"><!-- endchips_0580: never rewritten -->' % ('_' + cid if cid else ''))
         ep.append('\t\t<value condition="!String.IsEmpty(%sListItem.VideoAspect)">$INFO[%sListItem.VideoAspect]</value>' % (c, c))
         for v in ASPECTS:
-            ep.append('\t\t<value condition="String.Contains(%s,%s%s)">%s</value>' % (prop('VideoAspect', 'eq', v), c, PATH, v))
+            ep.append('\t\t<value condition="!String.IsEmpty(%s%s) + String.Contains(%s,%s%s)">%s</value>' % (c, PATH, prop('VideoAspect', 'eq', v), c, PATH, v))
         ep.append('\t</variable>')
     fused = changed.get('Includes_Fused.xml', files['Includes_Fused.xml'])
     nl = '\r\n' if '\r\n' in fused else '\n'

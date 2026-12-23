@@ -7591,3 +7591,23 @@ msgstr "Alan"
 msgctxt "#32928"
 msgid "Operator"
 msgstr "İşleç"
+
+msgctxt "#32929"
+msgid "Rate this film"
+msgstr "Bu filmi puanla"
+
+msgctxt "#32930"
+msgid "Rate this season"
+msgstr "Bu sezonu puanla"
+
+msgctxt "#32931"
+msgid "Not now"
+msgstr "Şimdi değil"
+
+msgctxt "#32932"
+msgid "Rating card at the end"
+msgstr "Sonda puanlama kartı"
+
+msgctxt "#32933"
+msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
+msgstr "Bir filmden veya sezonun son bölümünden sonra küçük bir kart kendi puanınızı sorar, 1 ile 10 arası. Kendiliğinden kaybolur ve zaten puanladığınız yapımları sormaz."

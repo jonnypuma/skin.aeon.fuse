@@ -708,7 +708,7 @@
 					<animation effect="slide" start="0,0" end="-4,0" time="0" condition="$EXP[FGS]">Conditional</animation>
 					<height>$PARAM[h]</height>
 					<include content="Param_F" condition="$EXP[FGS]"><param name="f" value="uc_st_ui_22_bold"/></include><include content="Param_F" condition="![$EXP[FGS]]"><param name="f" value="st_ui_24_bold"/></include>
-					<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor>
+					<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[FGS_Aeon_OnBarInk]</selectedcolor>
 					<label>$PARAM[label]</label><wrapmultiline>true</wrapmultiline>
 					<visible>Control.HasFocus($PARAM[id])</visible>
 				</control>
@@ -792,7 +792,7 @@
 				<animation effect="slide" start="0,0" end="-101,0" time="0" condition="$EXP[Aeon_FGlass]">Conditional</animation>
 				<height>$PARAM[labelH]</height>
 				<include content="Param_F" condition="$EXP[FGS]"><param name="f" value="uc_st_ui_24_bold"/></include><include content="Param_F" condition="![$EXP[FGS]]"><param name="f" value="st_ui_24_bold"/></include>
-				<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor>
+				<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[FGS_Aeon_OnBarInk]</selectedcolor>
 				<label>$PARAM[label]</label><scroll>true</scroll>
 				<include>FG_LandVisible</include><include>FGS_LandGlow</include>
 				<visible>[$PARAM[enable]] + Control.HasFocus($PARAM[id])</visible>
@@ -827,7 +827,7 @@
 				<animation effect="slide" start="0,0" end="-101,0" time="0" condition="$EXP[Aeon_FGlass]">Conditional</animation>
 				<height>$PARAM[labelH]</height>
 				<include content="Param_F" condition="$EXP[FGS]"><param name="f" value="uc_st_ui_24_semibold"/></include><include content="Param_F" condition="![$EXP[FGS]]"><param name="f" value="st_ui_24_semibold"/></include>
-				<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><!-- 0.56.53 the focus ink of the style, dimmed (dark ink vanished on the dark FGS bar) -->
+				<textcolor>$VAR[FGS_Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[FGS_Aeon_OnBarInk]</selectedcolor><!-- 0.56.53 the focus ink of the style, dimmed (dark ink vanished on the dark FGS bar) -->
 				<animation effect="fade" start="100" end="45" time="0" condition="true">Conditional</animation>
 				<label>$PARAM[label]</label><scroll>true</scroll>
 				<visible>![$PARAM[enable]] + Control.HasFocus($PARAM[id])</visible>
@@ -893,7 +893,7 @@
 					<height>52</height>
 					<align>center</align>
 					<font>st_ui_22_bold</font>
-					<textcolor>$VAR[Aeon_OnBarInk]</textcolor>
+					<textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor>
 					<label>$PARAM[label]</label>
 					<visible>[$PARAM[selected]] + Control.HasFocus($PARAM[row])</visible>
 				</control>
@@ -977,6 +977,7 @@
 	</variable>
 
 	<variable name="Dlg_SkinHelp">
+		<value condition="Control.HasFocus(9895)">$ADDON[skin.aeon.fuse 32933]</value>
 		<value condition="Control.HasFocus(9893)">$ADDON[skin.aeon.fuse 32924]</value>
 		<value condition="Control.HasFocus(9874)">$ADDON[skin.aeon.fuse 32873]</value>
 		<value condition="Control.HasFocus(9868)">$ADDON[skin.aeon.fuse 32892]</value>
@@ -1230,6 +1231,7 @@
 	<expression name="Chg_9533">Skin.HasSetting(aeon.osd.noweather)</expression>
 	<expression name="Chg_9538">Skin.HasSetting(aeon.osd.noflags)</expression>
 	<expression name="Chg_9539">!String.IsEmpty(Skin.String(aeon.cinema))</expression>
+	<expression name="Chg_9895">Skin.HasSetting(aeon.ratecard.off)</expression>
 	<expression name="Chg_9727">Skin.HasSetting(aeon.skippy.button)</expression>
 	<expression name="Chg_9728">Skin.HasSetting(aeon.skippy.noline)</expression>
 	<expression name="Chg_9738">!String.IsEmpty(Skin.String(aeon.skippy.aeonstyle))</expression>
@@ -1267,7 +1269,7 @@
 	<variable name="Chg_Value_details"><value condition="$EXP[Chg_page_details]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
 	<expression name="Chg_page_widgets">$EXP[Chg_9753] | $EXP[Chg_9754] | $EXP[Chg_9757] | $EXP[Chg_9756] | $EXP[Chg_9758] | $EXP[Chg_9750] | $EXP[Chg_9751] | $EXP[Chg_9752] | $EXP[Chg_9779]</expression>
 	<variable name="Chg_Value_widgets"><value condition="$EXP[Chg_page_widgets]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
-	<expression name="Chg_page_playback">$EXP[Chg_9530] | $EXP[Chg_9720] | $EXP[Chg_9721] | $EXP[Chg_9722] | $EXP[Chg_9537] | $EXP[Chg_9724] | $EXP[Chg_9725] | $EXP[Chg_9531] | $EXP[Chg_9532] | $EXP[Chg_9533] | $EXP[Chg_9538] | $EXP[Chg_9539] | [$EXP[Chg_9727] + [System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9728] + [System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9738] + [!Skin.HasSetting(aeon.vglass) + System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9739] + [Skin.HasSetting(aeon.vglass) + System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9729] + [System.AddonIsEnabled(service.skippy)]]</expression>
+	<expression name="Chg_page_playback">$EXP[Chg_9530] | $EXP[Chg_9720] | $EXP[Chg_9721] | $EXP[Chg_9722] | $EXP[Chg_9537] | $EXP[Chg_9724] | $EXP[Chg_9725] | $EXP[Chg_9531] | $EXP[Chg_9532] | $EXP[Chg_9533] | $EXP[Chg_9538] | $EXP[Chg_9539] | $EXP[Chg_9895] | [$EXP[Chg_9727] + [System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9728] + [System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9738] + [!Skin.HasSetting(aeon.vglass) + System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9739] + [Skin.HasSetting(aeon.vglass) + System.AddonIsEnabled(service.skippy)]] | [$EXP[Chg_9729] + [System.AddonIsEnabled(service.skippy)]]</expression>
 	<variable name="Chg_Value_playback"><value condition="$EXP[Chg_page_playback]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>
 	<expression name="Chg_page_music">$EXP[Chg_9534] | $EXP[Chg_9535] | $EXP[Chg_9536] | $EXP[Chg_9550] | $EXP[Chg_9579] | $EXP[Chg_9763] | $EXP[Chg_9732]</expression>
 	<variable name="Chg_Value_music"><value condition="$EXP[Chg_page_music]">$ADDON[skin.aeon.fuse 32872]</value><value>$ADDON[skin.aeon.fuse 32871]</value></variable>

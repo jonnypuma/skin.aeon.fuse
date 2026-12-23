@@ -113,7 +113,7 @@ def body():
         '\t\t\t\t' + steps_row(),
         '\t\t\t</control>',
         '\t\t\t<control type="label"><left>0</left><top>1000</top><width>1920</width><height>34</height><align>center</align><aligny>center</aligny>'
-        '<font>hm_ui_20</font><textcolor>66ffffff</textcolor><label>%s</label></control>' % (A % 32624),
+        '<font>hm_small_20</font><textcolor>66ffffff</textcolor><label>%s</label></control>' % (A % 32624),
         '\t\t</control>'])
 
 

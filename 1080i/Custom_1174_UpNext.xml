@@ -6,7 +6,8 @@
 	<defaultcontrol always="true">11</defaultcontrol>
 	<onload>SetFocus(11)</onload>
 	<controls>
-		<include condition="$EXP[Aeon_FGlass]">UN_CardFG</include>
+		<include condition="$EXP[Aeon_FGlass] + !$EXP[FGS]">UN_CardFG</include>
+		<include condition="$EXP[Aeon_FGlass] + $EXP[FGS]">UN_CardFGS</include>
 		<include condition="$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]">UN_CardAG</include>
 		<include condition="!$EXP[Aeon_VGlass]">UN_CardAeon</include>
 	</controls>

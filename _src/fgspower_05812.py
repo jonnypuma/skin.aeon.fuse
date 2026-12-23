@@ -8,12 +8,16 @@ the power icon in the icon column, rows of 70 at 810-1560 under the faint rules,
 (fg/fgs_bar_fr.png tinted FGS_FocusTint, white ink, text 36 px in like FGS_DlgRow), the key hint bottom left.
 Every other look keeps the card (Power_Classic). The items live once, in Power_Items, used by both lists (id 9000).
 
+0.59.0 (the user, 2026-12-22): the press effect on OK. The rows are a list, not buttons, so every item first sets
+aeon.press to "power" and Fusion's focused row plays the animation; the card of the other looks has none.
+
 Run from anywhere. Repeatable: the blocks between the fgspower markers are rewritten."""
 import io
 import os
 import re
 
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '1080i')
+PRESS = '<onclick>SetProperty(aeon.press,power,home)</onclick>'
 M0, M1 = '<!-- fgspower -->', '<!-- /fgspower -->'
 
 
@@ -55,9 +59,13 @@ FGS_POWER = '''	<include name="FGS_Power">
 				</itemlayout>
 				<focusedlayout width="750" height="70">
 					<control type="image"><left>0</left><top>0</top><width>750</width><height>70</height><texture border="2,0,0,2">fg/fgs_rowdiv.png</texture><visible>!Control.HasFocus(9000)</visible></control>
-					<control type="image"><left>0</left><top>0</top><width>750</width><height>70</height><texture border="20" colordiffuse="$VAR[FGS_FocusTint]">fg/fgs_bar_fr.png</texture><visible>Control.HasFocus(9000)</visible><include>FGS_RowAnim</include></control>
-					<control type="label"><left>36</left><top>0</top><width>440</width><height>70</height><aligny>center</aligny><font>uc_st_ui_24_semibold</font><textcolor>ffffffff</textcolor><selectedcolor>ffffffff</selectedcolor><label>$INFO[ListItem.Label]</label></control>
-					<control type="label"><left>390</left><top>0</top><width>324</width><height>70</height><align>right</align><aligny>center</aligny><font>st_small_20</font><textcolor>ccffffff</textcolor><selectedcolor>ccffffff</selectedcolor><label>$INFO[ListItem.Label2]</label></control>
+					<control type="group"><left>0</left><top>0</top><width>750</width><height>70</height>
+						<!-- press effect on OK (press_0582.py does buttons only): the item's first onclick sets aeon.press -->
+						<animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),power) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation>
+						<control type="image"><left>0</left><top>0</top><width>750</width><height>70</height><texture border="20" colordiffuse="$VAR[FGS_FocusTint]">fg/fgs_bar_fr.png</texture><visible>Control.HasFocus(9000)</visible><include>FGS_RowAnim</include></control>
+						<control type="label"><left>36</left><top>0</top><width>440</width><height>70</height><aligny>center</aligny><font>uc_st_ui_24_semibold</font><textcolor>ffffffff</textcolor><selectedcolor>ffffffff</selectedcolor><label>$INFO[ListItem.Label]</label></control>
+						<control type="label"><left>390</left><top>0</top><width>324</width><height>70</height><align>right</align><aligny>center</aligny><font>st_small_20</font><textcolor>ccffffff</textcolor><selectedcolor>ccffffff</selectedcolor><label>$INFO[ListItem.Label2]</label></control>
+					</control>
 				</focusedlayout>
 				<include>Power_Items</include>
 			</control>
@@ -86,6 +94,13 @@ def main():
              '\t\t<include condition="$EXP[FGS]">FGS_Power</include>' + M0 + '\n' + w[j:])
         w = w.replace('numbered Index list.', 'numbered Index list (Power_Classic); the Fused Glass style\n\tdraws FGS_Power (_src/fgspower_05812.py).')
         wr('DialogButtonMenu.xml', w)
+    d = rd('Includes_Dialogs.xml')
+    i = d.index('\t<include name="Power_Items">')
+    j = d.index('\t</include>', i)
+    items = d[i:j]
+    if PRESS not in items:
+        items = re.sub(r'(<item>(?:(?!<onclick>).)*?)(<onclick>)', lambda m: m.group(1) + PRESS + '\n\t\t\t\t' + m.group(2), items, flags=re.S)
+        wr('Includes_Dialogs.xml', d[:i] + items + d[j:])
     f = rd('Includes_Fused.xml')
     f = put(f, FGS_POWER, '\t<include name="FGS_DlgBack">')
     wr('Includes_Fused.xml', f)

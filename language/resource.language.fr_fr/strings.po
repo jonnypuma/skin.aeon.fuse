@@ -7591,3 +7591,23 @@ msgstr "Champ"
 msgctxt "#32928"
 msgid "Operator"
 msgstr "Opérateur"
+
+msgctxt "#32929"
+msgid "Rate this film"
+msgstr "Noter ce film"
+
+msgctxt "#32930"
+msgid "Rate this season"
+msgstr "Noter cette saison"
+
+msgctxt "#32931"
+msgid "Not now"
+msgstr "Pas maintenant"
+
+msgctxt "#32932"
+msgid "Rating card at the end"
+msgstr "Carte de notation à la fin"
+
+msgctxt "#32933"
+msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
+msgstr "Après un film ou le dernier épisode d'une saison, une petite carte demande votre propre note, de 1 à 10. Elle disparaît toute seule et ne demande rien pour les titres déjà notés."

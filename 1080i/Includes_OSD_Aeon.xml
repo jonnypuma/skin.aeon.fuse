@@ -345,7 +345,7 @@
 					<height>40</height>
 					<align>center</align>
 					<font>pl_num_20</font>
-					<textcolor>$VAR[AG_OnAccent]</textcolor>
+					<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 					<label>$VAR[OSD_SeekTimeLabel]</label>
 				</control>
 			</control>
@@ -793,7 +793,7 @@
 						<width>210</width>
 						<height>64</height>
 						<font>pl_ui_22_bold</font>
-						<textcolor>$VAR[AG_OnAccent]</textcolor>
+						<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 						<label>$VAR[AGOSD_SleepLabel]</label>
 						<visible>Control.HasFocus(70060)</visible>
 					</control>

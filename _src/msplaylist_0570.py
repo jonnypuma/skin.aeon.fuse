@@ -39,7 +39,9 @@ def song_row(w, numbered):
             x = 96
         o += art(x, 12, 48, 48, '$INFO[ListItem.Icon]', cond, aspect='keep')
         x += 64
-        o += lab(x, 0, w - x - 170, R, '$INFO[ListItem.Label]', 'ui_24_semibold' if on else 'ui_24', ink(on, W1), cond=cond, scroll=bool(on))
+        # 0.59.0: the song's title (and artist, where there is room), not Kodi's file-style label "02. Artist - Title"
+        name = '$VAR[MS_SongTitle]' + (('$VAR[MS_SongArtist]' if on else '[COLOR 8cffffff]$VAR[MS_SongArtist][/COLOR]') if numbered and w >= 800 else '')
+        o += lab(x, 0, w - x - 170, R, name, 'ui_24_semibold' if on else 'ui_24', ink(on, W1), cond=cond, scroll=bool(on))
         o += lab(w - 32 - 130, 0, 130, R, '$INFO[ListItem.Label2]', 'ui_22', ink(on, W2), align='right', cond=cond)
         return o
     return row
@@ -57,7 +59,12 @@ def a_list(cid, x, y, w, rows, nav, numbered, view=False, sb=None):
 
 
 # --------------------------------------------------------------------------------------------- playlist editor
-HEAD = [M.variable('MS_MPEFocus', [('Control.HasFocus(50)', '$INFO[Container(50).ListItem.Label]'),
+SONG = '!Window.IsActive(videoplaylist) + !%sListItem.IsFolder + !String.IsEmpty(%sListItem.Title)'
+HEAD = [M.variable('MS_SongTitle', [(SONG % ('', ''), '$INFO[ListItem.Title]'), (None, '$INFO[ListItem.Label]')]),
+        M.variable('MS_SongArtist', [(SONG % ('', ''), '$INFO[ListItem.Artist,  \u00b7  ,]')]),
+        M.variable('MS_MPEFocus', [('Control.HasFocus(50) + ' + SONG % (('Container(50).',) * 2), '$INFO[Container(50).ListItem.Title]'),
+                                   ('Control.HasFocus(50)', '$INFO[Container(50).ListItem.Label]'),
+                                   ('Integer.IsGreater(Container(100).NumItems,0) + ' + SONG % (('Container(100).',) * 2), '$INFO[Container(100).ListItem.Title]'),
                                    ('Integer.IsGreater(Container(100).NumItems,0)', '$INFO[Container(100).ListItem.Label]'),
                                    (None, '$LOCALIZE[31249]')]),
         M.variable('MS_MPEKick', [('Control.HasFocus(50)', '$LOCALIZE[31204]$INFO[Container(50).ListItem.Label2,  ·  ,]'),

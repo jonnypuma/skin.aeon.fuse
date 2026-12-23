@@ -7591,3 +7591,23 @@ msgstr "Πεδίο"
 msgctxt "#32928"
 msgid "Operator"
 msgstr "Τελεστής"
+
+msgctxt "#32929"
+msgid "Rate this film"
+msgstr "Βαθμολογήστε αυτή την ταινία"
+
+msgctxt "#32930"
+msgid "Rate this season"
+msgstr "Βαθμολογήστε αυτή τη σεζόν"
+
+msgctxt "#32931"
+msgid "Not now"
+msgstr "Όχι τώρα"
+
+msgctxt "#32932"
+msgid "Rating card at the end"
+msgstr "Κάρτα βαθμολογίας στο τέλος"
+
+msgctxt "#32933"
+msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
+msgstr "Μετά από μια ταινία ή το τελευταίο επεισόδιο μιας σεζόν, μια μικρή κάρτα ζητά τη δική σας βαθμολογία, 1 έως 10. Φεύγει μόνη της και δεν ρωτά για τίτλους που έχετε ήδη βαθμολογήσει."

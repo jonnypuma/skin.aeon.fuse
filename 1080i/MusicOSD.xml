@@ -202,9 +202,9 @@
 					<control type="label"><left>48</left><top>0</top><width>240</width><height>44</height><aligny>center</aligny><font>pl_small_20</font><textcolor>ffffffff</textcolor><scroll>false</scroll><label>$INFO[ListItem.Title]</label></control>
 				</itemlayout>
 				<focusedlayout width="300" height="46"><control type="image"><left>0</left><top>0</top><width>300</width><height>44</height><texture border="20" colordiffuse="$VAR[Aeon_MenuFocusColR]">$VAR[Aeon_MenuFocusTex]</texture><visible>Control.HasFocus(701)</visible></control>
-					<control type="label"><left>12</left><top>0</top><width>36</width><height>44</height><aligny>center</aligny><font>pl_small_20</font><textcolor>$VAR[Aeon_OnBarInk3]</textcolor><label>$INFO[ListItem.TrackNumber]</label><visible>!ListItem.IsPlaying</visible></control>
+					<control type="label"><left>12</left><top>0</top><width>36</width><height>44</height><aligny>center</aligny><font>pl_small_20</font><textcolor>$VAR[Aeon_OnBarInk3]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk3]</selectedcolor><label>$INFO[ListItem.TrackNumber]</label><visible>!ListItem.IsPlaying</visible></control>
 					<control type="image"><left>14</left><top>12</top><width>20</width><height>20</height><texture colordiffuse="$VAR[Aeon_OnBarInk]">common/aeon_eq_anim.gif</texture><visible>ListItem.IsPlaying</visible></control>
-					<control type="label"><left>48</left><top>0</top><width>240</width><height>44</height><aligny>center</aligny><font>pl_small_20</font><textcolor>$VAR[Aeon_OnBarInk]</textcolor><scroll>true</scroll><label>$INFO[ListItem.Title]</label></control>
+					<control type="label"><left>48</left><top>0</top><width>240</width><height>44</height><aligny>center</aligny><font>pl_small_20</font><textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor><scroll>true</scroll><label>$INFO[ListItem.Title]</label></control>
 				</focusedlayout>
 				<content target="music" sortby="track" sortorder="ascending">$VAR[Aeon_OsdAlbumPath]</content>
 				<onclick>RunScript(script.aeon.helper,osdplay,$INFO[ListItem.DBID])</onclick>

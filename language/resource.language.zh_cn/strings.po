@@ -7591,3 +7591,23 @@ msgstr "字段"
 msgctxt "#32928"
 msgid "Operator"
 msgstr "运算符"
+
+msgctxt "#32929"
+msgid "Rate this film"
+msgstr "为这部电影评分"
+
+msgctxt "#32930"
+msgid "Rate this season"
+msgstr "为这一季评分"
+
+msgctxt "#32931"
+msgid "Not now"
+msgstr "以后再说"
+
+msgctxt "#32932"
+msgid "Rating card at the end"
+msgstr "结束时的评分卡片"
+
+msgctxt "#32933"
+msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
+msgstr "电影或一季的最后一集结束后，会出现一张小卡片，请您打出自己的评分（1 到 10）。卡片会自动消失，已评分的影片不会再询问。"

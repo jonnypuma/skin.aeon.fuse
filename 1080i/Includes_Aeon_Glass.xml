@@ -5,6 +5,7 @@
 	<variable name="AG_FocusFill"><value condition="$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]">4affffff</value><value>$VAR[AG_Accent]</value></variable>
 	<variable name="AG_FocusFill_L"><value condition="$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]">4affffff</value><value>$VAR[AG_Accent_L]</value></variable>
 	<variable name="AG_FocusInk"><value condition="$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]">ffffffff</value><value>$VAR[AG_OnAccent]</value></variable>
+	<!-- 0.59.0 inkfix: rows whose bar follows Focus highlight --><variable name="AG_RowFocusInk"><value condition="$EXP[Aeon_FGlass] + $EXP[FG_FocusLight]">ffffffff</value><value>$VAR[AG_FocusInk]</value></variable>
 	<variable name="AG_FocusInk_L"><value condition="$EXP[Aeon_VGlass] + !$EXP[Aeon_FGlass]">ffffffff</value><value>$VAR[AG_OnAccent_L]</value></variable>
 	<!-- highlight colour of the chosen palette (colors/*.xml) -->
 	<variable name="Aeon_Accent">

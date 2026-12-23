@@ -7591,3 +7591,23 @@ msgstr "Kenttä"
 msgctxt "#32928"
 msgid "Operator"
 msgstr "Operaattori"
+
+msgctxt "#32929"
+msgid "Rate this film"
+msgstr "Arvioi tämä elokuva"
+
+msgctxt "#32930"
+msgid "Rate this season"
+msgstr "Arvioi tämä kausi"
+
+msgctxt "#32931"
+msgid "Not now"
+msgstr "Ei nyt"
+
+msgctxt "#32932"
+msgid "Rating card at the end"
+msgstr "Arviokortti lopussa"
+
+msgctxt "#32933"
+msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
+msgstr "Elokuvan tai kauden viimeisen jakson jälkeen pieni kortti kysyy omaa arviotasi, 1–10. Se katoaa itsestään, eikä jo arvioimistasi nimikkeistä kysytä."

@@ -86,8 +86,13 @@
 
 
 	<!-- Title for any item; the ".." parent item (filelists.showparentdiritems = on) reads "Back" -->
+	<variable name="Music_GenreYear"><!-- 0.59.0 textfix_0590.py: under the cover -->
+		<value condition="!String.IsEmpty(ListItem.Genre)">$INFO[ListItem.Genre]$INFO[ListItem.Year,  ·  ,]</value>
+		<value>$INFO[ListItem.Year]</value>
+	</variable>
 	<variable name="Music_ItemLabel">
 		<value condition="ListItem.IsParentFolder">$LOCALIZE[31245]</value>
+		<value condition="[Window.IsActive(musicplaylist) | Window.IsActive(musicplaylisteditor)] + !ListItem.IsFolder + !String.IsEmpty(ListItem.Title)">$INFO[ListItem.Title]</value><!-- textfix_0590 -->
 		<value>$INFO[ListItem.Label]</value>
 	</variable>
 
@@ -301,19 +306,21 @@
 						<param name="mask_round" value="masks/square_round8.png"/>
 					</include>
 				</control>
+				<control type="group">
+				<left>page_margin</left>
 				<control type="label">
-					<left>184</left>
+					<left>84</left>
 					<top>20</top>
-					<width>420</width>
+					<width>700</width>
 					<height>20</height>
 					<font>lb_cap_20</font>
 					<textcolor>$VAR[AG_Accent]</textcolor>
 					<label>$VAR[Music_NPKicker]</label>
 				</control>
 				<control type="grouplist">
-					<left>184</left>
+					<left>84</left>
 					<top>42</top>
-					<width>420</width>
+					<width>700</width>
 					<height>32</height>
 					<orientation>horizontal</orientation>
 					<itemgap>0</itemgap>
@@ -333,10 +340,11 @@
 						<label>$INFO[MusicPlayer.Artist,  ·  ,]</label>
 					</control>
 				</control>
+				</control>
 				<control type="progress">
-					<left>632</left>
+					<left>932</left>
 					<top>47</top>
-					<width>1014</width>
+					<width>714</width>
 					<height>2</height>
 					<texturebg colordiffuse="$VAR[AG_Line2]">common/white.png</texturebg>
 					<midtexture subpixel="true" colordiffuse="$VAR[AG_Ink]">common/white.png</midtexture>
@@ -448,7 +456,7 @@
 					<right>200</right>
 					<height>66</height>
 					<font>lb_ui_24_bold</font>
-					<textcolor>$VAR[AG_FocusInk]</textcolor>
+					<textcolor>$VAR[AG_FocusInk]</textcolor><selectedcolor>$VAR[AG_FocusInk]</selectedcolor>
 					<scroll>true</scroll>
 					<label>$VAR[Music_ItemLabel]</label>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
@@ -471,7 +479,7 @@
 					<height>66</height>
 					<align>right</align>
 					<font>lb_num_20</font>
-					<textcolor>$VAR[AG_FocusInk]</textcolor>
+					<textcolor>$VAR[AG_FocusInk]</textcolor><selectedcolor>$VAR[AG_FocusInk]</selectedcolor>
 					<label>$INFO[ListItem.Label2]</label>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
@@ -512,13 +520,31 @@
 					<texture border="20" colordiffuse="$VAR[AG_FocusFill]">$VAR[Aeon_TexCard16]</texture>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
-				<include content="Music_SongRow">
-					<param name="width" value="$PARAM[width]"/>
-					<param name="number" value="$PARAM[number]"/>
-					<param name="title_font" value="lb_ui_24_bold"/>
-					<param name="title_color" value="$VAR[AG_Ink]"/>
-					<param name="scroll" value="true"/>
-				</include>
+				<!-- 0.59.0 inkfix: on-bar ink with the focus -->
+				<control type="group">
+					<visible>!Control.HasFocus($PARAM[list_id])</visible>
+					<include content="Music_SongRow">
+						<param name="width" value="$PARAM[width]"/>
+						<param name="number" value="$PARAM[number]"/>
+						<param name="title_font" value="lb_ui_24_bold"/>
+						<param name="title_color" value="$VAR[AG_Ink]"/>
+						<param name="scroll" value="true"/>
+					</include>
+				</control>
+				<control type="group">
+					<visible>Control.HasFocus($PARAM[list_id])</visible>
+					<include content="Music_SongRow">
+						<param name="width" value="$PARAM[width]"/>
+						<param name="number" value="$PARAM[number]"/>
+						<param name="title_font" value="lb_ui_24_bold"/>
+						<param name="title_color" value="$VAR[Aeon_OnBarInk]"/>
+						<param name="scroll" value="true"/>
+						<param name="ink3" value="$VAR[Aeon_OnBarInk3]"/>
+						<param name="mark" value="$VAR[Aeon_OnBarInk]"/>
+						<param name="sel" value="$VAR[Aeon_OnBarInk]"/>
+						<param name="sel3" value="$VAR[Aeon_OnBarInk3]"/>
+					</include>
+				</control>
 			</focusedlayout>
 		</definition>
 	</include>
@@ -528,6 +554,10 @@
 		<param name="title_font">lb_ui_24_semibold</param>
 		<param name="title_color">$VAR[AG_Ink2]</param>
 		<param name="scroll">false</param>
+		<param name="ink3">$VAR[AG_Ink3]</param>
+		<param name="mark">$VAR[AG_Accent]</param>
+		<param name="sel">$VAR[AG_Ink]</param>
+		<param name="sel3">$VAR[AG_Ink]</param>
 		<definition>
 			<control type="label">
 				<left>list_text_x</left>
@@ -535,7 +565,7 @@
 				<width>52</width>
 				<height>66</height>
 				<font>lb_num_20</font>
-				<textcolor>$VAR[AG_Ink3]</textcolor>
+				<textcolor>$PARAM[ink3]</textcolor><selectedcolor>$PARAM[sel3]</selectedcolor>
 				<label>[UPPERCASE]$PARAM[number][/UPPERCASE]</label>
 				<visible>!ListItem.IsPlaying</visible>
 			</control>
@@ -545,7 +575,7 @@
 				<width>52</width>
 				<height>66</height>
 				<font>lb_num_20</font>
-				<textcolor>$VAR[AG_Accent]</textcolor>
+				<textcolor>$PARAM[mark]</textcolor><selectedcolor>$PARAM[sel]</selectedcolor>
 				<label>→</label>
 				<visible>ListItem.IsPlaying</visible>
 			</control>
@@ -555,7 +585,7 @@
 				<width>480</width>
 				<height>66</height>
 				<font>$PARAM[title_font]</font>
-				<textcolor>$PARAM[title_color]</textcolor>
+				<textcolor>$PARAM[title_color]</textcolor><selectedcolor>$PARAM[sel]</selectedcolor>
 				<scroll>$PARAM[scroll]</scroll>
 				<label>$VAR[Music_ItemLabel]</label>
 				<visible>String.IsEmpty(ListItem.Title)</visible>
@@ -566,7 +596,7 @@
 				<width>480</width>
 				<height>66</height>
 				<font>$PARAM[title_font]</font>
-				<textcolor>$PARAM[title_color]</textcolor>
+				<textcolor>$PARAM[title_color]</textcolor><selectedcolor>$PARAM[sel]</selectedcolor>
 				<scroll>$PARAM[scroll]</scroll>
 				<label>$INFO[ListItem.Title]</label>
 				<visible>!String.IsEmpty(ListItem.Title)</visible>
@@ -577,7 +607,7 @@
 				<right>150</right>
 				<height>66</height>
 				<font>lb_ui_22_reg</font>
-				<textcolor>$VAR[AG_Ink3]</textcolor>
+				<textcolor>$PARAM[ink3]</textcolor><selectedcolor>$PARAM[sel3]</selectedcolor>
 				<label>$INFO[ListItem.Artist]$INFO[ListItem.TVShowTitle]</label>
 			</control>
 			<control type="label">
@@ -587,7 +617,7 @@
 				<height>66</height>
 				<align>right</align>
 				<font>lb_num_20</font>
-				<textcolor>$VAR[AG_Ink3]</textcolor>
+				<textcolor>$PARAM[ink3]</textcolor><selectedcolor>$PARAM[sel3]</selectedcolor>
 				<label>$INFO[ListItem.Duration]</label>
 			</control>
 			<control type="image">
@@ -633,7 +663,7 @@
 					<height>28</height>
 					<font>lb_cap_20</font>
 					<textcolor>$VAR[AG_Ink3]</textcolor>
-					<label>$INFO[ListItem.Artist]$INFO[ListItem.Album,  ·  ,]$INFO[ListItem.Year,  ·  ,]</label>
+					<label>$INFO[ListItem.Artist]$INFO[ListItem.Album,  ·  ,]</label>
 				</control>
 				<control type="label">
 					<left>0</left>
@@ -642,7 +672,7 @@
 					<height>28</height>
 					<font>lb_cap_20</font>
 					<textcolor>$VAR[AG_Ink3]</textcolor>
-					<label>$INFO[ListItem.Genre]</label>
+					<label>$VAR[Music_GenreYear]</label>
 				</control>
 			</control>
 		</definition>

@@ -1,5 +1,62 @@
 # Aeon Fuse changelog
 
+## 0.59.0
+- Faster start. Home's rows under Movies, TV shows and Music are started from the moment Home opens, still one after
+  another; the helper used to start most of them after its own start-up work. On the CoreELEC box the splash is gone
+  about 8 seconds sooner (45 seconds after the restart, was 52) (`_src/homechain_0590.py`, helper 0.3.149).
+- The start-up splash no longer stays for its whole 90 second limit when a window waits behind it (CoreELEC's update
+  question or its release notes; 105 seconds after the restart). Home's rows could not be read under that window, so
+  they were never started and the splash waited in vain. Now they load under it and the splash makes way for the
+  window.
+- New: a rating card. After a film, or after the last episode of a season you have watched completely, a small card at
+  the lower right asks for your own rating, 1 to 10 stars. It opens on Not now, so a late OK rates nothing; Up, Left or
+  Right goes to the stars, OK saves, and it closes by itself after 20 seconds. Titles you have rated, films stopped
+  before the closing credits, specials and seasons with more episodes to come are not asked about, nor is anything when
+  another video plays on, with "Sleep after this" or in kiosk mode. It is Kodi's own user rating: My rating on the
+  information page shows and changes it. Skin settings > Player > Rating card at the end turns it off
+  (`_src/ratecard_0590.py`; strings 32929-32933 in all languages).
+- Fusion: the Up next card at the end of an episode has Fusion's own focus bar (frosted with a white edge, gold with
+  Gold focus accent) and white text on square buttons, like the rating card; it had Fused Glass's white pill
+  (`_src/upnext_05659.py`, then `_src/press_0582.py`).
+- Fusion: the frosted focus bar is on the screens that still lacked it. The file manager, event log, profiles, music playlist editor, the
+  categories in Skin settings and Kodi's settings, Find a setting, the Home menu and context menu editors with their
+  option pages, the TV guide tools, a channel's programme list over live TV and the small music player over the library
+  still had the older bar: a white edge and no fill. In the file manager and the playlist editor the focused row's text
+  is brighter to match, and the music player's bar fills its button (`_src/fgsfocus_0581.py`).
+- Fusion: Gold focus accent also colours the bars that stayed white: the categories of Kodi's settings, the guide's
+  focused programme and a channel's programme list over live TV (`_src/fgsfocus_0581.py`).
+- Press feedback on OK (the short shrink and spring back) where it was missing: the rating card, and in Fusion the
+  Power menu's rows, the buttons of the Search window and the channel list's group button. Reduce motion turns it off
+  as elsewhere (`_src/press_0582.py`, which now also completes buttons copied without its markers;
+  `_src/fgspower_05812.py` for the Power rows, a list the press script does not reach).
+- Kodi's add-on page and the What's new card show the notes of the current version again; they had stopped at 0.58.3.
+- Start-up splash: the key hint and the version number at the bottom use the skin's small font. They named a font size
+  no font set has, so Kodi drew them in its fallback font.
+- Text on a focus bar is readable everywhere. A row that is playing, ticked or chosen kept its white text on the white
+  bar: the playing channel in Aeon's channel list over TV, the playing song in Fused Glass's queue, and other lists
+  built the same way. The "Default" tag in the versions window (Fused Glass and Fusion) is black on gold, not white.
+  New check `_src/ink_audit.py` reports any label that cannot be read on its own focus bar, in every look
+  (`_src/inkfix_0590.py`).
+- Cut-off text (`_src/textfix_0590.py`): in Aeon and Aeon Glass the poster wall names a film's version once, beside
+  the title, not a second time at the end of the facts where it was cut; the line with sound, picture and subtitles is
+  as wide as its place and scrolls when it is longer. The same goes for the bar at the bottom of the List, Banner list
+  and Compact list, where the facts ran under the title's logo. In Fused Glass and Fusion the poster wall's version
+  moves up a line when the subtitles and chapters chips need the room, and a TV show's status (Continuing, Ended)
+  stands after "10 of 10 episodes watched" on the walls and the Low list, where it was cut. In Fusion's player
+  settings a long name keeps clear of its value. The date in the TV search results stands whole, on two lines (Aeon,
+  Aeon Glass, Fusion). Under the cover in the music queue the year stands on the genre line, not cut off after the
+  album; in Fusion a long artist and album scroll.
+- TV shows, seasons and film sets no longer show sound and picture details that were made up: an "8K" chip on every show
+  in Aeon's List and Compact list, "TRUEHD ATMOS • • DV • 4K" in the facts. They have no file, and the check for rows
+  Kodi has not read yet took that for a match (`_src/endchips_0580.py`).
+- Aeon and Aeon Glass: the progress ring in the facts line is one ring again; its circle and its arc stood side by side.
+- Aeon Glass: one clock in the library, not two.
+- Music queue and playlist editor, every look: a song shows by its title, not as "02. Artist - Title" cut off before the
+  title; Aeon's menu styles name the artist after it. The bar at the bottom of the queue has room for the artist, which
+  stopped in the middle of a word.
+- Information page (Aeon, Aeon Glass, Fused Glass): the clock is whole again after Down; the page's top shade covered
+  the hour.
+
 ## 0.58.12
 - Fused Glass style: the Power menu is a full-screen page like the context menu and Yes / No (POWER at the top, the
   power sign, rows with the Edge + Frost focus and white text) instead of the small glass card with a white bar and

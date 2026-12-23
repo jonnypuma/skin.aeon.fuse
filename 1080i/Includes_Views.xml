@@ -72,7 +72,7 @@
 				<width>700</width>
 				<height>76</height>
 				<font>lb_ui_24_semibold</font>
-				<textcolor>$VAR[AG_FocusInk]</textcolor><selectedcolor>$VAR[AG_FocusInk]</selectedcolor>
+				<textcolor>$VAR[AG_RowFocusInk]</textcolor><selectedcolor>$VAR[AG_RowFocusInk]</selectedcolor>
 				<label>$VAR[AG_RowLabel]</label>
 				<scroll>true</scroll>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id])</visible>
@@ -95,7 +95,7 @@
 				<height>76</height>
 				<align>right</align>
 				<font>lb_small_20</font>
-				<textcolor>$VAR[AG_FocusInk]</textcolor><selectedcolor>$VAR[AG_FocusInk]</selectedcolor>
+				<textcolor>$VAR[AG_RowFocusInk]</textcolor><selectedcolor>$VAR[AG_RowFocusInk]</selectedcolor>
 				<label>$INFO[ListItem.Label2]</label>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[id])</visible>
 			</control>

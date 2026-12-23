@@ -7591,3 +7591,23 @@ msgstr "Campo"
 msgctxt "#32928"
 msgid "Operator"
 msgstr "Operador"
+
+msgctxt "#32929"
+msgid "Rate this film"
+msgstr "Puntúa esta película"
+
+msgctxt "#32930"
+msgid "Rate this season"
+msgstr "Puntúa esta temporada"
+
+msgctxt "#32931"
+msgid "Not now"
+msgstr "Ahora no"
+
+msgctxt "#32932"
+msgid "Rating card at the end"
+msgstr "Tarjeta de puntuación al final"
+
+msgctxt "#32933"
+msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
+msgstr "Tras una película o el último episodio de una temporada, una pequeña tarjeta pide tu propia puntuación, de 1 a 10. Desaparece sola y no pregunta por los títulos que ya has puntuado."

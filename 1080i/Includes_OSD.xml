@@ -372,7 +372,7 @@
 					<height>30</height>
 					<align>center</align>
 					<font>pl_cap_20</font>
-					<textcolor>$VAR[AG_OnAccent]</textcolor>
+					<textcolor>$VAR[AG_OnAccent]</textcolor><selectedcolor>$VAR[AG_OnAccent]</selectedcolor>
 					<label>$LOCALIZE[31237]</label>
 				</control>
 			</control>

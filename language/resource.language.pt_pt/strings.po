@@ -7611,3 +7611,35 @@ msgstr "Cartão de classificação no fim"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "Depois de um filme ou do último episódio de uma temporada, um pequeno cartão pede a sua própria classificação, de 1 a 10. Desaparece sozinho e não pergunta por títulos já classificados."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "Classificar esta música"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "A minha classificação nos cartazes"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "Uma pequena estrela com a sua própria classificação, de 1 a 10, nos cartazes dos filmes e séries que classificou."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "Elenco e ficheiro"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "Dados em direto"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "Sinopse com os controlos"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: o slogan, a sinopse, a realização e o elenco à esquerda dos controlos: sempre, em pausa ou nunca. Dão espaço enquanto avança ou recua."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "Os controlos do Fusion não têm lugar para a arte do disco. A definição funciona nos outros estilos."

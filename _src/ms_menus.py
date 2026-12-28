@@ -193,7 +193,7 @@ def row_button(cid, width, label='', extra='', font='ui_26', offset=32):
 # Context menu: Kodi clones button 1000 into grouplist 996; the skin's own row 990 ("View, sort, filter...") comes first.
 # n = rows shown: 990 (when visible) + Kodi's buttons 1001..., up to CAP rows on screen (the grouplist scrolls beyond)
 CAP = 11
-KMAX = 20
+KMAX = 40                       # a film's menu with add-ons has more than 20 rows (0.59.1: past KMAX there is no count)
 
 
 def kodi_count(k):
@@ -215,8 +215,14 @@ for r in range(1, CAP + 1):
 for i in range(KMAX):
     first = 'Control.HasFocus(990)' if i == 0 else 'Control.HasFocus(%d)' % (1000 + i)
     HEAD.append(expression('MS_CtxF%d' % i, '[Control.IsVisible(990) + %s] | [!Control.IsVisible(990) + Control.HasFocus(%d)]' % (first, 1001 + i)))
-HEAD.append(variable('MS_CtxPos', [('$EXP[MS_CtxN%d] + $EXP[MS_CtxF%d]' % (n, i), '%d / %d' % (i + 1, n))
-                                   for n in range(1, KMAX + 1) for i in range(n)]))
+HEAD.append(variable('MS_CtxAt', [('$EXP[MS_CtxF%d]' % i, '%d' % (i + 1)) for i in range(KMAX)]))
+HEAD.append(variable('MS_CtxNum', [('$EXP[MS_CtxN%d]' % n, '%d' % n) for n in range(1, KMAX + 1)]))
+CTX_POS = '$VAR[MS_CtxAt] / $VAR[MS_CtxNum]'
+# more rows than fit: the list scrolls, so a row's place on screen is not its number any more
+HEAD.append(expression('MS_CtxOver', '[Control.IsVisible(990) + Control.IsVisible(%d)] | [!Control.IsVisible(990) + Control.IsVisible(%d)]' % (1000 + CAP, 1001 + CAP)))
+for i in range(CAP):
+    HEAD.append(expression('MS_CtxG%d' % i, '[Control.IsVisible(990) + %s] | [!Control.IsVisible(990) + Control.IsVisible(%d)]'
+                           % ('Control.IsVisible(%d)' % (1000 + i) if i else 'true', 1001 + i)))
 MIN_ROWS = 4                    # the art and info boxes need four rows; shorter menus keep the empty rows
 
 
@@ -250,6 +256,17 @@ def ctx_grouplist(x, y, width):
                                                  '<visible>$EXP[Ctx_ViewRowVis]</visible>')))
 
 
+def ctx_more(x, w, cell=True):
+    """more rows above / below: an arrow in the corner of the first / last row on screen (its own flush box, so the focus
+    bar ends at it), or in the spine beside the list (cell=False)"""
+    o = ''
+    for y, flip, cond in ((2 * R, 'up', 'Container(996).HasPrevious'), ((2 + CAP - 1) * R, 'down', 'Container(996).HasNext')):
+        if cell:
+            o += img(x, y, w, R, 'x_deep', cond)
+        o += icon(x + (w - 28) // 2, y + (R - 28) // 2, 28, 'aeon/icons/chevron_%s.png' % flip, 'ffffffff', cond)
+    return o
+
+
 def ctx_frame(content_w, content_h_rows, inner, width, centre_rows=2 + MIN_ROWS):
     """dim, the centred group, Kodi's hidden background 999 and the template 1000; centre_rows: see centring()"""
     h0 = content_h_rows * R
@@ -269,14 +286,14 @@ def ctx_frame(content_w, content_h_rows, inner, width, centre_rows=2 + MIN_ROWS)
 
 def ctx_mosaic():
     LW, IW = 780, 560
-    o = title_box(0, 0, LW, BOX, '$VAR[MS_ItemKicker]', '$VAR[MS_ItemTitle]', count='$VAR[MS_CtxPos]')
+    o = title_box(0, 0, LW, BOX, '$VAR[MS_ItemKicker]', '$VAR[MS_ItemTitle]', count=CTX_POS)
     o += fanart_band(LW, 0, IW, 2 * R)
     o += per_m(lambda m, c: img(0, 2 * R, LW, m * R, 'x_panel', c) + img(LW, 2 * R, IW, m * R, 'x_raised', c))
     o += poster_tile(LW, 2 * R, 192, 4 * R)
     o += info_stacked(LW + 220, 2 * R, IW - 248, 4 * R)
     o += per_m(lambda m, c: textbox(LW + 32, 6 * R + 16, IW - 64, ((m - 4) * R - 32) // PLOT_LINE * PLOT_LINE, '$VAR[MS_ItemPlot]', 'body_24', W2, c)
                if m > 4 else '')
-    o += ctx_grouplist(0, 2 * R, LW)
+    o += ctx_grouplist(0, 2 * R, LW) + ctx_more(LW - R, R)
     return ctx_frame(LW + IW, 2 + MIN_ROWS, o, LW)
 
 
@@ -285,22 +302,22 @@ def ctx_ledger():
     W = SP + LW + VW
     o = img(0, 0, SP, 2 * R, 'x_deep') + art(0, 0, SP, 2 * R, '$VAR[MS_Poster]', '$EXP[MS_HasPoster]')
     o += img(0, 0, SP, 2 * R, BOX, '!$EXP[MS_HasPoster]')
-    o += title_box(SP, 0, LW + VW, 'x_deep', '$VAR[MS_ItemKicker]', '$VAR[MS_ItemTitle]', kicker_color=W3, count='$VAR[MS_CtxPos]')
+    o += title_box(SP, 0, LW + VW, 'x_deep', '$VAR[MS_ItemKicker]', '$VAR[MS_ItemTitle]', kicker_color=W3, count=CTX_POS)
     o += per_m(lambda m, c: img(0, 2 * R, SP, m * R, BOX, c) + img(SP, 2 * R, LW, m * R, 'x_panel', c) +
                img(SP + LW, 2 * R, VW, m * R, 'x_raised', c) + img(0, (2 + m) * R, W, R, 'x_deep', c) +
                lab(SP + 32, (2 + m) * R, W - SP - 64, R, '$VAR[MS_ItemPlot]', 'ui_22', W2, cond=c, scroll=True))
     # the spine: row numbers, and the focus bar reaching through it
     for i in range(CAP):
         y = (2 + i) * R
-        o += img(0, y, SP, R, 'aeon_white', '$EXP[MS_CtxF%d]' % i)
+        o += img(0, y, SP, R, 'aeon_white', '$EXP[MS_CtxF%d] + !$EXP[MS_CtxOver]' % i)
         num = '[CAPITALIZE]%02d[/CAPITALIZE]' % (i + 1)
-        shows = '[%s]' % ' | '.join('$EXP[MS_CtxN%d]' % n for n in range(i + 1, KMAX + 1))
+        shows = '$EXP[MS_CtxG%d] + !$EXP[MS_CtxOver]' % i
         o += lab(0, y, SP, R, num, 'num_22', 'ffffffff', align='center', cond=shows + ' + !$EXP[MS_CtxF%d]' % i)
-        o += lab(0, y, SP, R, num, 'num_22', 'aeon_onbar', align='center', cond='$EXP[MS_CtxF%d]' % i)
+        o += lab(0, y, SP, R, num, 'num_22', 'aeon_onbar', align='center', cond='$EXP[MS_CtxF%d] + !$EXP[MS_CtxOver]' % i)
     # the values column: the item's facts on the menu's rows
     o += per_m(lambda m, c: info_inline(SP + LW + 24, 2 * R, VW - 48, m * R, keyw=140, align='right').replace(
         '<orientation>', vis(c) + '<orientation>', 1))
-    o += ctx_grouplist(SP, 2 * R, LW)
+    o += ctx_grouplist(SP, 2 * R, LW) + ctx_more(0, SP, cell=False)
     return ctx_frame(W, 3 + MIN_ROWS, o, LW)
 
 
@@ -318,12 +335,12 @@ def ctx_bridge():
     ih = lambda m: max(m - 1, CTX_INFO_ROWS)  # noqa: E731  info box rows for a menu of m rows
     o += per_m(lambda m, c: img(PW, 2 * R, LW, m * R, 'x_panel', c) + img(ix, 3 * R, IW, ih(m) * R, 'x_raised', c))
     # the step: the count on the first row, the info box one row lower
-    o += img(ix, 2 * R, 240, R, 'x_deep') + lab(ix + 28, 2 * R, 200, R, '$VAR[MS_CtxPos]', 'num_22', W2)
+    o += img(ix, 2 * R, 240, R, 'x_deep') + lab(ix + 28, 2 * R, 200, R, CTX_POS, 'num_22', W2)
     # the focused row carried across the info box as a quiet band
     for i in range(1, CAP):
-        o += img(ix, (2 + i) * R, IW, R, '28ffffff', '$EXP[MS_CtxF%d] + ![%s]' % (i, ' | '.join('$EXP[MS_CtxN%d]' % n for n in range(CAP + 1, KMAX + 1))))
+        o += img(ix, (2 + i) * R, IW, R, '28ffffff', '$EXP[MS_CtxF%d] + !$EXP[MS_CtxOver]' % i)
     o += per_m(lambda m, c: info_inline(ix + 28, 3 * R, IW - 56, ih(m) * R, keyw=152, plot=True).replace('<orientation>', vis(c) + '<orientation>', 1))
-    o += ctx_grouplist(PW, 2 * R, LW)
+    o += ctx_grouplist(PW, 2 * R, LW) + ctx_more(PW + LW - R, R)
     # centred on the whole height (title, step row, info box); longer menus lift as before
     return ctx_frame(PW + LW + IW, 3 + CTX_INFO_ROWS, o, LW, centre_rows=3 + CTX_INFO_ROWS)
 
@@ -331,7 +348,7 @@ def ctx_bridge():
 def ctx_tabslab():
     SW, AW, TAB = 820, 400, 260
     o = img(0, 0, TAB, R, BOX) + lab(0, 0, TAB, R, '[UPPERCASE]$VAR[MS_ItemKicker][/UPPERCASE]', 'cap_20', 'ffffffff', align='center')
-    o += img(TAB, 0, SW - TAB, R, 'x_deep') + lab(TAB + 24, 0, SW - TAB - 48, R, '$VAR[MS_CtxPos]', 'num_22', W3, align='right')
+    o += img(TAB, 0, SW - TAB, R, 'x_deep') + lab(TAB + 24, 0, SW - TAB - 48, R, CTX_POS, 'num_22', W3, align='right')
     o += img(0, R, SW, R, BOX) + lab(32, R, SW - 64, R, '$VAR[MS_ItemTitle]', 'ui_30_semibold', 'ffffffff')
     o += fanart_band(SW, 0, AW, 3 * R)
     o += per_m(lambda m, c: img(0, 2 * R, SW, m * R, 'x_panel', c) + img(SW, 3 * R, AW, (m - 1) * R, 'x_raised', c) +
@@ -339,7 +356,7 @@ def ctx_tabslab():
                lab(32, (2 + m) * R, SW + AW - 64, R, '$VAR[MS_ItemPlot]', 'ui_22', W2, cond=c, scroll=True))
     o += poster_tile(SW + AW - 168, 3 * R, 168, 252)
     o += info_stacked(SW + 28, 3 * R, AW - 168 - 52, 3 * R)
-    o += ctx_grouplist(0, 2 * R, SW)
+    o += ctx_grouplist(0, 2 * R, SW) + ctx_more(SW - R, R)
     return ctx_frame(SW + AW, 3 + MIN_ROWS, o, SW)
 
 

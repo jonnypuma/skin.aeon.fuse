@@ -2655,7 +2655,8 @@
 						<height>285</height>
 						<texture colordiffuse="77000000">common/white.png</texture>
 					</control>
-				</itemlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</itemlayout>
 				<focusedlayout width="214" height="340">
 					<control type="image">
 						<left>0</left>
@@ -2691,7 +2692,8 @@
 						<label>$VAR[Aeon_H_StripLabel]</label>
 						<visible>Control.HasFocus(9351)</visible>
 					</control>
-				</focusedlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</focusedlayout>
 			<content target="videos" limit="30">$VAR[Aeon_StripPath_movies]</content>
 		</control>
 		<control type="fixedlist" id="9352">
@@ -2728,7 +2730,8 @@
 						<height>285</height>
 						<texture colordiffuse="77000000">common/white.png</texture>
 					</control>
-				</itemlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</itemlayout>
 				<focusedlayout width="214" height="340">
 					<control type="image">
 						<left>0</left>
@@ -2764,7 +2767,8 @@
 						<label>$VAR[Aeon_H_StripLabel]</label>
 						<visible>Control.HasFocus(9352)</visible>
 					</control>
-				</focusedlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</focusedlayout>
 			<content target="videos" limit="30">$VAR[Aeon_StripPath_tv]</content>
 		</control>
 		<control type="fixedlist" id="9353">
@@ -2801,7 +2805,8 @@
 						<height>285</height>
 						<texture colordiffuse="77000000">common/white.png</texture>
 					</control>
-				</itemlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</itemlayout>
 				<focusedlayout width="214" height="340">
 					<control type="image">
 						<left>0</left>
@@ -2837,7 +2842,8 @@
 						<label>$VAR[Aeon_H_StripLabel]</label>
 						<visible>Control.HasFocus(9353)</visible>
 					</control>
-				</focusedlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</focusedlayout>
 			<content target="music" limit="30">$VAR[Aeon_StripPath_music]</content>
 		</control>
 	</include>
@@ -3223,7 +3229,7 @@
 		<value condition="!$EXP[OSD_HasPrevNext] + !Player.SeekEnabled">SetFocus(602)</value>
 	</variable>
 	<variable name="AeonM_Left600">
-		<value condition="Integer.IsGreater(MusicPlayer.DBID,0)">SetFocus(70057)</value>
+		<value condition="Integer.IsGreater(MusicPlayer.DBID,0)">SetFocus(70058)</value>
 		<value condition="!Integer.IsGreater(MusicPlayer.DBID,0) + Integer.IsGreater(Playlist.Length(music),0)">SetFocus(70051)</value>
 		<value condition="!Integer.IsGreater(MusicPlayer.DBID,0) + !Integer.IsGreater(Playlist.Length(music),0)">SetFocus(70055)</value>
 	</variable>
@@ -3314,7 +3320,7 @@
 		<value>SetFocus(70055)</value>
 	</variable>
 	<variable name="AeonM_Right70051">
-		<value condition="Integer.IsGreater(MusicPlayer.DBID,0)">SetFocus(70057)</value>
+		<value condition="Integer.IsGreater(MusicPlayer.DBID,0)">SetFocus(70058)</value>
 		<value condition="!Integer.IsGreater(MusicPlayer.DBID,0)">SetFocus(600)</value>
 	</variable>
 	<variable name="AeonM_Left70057">
@@ -3322,6 +3328,12 @@
 		<value condition="!Integer.IsGreater(Playlist.Length(music),0)">SetFocus(70055)</value>
 	</variable>
 	<variable name="AeonM_Right70057">
+		<value>SetFocus(70058)</value>
+	</variable>
+	<variable name="AeonM_Left70058">
+		<value>SetFocus(70057)</value>
+	</variable>
+	<variable name="AeonM_Right70058">
 		<value>SetFocus(600)</value>
 	</variable>
 	<variable name="Aeon_SubSecLabel2">

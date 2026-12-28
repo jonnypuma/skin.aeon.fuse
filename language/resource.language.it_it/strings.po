@@ -7611,3 +7611,35 @@ msgstr "Scheda di voto alla fine"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "Dopo un film o l'ultimo episodio di una stagione, una piccola scheda chiede il tuo voto, da 1 a 10. Scompare da sola e non chiede nulla per i titoli già votati."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "Valuta questo brano"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "Il mio voto sulle locandine"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "Una piccola stella con il tuo voto, da 1 a 10, sulle locandine dei film e delle serie che hai votato."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "Cast e file"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "Valori dal vivo"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "Trama con i comandi"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: lo slogan, la trama, la regia e il cast a sinistra dei comandi: sempre, in pausa o mai. Lasciano spazio mentre salti."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "I comandi di Fusion non hanno posto per l'immagine del disco. L'impostazione funziona negli altri stili."

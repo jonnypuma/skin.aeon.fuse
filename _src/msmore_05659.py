@@ -94,8 +94,11 @@ def tile_glyph(x, y, s, glyph, color='x_deep'):
 # the frame: the style's Settings page
 def frame(st, P, y0=SY0):
     """P: kick, title (or heading=id: Kodi's heading label), hkick, htitle, pos, tile(x, y, s), left(x, y, w, rows),
-    body(x, y, w, rows), foot(x, y, w) or None, wrap(controls) (optional), tab_big ('title' puts the title in the slab)"""
+    body(x, y, w, rows), foot(x, y, w) or None, wrap(controls) (optional), tab_big ('title' puts the title in the slab)
+    0.59.1: wide (px moved from the body to the left column) and grow (px the body gets back, the page wider) are a
+    number or {style: number}; hscroll lets a long header title scroll; half puts Ledger's seam at the body's middle"""
     bg, ctl = [], []
+    wide, grow = (v.get(st, 0) if isinstance(v, dict) else v for v in (P.get('wide', 0), P.get('grow', 0)))
     foot = P.get('foot')
 
     def title(x, y, w, h=64, font='font37'):
@@ -111,11 +114,11 @@ def frame(st, P, y0=SY0):
         o = lab(x + 32, y + 22, w - 64 - (220 if with_pos else 0), 30, P['hkick'], 'cap_20', kc)
         if with_pos and P.get('pos'):
             o += lab(x + w - 32 - 200, y + 22, 200, 30, P['pos'], 'cap_20', kc, align='right')
-        return o + lab(x + 32, y + 52, w - 64, 64, P['htitle'], 'font37', 'ffffffff')
+        return o + lab(x + 32, y + 52, w - 64, 64, P['htitle'], 'font37', 'ffffffff', scroll=bool(P.get('hscroll')))
 
     if st in ('mosaic', 'ledger', 'bridge'):
         CW, OW = {'mosaic': (480, 900), 'ledger': (440, 1000), 'bridge': (420, 960)}[st]
-        CW, OW = CW + P.get('wide', 0), OW - P.get('wide', 0)
+        CW, OW = CW + wide, OW - wide + grow
         x0, ly = (1920 - CW - OW) // 2, y0 + 2 * R
         if st == 'mosaic':
             # the tile stands at the right end of the title box, the header runs over the whole body
@@ -144,7 +147,8 @@ def frame(st, P, y0=SY0):
         if not foot:
             brows += 2
         if st == 'ledger' and not P.get('one_body'):     # one_body (0.57.0): a list body in one colour, no column seam
-            bg.append(img(bx, by, 560, brows * R, 'x_raised') + img(bx + 560, by, OW - 560, brows * R, 'x_panel'))
+            seam = OW // 2 if P.get('half') else 560
+            bg.append(img(bx, by, seam, brows * R, 'x_raised') + img(bx + seam, by, OW - seam, brows * R, 'x_panel'))
         else:
             bg.append(img(bx, by, OW, brows * R, 'x_raised'))
         ctl.append(P['body'](bx, by, OW, brows))
@@ -153,7 +157,7 @@ def frame(st, P, y0=SY0):
             ctl.append(foot(bx, by + brows * R, OW))
     else:
         # Tab slab: the rows are the tabs; the slab in the palette colour carries the header, the body and the foot 24 px in
-        TW, SW = 400 + P.get('wide', 0), 960 - P.get('wide', 0)
+        TW, SW = 400 + wide, 960 - wide + grow
         x0 = (1920 - TW - SW - 2 * R) // 2
         sx = x0 + TW
         bg.append(img(x0, y0, TW, 11 * R, 'x_raised'))

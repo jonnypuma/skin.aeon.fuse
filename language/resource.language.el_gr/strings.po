@@ -7611,3 +7611,35 @@ msgstr "Κάρτα βαθμολογίας στο τέλος"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "Μετά από μια ταινία ή το τελευταίο επεισόδιο μιας σεζόν, μια μικρή κάρτα ζητά τη δική σας βαθμολογία, 1 έως 10. Φεύγει μόνη της και δεν ρωτά για τίτλους που έχετε ήδη βαθμολογήσει."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "Βαθμολογήστε αυτό το τραγούδι"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "Η βαθμολογία μου στις αφίσες"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "Ένα μικρό αστέρι με τη δική σας βαθμολογία, 1 έως 10, στις αφίσες των ταινιών και των σειρών που έχετε βαθμολογήσει."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "Ηθοποιοί και αρχείο"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "Ζωντανά στοιχεία"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "Πλοκή στα χειριστήρια αναπαραγωγής"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: το σλόγκαν, η πλοκή, ο σκηνοθέτης και οι ηθοποιοί στα αριστερά των χειριστηρίων: πάντα, σε παύση ή ποτέ. Κρύβονται όσο μετακινείστε στην ταινία."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "Τα χειριστήρια του Fusion δεν έχουν χώρο για εικόνα δίσκου. Η ρύθμιση λειτουργεί στα άλλα στιλ."

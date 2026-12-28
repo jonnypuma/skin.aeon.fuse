@@ -7611,3 +7611,35 @@ msgstr "结束时的评分卡片"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "电影或一季的最后一集结束后，会出现一张小卡片，请您打出自己的评分（1 到 10）。卡片会自动消失，已评分的影片不会再询问。"
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "为这首歌曲评分"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "在海报上显示我的评分"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "在您评过分的电影和剧集的海报上，用小星标显示您自己的评分（1 到 10）。"
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "演员和文件"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "实时数据"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "播放控制旁的剧情"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion：在播放控制左侧显示标语、剧情、导演和演员：始终、暂停时或从不。跳转时会让出位置。"
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "Fusion 的播放控制没有光盘图的位置。此设置在其他样式中有效。"

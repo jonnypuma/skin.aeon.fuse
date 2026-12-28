@@ -533,7 +533,9 @@
 			<control type="label"><left>6</left><top>255</top><width>78</width><height>26</height><align>center</align><font>hm_cap_20</font><textcolor>ffffffff</textcolor><selectedcolor>ffffffff</selectedcolor><label>$VAR[Aeon_EpTag]</label><visible>String.IsEqual(ListItem.DBType,episode) + $EXP[Aeon_TileS]</visible></control>
 			<control type="label"><left>0</left><top>238</top><width>237</width><height>28</height><font>hm_cap_20</font><textcolor>$VAR[Aeon_Accent]</textcolor><selectedcolor>$VAR[Aeon_Accent]</selectedcolor><label>$VAR[Aeon_EpTag]</label><visible>String.IsEqual(ListItem.DBType,episode) + $EXP[Aeon_TileL]</visible></control>
 			<control type="label"><left>0</left><top>264</top><width>237</width><height>32</height><font>hm_small_20_bold</font><textcolor>ffffffff</textcolor><selectedcolor>ffffffff</selectedcolor><label>$INFO[ListItem.Title]</label><visible>String.IsEqual(ListItem.DBType,episode) + $EXP[Aeon_TileL]</visible></control>
-		</definition>
+		<!--mystar--><control type="group"><!--z--><animation type="Conditional" condition="$PARAM[focused] + Control.HasFocus($PARAM[id]) + !Skin.HasSetting(aeon.reducemotion)"><effect type="zoom" start="100" end="106" center="118,165" time="200" tween="cubic" easing="out"/></animation><include content="MyStar_M"><param name="x" value="0"/><param name="y" value="46"/><param name="w" value="237"/><param name="h" value="237"/><param name="visible" value="[[String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow)] + [$EXP[Aeon_TileS]]]"/></include><!--/z--></control>
+<!--mystar--><control type="group"><!--z--><animation type="Conditional" condition="$PARAM[focused] + Control.HasFocus($PARAM[id]) + !Skin.HasSetting(aeon.reducemotion)"><effect type="zoom" start="100" end="106" center="118,146" time="200" tween="cubic" easing="out"/></animation><include content="MyStar_M"><param name="x" value="21"/><param name="y" value="0"/><param name="w" value="195"/><param name="h" value="292"/><param name="visible" value="[!$EXP[Aeon_TileS] + !$EXP[Aeon_TileL]]"/></include><!--/z--></control>
+</definition>
 	</include>
 	<!-- 0.56.4: Loading... while the strip of the focused Movies / TV shows / Music loads (_src/home_preload.py),
 	     where the submenu opens (level with its first row, 764, under the menu band that ends at 759); the Planner's capsule -->
@@ -3904,13 +3906,15 @@
 					<control type="image"><left>8</left><top>8</top><width>88</width><height>132</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Art(poster)]</texture><visible>!$EXP[Aeon_FGlass]</visible></control>
 					<control type="image"><left>8</left><top>8</top><width>88</width><height>132</height><aspectratio scalediffuse="false">scale</aspectratio><texture background="true" diffuse="fg/m88x132.png">$INFO[ListItem.Art(poster)]</texture><visible>$EXP[Aeon_FGlass]</visible></control>
 					<control type="image"><left>8</left><top>8</top><width>88</width><height>132</height><texture colordiffuse="44000000">common/white.png</texture><visible>!$EXP[Aeon_FGlass]</visible></control><control type="image"><left>8</left><top>8</top><width>88</width><height>132</height><texture colordiffuse="44000000">fg/m88x132.png</texture><visible>$EXP[Aeon_FGlass]</visible></control>
-				</itemlayout>
+				<!--mystar--><include content="MyStar_S"><param name="x" value="8"/><param name="y" value="8"/><param name="w" value="88"/><param name="h" value="132"/></include>
+</itemlayout>
 				<focusedlayout width="96" height="148">
 					<control type="image"><left>4</left><top>4</top><width>96</width><height>140</height><texture colordiffuse="aeon_white">common/white.png</texture><visible>Control.HasFocus(9441) + !$EXP[Aeon_FGlass]</visible></control>
 					<control type="image"><left>8</left><top>8</top><width>88</width><height>132</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Art(poster)]</texture><visible>!$EXP[Aeon_FGlass]</visible></control>
 					<control type="image"><left>8</left><top>8</top><width>88</width><height>132</height><aspectratio scalediffuse="false">scale</aspectratio><texture background="true" diffuse="fg/m88x132.png">$INFO[ListItem.Art(poster)]</texture><visible>$EXP[Aeon_FGlass]</visible></control>
 					<control type="image"><left>8</left><top>8</top><width>88</width><height>132</height><texture colordiffuse="44000000">common/white.png</texture><visible>!Control.HasFocus(9441) + !$EXP[Aeon_FGlass]</visible></control><control type="image"><left>8</left><top>8</top><width>88</width><height>132</height><texture colordiffuse="44000000">fg/m88x132.png</texture><visible>!Control.HasFocus(9441) + $EXP[Aeon_FGlass]</visible></control><!-- 0.46.1 Fused Glass: a round yellow ring, not the square white frame --><control type="image"><left>5</left><top>5</top><width>94</width><height>138</height><texture border="15" colordiffuse="fg_mark">fg/ring12.png</texture><visible>Control.HasFocus(9441) + $EXP[Aeon_FGlass]</visible></control>
-				</focusedlayout>
+				<!--mystar--><include content="MyStar_S"><param name="x" value="8"/><param name="y" value="8"/><param name="w" value="88"/><param name="h" value="132"/></include>
+</focusedlayout>
 				<!-- 0.56.43: the path from a skin string the helper writes (setrow.py). Read from the list itself it froze Kodi 22: the
 				     list's loader re-read the rotating spotlight under its own lock and waited for the GUI lock the screen held -->
 				<content sortby="year" sortorder="ascending" browse="never">$INFO[Skin.String(aeon.rt.setrow)]</content>
@@ -9569,7 +9573,8 @@
 						<textcolor>66ffffff</textcolor><selectedcolor>66ffffff</selectedcolor>
 						<label>[UPPERCASE]$INFO[ListItem.Label][/UPPERCASE]</label>
 					</control>
-				</itemlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</itemlayout>
 				<focusedlayout width="214" height="330">
 					<control type="image">
 						<left>0</left>
@@ -9605,7 +9610,8 @@
 						<label>[UPPERCASE]$INFO[ListItem.Label][/UPPERCASE]</label>
 						<visible>Control.HasFocus(9881)</visible>
 					</control>
-				</focusedlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</focusedlayout>
 				<include content="CustomRow_Content"><param name="row" value="1"/></include>
 			</control>
 		</control>
@@ -9680,7 +9686,8 @@
 						<textcolor>66ffffff</textcolor><selectedcolor>66ffffff</selectedcolor>
 						<label>[UPPERCASE]$INFO[ListItem.Label][/UPPERCASE]</label>
 					</control>
-				</itemlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</itemlayout>
 				<focusedlayout width="214" height="330">
 					<control type="image">
 						<left>0</left>
@@ -9716,7 +9723,8 @@
 						<label>[UPPERCASE]$INFO[ListItem.Label][/UPPERCASE]</label>
 						<visible>Control.HasFocus(9882)</visible>
 					</control>
-				</focusedlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</focusedlayout>
 				<include content="CustomRow_Content"><param name="row" value="2"/></include>
 			</control>
 		</control>
@@ -9791,7 +9799,8 @@
 						<textcolor>66ffffff</textcolor><selectedcolor>66ffffff</selectedcolor>
 						<label>[UPPERCASE]$INFO[ListItem.Label][/UPPERCASE]</label>
 					</control>
-				</itemlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</itemlayout>
 				<focusedlayout width="214" height="330">
 					<control type="image">
 						<left>0</left>
@@ -9827,7 +9836,8 @@
 						<label>[UPPERCASE]$INFO[ListItem.Label][/UPPERCASE]</label>
 						<visible>Control.HasFocus(9883)</visible>
 					</control>
-				</focusedlayout>
+				<!--mystar--><include content="MyStar_M"><param name="x" value="5"/><param name="y" value="5"/><param name="w" value="190"/><param name="h" value="285"/></include>
+</focusedlayout>
 				<include content="CustomRow_Content"><param name="row" value="3"/></include>
 			</control>
 		</control>

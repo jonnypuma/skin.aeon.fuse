@@ -71,6 +71,14 @@
 	<variable name="Aeon_OSD_LblQueue">
 		<value>[COLOR a6ffffff]$LOCALIZE[31045]:[/COLOR]  [B]$INFO[Playlist.Position(music)] / $INFO[Playlist.Length(music)][/B]</value>
 	</variable>
+	<!-- rate the song (0.59.1, _src/myrating_0591.py): the rating given just now, else the one Kodi read when the song began -->
+	<expression name="Aeon_SongRated">[String.IsEqual(Window(Home).Property(aeon.song.mineid),MusicPlayer.DBID) + !String.IsEmpty(Window(Home).Property(aeon.song.mine))] | [!String.IsEqual(Window(Home).Property(aeon.song.mineid),MusicPlayer.DBID) + !String.IsEmpty(MusicPlayer.UserRating)]</expression>
+	<variable name="Aeon_OSD_LblRate">
+		<value condition="String.IsEqual(Window(Home).Property(aeon.song.mineid),MusicPlayer.DBID) + !String.IsEmpty(Window(Home).Property(aeon.song.mine))">[COLOR a6ffffff]$LOCALIZE[38018]:[/COLOR]  [B]$INFO[Window(Home).Property(aeon.song.mine)] / 10[/B]</value>
+		<value condition="!String.IsEmpty(MusicPlayer.UserRating)">[COLOR a6ffffff]$LOCALIZE[38018]:[/COLOR]  [B]$INFO[MusicPlayer.UserRating] / 10[/B]</value>
+		<value>[B]$ADDON[skin.aeon.fuse 32934][/B]</value>
+	</variable>
+	<!-- rate end -->
 	<variable name="Aeon_OSD_LblAlbum">
 		<value condition="!String.IsEmpty(MusicPlayer.Album)">[COLOR a6ffffff]$LOCALIZE[558]:[/COLOR]  [B]$INFO[MusicPlayer.Album][/B]</value>
 		<value>[B]$LOCALIZE[558][/B]</value>
@@ -446,7 +454,7 @@
 	</include>
 	<!-- 0.41.0: Fused Glass has its own player card (Includes_FusedPlayer.xml, FG_OSD2), chosen when the skin loads -->
 	<include name="Aeon_OSD">
-		<include condition="Skin.HasSetting(aeon.fglass)">FG_OSD2</include>
+		<include condition="$EXP[FGS]">FGS_OSD</include><!-- fgsosd_0591 --><include condition="Skin.HasSetting(aeon.fglass) + !$EXP[FGS]">FG_OSD2</include>
 		<include condition="!Skin.HasSetting(aeon.fglass)">Aeon_OSD_Classic</include>
 	</include>
 	<include name="Aeon_OSD_Classic">
@@ -608,15 +616,16 @@
 		</control>
 
 		<!-- what is playing: episode code and title, or year and genre (the show / film itself is in the top bar) -->
-		<control type="label">
-			<left>477</left>
-			<top>770</top>
-			<width>980</width>
-			<height>40</height>
-			<font>pl_ui_26</font>
-			<textcolor>ddffffff</textcolor><selectedcolor>ddffffff</selectedcolor>
-			<scroll>true</scroll>
-			<label>$VAR[Aeon_OSD_Sub]</label>
+		<!-- 0.59.1 aeonplayer -->
+		<control type="grouplist">
+			<left>477</left><top>768</top><width>1000</width><height>40</height>
+			<orientation>horizontal</orientation><itemgap>8</itemgap><usecontrolcoords>true</usecontrolcoords>
+			<control type="label"><width max="560">auto</width><height>40</height><font>pl_ui_26</font><textcolor>ddffffff</textcolor><selectedcolor>ddffffff</selectedcolor><scroll>true</scroll><label>$VAR[Aeon_OSD_Sub]</label><visible>$EXP[Aeon_Chip_player] + !$EXP[FG_OSDLive] + !String.IsEmpty(VideoPlayer.VideoResolution) + [$EXP[Aeon_OSD_Trailer] | !String.IsEmpty(VideoPlayer.TVShowTitle) | !String.IsEmpty(VideoPlayer.Year) | !String.IsEmpty(VideoPlayer.Genre)]</visible></control>
+			<control type="label"><width max="980">auto</width><height>40</height><font>pl_ui_26</font><textcolor>ddffffff</textcolor><selectedcolor>ddffffff</selectedcolor><scroll>true</scroll><label>$VAR[Aeon_OSD_Sub]</label><visible>![$EXP[Aeon_Chip_player] + !$EXP[FG_OSDLive] + !String.IsEmpty(VideoPlayer.VideoResolution)] + [$EXP[Aeon_OSD_Trailer] | !String.IsEmpty(VideoPlayer.TVShowTitle) | !String.IsEmpty(VideoPlayer.Year) | !String.IsEmpty(VideoPlayer.Genre)]</visible></control>
+			<control type="group"><width>6</width><height>34</height><visible>$EXP[Aeon_Chip_player] + !$EXP[FG_OSDLive] + !String.IsEmpty(VideoPlayer.VideoResolution) + [$EXP[Aeon_OSD_Trailer] | !String.IsEmpty(VideoPlayer.TVShowTitle) | !String.IsEmpty(VideoPlayer.Year) | !String.IsEmpty(VideoPlayer.Genre)]</visible></control>
+			<include content="Aeon_InfoChip"><param name="label" value="$VAR[OSD_FlagResolution]"/><param name="visible" value="!String.IsEmpty(VideoPlayer.VideoResolution) + $EXP[Aeon_Chip_player] + !$EXP[FG_OSDLive] + !String.IsEmpty(VideoPlayer.VideoResolution)"/></include>
+			<include content="Aeon_InfoChip"><param name="label" value="$VAR[FG_ChipHDR]"/><param name="visible" value="!String.IsEmpty(VideoPlayer.HdrType) + $EXP[Aeon_Chip_player] + !$EXP[FG_OSDLive] + !String.IsEmpty(VideoPlayer.VideoResolution)"/></include>
+			<include content="Aeon_InfoChip"><param name="label" value="$VAR[OSD_FlagAudio]"/><param name="visible" value="!String.IsEmpty(VideoPlayer.AudioCodec) + $EXP[Aeon_Chip_player] + !$EXP[FG_OSDLive] + !String.IsEmpty(VideoPlayer.VideoResolution)"/></include>
 		</control>
 		<!-- state chip -->
 		<control type="label">
@@ -732,22 +741,16 @@
 				<onright>noop</onright>
 			<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),88) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 		</control>
-		<!-- Skippy (Skin settings > Behaviour): between the times, the segment playing and the time left, or the next one
-		     (also inside a "Main" segment: the sidecar's mark for the episode itself, between intro and credits) -->
-		<control type="group">
-			<visible>!Skin.HasSetting(aeon.skippy.noline) + !$EXP[OSD_SeekActive]</visible>
-			<control type="label">
-				<left>768</left><top>804</top><width>800</width><height>34</height><align>center</align>
-				<font>pl_small_20_bold</font><textcolor>ffffffff</textcolor><selectedcolor>ffffffff</selectedcolor>
-				<label>[UPPERCASE]$INFO[Window(Home).Property(Skippy.Segment.Type)]$INFO[Window(Home).Property(Skippy.Segment.Remaining),  ·  , $LOCALIZE[31965]][/UPPERCASE]</label>
-				<visible>!String.IsEmpty(Window(Home).Property(Skippy.Segment.Type)) + !String.IsEqual(Window(Home).Property(Skippy.Segment.TypeId),main)</visible>
-			</control>
-			<control type="label">
-				<left>768</left><top>804</top><width>800</width><height>34</height><align>center</align>
-				<font>pl_small_20</font><textcolor>99ffffff</textcolor><selectedcolor>99ffffff</selectedcolor>
-				<label>[UPPERCASE]$LOCALIZE[31126]  $INFO[Window(Home).Property(Skippy.Segment.Next.Type)]$INFO[Window(Home).Property(Skippy.Segment.Next.Start), $LOCALIZE[31966] ,][/UPPERCASE]</label>
-				<visible>[String.IsEmpty(Window(Home).Property(Skippy.Segment.Type)) | String.IsEqual(Window(Home).Property(Skippy.Segment.TypeId),main)] + !String.IsEmpty(Window(Home).Property(Skippy.Segment.Next.Type))</visible>
-			</control>
+		<!-- 0.59.1 aeonplayer --><!-- between the times: the chapter, then Skippy's segment playing and the time left, or the next one
+		     (Skin settings > Behaviour; also inside a "Main" segment: the sidecar's mark for the episode itself) -->
+		<control type="grouplist">
+			<left>768</left><top>804</top><width>800</width><height>34</height>
+			<orientation>horizontal</orientation><align>center</align><itemgap>14</itemgap><usecontrolcoords>true</usecontrolcoords>
+			<visible>![$EXP[OSD_SeekActive] + Player.SeekEnabled]</visible>
+			<control type="label"><width max="300">auto</width><height>34</height><font>pl_small_20_bold</font><textcolor>ccffffff</textcolor><selectedcolor>ccffffff</selectedcolor><label>$VAR[FG_OSDChapter]</label><visible>[$EXP[OSD_HasChapters] | $EXP[OSD_HasSkChapters]] + !$EXP[FG_OSDLive]</visible></control>
+			<control type="label"><width max="30">auto</width><height>34</height><font>pl_small_20</font><textcolor>66ffffff</textcolor><selectedcolor>66ffffff</selectedcolor><label>·</label><visible>[$EXP[OSD_HasChapters] | $EXP[OSD_HasSkChapters]] + !$EXP[FG_OSDLive] + [$EXP[FG_SkippyNow] | $EXP[FG_SkippyNext]]</visible></control>
+			<control type="label"><width max="480">auto</width><height>34</height><font>pl_small_20_bold</font><textcolor>ffffffff</textcolor><selectedcolor>ffffffff</selectedcolor><label>[UPPERCASE]$INFO[Window(Home).Property(Skippy.Segment.Type)]$INFO[Window(Home).Property(Skippy.Segment.Remaining),  ·  , $LOCALIZE[31965]][/UPPERCASE]</label><visible>$EXP[FG_SkippyNow]</visible></control>
+			<control type="label"><width max="480">auto</width><height>34</height><font>pl_small_20</font><textcolor>99ffffff</textcolor><selectedcolor>99ffffff</selectedcolor><label>[UPPERCASE]$LOCALIZE[31126]  $INFO[Window(Home).Property(Skippy.Segment.Next.Type)]$INFO[Window(Home).Property(Skippy.Segment.Next.Start), $LOCALIZE[31966] ,][/UPPERCASE]</label><visible>$EXP[FG_SkippyNext]</visible></control>
 		</control>
 	</include>
 	<!-- disc art of what is playing: a movie's own, or the album's when music plays -->

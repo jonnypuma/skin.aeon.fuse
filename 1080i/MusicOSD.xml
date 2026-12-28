@@ -6,7 +6,7 @@
 
 	Kodi id contract (Estuary Omega MusicOSD.xml): defaultcontrol 602 (603 stop when pause is not possible),
 	87 seek, group 200 holding the transport (602 play-pause, 603 stop, 600 previous, 607 next, 601 / 606 seek)
-	and 70054 shuffle, 70053 repeat, 70051 queue, 70056 visualiser presets; Aeon: 70055 lyrics, 70057 album.
+	and 70054 shuffle, 70053 repeat, 70051 queue, 70056 visualiser presets; Aeon: 70055 lyrics, 70057 album, 70058 rate.
 	Left / Right walk the row (grouplist, hidden buttons are skipped). Up -> 87 (Left / Right scrub, Down back).
 -->
 <window>
@@ -41,6 +41,7 @@
 			<label>[UPPERCASE]$INFO[MusicPlayer.offset(1).Title,$LOCALIZE[31235]  ,]$INFO[MusicPlayer.offset(1).Artist,  |  ,][/UPPERCASE]</label>
 		</control>
 		<control type="group" id="200">
+			<animation effect="fade" start="100" end="0" time="150" condition="Window.IsVisible(1181)">Conditional</animation><!-- card -->
 			<left>140</left>
 			<top>916</top>
 			<width>1640</width>
@@ -156,6 +157,16 @@
 					<param name="onclick" value="RunScript(script.aeon.helper,albumview)"/>
 					<param name="visible" value="Integer.IsGreater(MusicPlayer.DBID,0)"/>
 				</include>
+				<!-- Rate (0.59.1, _src/myrating_0591.py): the rating card for the song playing; library songs only, like Album -->
+				<include content="Aeon_OSD_IconBtn">
+					<param name="nav" value="AeonM_"/>
+					<param name="id" value="70058"/>
+					<param name="label" value="$VAR[Aeon_OSD_LblRate]"/>
+					<param name="icon" value="aeon/icons/star.png"/>
+					<param name="onclick" value="RunScript(script.aeon.helper,rate,song)"/>
+					<param name="active" value="$EXP[Aeon_SongRated]"/>
+					<param name="visible" value="Integer.IsGreater(MusicPlayer.DBID,0)"/>
+				</include>
 			</control>
 		</control>
 		<!-- 0.56.45 osdtracks -->
@@ -201,10 +212,17 @@
 					<control type="image"><left>14</left><top>12</top><width>20</width><height>20</height><texture colordiffuse="$VAR[Aeon_Accent]">common/aeon_eq_anim.gif</texture><visible>ListItem.IsPlaying</visible></control>
 					<control type="label"><left>48</left><top>0</top><width>240</width><height>44</height><aligny>center</aligny><font>pl_small_20</font><textcolor>ffffffff</textcolor><scroll>false</scroll><label>$INFO[ListItem.Title]</label></control>
 				</itemlayout>
-				<focusedlayout width="300" height="46"><control type="image"><left>0</left><top>0</top><width>300</width><height>44</height><texture border="20" colordiffuse="$VAR[Aeon_MenuFocusColR]">$VAR[Aeon_MenuFocusTex]</texture><visible>Control.HasFocus(701)</visible></control>
+				<focusedlayout width="300" height="46"><control type="image"><left>0</left><top>0</top><width>300</width><height>44</height><texture border="20" colordiffuse="$VAR[Aeon_MenuFocusColR]">$VAR[Aeon_MenuFocusTex]</texture><visible>Control.HasFocus(701)</visible></control><!--ink-->
+					<control type="group"><visible>Control.HasFocus(701)</visible>
 					<control type="label"><left>12</left><top>0</top><width>36</width><height>44</height><aligny>center</aligny><font>pl_small_20</font><textcolor>$VAR[Aeon_OnBarInk3]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk3]</selectedcolor><label>$INFO[ListItem.TrackNumber]</label><visible>!ListItem.IsPlaying</visible></control>
 					<control type="image"><left>14</left><top>12</top><width>20</width><height>20</height><texture colordiffuse="$VAR[Aeon_OnBarInk]">common/aeon_eq_anim.gif</texture><visible>ListItem.IsPlaying</visible></control>
 					<control type="label"><left>48</left><top>0</top><width>240</width><height>44</height><aligny>center</aligny><font>pl_small_20</font><textcolor>$VAR[Aeon_OnBarInk]</textcolor><selectedcolor>$VAR[Aeon_OnBarInk]</selectedcolor><scroll>true</scroll><label>$INFO[ListItem.Title]</label></control>
+					</control>
+					<control type="group"><visible>!Control.HasFocus(701)</visible>
+					<control type="label"><left>12</left><top>0</top><width>36</width><height>44</height><aligny>center</aligny><font>pl_small_20</font><textcolor>80ffffff</textcolor><label>$INFO[ListItem.TrackNumber]</label><visible>!ListItem.IsPlaying</visible></control>
+					<control type="image"><left>14</left><top>12</top><width>20</width><height>20</height><texture colordiffuse="$VAR[Aeon_Accent]">common/aeon_eq_anim.gif</texture><visible>ListItem.IsPlaying</visible></control>
+					<control type="label"><left>48</left><top>0</top><width>240</width><height>44</height><aligny>center</aligny><font>pl_small_20</font><textcolor>ffffffff</textcolor><scroll>false</scroll><label>$INFO[ListItem.Title]</label></control>
+					</control>
 				</focusedlayout>
 				<content target="music" sortby="track" sortorder="ascending">$VAR[Aeon_OsdAlbumPath]</content>
 				<onclick>RunScript(script.aeon.helper,osdplay,$INFO[ListItem.DBID])</onclick>

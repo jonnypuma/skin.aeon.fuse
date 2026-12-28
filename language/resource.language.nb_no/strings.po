@@ -7611,3 +7611,35 @@ msgstr "Vurderingskort på slutten"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "Etter en film eller sesongens siste episode spør et lite kort om din egen vurdering, 1 til 10. Det forsvinner av seg selv, og titler du alt har vurdert, blir det ikke spurt om."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "Vurder denne sangen"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "Min vurdering på plakater"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "En liten stjerne med din egen vurdering, 1 til 10, på plakatene til filmene og seriene du har vurdert."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "Medvirkende og fil"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "Direkte tall"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "Handling ved avspillerknappene"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: slagord, handling, regissør og medvirkende til venstre ved avspillerknappene: alltid, på pause eller aldri. De viker mens du spoler."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "Fusions avspillerknapper har ikke plass til platebilde. Innstillingen virker i de andre stilene."

@@ -7611,3 +7611,35 @@ msgstr "끝날 때 평가 카드"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "영화나 시즌의 마지막 에피소드가 끝나면 작은 카드가 내 평점(1~10)을 묻습니다. 카드는 저절로 사라지며, 이미 평가한 작품은 묻지 않습니다."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "이 곡 평가"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "포스터에 내 평점"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "평가한 영화와 TV 프로그램의 포스터에 내 평점(1~10)을 작은 별로 표시합니다."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "출연진 및 파일"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "실시간 수치"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "재생 컨트롤에 줄거리"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: 재생 컨트롤 왼쪽에 태그라인, 줄거리, 감독, 출연진을 표시합니다: 항상, 일시정지 중, 안 함. 건너뛰는 동안에는 숨겨집니다."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "Fusion의 재생 컨트롤에는 디스크 아트를 넣을 자리가 없습니다. 다른 스타일에서 작동합니다."

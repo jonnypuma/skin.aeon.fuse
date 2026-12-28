@@ -352,6 +352,15 @@ def p_pausebar():
     return o
 
 
+def p_osdplot():
+    """0.59.1: Fusion's edge bar with the plot at the left (fgsosd_0591.py), pause sign while it waits for a pause"""
+    on = '!' + eq('aeon.osd.vig', 'never')
+    o = ground() + R(0, 0, 1400, 1080, 'e6ffffff', on, tex='fg/fgs_vig.png').replace('e6ffffff', 'ff000000')
+    o += ''.join(R(96, y, w, h, c, on) for y, w, h, c in ((300, 520, 60, 'f0ffffff'), (410, 760, 28, '99ffffff'), (460, 700, 28, '99ffffff'), (510, 560, 28, '99ffffff'), (600, 640, 28, '66ffffff')))
+    o += R(1240, 330, 130, 220, 'e6ffffff', 'String.IsEmpty(Skin.String(aeon.osd.vig))', tex='aeon/icons/pause.png')
+    return o + R(0, 720, 1920, 360, 'e614161c') + R(0, 720, 240, 360, '55ffffff') + R(240, 728, 1680, 16, '55ffffff') + R(240, 728, 700, 16, 'f0ffffff') + R(300, 800, 500, 44, 'ccffffff') + ''.join(R(330 + i * 280, 890, 70, 60, '99ffffff') for i in range(6))
+
+
 def p_flags():
     o = ground() + osd_card()
     for i in range(3):
@@ -940,7 +949,7 @@ def p_dlgbg():
 NEW = {
     'look': [(9521, 'library', p_watched), (9522, 'info', p_trailer), (9523, 'info', p_logos), (9524, 'library', p_sidestrip),
              (9527, 'library', p_progress), (9546, 'home', p_hmicons), (9528, 'toasts', p_toastpill), (9529, 'sample', p_shadow)],     # 0.56.28: 9529 is Panel shadow
-    'playback': [(9536, 'music', p_lyricscover), (9537, 'player', p_pausebar), (9538, 'player', p_flags), (9539, 'movies', p_cinema),
+    'playback': [(9536, 'music', p_lyricscover), (9537, 'player', p_pausebar), (9897, 'player', p_osdplot), (9538, 'player', p_flags), (9539, 'movies', p_cinema),
                  (9550, 'music', p_nplogo)],
     'appearance': [(9744, 'skin', p_theme), (9748, 'menu', p_menutheme), (9745, 'library', p_libbg_t), (9746, 'home', p_lowmenu),
                    (9747, 'boxes', p_boxes_t), (9749, 'sample', p_focus_t), (9742, 'menu', p_backdrop),

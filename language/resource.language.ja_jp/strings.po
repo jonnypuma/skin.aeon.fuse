@@ -7611,3 +7611,35 @@ msgstr "終了時の評価カード"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "映画またはシーズン最終話のあと、小さなカードで自分の評価（1～10）をたずねます。カードは自動的に消え、評価済みの作品についてはたずねません。"
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "この曲を評価"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "ポスターに自分の評価"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "評価した映画や番組のポスターに、自分の評価（1～10）を小さな星で表示します。"
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "出演者とファイル"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "リアルタイム情報"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "再生コントロールにあらすじ"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: 再生コントロールの左にキャッチコピー、あらすじ、監督、出演者を表示します（常に、一時停止中、表示しない）。スキップ中は隠れます。"
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "Fusion の再生コントロールにはディスクアートの場所がありません。他のスタイルで有効です。"

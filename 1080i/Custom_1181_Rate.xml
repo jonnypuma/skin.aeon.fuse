@@ -5,7 +5,8 @@
 	<zorder>2</zorder>
 	<defaultcontrol always="true">11</defaultcontrol>
 	<onload>ClearProperty(aeon.rate.saved,home)</onload>
-	<onload>SetProperty(aeon.rate.at,107,home)</onload>
+	<onload condition="!String.IsEqual(Window(Home).Property(aeon.rate.type),song)">SetProperty(aeon.rate.at,107,home)</onload>
+	<onload condition="String.IsEqual(Window(Home).Property(aeon.rate.type),song)">SetFocus($INFO[Window(Home).Property(aeon.rate.at)])</onload>
 	<onload>CancelAlarm(aeonrate,silent)</onload>
 	<onload>AlarmClock(aeonrate,Dialog.Close(1181),00:20,silent)</onload>
 	<onunload>CancelAlarm(aeonrate,silent)</onunload>

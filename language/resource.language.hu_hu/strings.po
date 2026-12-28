@@ -7611,3 +7611,35 @@ msgstr "Értékelőkártya a végén"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "Film vagy az évad utolsó epizódja után egy kis kártya kéri a saját értékelésedet, 1-től 10-ig. Magától eltűnik, és a már értékelt címekre nem kérdez rá."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "Dal értékelése"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "Saját értékelés a posztereken"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "Kis csillag a saját értékeléseddel, 1-től 10-ig, az általad értékelt filmek és sorozatok poszterein."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "Szereplők és fájl"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "Élő adatok"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "Cselekmény a vezérlőknél"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: a szlogen, a cselekmény, a rendező és a szereplők a vezérlők bal oldalán: mindig, szünetben vagy soha. Ugráskor helyet adnak a képnek."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "A Fusion vezérlőiben nincs hely a lemezképnek. A beállítás a többi stílusban működik."

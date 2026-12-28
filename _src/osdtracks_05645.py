@@ -42,6 +42,7 @@ def arrow(cid, left, icon, direction, other):
         'other_l': 'noop' if direction == 'prev' else str(other), 'other_r': str(other) if direction == 'prev' else 'noop'}
 
 
+# after this script: osdtrackink_0591.py (the row's colours while the list has no focus)
 def row(focused):
     w = W - 24
     bar = ('<control type="image"><left>0</left><top>0</top><width>%d</width><height>44</height><texture border="20" colordiffuse="$VAR[Aeon_MenuFocusColR]">$VAR[Aeon_MenuFocusTex]</texture><visible>Control.HasFocus(701)</visible></control>' % w

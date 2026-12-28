@@ -7611,3 +7611,35 @@ msgstr "Beoordelingskaart aan het eind"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "Na een film of de laatste aflevering van een seizoen vraagt een kleine kaart om je eigen beoordeling, 1 tot 10. De kaart verdwijnt vanzelf en vraagt niet naar titels die je al hebt beoordeeld."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "Beoordeel dit nummer"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "Mijn beoordeling op posters"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "Een kleine ster met je eigen beoordeling, 1 tot 10, op de posters van de films en series die je hebt beoordeeld."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "Cast en bestand"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "Live cijfers"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "Plot bij de spelerknoppen"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: de slagzin, het plot, de regisseur en de cast links bij de spelerknoppen: altijd, bij pauze of nooit. Ze maken plaats terwijl je spoelt."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "De spelerknoppen van Fusion hebben geen plaats voor disc-art. De instelling werkt in de andere stijlen."

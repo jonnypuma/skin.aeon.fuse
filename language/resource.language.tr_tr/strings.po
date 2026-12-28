@@ -7611,3 +7611,35 @@ msgstr "Sonda puanlama kartı"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "Bir filmden veya sezonun son bölümünden sonra küçük bir kart kendi puanınızı sorar, 1 ile 10 arası. Kendiliğinden kaybolur ve zaten puanladığınız yapımları sormaz."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "Bu şarkıyı puanla"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "Afişlerde kendi puanım"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "Puanladığınız film ve dizilerin afişlerinde, 1 ile 10 arası kendi puanınızı gösteren küçük bir yıldız."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "Oyuncular ve dosya"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "Canlı değerler"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "Oynatıcı düğmelerinde konu"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: slogan, konu, yönetmen ve oyuncular oynatıcı düğmelerinin solunda: her zaman, duraklatınca veya asla. Atlarken yer açarlar."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "Fusion oynatıcı düğmelerinde disk görseli için yer yok. Bu ayar diğer stillerde çalışır."

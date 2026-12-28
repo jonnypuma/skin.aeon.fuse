@@ -33,6 +33,9 @@
 
 		<!-- Fused Glass (0.46.0, mockups LiveTVGuide / LiveTVGuideOverlay): _src/fg_livetv.py -->
 		<include condition="Skin.HasSetting(aeon.fglass)">FG_PVRGuideBack</include>
+		<!-- 0.59.1 Aeon and Aeon Glass: days, grid, focused programme: _src/aeonguide_0591.py -->
+		<include condition="!Skin.HasSetting(aeon.fglass)">AeonGuide_Shade</include>
+		<include condition="!Skin.HasSetting(aeon.fglass)">AeonGuide_Days</include>
 		<!-- ====== grid (focus group 9100: grid, else the empty-state button) -->
 		<!-- 0.54.7: Back in the grid opens the EPG tools. Opened straight from <onback>, the modal panel ran inside the
 		     Back action, and when it closed Kodi finished that Back and left the guide. This 1 px button takes the focus,
@@ -44,7 +47,15 @@
 				<onback condition="!$EXP[FG_GuideOSD]">6058</onback>
 				<onback condition="$EXP[FG_GuideOSD]">6057</onback>
 				<include>FG_EpgGrid</include>
-				<onup condition="!Skin.HasSetting(aeon.fglass)">9001</onup>
+				<onup condition="!Skin.HasSetting(aeon.fglass) + String.IsEqual(Window(Home).Property(aeon.gd.cur),1)">9071</onup>
+				<onup condition="!Skin.HasSetting(aeon.fglass) + String.IsEqual(Window(Home).Property(aeon.gd.cur),2)">9072</onup>
+				<onup condition="!Skin.HasSetting(aeon.fglass) + String.IsEqual(Window(Home).Property(aeon.gd.cur),3)">9073</onup>
+				<onup condition="!Skin.HasSetting(aeon.fglass) + String.IsEqual(Window(Home).Property(aeon.gd.cur),4)">9074</onup>
+				<onup condition="!Skin.HasSetting(aeon.fglass) + String.IsEqual(Window(Home).Property(aeon.gd.cur),5)">9075</onup>
+				<onup condition="!Skin.HasSetting(aeon.fglass) + String.IsEqual(Window(Home).Property(aeon.gd.cur),6)">9076</onup>
+				<onup condition="!Skin.HasSetting(aeon.fglass) + String.IsEqual(Window(Home).Property(aeon.gd.cur),7)">9077</onup>
+				<onup condition="!Skin.HasSetting(aeon.fglass) + String.IsEqual(Window(Home).Property(aeon.gd.cur),8)">9078</onup>
+				<onup condition="!Skin.HasSetting(aeon.fglass)">9071</onup>
 				<onup condition="Skin.HasSetting(aeon.fglass)">6056</onup>
 				<pagecontrol>60</pagecontrol>
 				<scrolltime tween="cubic" easing="out">200</scrolltime>
@@ -57,7 +68,7 @@
 			</include>
 		</control>
 		<!-- 0.56.13 the channel number being typed: in the corner over the channel column (Aeon, Glass) -->
-		<control type="group"><left>page_margin</left><top>misc_pvr_top</top><visible>!Skin.HasSetting(aeon.fglass) + !String.IsEmpty(PVR.ChannelNumberInput)</visible><animation type="Visible"><effect type="fade" start="0" end="100" time="120"/></animation>
+		<control type="group"><left>page_margin</left><top>300</top><visible>!Skin.HasSetting(aeon.fglass) + !String.IsEmpty(PVR.ChannelNumberInput)</visible><animation type="Visible"><effect type="fade" start="0" end="100" time="120"/></animation>
 			<control type="image"><width>300</width><height>45</height><texture border="22,0,22,0" colordiffuse="$VAR[Aeon_Accent]">$VAR[Aeon_MenuTexPill]</texture></control>
 			<control type="label"><left>18</left><width>140</width><height>45</height><aligny>center</aligny><font>small_20_semibold</font><textcolor>$VAR[Aeon_AccentText]</textcolor><label>[UPPERCASE]$LOCALIZE[19029][/UPPERCASE]</label></control>
 			<control type="label"><left>140</left><width>142</width><height>45</height><align>right</align><aligny>center</aligny><font>st_ui_24_bold</font><textcolor>$VAR[Aeon_AccentText]</textcolor><label>$INFO[PVR.ChannelNumberInput]</label></control>
@@ -77,59 +88,14 @@
 		<include content="AG_Scrollbar" condition="!Skin.HasSetting(aeon.fglass)">
 			<param name="id" value="60"/>
 			<param name="left" value="1828"/>
-			<param name="top" value="295"/>
-			<param name="height" value="594"/>
+			<param name="top" value="345"/>
+			<param name="height" value="480"/>
 			<param name="onleft" value="50"/>
 			<param name="onright" value="50"/>
 			<param name="onback" value="50"/>
 		</include>
 
-		<!-- ====== selected programme -->
-		<control type="group">
-			<left>page_margin</left>
-			<top>910</top>
-			<width>page_width</width>
-			<visible>Control.IsVisible(50) + Integer.IsGreater(Container.NumItems,0) + !$EXP[Aeon_FGlass]</visible>
-			<control type="group">
-				<visible>!$EXP[Aeon_FGlass]</visible>
-				<include content="AG_Rule">
-					<param name="left" value="0"/>
-					<param name="top" value="0"/>
-				</include>
-			</control>
-			<control type="grouplist">
-				<left>0</left>
-				<top>16</top>
-				<width>page_width</width>
-				<height>40</height>
-				<orientation>horizontal</orientation>
-				<itemgap>24</itemgap>
-				<usecontrolcoords>true</usecontrolcoords>
-				<control type="label">
-					<width max="1000">auto</width>
-					<height>40</height>
-					<font>un_ui_22_bold</font>
-					<label>$VAR[Misc_PVRTitle]$INFO[ListItem.EpisodeName,  ·  ,]</label>
-				</control>
-				<control type="label">
-					<top>4</top>
-					<width max="700">auto</width>
-					<height>34</height>
-					<font>cap_20</font>
-					<textcolor>$VAR[AG_Accent]</textcolor>
-					<label>$INFO[ListItem.StartTime]$INFO[ListItem.EndTime, - ,]$INFO[ListItem.Genre,  ·  ,]</label>
-				</control>
-			</control>
-			<control type="textbox">
-				<left>0</left>
-				<top>62</top>
-				<width>page_width</width>
-				<height>66</height>
-				<font>body_24</font>
-				<label>$INFO[ListItem.Plot]</label>
-				<autoscroll delay="6000" time="3000" repeat="10000">true</autoscroll>  <!-- standard Kodi plot scroll: wait 6s, roll, pause 10s, repeat -->
-			</control>
-		</control>
+		<include condition="!Skin.HasSetting(aeon.fglass)">AeonGuide_Foot</include>
 		<include condition="Skin.HasSetting(aeon.fglass)">FGS_GuideDays</include><!-- 0.56.56 round3: Fused Glass too -->
 	</controls>
 </window>

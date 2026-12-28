@@ -1,5 +1,57 @@
 # Aeon Fuse changelog
 
+## 0.59.1
+- Information page, Reviews: the reviewers' names are white. TMDb Helper marks everything without an air date as not
+  aired yet, reviews included, and wrote the names in dark red italics. The review texts no longer show the Markdown
+  and HTML codes they are written with (`**`, `_`, `###`, `<em>`, links), on the cards and in the full review that OK
+  opens. The row now comes from the helper, which reads TMDb Helper's list and cleans it (helper 0.3.150).
+- Information page: Reviews, Recommended and Similar were always empty for a title with an ampersand (Thelma & Louise,
+  Lilo & Stitch); they work now (helper 0.3.150).
+- Channel manager in the four Aeon menu styles: the title box has its title (Kodi writes none in this window, so the box
+  stood empty). Channel names use the whole column, which is wider (600 px), so channels whose names differ only at the
+  end can be told apart; a name stops earlier only on rows marked Changed or Locked. A long channel name in the header
+  scrolls (`_src/pvrmgr_05659.py`, `_src/msmore_05659.py`).
+- Channel group manager in the same styles: the title box has its title. In Ledger the change of shade in both managers
+  follows the line between the two columns instead of running through the second one's text.
+- Your own ratings show in more places. A small gold star with your rating, 1 to 10, sits in the lower left corner of the
+  posters of the films and shows you have rated, in Home's strips, the library views with posters and Search (a square block in Aeon
+  and Aeon Glass, a pill in Fused Glass and Fusion). Skin settings > Libraries > My rating on posters turns it off.
+  Home's lists can be filled with My highest rated movies, TV shows, albums or songs: they are in the picker after
+  Recently watched sets (`_src/myrating_0591.py`; strings 32934-32936 in all languages; helper 0.3.150).
+- Music controls: a star button after Album rates the song that is playing. It opens the rating card on the song's own
+  rating; the button's text shows the rating. Library songs only.
+- TV guide in Aeon and Aeon Glass: laid out again. Channel names have two lines instead of ending in dots, a row of eight
+  days jumps to a day (Up from the first channel, or from the buttons above), and a panel under the guide shows the
+  programme's title, date, time, length, genre, channel and description, with a progress line for what is on now
+  (`_src/aeonguide_0591.py`, helper 0.3.150).
+- TV guide in Fused Glass and Fusion: the header describes the programme in focus. It always showed what was on now on that
+  channel, also with a later programme in focus (`_src/guidefocus_0591.py`). The day row marks the day you are on in every
+  look; it stayed on Today (helper 0.3.150).
+- Search in Aeon and Aeon Glass: letters on the page itself instead of Kodi's keyboard over it, and films, shows, albums
+  and artists fill in as you type. Recent searches show before you type; People, TMDb and YouTube are under the letters.
+  A keyboard or a phone still types straight into it, and every edge is square (`_src/aeonsearch_0591.py`).
+- Player controls in Aeon and Aeon Glass: the chapter number stands between the times, and the picture and sound chips
+  (4K, Dolby Vision, Atmos) after the year and genre, as in Fused Glass and Fusion. The Player switch of the chips
+  setting turns them off (`_src/aeonplayer_0591.py`).
+- Player controls in Fusion: laid out again as a square bar across the full width of the screen, with the time line on its
+  top edge and the poster at its left. The first row has the playing buttons, Stop beside Play / Pause; the buttons of the
+  second row say what is in use: subtitles, sound, picture and chapter. While you skip or pause, a small bar in the same
+  look shows the title, the chapter, the step and the times, and the trickplay picture stands on the bar over the marker.
+  Live TV has the same bar with the channel's logo, the programme, what is next, Record and the channel lists
+  (`_src/fgsosd_0591.py`).
+- Fusion: the tag line, the plot, the director and the cast stand beside the picture while the film is paused. Skin
+  settings > Player > Plot with the player controls: Always, Paused (default) or Never. The new controls have no place for
+  spinning disc art; the other looks keep it (strings 32937-32941 in all languages; helper 0.3.150).
+- Context menus in Aeon, Aeon Glass and Fusion: an arrow at the first or last row shows that there are more rows above or
+  below. The "2 / 23" count in Aeon's menu styles was empty for menus with more than 20 rows (`_src/ctxmore_0591.py`).
+- Library views in Fused Glass and Fusion: the plot ends on a whole line. In Banner list and Compact list it was cut in the
+  middle of a line when a film has two rows of chips or a tagline. In Banner list the studio logo stands in the lower right
+  corner, so the plot has three or four lines instead of one or two. In the Low list a show's plot fills the free space
+  under it (`_src/plotfit_0591.py`).
+- Music controls: the song playing in the album's list is readable before you move into the list; it was dark on dark in
+  Aeon and Fused Glass. The buttons fade while the rating card is open over them (`_src/osdtrackink_0591.py`,
+  `_src/myrating_0591.py`).
+
 ## 0.59.0
 - Faster start. Home's rows under Movies, TV shows and Music are started from the moment Home opens, still one after
   another; the helper used to start most of them after its own start-up work. On the CoreELEC box the splash is gone

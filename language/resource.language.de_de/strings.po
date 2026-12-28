@@ -7611,3 +7611,35 @@ msgstr "Bewertungskarte am Ende"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "Nach einem Film oder der letzten Folge einer Staffel fragt eine kleine Karte nach deiner eigenen Bewertung, 1 bis 10. Sie verschwindet von selbst, und bereits bewertete Titel werden nicht abgefragt."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "Diesen Titel bewerten"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "Meine Bewertung auf Postern"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "Ein kleiner Stern mit deiner eigenen Bewertung, 1 bis 10, auf den Postern der Filme und Serien, die du bewertet hast."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "Besetzung und Datei"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "Live-Werte"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "Handlung bei der Player-Steuerung"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: Slogan, Handlung, Regie und Besetzung links neben der Player-Steuerung: immer, bei Pause oder nie. Beim Springen machen sie Platz."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "Die Player-Steuerung von Fusion hat keinen Platz für Disc-Art. Die Einstellung wirkt in den anderen Stilen."

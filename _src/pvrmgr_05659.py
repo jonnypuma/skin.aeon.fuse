@@ -2,7 +2,7 @@
 """0.56.59 pvrmgr: the TV channel manager and the channel group manager in the Aeon menu styles (Mosaic / Ledger /
 Bridge / Tab slab), on the same Settings-page frame as msmore_05659 (System information, Event log, ...). The user's
 canvas notes (board 14, Aeon, 2026-11-29): "Has to be remade in Aeon styles" (both).
-- Channel manager (DialogPVRChannelManager): Kodi's heading in the title box; the channels (list 20) in the left
+- Channel manager (DialogPVRChannelManager): its name in the title box; the channels (list 20) in the left
   column, number and name, dimmed when not active; the focused channel in the header (its client, its name, the
   position) with its logo as the tile; the body two columns: the channel's options (grouplist 9002: active, name, logo,
   guide, guide source, parental lock) and the other actions (9003: refresh logos, new channel, group manager,
@@ -50,6 +50,9 @@ def hgroup(gid, x, y, w, nav, inner):
             % (gid, x, y, w, R, nav, inner))
 
 
+FLAG = '[ListItem.Property(Changed) | ListItem.Property(ParentalLocked)]'
+
+
 def chan_row(w, cid, numbered=True):
     def row(on, cond=None):
         if on is None:
@@ -59,15 +62,19 @@ def chan_row(w, cid, numbered=True):
         o = ''
         if numbered:
             o += lab(24, 0, 72, R, '$INFO[ListItem.Property(Number)]', 'num_22', ink(on, W3), cond=cond)
-        x = 104 if numbered else 88
+        x = 88
         if not numbered:
             o += art(24, 12, 48, 48, '$INFO[ListItem.Icon]', cond, aspect='keep')
         flags = lab(w - 24 - 120, 0, 120, R, '$VAR[Misc_ChannelMgrFlags]', 'cap_20', ink(on, BOX if not on else 'aeon_onbar'), align='right', cond=cond) if numbered else ''
-        if numbered and on is None:
-            o += lab(x, 0, w - x - 150, R, name, 'ui_24', W1, cond=act)
-            o += lab(x, 0, w - x - 150, R, name, 'ui_24', '44ffffff', cond='!' + act)
-        else:
-            o += lab(x, 0, w - x - (150 if numbered else 24), R, name, 'ui_24_semibold' if on else 'ui_24', ink(on, W1), cond=cond, scroll=bool(on))
+        if not numbered:
+            return o + lab(x, 0, w - x - 24, R, name, 'ui_24_semibold' if on else 'ui_24', ink(on, W1), cond=cond, scroll=bool(on))
+        # 0.59.1: the name runs to the column's end; it stops at the flags (Changed / Locked) only on rows that have one
+        for flag, nw in ((FLAG, w - x - 150), ('!' + FLAG, w - x - 14)):
+            if on is None:
+                o += lab(x, 0, nw, R, name, 'ui_24', W1, cond='%s + %s' % (act, flag))
+                o += lab(x, 0, nw, R, name, 'ui_24', '44ffffff', cond='!%s + %s' % (act, flag))
+            else:
+                o += lab(x, 0, nw, R, name, 'ui_24_semibold' if on else 'ui_24', ink(on, W1), cond='%s + %s' % (cond, flag), scroll=bool(on))
         return o + flags
     return row
 
@@ -109,9 +116,12 @@ def cm_tile(x, y, s):
             + icon(x + (s - 64) // 2, y + (s - 64) // 2, 64, 'aeon/icons/tv.png', 'ffffffff', '!' + has))
 
 
-CHMGR = dict(kick='$LOCALIZE[19019]', heading=2, tab_big='title', hkick='$INFO[Container(20).ListItem.Property(ClientName)]',
+# 0.59.1: Kodi writes no heading in these two windows (the title box stood empty), so the title is the skin's; the
+# channel column is 600 px in every style, which shows "NO| VIASAT SPORTS PREMIER LEAGUE 1 HD" (494 px) whole
+CHMGR = dict(kick='$LOCALIZE[19019]', title='$LOCALIZE[19199]', tab_big='title', hkick='$INFO[Container(20).ListItem.Property(ClientName)]',
              htitle='$INFO[Container(20).ListItem.Property(Name)]', pos='$INFO[Container(20).CurrentItem]$INFO[Container(20).NumItems, / ,]',
-             tile=cm_tile, left=cm_left, body=cm_body, foot=cm_foot, wide=80)
+             tile=cm_tile, left=cm_left, body=cm_body, foot=cm_foot, hscroll=True, half=True,
+             wide=dict(mosaic=120, ledger=160, bridge=180, tabslab=200), grow=dict(tabslab=120))
 
 
 # --------------------------------------------------------------------------------------------- group manager
@@ -162,9 +172,9 @@ def gm_tile(x, y, s):
     return MM.tile_glyph(x, y, s, 'aeon/icons/stack.png')
 
 
-GRPMGR = dict(kick='$LOCALIZE[19019]', heading=1, tab_big='title', hkick='$INFO[Container(13).ListItem.Property(ClientName)]',
+GRPMGR = dict(kick='$LOCALIZE[19019]', title='$LOCALIZE[19048]', tab_big='title', hkick='$INFO[Container(13).ListItem.Property(ClientName)]',
               htitle='$INFO[Container(13).ListItem.Label]', pos='$INFO[Container(13).CurrentItem]$INFO[Container(13).NumItems, / ,]',
-              tile=gm_tile, left=gm_left, body=gm_body, foot=gm_foot, wide=0)
+              tile=gm_tile, left=gm_left, body=gm_body, foot=gm_foot, half=True)
 
 
 def page(P):

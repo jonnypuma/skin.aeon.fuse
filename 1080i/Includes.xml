@@ -21,6 +21,7 @@
 	<include file="Includes_OSD.xml"/>
 	<include file="Includes_OSD_Aeon.xml"/>
 	<include file="Includes_Search.xml"/>
+	<include file="Includes_AeonSearch.xml"/>
 	<include file="Includes_Views_Video.xml"/>
 	<include file="Includes_Aeon_Video.xml"/>
 	<include file="Includes_Aeon_Music.xml"/>
@@ -37,6 +38,7 @@
 	<include file="Includes_Aeon_Menu.xml"/>
 	<include file="Includes_Aeon_OSD.xml"/>
 	<include file="Includes_FusedPlayer.xml"/>
+	<include file="Includes_FusionPlayer.xml"/>
 	<include file="Includes_Planner.xml"/>
 	<include file="Includes_Aeon_LyricsMod.xml"/>
 	<include file="Includes_Aeon_Wizard.xml"/>
@@ -47,6 +49,7 @@
 	<include file="Includes_Titles.xml"/>
 	<include file="Includes_Views_Music.xml"/>
 	<include file="Includes_Misc.xml"/>
+	<include file="Includes_AeonGuide.xml"/>
 	<include file="Includes_LibraryPanel.xml"/>
 	<include file="Includes_CustomRows.xml"/>
 	<include file="Includes_MenuStyles.xml"/>
@@ -59,6 +62,7 @@
 	<include file="Includes_CustomMenuPills.xml"/>
 	<include file="Includes_Plural.xml"/>
 	<include file="Includes_Rate.xml"/>
+	<include file="Includes_MyStar.xml"/>
 	<include file="Includes_UpNext.xml"/>
 	<include file="Includes_VidMgr.xml"/>
 	<include file="Includes_Person.xml"/>

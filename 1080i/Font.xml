@@ -32,9 +32,11 @@
 		<font><name>clock_30</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>ui_30_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>ui_28</name><filename>Figtree-Medium.ttf</filename><size>28</size></font>
+		<font><name>ui_32</name><filename>Figtree-Medium.ttf</filename><size>32</size></font>
 		<font><name>ui_28_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>ui_28_bold</name><filename>Figtree-Bold.ttf</filename><size>28</size></font>
 		<font><name>ui_26</name><filename>Figtree-Medium.ttf</filename><size>26</size></font>
+		<font><name>ui_26_tall</name><filename>Figtree-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>ui_26_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>ui_25_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>ui_25_bold</name><filename>Figtree-Bold.ttf</filename><size>25</size></font>
@@ -44,6 +46,7 @@
 		<font><name>aeon_title_66</name><filename>Figtree-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
 		<font><name>pp_name_92</name><filename>Figtree-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>title_50</name><filename>Figtree-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>title_40</name><filename>Figtree-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>ui_22</name><filename>Figtree-Medium.ttf</filename><size>22</size></font>
 		<font><name>tag_22</name><filename>Figtree-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>ui_22_reg</name><filename>Figtree-Regular.ttf</filename><size>22</size></font>
@@ -490,9 +493,11 @@
 		<font><name>hm_clock_30</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_30_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_28</name><filename>Figtree-Medium.ttf</filename><size>28</size></font>
+		<font><name>hm_ui_32</name><filename>Figtree-Medium.ttf</filename><size>32</size></font>
 		<font><name>hm_ui_28_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_28_bold</name><filename>Figtree-Bold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_26</name><filename>Figtree-Medium.ttf</filename><size>26</size></font>
+		<font><name>hm_ui_26_tall</name><filename>Figtree-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>hm_ui_26_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>hm_ui_25_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>hm_ui_25_bold</name><filename>Figtree-Bold.ttf</filename><size>25</size></font>
@@ -500,7 +505,9 @@
 		<font><name>hm_ui_24_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>hm_ui_24_bold</name><filename>Figtree-Bold.ttf</filename><size>24</size></font>
 		<font><name>hm_aeon_title_66</name><filename>Figtree-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_pp_name_92</name><filename>Figtree-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_title_50</name><filename>Figtree-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_title_40</name><filename>Figtree-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_ui_22</name><filename>Figtree-Medium.ttf</filename><size>22</size></font>
 		<font><name>hm_tag_22</name><filename>Figtree-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>hm_ui_22_reg</name><filename>Figtree-Regular.ttf</filename><size>22</size></font>
@@ -572,9 +579,11 @@
 		<font><name>lb_clock_30</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_30_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_28</name><filename>Figtree-Medium.ttf</filename><size>28</size></font>
+		<font><name>lb_ui_32</name><filename>Figtree-Medium.ttf</filename><size>32</size></font>
 		<font><name>lb_ui_28_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_28_bold</name><filename>Figtree-Bold.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_26</name><filename>Figtree-Medium.ttf</filename><size>26</size></font>
+		<font><name>lb_ui_26_tall</name><filename>Figtree-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>lb_ui_26_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>lb_ui_25_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>lb_ui_25_bold</name><filename>Figtree-Bold.ttf</filename><size>25</size></font>
@@ -582,7 +591,9 @@
 		<font><name>lb_ui_24_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>lb_ui_24_bold</name><filename>Figtree-Bold.ttf</filename><size>24</size></font>
 		<font><name>lb_aeon_title_66</name><filename>Figtree-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_pp_name_92</name><filename>Figtree-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_title_50</name><filename>Figtree-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_title_40</name><filename>Figtree-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_ui_22</name><filename>Figtree-Medium.ttf</filename><size>22</size></font>
 		<font><name>lb_tag_22</name><filename>Figtree-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>lb_ui_22_reg</name><filename>Figtree-Regular.ttf</filename><size>22</size></font>
@@ -666,9 +677,11 @@
 		<font><name>st_clock_30</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>st_ui_30_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>st_ui_28</name><filename>Figtree-Medium.ttf</filename><size>28</size></font>
+		<font><name>st_ui_32</name><filename>Figtree-Medium.ttf</filename><size>32</size></font>
 		<font><name>st_ui_28_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>st_ui_28_bold</name><filename>Figtree-Bold.ttf</filename><size>28</size></font>
 		<font><name>st_ui_26</name><filename>Figtree-Medium.ttf</filename><size>26</size></font>
+		<font><name>st_ui_26_tall</name><filename>Figtree-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>st_ui_26_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>st_ui_25_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>st_ui_25_bold</name><filename>Figtree-Bold.ttf</filename><size>25</size></font>
@@ -676,7 +689,9 @@
 		<font><name>st_ui_24_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>st_ui_24_bold</name><filename>Figtree-Bold.ttf</filename><size>24</size></font>
 		<font><name>st_aeon_title_66</name><filename>Figtree-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>st_pp_name_92</name><filename>Figtree-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>st_title_50</name><filename>Figtree-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>st_title_40</name><filename>Figtree-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>st_ui_22</name><filename>Figtree-Medium.ttf</filename><size>22</size></font>
 		<font><name>st_tag_22</name><filename>Figtree-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>st_ui_22_reg</name><filename>Figtree-Regular.ttf</filename><size>22</size></font>
@@ -748,9 +763,11 @@
 		<font><name>pl_clock_30</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_30_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_28</name><filename>Figtree-Medium.ttf</filename><size>28</size></font>
+		<font><name>pl_ui_32</name><filename>Figtree-Medium.ttf</filename><size>32</size></font>
 		<font><name>pl_ui_28_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_28_bold</name><filename>Figtree-Bold.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_26</name><filename>Figtree-Medium.ttf</filename><size>26</size></font>
+		<font><name>pl_ui_26_tall</name><filename>Figtree-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>pl_ui_26_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>pl_ui_25_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>pl_ui_25_bold</name><filename>Figtree-Bold.ttf</filename><size>25</size></font>
@@ -758,7 +775,9 @@
 		<font><name>pl_ui_24_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>pl_ui_24_bold</name><filename>Figtree-Bold.ttf</filename><size>24</size></font>
 		<font><name>pl_aeon_title_66</name><filename>Figtree-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_pp_name_92</name><filename>Figtree-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_title_50</name><filename>Figtree-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_title_40</name><filename>Figtree-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_ui_22</name><filename>Figtree-Medium.ttf</filename><size>22</size></font>
 		<font><name>pl_tag_22</name><filename>Figtree-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>pl_ui_22_reg</name><filename>Figtree-Regular.ttf</filename><size>22</size></font>
@@ -1076,9 +1095,11 @@
 		<font><name>clock_30</name><filename>arial.ttf</filename><size>30</size></font>
 		<font><name>ui_30_semibold</name><filename>arial.ttf</filename><size>30</size></font>
 		<font><name>ui_28</name><filename>arial.ttf</filename><size>28</size></font>
+		<font><name>ui_32</name><filename>arial.ttf</filename><size>32</size></font>
 		<font><name>ui_28_semibold</name><filename>arial.ttf</filename><size>28</size></font>
 		<font><name>ui_28_bold</name><filename>arial.ttf</filename><size>28</size></font>
 		<font><name>ui_26</name><filename>arial.ttf</filename><size>26</size></font>
+		<font><name>ui_26_tall</name><filename>arial.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>ui_26_semibold</name><filename>arial.ttf</filename><size>26</size></font>
 		<font><name>ui_25_semibold</name><filename>arial.ttf</filename><size>25</size></font>
 		<font><name>ui_25_bold</name><filename>arial.ttf</filename><size>25</size></font>
@@ -1088,6 +1109,7 @@
 		<font><name>aeon_title_66</name><filename>arial.ttf</filename><size>66</size></font>
 		<font><name>pp_name_92</name><filename>arial.ttf</filename><size>92</size></font>
 		<font><name>title_50</name><filename>arial.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>title_40</name><filename>arial.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>ui_22</name><filename>arial.ttf</filename><size>22</size></font>
 		<font><name>tag_22</name><filename>arial.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>ui_22_reg</name><filename>arial.ttf</filename><size>22</size></font>
@@ -1534,9 +1556,11 @@
 		<font><name>hm_clock_30</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_30_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_28</name><filename>Figtree-Medium.ttf</filename><size>28</size></font>
+		<font><name>hm_ui_32</name><filename>Figtree-Medium.ttf</filename><size>32</size></font>
 		<font><name>hm_ui_28_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_28_bold</name><filename>Figtree-Bold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_26</name><filename>Figtree-Medium.ttf</filename><size>26</size></font>
+		<font><name>hm_ui_26_tall</name><filename>Figtree-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>hm_ui_26_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>hm_ui_25_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>hm_ui_25_bold</name><filename>Figtree-Bold.ttf</filename><size>25</size></font>
@@ -1544,7 +1568,9 @@
 		<font><name>hm_ui_24_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>hm_ui_24_bold</name><filename>Figtree-Bold.ttf</filename><size>24</size></font>
 		<font><name>hm_aeon_title_66</name><filename>Figtree-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_pp_name_92</name><filename>Figtree-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_title_50</name><filename>Figtree-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_title_40</name><filename>Figtree-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_ui_22</name><filename>Figtree-Medium.ttf</filename><size>22</size></font>
 		<font><name>hm_tag_22</name><filename>Figtree-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>hm_ui_22_reg</name><filename>Figtree-Regular.ttf</filename><size>22</size></font>
@@ -1616,9 +1642,11 @@
 		<font><name>lb_clock_30</name><filename>arial.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_30_semibold</name><filename>arial.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_28</name><filename>arial.ttf</filename><size>28</size></font>
+		<font><name>lb_ui_32</name><filename>arial.ttf</filename><size>32</size></font>
 		<font><name>lb_ui_28_semibold</name><filename>arial.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_28_bold</name><filename>arial.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_26</name><filename>arial.ttf</filename><size>26</size></font>
+		<font><name>lb_ui_26_tall</name><filename>arial.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>lb_ui_26_semibold</name><filename>arial.ttf</filename><size>26</size></font>
 		<font><name>lb_ui_25_semibold</name><filename>arial.ttf</filename><size>25</size></font>
 		<font><name>lb_ui_25_bold</name><filename>arial.ttf</filename><size>25</size></font>
@@ -1626,7 +1654,9 @@
 		<font><name>lb_ui_24_semibold</name><filename>arial.ttf</filename><size>24</size></font>
 		<font><name>lb_ui_24_bold</name><filename>arial.ttf</filename><size>24</size></font>
 		<font><name>lb_aeon_title_66</name><filename>arial.ttf</filename><size>66</size></font>
+		<font><name>lb_pp_name_92</name><filename>arial.ttf</filename><size>92</size></font>
 		<font><name>lb_title_50</name><filename>arial.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_title_40</name><filename>arial.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_ui_22</name><filename>arial.ttf</filename><size>22</size></font>
 		<font><name>lb_tag_22</name><filename>arial.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>lb_ui_22_reg</name><filename>arial.ttf</filename><size>22</size></font>
@@ -1710,9 +1740,11 @@
 		<font><name>st_clock_30</name><filename>arial.ttf</filename><size>30</size></font>
 		<font><name>st_ui_30_semibold</name><filename>arial.ttf</filename><size>30</size></font>
 		<font><name>st_ui_28</name><filename>arial.ttf</filename><size>28</size></font>
+		<font><name>st_ui_32</name><filename>arial.ttf</filename><size>32</size></font>
 		<font><name>st_ui_28_semibold</name><filename>arial.ttf</filename><size>28</size></font>
 		<font><name>st_ui_28_bold</name><filename>arial.ttf</filename><size>28</size></font>
 		<font><name>st_ui_26</name><filename>arial.ttf</filename><size>26</size></font>
+		<font><name>st_ui_26_tall</name><filename>arial.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>st_ui_26_semibold</name><filename>arial.ttf</filename><size>26</size></font>
 		<font><name>st_ui_25_semibold</name><filename>arial.ttf</filename><size>25</size></font>
 		<font><name>st_ui_25_bold</name><filename>arial.ttf</filename><size>25</size></font>
@@ -1720,7 +1752,9 @@
 		<font><name>st_ui_24_semibold</name><filename>arial.ttf</filename><size>24</size></font>
 		<font><name>st_ui_24_bold</name><filename>arial.ttf</filename><size>24</size></font>
 		<font><name>st_aeon_title_66</name><filename>arial.ttf</filename><size>66</size></font>
+		<font><name>st_pp_name_92</name><filename>arial.ttf</filename><size>92</size></font>
 		<font><name>st_title_50</name><filename>arial.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>st_title_40</name><filename>arial.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>st_ui_22</name><filename>arial.ttf</filename><size>22</size></font>
 		<font><name>st_tag_22</name><filename>arial.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>st_ui_22_reg</name><filename>arial.ttf</filename><size>22</size></font>
@@ -1792,9 +1826,11 @@
 		<font><name>pl_clock_30</name><filename>arial.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_30_semibold</name><filename>arial.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_28</name><filename>arial.ttf</filename><size>28</size></font>
+		<font><name>pl_ui_32</name><filename>arial.ttf</filename><size>32</size></font>
 		<font><name>pl_ui_28_semibold</name><filename>arial.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_28_bold</name><filename>arial.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_26</name><filename>arial.ttf</filename><size>26</size></font>
+		<font><name>pl_ui_26_tall</name><filename>arial.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>pl_ui_26_semibold</name><filename>arial.ttf</filename><size>26</size></font>
 		<font><name>pl_ui_25_semibold</name><filename>arial.ttf</filename><size>25</size></font>
 		<font><name>pl_ui_25_bold</name><filename>arial.ttf</filename><size>25</size></font>
@@ -1802,7 +1838,9 @@
 		<font><name>pl_ui_24_semibold</name><filename>arial.ttf</filename><size>24</size></font>
 		<font><name>pl_ui_24_bold</name><filename>arial.ttf</filename><size>24</size></font>
 		<font><name>pl_aeon_title_66</name><filename>arial.ttf</filename><size>66</size></font>
+		<font><name>pl_pp_name_92</name><filename>arial.ttf</filename><size>92</size></font>
 		<font><name>pl_title_50</name><filename>arial.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_title_40</name><filename>arial.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_ui_22</name><filename>arial.ttf</filename><size>22</size></font>
 		<font><name>pl_tag_22</name><filename>arial.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>pl_ui_22_reg</name><filename>arial.ttf</filename><size>22</size></font>
@@ -2120,9 +2158,11 @@
 		<font><name>clock_30</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>30</size></font>
 		<font><name>ui_30_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>30</size></font>
 		<font><name>ui_28</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>28</size></font>
+		<font><name>ui_32</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>32</size></font>
 		<font><name>ui_28_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>28</size></font>
 		<font><name>ui_28_bold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>28</size></font>
 		<font><name>ui_26</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>26</size></font>
+		<font><name>ui_26_tall</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>ui_26_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>26</size></font>
 		<font><name>ui_25_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>25</size></font>
 		<font><name>ui_25_bold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>25</size></font>
@@ -2132,6 +2172,7 @@
 		<font><name>aeon_title_66</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
 		<font><name>pp_name_92</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>title_50</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>title_40</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>ui_22</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size></font>
 		<font><name>tag_22</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>ui_22_reg</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size></font>
@@ -2578,9 +2619,11 @@
 		<font><name>hm_clock_30</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_30_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_28</name><filename>Figtree-Medium.ttf</filename><size>28</size></font>
+		<font><name>hm_ui_32</name><filename>Figtree-Medium.ttf</filename><size>32</size></font>
 		<font><name>hm_ui_28_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_28_bold</name><filename>Figtree-Bold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_26</name><filename>Figtree-Medium.ttf</filename><size>26</size></font>
+		<font><name>hm_ui_26_tall</name><filename>Figtree-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>hm_ui_26_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>hm_ui_25_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>hm_ui_25_bold</name><filename>Figtree-Bold.ttf</filename><size>25</size></font>
@@ -2588,7 +2631,9 @@
 		<font><name>hm_ui_24_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>hm_ui_24_bold</name><filename>Figtree-Bold.ttf</filename><size>24</size></font>
 		<font><name>hm_aeon_title_66</name><filename>Figtree-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_pp_name_92</name><filename>Figtree-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_title_50</name><filename>Figtree-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_title_40</name><filename>Figtree-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_ui_22</name><filename>Figtree-Medium.ttf</filename><size>22</size></font>
 		<font><name>hm_tag_22</name><filename>Figtree-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>hm_ui_22_reg</name><filename>Figtree-Regular.ttf</filename><size>22</size></font>
@@ -2660,9 +2705,11 @@
 		<font><name>lb_clock_30</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_30_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_28</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>28</size></font>
+		<font><name>lb_ui_32</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>32</size></font>
 		<font><name>lb_ui_28_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_28_bold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_26</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>26</size></font>
+		<font><name>lb_ui_26_tall</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>lb_ui_26_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>26</size></font>
 		<font><name>lb_ui_25_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>25</size></font>
 		<font><name>lb_ui_25_bold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>25</size></font>
@@ -2670,7 +2717,9 @@
 		<font><name>lb_ui_24_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>24</size></font>
 		<font><name>lb_ui_24_bold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>24</size></font>
 		<font><name>lb_aeon_title_66</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_pp_name_92</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_title_50</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_title_40</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_ui_22</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size></font>
 		<font><name>lb_tag_22</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>lb_ui_22_reg</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size></font>
@@ -2754,9 +2803,11 @@
 		<font><name>st_clock_30</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>30</size></font>
 		<font><name>st_ui_30_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>30</size></font>
 		<font><name>st_ui_28</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>28</size></font>
+		<font><name>st_ui_32</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>32</size></font>
 		<font><name>st_ui_28_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>28</size></font>
 		<font><name>st_ui_28_bold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>28</size></font>
 		<font><name>st_ui_26</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>26</size></font>
+		<font><name>st_ui_26_tall</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>st_ui_26_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>26</size></font>
 		<font><name>st_ui_25_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>25</size></font>
 		<font><name>st_ui_25_bold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>25</size></font>
@@ -2764,7 +2815,9 @@
 		<font><name>st_ui_24_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>24</size></font>
 		<font><name>st_ui_24_bold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>24</size></font>
 		<font><name>st_aeon_title_66</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>st_pp_name_92</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>st_title_50</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>st_title_40</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>st_ui_22</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size></font>
 		<font><name>st_tag_22</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>st_ui_22_reg</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size></font>
@@ -2836,9 +2889,11 @@
 		<font><name>pl_clock_30</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_30_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_28</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>28</size></font>
+		<font><name>pl_ui_32</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>32</size></font>
 		<font><name>pl_ui_28_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_28_bold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_26</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>26</size></font>
+		<font><name>pl_ui_26_tall</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>pl_ui_26_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>26</size></font>
 		<font><name>pl_ui_25_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>25</size></font>
 		<font><name>pl_ui_25_bold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>25</size></font>
@@ -2846,7 +2901,9 @@
 		<font><name>pl_ui_24_semibold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>24</size></font>
 		<font><name>pl_ui_24_bold</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>24</size></font>
 		<font><name>pl_aeon_title_66</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_pp_name_92</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_title_50</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_title_40</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_ui_22</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size></font>
 		<font><name>pl_tag_22</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>pl_ui_22_reg</name><filename>special://home/addons/resource.font.robotocjksc/resources/RobotoCJKSC-Regular.ttf</filename><size>22</size></font>
@@ -3164,9 +3221,11 @@
 		<font><name>clock_30</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>ui_30_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>ui_28</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>28</size></font>
+		<font><name>ui_32</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>32</size></font>
 		<font><name>ui_28_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>ui_28_bold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>28</size></font>
 		<font><name>ui_26</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>26</size></font>
+		<font><name>ui_26_tall</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>ui_26_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>ui_25_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>ui_25_bold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>25</size></font>
@@ -3176,6 +3235,7 @@
 		<font><name>aeon_title_66</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
 		<font><name>pp_name_92</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>title_50</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>title_40</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>ui_22</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>22</size></font>
 		<font><name>tag_22</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>ui_22_reg</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Regular.ttf</filename><size>22</size></font>
@@ -3622,9 +3682,11 @@
 		<font><name>hm_clock_30</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_30_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_28</name><filename>Figtree-Medium.ttf</filename><size>28</size></font>
+		<font><name>hm_ui_32</name><filename>Figtree-Medium.ttf</filename><size>32</size></font>
 		<font><name>hm_ui_28_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_28_bold</name><filename>Figtree-Bold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_26</name><filename>Figtree-Medium.ttf</filename><size>26</size></font>
+		<font><name>hm_ui_26_tall</name><filename>Figtree-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>hm_ui_26_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>hm_ui_25_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>hm_ui_25_bold</name><filename>Figtree-Bold.ttf</filename><size>25</size></font>
@@ -3632,7 +3694,9 @@
 		<font><name>hm_ui_24_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>hm_ui_24_bold</name><filename>Figtree-Bold.ttf</filename><size>24</size></font>
 		<font><name>hm_aeon_title_66</name><filename>Figtree-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_pp_name_92</name><filename>Figtree-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_title_50</name><filename>Figtree-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_title_40</name><filename>Figtree-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_ui_22</name><filename>Figtree-Medium.ttf</filename><size>22</size></font>
 		<font><name>hm_tag_22</name><filename>Figtree-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>hm_ui_22_reg</name><filename>Figtree-Regular.ttf</filename><size>22</size></font>
@@ -3704,9 +3768,11 @@
 		<font><name>lb_clock_30</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_30_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_28</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>28</size></font>
+		<font><name>lb_ui_32</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>32</size></font>
 		<font><name>lb_ui_28_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_28_bold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_26</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>26</size></font>
+		<font><name>lb_ui_26_tall</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>lb_ui_26_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>lb_ui_25_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>lb_ui_25_bold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>25</size></font>
@@ -3714,7 +3780,9 @@
 		<font><name>lb_ui_24_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>lb_ui_24_bold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>24</size></font>
 		<font><name>lb_aeon_title_66</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_pp_name_92</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_title_50</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_title_40</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_ui_22</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>22</size></font>
 		<font><name>lb_tag_22</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>lb_ui_22_reg</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Regular.ttf</filename><size>22</size></font>
@@ -3798,9 +3866,11 @@
 		<font><name>st_clock_30</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>st_ui_30_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>st_ui_28</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>28</size></font>
+		<font><name>st_ui_32</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>32</size></font>
 		<font><name>st_ui_28_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>st_ui_28_bold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>28</size></font>
 		<font><name>st_ui_26</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>26</size></font>
+		<font><name>st_ui_26_tall</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>st_ui_26_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>st_ui_25_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>st_ui_25_bold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>25</size></font>
@@ -3808,7 +3878,9 @@
 		<font><name>st_ui_24_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>st_ui_24_bold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>24</size></font>
 		<font><name>st_aeon_title_66</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>st_pp_name_92</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>st_title_50</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>st_title_40</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>st_ui_22</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>22</size></font>
 		<font><name>st_tag_22</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>st_ui_22_reg</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Regular.ttf</filename><size>22</size></font>
@@ -3880,9 +3952,11 @@
 		<font><name>pl_clock_30</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_30_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_28</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>28</size></font>
+		<font><name>pl_ui_32</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>32</size></font>
 		<font><name>pl_ui_28_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_28_bold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_26</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>26</size></font>
+		<font><name>pl_ui_26_tall</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>pl_ui_26_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>pl_ui_25_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>pl_ui_25_bold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>25</size></font>
@@ -3890,7 +3964,9 @@
 		<font><name>pl_ui_24_semibold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>pl_ui_24_bold</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>24</size></font>
 		<font><name>pl_aeon_title_66</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_pp_name_92</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_title_50</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_title_40</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_ui_22</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>22</size></font>
 		<font><name>pl_tag_22</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>pl_ui_22_reg</name><filename>special://home/addons/resource.fonts.copacetic/resources/Inter-NotoSansKR-Regular.ttf</filename><size>22</size></font>
@@ -4208,9 +4284,11 @@
 		<font><name>clock_30</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>30</size></font>
 		<font><name>ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>30</size></font>
 		<font><name>ui_28</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
+		<font><name>ui_32</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>32</size></font>
 		<font><name>ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
 		<font><name>ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
 		<font><name>ui_26</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size></font>
+		<font><name>ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size></font>
 		<font><name>ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>25</size></font>
 		<font><name>ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>25</size></font>
@@ -4220,6 +4298,7 @@
 		<font><name>aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
 		<font><name>pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>title_50</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>title_40</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>ui_22</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size></font>
 		<font><name>tag_22</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size></font>
@@ -4666,9 +4745,11 @@
 		<font><name>hm_clock_30</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_30_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_28</name><filename>Figtree-Medium.ttf</filename><size>28</size></font>
+		<font><name>hm_ui_32</name><filename>Figtree-Medium.ttf</filename><size>32</size></font>
 		<font><name>hm_ui_28_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_28_bold</name><filename>Figtree-Bold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_26</name><filename>Figtree-Medium.ttf</filename><size>26</size></font>
+		<font><name>hm_ui_26_tall</name><filename>Figtree-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>hm_ui_26_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>hm_ui_25_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>hm_ui_25_bold</name><filename>Figtree-Bold.ttf</filename><size>25</size></font>
@@ -4676,7 +4757,9 @@
 		<font><name>hm_ui_24_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>hm_ui_24_bold</name><filename>Figtree-Bold.ttf</filename><size>24</size></font>
 		<font><name>hm_aeon_title_66</name><filename>Figtree-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_pp_name_92</name><filename>Figtree-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_title_50</name><filename>Figtree-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_title_40</name><filename>Figtree-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_ui_22</name><filename>Figtree-Medium.ttf</filename><size>22</size></font>
 		<font><name>hm_tag_22</name><filename>Figtree-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>hm_ui_22_reg</name><filename>Figtree-Regular.ttf</filename><size>22</size></font>
@@ -4748,9 +4831,11 @@
 		<font><name>lb_clock_30</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_28</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
+		<font><name>lb_ui_32</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>32</size></font>
 		<font><name>lb_ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_26</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size></font>
+		<font><name>lb_ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>lb_ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size></font>
 		<font><name>lb_ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>25</size></font>
 		<font><name>lb_ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>25</size></font>
@@ -4758,7 +4843,9 @@
 		<font><name>lb_ui_24_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>24</size></font>
 		<font><name>lb_ui_24_bold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>24</size></font>
 		<font><name>lb_aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_title_50</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_title_40</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_ui_22</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size></font>
 		<font><name>lb_tag_22</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>lb_ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size></font>
@@ -4842,9 +4929,11 @@
 		<font><name>st_clock_30</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>30</size></font>
 		<font><name>st_ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>30</size></font>
 		<font><name>st_ui_28</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
+		<font><name>st_ui_32</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>32</size></font>
 		<font><name>st_ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
 		<font><name>st_ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
 		<font><name>st_ui_26</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size></font>
+		<font><name>st_ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>st_ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size></font>
 		<font><name>st_ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>25</size></font>
 		<font><name>st_ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>25</size></font>
@@ -4852,7 +4941,9 @@
 		<font><name>st_ui_24_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>24</size></font>
 		<font><name>st_ui_24_bold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>24</size></font>
 		<font><name>st_aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>st_pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>st_title_50</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>st_title_40</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>st_ui_22</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size></font>
 		<font><name>st_tag_22</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>st_ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size></font>
@@ -4924,9 +5015,11 @@
 		<font><name>pl_clock_30</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_28</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
+		<font><name>pl_ui_32</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>32</size></font>
 		<font><name>pl_ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_26</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size></font>
+		<font><name>pl_ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>pl_ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>26</size></font>
 		<font><name>pl_ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>25</size></font>
 		<font><name>pl_ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>25</size></font>
@@ -4934,7 +5027,9 @@
 		<font><name>pl_ui_24_semibold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>24</size></font>
 		<font><name>pl_ui_24_bold</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>24</size></font>
 		<font><name>pl_aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_title_50</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_title_40</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_ui_22</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size></font>
 		<font><name>pl_tag_22</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>pl_ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/Inter.ttf</filename><size>22</size></font>
@@ -5252,9 +5347,11 @@
 		<font><name>clock_30</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>30</size></font>
 		<font><name>ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>30</size></font>
 		<font><name>ui_28</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
+		<font><name>ui_32</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>32</size></font>
 		<font><name>ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
 		<font><name>ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
 		<font><name>ui_26</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size></font>
+		<font><name>ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size></font>
 		<font><name>ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>25</size></font>
 		<font><name>ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>25</size></font>
@@ -5264,6 +5361,7 @@
 		<font><name>aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
 		<font><name>pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>title_50</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>title_40</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>ui_22</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size></font>
 		<font><name>tag_22</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size></font>
@@ -5710,9 +5808,11 @@
 		<font><name>hm_clock_30</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_30_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_28</name><filename>Figtree-Medium.ttf</filename><size>28</size></font>
+		<font><name>hm_ui_32</name><filename>Figtree-Medium.ttf</filename><size>32</size></font>
 		<font><name>hm_ui_28_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_28_bold</name><filename>Figtree-Bold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_26</name><filename>Figtree-Medium.ttf</filename><size>26</size></font>
+		<font><name>hm_ui_26_tall</name><filename>Figtree-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>hm_ui_26_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>hm_ui_25_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>hm_ui_25_bold</name><filename>Figtree-Bold.ttf</filename><size>25</size></font>
@@ -5720,7 +5820,9 @@
 		<font><name>hm_ui_24_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>hm_ui_24_bold</name><filename>Figtree-Bold.ttf</filename><size>24</size></font>
 		<font><name>hm_aeon_title_66</name><filename>Figtree-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_pp_name_92</name><filename>Figtree-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_title_50</name><filename>Figtree-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_title_40</name><filename>Figtree-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_ui_22</name><filename>Figtree-Medium.ttf</filename><size>22</size></font>
 		<font><name>hm_tag_22</name><filename>Figtree-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>hm_ui_22_reg</name><filename>Figtree-Regular.ttf</filename><size>22</size></font>
@@ -5792,9 +5894,11 @@
 		<font><name>lb_clock_30</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_28</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
+		<font><name>lb_ui_32</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>32</size></font>
 		<font><name>lb_ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_26</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size></font>
+		<font><name>lb_ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>lb_ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size></font>
 		<font><name>lb_ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>25</size></font>
 		<font><name>lb_ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>25</size></font>
@@ -5802,7 +5906,9 @@
 		<font><name>lb_ui_24_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>24</size></font>
 		<font><name>lb_ui_24_bold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>24</size></font>
 		<font><name>lb_aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_title_50</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_title_40</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_ui_22</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size></font>
 		<font><name>lb_tag_22</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>lb_ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size></font>
@@ -5886,9 +5992,11 @@
 		<font><name>st_clock_30</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>30</size></font>
 		<font><name>st_ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>30</size></font>
 		<font><name>st_ui_28</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
+		<font><name>st_ui_32</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>32</size></font>
 		<font><name>st_ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
 		<font><name>st_ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
 		<font><name>st_ui_26</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size></font>
+		<font><name>st_ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>st_ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size></font>
 		<font><name>st_ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>25</size></font>
 		<font><name>st_ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>25</size></font>
@@ -5896,7 +6004,9 @@
 		<font><name>st_ui_24_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>24</size></font>
 		<font><name>st_ui_24_bold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>24</size></font>
 		<font><name>st_aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>st_pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>st_title_50</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>st_title_40</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>st_ui_22</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size></font>
 		<font><name>st_tag_22</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>st_ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size></font>
@@ -5968,9 +6078,11 @@
 		<font><name>pl_clock_30</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_28</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
+		<font><name>pl_ui_32</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>32</size></font>
 		<font><name>pl_ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_26</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size></font>
+		<font><name>pl_ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>pl_ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>26</size></font>
 		<font><name>pl_ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>25</size></font>
 		<font><name>pl_ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>25</size></font>
@@ -5978,7 +6090,9 @@
 		<font><name>pl_ui_24_semibold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>24</size></font>
 		<font><name>pl_ui_24_bold</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>24</size></font>
 		<font><name>pl_aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_title_50</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_title_40</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_ui_22</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size></font>
 		<font><name>pl_tag_22</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>pl_ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/OpenSans.ttf</filename><size>22</size></font>
@@ -6296,9 +6410,11 @@
 		<font><name>clock_30</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>30</size></font>
 		<font><name>ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>30</size></font>
 		<font><name>ui_28</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
+		<font><name>ui_32</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>32</size></font>
 		<font><name>ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
 		<font><name>ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
 		<font><name>ui_26</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size></font>
+		<font><name>ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size></font>
 		<font><name>ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>25</size></font>
 		<font><name>ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>25</size></font>
@@ -6308,6 +6424,7 @@
 		<font><name>aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
 		<font><name>pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>title_50</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>title_40</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>ui_22</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size></font>
 		<font><name>tag_22</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size></font>
@@ -6754,9 +6871,11 @@
 		<font><name>hm_clock_30</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_30_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>30</size></font>
 		<font><name>hm_ui_28</name><filename>Figtree-Medium.ttf</filename><size>28</size></font>
+		<font><name>hm_ui_32</name><filename>Figtree-Medium.ttf</filename><size>32</size></font>
 		<font><name>hm_ui_28_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_28_bold</name><filename>Figtree-Bold.ttf</filename><size>28</size></font>
 		<font><name>hm_ui_26</name><filename>Figtree-Medium.ttf</filename><size>26</size></font>
+		<font><name>hm_ui_26_tall</name><filename>Figtree-Medium.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>hm_ui_26_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>26</size></font>
 		<font><name>hm_ui_25_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>25</size></font>
 		<font><name>hm_ui_25_bold</name><filename>Figtree-Bold.ttf</filename><size>25</size></font>
@@ -6764,7 +6883,9 @@
 		<font><name>hm_ui_24_semibold</name><filename>Figtree-SemiBold.ttf</filename><size>24</size></font>
 		<font><name>hm_ui_24_bold</name><filename>Figtree-Bold.ttf</filename><size>24</size></font>
 		<font><name>hm_aeon_title_66</name><filename>Figtree-Bold.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_pp_name_92</name><filename>Figtree-Bold.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_title_50</name><filename>Figtree-Bold.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>hm_title_40</name><filename>Figtree-Bold.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>hm_ui_22</name><filename>Figtree-Medium.ttf</filename><size>22</size></font>
 		<font><name>hm_tag_22</name><filename>Figtree-Medium.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>hm_ui_22_reg</name><filename>Figtree-Regular.ttf</filename><size>22</size></font>
@@ -6836,9 +6957,11 @@
 		<font><name>lb_clock_30</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>30</size></font>
 		<font><name>lb_ui_28</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
+		<font><name>lb_ui_32</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>32</size></font>
 		<font><name>lb_ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
 		<font><name>lb_ui_26</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size></font>
+		<font><name>lb_ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>lb_ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size></font>
 		<font><name>lb_ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>25</size></font>
 		<font><name>lb_ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>25</size></font>
@@ -6846,7 +6969,9 @@
 		<font><name>lb_ui_24_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>24</size></font>
 		<font><name>lb_ui_24_bold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>24</size></font>
 		<font><name>lb_aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_title_50</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>lb_title_40</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>lb_ui_22</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size></font>
 		<font><name>lb_tag_22</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>lb_ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size></font>
@@ -6930,9 +7055,11 @@
 		<font><name>st_clock_30</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>30</size></font>
 		<font><name>st_ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>30</size></font>
 		<font><name>st_ui_28</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
+		<font><name>st_ui_32</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>32</size></font>
 		<font><name>st_ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
 		<font><name>st_ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
 		<font><name>st_ui_26</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size></font>
+		<font><name>st_ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>st_ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size></font>
 		<font><name>st_ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>25</size></font>
 		<font><name>st_ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>25</size></font>
@@ -6940,7 +7067,9 @@
 		<font><name>st_ui_24_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>24</size></font>
 		<font><name>st_ui_24_bold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>24</size></font>
 		<font><name>st_aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>st_pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>st_title_50</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>st_title_40</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>st_ui_22</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size></font>
 		<font><name>st_tag_22</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>st_ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size></font>
@@ -7012,9 +7141,11 @@
 		<font><name>pl_clock_30</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_30_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>30</size></font>
 		<font><name>pl_ui_28</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
+		<font><name>pl_ui_32</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>32</size></font>
 		<font><name>pl_ui_28_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_28_bold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>28</size></font>
 		<font><name>pl_ui_26</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size></font>
+		<font><name>pl_ui_26_tall</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size><linespacing>1.23</linespacing></font>
 		<font><name>pl_ui_26_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>26</size></font>
 		<font><name>pl_ui_25_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>25</size></font>
 		<font><name>pl_ui_25_bold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>25</size></font>
@@ -7022,7 +7153,9 @@
 		<font><name>pl_ui_24_semibold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>24</size></font>
 		<font><name>pl_ui_24_bold</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>24</size></font>
 		<font><name>pl_aeon_title_66</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>66</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_pp_name_92</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>92</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_title_50</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>50</size><linespacing>0.95</linespacing></font>
+		<font><name>pl_title_40</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>40</size><linespacing>0.95</linespacing></font>
 		<font><name>pl_ui_22</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size></font>
 		<font><name>pl_tag_22</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size><style>italics</style></font>
 		<font><name>pl_ui_22_reg</name><filename>special://home/addons/script.mcfontface/resources/Lato-Regular.ttf</filename><size>22</size></font>

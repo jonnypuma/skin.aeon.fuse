@@ -1799,6 +1799,7 @@
 						<visible>$EXP[Ctx_ViewRowVis]</visible>
 					<!--press--><animation type="Conditional" condition="String.IsEqual(Window(Home).Property(aeon.press),990) + !Skin.HasSetting(aeon.reducemotion)" reversible="false"><effect type="zoom" start="100" end="94" center="auto" time="70" tween="sine" easing="out"/><effect type="zoom" start="100" end="106.4" center="auto" time="130" delay="70" tween="cubic" easing="out"/></animation></control>
 				</control>
+				<!-- 0.59.1 ctxmore --><control type="image"><left>264</left><top>-42</top><width>32</width><height>32</height><aspectratio>keep</aspectratio><texture colordiffuse="ccffffff">aeon/icons/chevron_up.png</texture><visible>Container(996).HasPrevious</visible></control><control type="image"><left>264</left><top>846</top><width>32</width><height>32</height><aspectratio>keep</aspectratio><texture colordiffuse="ccffffff">aeon/icons/chevron_down.png</texture><visible>Container(996).HasNext</visible></control>
 			</control>
 		</control>
 		<control type="button" id="1000">

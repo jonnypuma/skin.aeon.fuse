@@ -15,6 +15,8 @@ opens it over whatever window is up; the user's own rating, 1 to 10 stars. The u
   and Fusion are two includes: a button's texture file name takes no $VAR (only its colour does), so with one shared
   card neither had a focus bar (seen on the box 2026-12-21).
 - Settings row 9895 "Rating card at the end" on the Player page after Cinema mode (aeon.ratecard.off = off).
+- 0.59.1: also for the song playing, opened from the music controls (type song): it opens on the stars, on the rating
+  the song has, and its button says Close.
 Order: strings_0590_rate.py, ratecard_0590.py, changedmarks_0573.py, ok_only.py, press_0582.py. Repeatable."""
 import io
 import os
@@ -27,9 +29,10 @@ sys.path.insert(0, HERE)
 import settings_rows as sr                      # noqa: E402
 
 ROW, AFTER, TOGGLE, LIST = 9895, 9539, 9538, 9784
-S_FILM, S_SEASON, S_NOT, S_ROW, H_ROW = 32929, 32930, 32931, 32932, 32933
+S_FILM, S_SEASON, S_NOT, S_ROW, H_ROW, S_SONG = 32929, 32930, 32931, 32932, 32933, 32934
 P = 'Window(Home).Property(aeon.rate.%s)'
 SAVED = '!String.IsEmpty(%s)' % (P % 'saved')
+SONG = 'String.IsEqual(%s,song)' % (P % 'type')
 GOLD = 'fff2c94c'
 STAR = 'aeon/icons/star.png'
 FIRST = 107
@@ -163,11 +166,11 @@ def variables():
     o = []
     for n in range(1, 11):
         o.append('\t<expression name="RC_Upto_%d">%s</expression>' % (n, ' | '.join('Control.HasFocus(%d)' % (100 + k) for k in range(n, 11))))
-    o.append('\t<variable name="RC_Head"><value condition="String.IsEqual(%s,season)">$ADDON[skin.aeon.fuse %d]</value><value>$ADDON[skin.aeon.fuse %d]</value></variable>'
-             % (P % 'type', S_SEASON, S_FILM))
+    o.append('\t<variable name="RC_Head"><value condition="String.IsEqual(%s,season)">$ADDON[skin.aeon.fuse %d]</value><value condition="%s">$ADDON[skin.aeon.fuse %d]</value><value>$ADDON[skin.aeon.fuse %d]</value></variable>'
+             % (P % 'type', S_SEASON, SONG, S_SONG, S_FILM))
     o.append('\t<variable name="RC_Value">\n\t\t<value condition="%s">$ADDON[skin.aeon.fuse 32837]  ·  $INFO[%s] / 10</value>\n%s\n\t</variable>'
              % (SAVED, P % 'saved', '\n'.join('\t\t<value condition="Control.HasFocus(%d)">%d / 10</value>' % (100 + n, n) for n in range(1, 11))))
-    o.append('\t<variable name="RC_Button"><value condition="%s">$LOCALIZE[15067]</value><value>$ADDON[skin.aeon.fuse %d]</value></variable>' % (SAVED, S_NOT))
+    o.append('\t<variable name="RC_Button"><value condition="%s | %s">$LOCALIZE[15067]</value><value>$ADDON[skin.aeon.fuse %d]</value></variable>' % (SAVED, SONG, S_NOT))
     return '\n'.join(o)
 
 
@@ -182,7 +185,8 @@ def window():
 	<zorder>2</zorder>
 	<defaultcontrol always="true">11</defaultcontrol>
 	<onload>ClearProperty(aeon.rate.saved,home)</onload>
-	<onload>SetProperty(aeon.rate.at,%d,home)</onload>
+	<onload condition="!%s">SetProperty(aeon.rate.at,%d,home)</onload>
+	<onload condition="%s">%s</onload>
 	<onload>CancelAlarm(aeonrate,silent)</onload>
 	<onload>AlarmClock(aeonrate,Dialog.Close(1181),00:20,silent)</onload>
 	<onunload>CancelAlarm(aeonrate,silent)</onunload>
@@ -195,7 +199,7 @@ def window():
 		<include condition="!$EXP[Aeon_VGlass]">RC_CardAeon</include>
 	</controls>
 </window>
-''' % (100 + 7))
+''' % (SONG, 100 + 7, SONG, TO_STARS))
     t = rd('Includes.xml')
     if 'Includes_Rate.xml' not in t:
         k = t.index('\t<include file="Includes_UpNext.xml"/>\n')
@@ -224,5 +228,6 @@ def settings():
 
 if __name__ == '__main__':
     window()
-    settings()
+    if '--window' not in sys.argv:       # the settings row needs changedmarks, ok_only and press after it
+        settings()
     print('window 1181, row %d after %d' % (ROW, AFTER))

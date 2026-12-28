@@ -11,7 +11,7 @@
 	<expression name="RC_Upto_8">Control.HasFocus(108) | Control.HasFocus(109) | Control.HasFocus(110)</expression>
 	<expression name="RC_Upto_9">Control.HasFocus(109) | Control.HasFocus(110)</expression>
 	<expression name="RC_Upto_10">Control.HasFocus(110)</expression>
-	<variable name="RC_Head"><value condition="String.IsEqual(Window(Home).Property(aeon.rate.type),season)">$ADDON[skin.aeon.fuse 32930]</value><value>$ADDON[skin.aeon.fuse 32929]</value></variable>
+	<variable name="RC_Head"><value condition="String.IsEqual(Window(Home).Property(aeon.rate.type),season)">$ADDON[skin.aeon.fuse 32930]</value><value condition="String.IsEqual(Window(Home).Property(aeon.rate.type),song)">$ADDON[skin.aeon.fuse 32934]</value><value>$ADDON[skin.aeon.fuse 32929]</value></variable>
 	<variable name="RC_Value">
 		<value condition="!String.IsEmpty(Window(Home).Property(aeon.rate.saved))">$ADDON[skin.aeon.fuse 32837]  ·  $INFO[Window(Home).Property(aeon.rate.saved)] / 10</value>
 		<value condition="Control.HasFocus(101)">1 / 10</value>
@@ -25,7 +25,7 @@
 		<value condition="Control.HasFocus(109)">9 / 10</value>
 		<value condition="Control.HasFocus(110)">10 / 10</value>
 	</variable>
-	<variable name="RC_Button"><value condition="!String.IsEmpty(Window(Home).Property(aeon.rate.saved))">$LOCALIZE[15067]</value><value>$ADDON[skin.aeon.fuse 32931]</value></variable>
+	<variable name="RC_Button"><value condition="!String.IsEmpty(Window(Home).Property(aeon.rate.saved)) | String.IsEqual(Window(Home).Property(aeon.rate.type),song)">$LOCALIZE[15067]</value><value>$ADDON[skin.aeon.fuse 32931]</value></variable>
 	<include name="RC_CardFG">
 <control type="group"><left>1132</left><top>692</top><width>668</width><height>316</height>
 <animation type="WindowOpen" condition="!Skin.HasSetting(aeon.reducemotion)"><effect type="slide" start="140,0" end="0,0" time="300" tween="cubic" easing="out"/><effect type="fade" start="0" end="100" time="200"/></animation>

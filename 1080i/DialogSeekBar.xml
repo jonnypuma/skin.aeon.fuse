@@ -43,8 +43,9 @@
 				<control type="label"><left>768</left><top>816</top><width>800</width><height>34</height><align>center</align><font>pl_small_20_bold</font><textcolor>ffffffff</textcolor><label>$INFO[Player.SeekTime]</label><visible>$EXP[OSD_SeekActive] + Player.SeekEnabled</visible></control>
 				<include content="Aeon_SeekLine"><param name="thick" value="$EXP[OSD_SeekActive]"/></include>
 			</control>
+			<include condition="$EXP[FGS]">FGS_SeekSmall</include><!-- fgsosd_0591 -->
 			<control type="group">
-				<visible>$EXP[Aeon_VGlass]</visible>
+				<visible>$EXP[Aeon_VGlass] + !$EXP[FGS]</visible>
 			<control type="image">
 				<left>0</left>
 				<top>700</top>
@@ -99,7 +100,7 @@
 				<textureslidernibfocus colordiffuse="clear">osd/slider_nib.png</textureslidernibfocus>
 			</control>
 			<control type="group">
-				<visible>$EXP[Aeon_VGlass]</visible>
+				<visible>$EXP[Aeon_VGlass] + !$EXP[FGS]</visible>
 			<include content="AGOSD_Bubble">
 				<param name="top" value="806"/>
 				<param name="visible" value="Player.SeekEnabled + [$EXP[OSD_SeekActive] | Player.Forwarding | Player.Rewinding]"/>
@@ -274,7 +275,7 @@
 		<!-- 0.41.0 Fused Glass player card: the preview over the card's seek bar (388..1792), 352 x 198 with rounded corners
 		     and a white ring, the time on a white pill under it; slot 0-100 moves it with the playhead (212 + 14.04 x slot) -->
 		<control type="group" id="94102">
-			<visible>String.IsEqual(Window.Property(Trickplay.PreviewVisible),true) + !String.IsEmpty(Window.Property(Trickplay.PreviewImage)) + String.IsEmpty(Window(Home).Property(Skippy.Skipping)) + Window.IsVisible(videoosd) + $EXP[Aeon_FGlass] + !Window.IsVisible(fullscreeninfo)</visible>
+			<visible>String.IsEqual(Window.Property(Trickplay.PreviewVisible),true) + !String.IsEmpty(Window.Property(Trickplay.PreviewImage)) + String.IsEmpty(Window(Home).Property(Skippy.Skipping)) + !$EXP[FGS] + Window.IsVisible(videoosd) + $EXP[Aeon_FGlass] + !Window.IsVisible(fullscreeninfo)</visible>
 			<left>212</left>
 			<top>486</top>
 			<width>352</width>
@@ -404,7 +405,7 @@
 			</control>
 		</control>
 		<control type="group" id="94101"><!-- 0.56.59 seekthumb: centred on the playhead -->
-			<visible>String.IsEqual(Window.Property(Trickplay.PreviewVisible),true) + !String.IsEmpty(Window.Property(Trickplay.PreviewImage)) + String.IsEmpty(Window(Home).Property(Skippy.Skipping)) + !Window.IsVisible(videoosd) + $EXP[Aeon_VGlass] + !Window.IsVisible(fullscreeninfo)</visible>
+			<visible>String.IsEqual(Window.Property(Trickplay.PreviewVisible),true) + !String.IsEmpty(Window.Property(Trickplay.PreviewImage)) + String.IsEmpty(Window(Home).Property(Skippy.Skipping)) + !$EXP[FGS] + !Window.IsVisible(videoosd) + $EXP[Aeon_VGlass] + !Window.IsVisible(fullscreeninfo)</visible>
 			<left>0</left>
 			<top>630</top><!-- 0.56.58 agskip: clear of the time bubble (806) -->
 			<width>296</width>
@@ -545,6 +546,7 @@
 				<visible>String.IsEqual(Window.Property(Trickplay.ShowTimestamp),true)</visible>
 			</control>
 		</control>
+		<include condition="$EXP[FGS]">FGS_Trick</include>
 		</control>
 	</controls>
 </window>

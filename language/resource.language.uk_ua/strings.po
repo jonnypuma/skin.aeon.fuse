@@ -7611,3 +7611,35 @@ msgstr "Картка оцінки наприкінці"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "Після фільму або останньої серії сезону невелика картка просить вашу власну оцінку від 1 до 10. Вона зникає сама й не питає про те, що ви вже оцінили."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "Оцініть цю пісню"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "Моя оцінка на постерах"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "Маленька зірка з вашою власною оцінкою від 1 до 10 на постерах фільмів і серіалів, які ви оцінили."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "Актори та файл"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "Дані наживо"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "Сюжет біля керування"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: слоган, сюжет, режисер і актори ліворуч від кнопок плеєра: завжди, на паузі або ніколи. Під час перемотування вони поступаються місцем."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "У керуванні плеєром Fusion немає місця для зображення диска. Налаштування працює в інших стилях."

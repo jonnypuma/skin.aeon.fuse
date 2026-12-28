@@ -7611,3 +7611,35 @@ msgstr "Karta hodnocení na konci"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "Po filmu nebo poslední epizodě řady se malá karta zeptá na vaše vlastní hodnocení, 1 až 10. Sama zmizí a na už ohodnocené tituly se neptá."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "Ohodnotit tuto skladbu"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "Moje hodnocení na plakátech"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "Malá hvězdička s vaším vlastním hodnocením, 1 až 10, na plakátech filmů a seriálů, které jste ohodnotili."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "Obsazení a soubor"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "Živé údaje"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "Děj u ovládání přehrávače"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion: slogan, děj, režisér a obsazení vlevo u ovládání přehrávače: vždy, při pozastavení nebo nikdy. Při přeskakování ustoupí."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "Ovládání přehrávače ve stylu Fusion nemá místo pro obrázek disku. Nastavení funguje v ostatních stylech."

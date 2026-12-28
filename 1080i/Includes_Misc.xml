@@ -972,7 +972,7 @@
 				<onleft>noop</onleft>
 				<onright>noop</onright>
 				<onup>9000</onup>
-				<ondown>$PARAM[content_id]</ondown>
+				<ondown condition="!Skin.HasSetting(aeon.fglass) + [Window.IsActive(TVGuide) | Window.IsActive(RadioGuide)] + Control.IsVisible(9070)">9070</ondown><ondown>$PARAM[content_id]</ondown>
 				<onback>$PARAM[content_id]</onback>
 				<include content="AG_SubNavButton">
 					<param name="id" value="6054"/>
@@ -1005,7 +1005,7 @@
 		<param name="subnav_cond">true</param>
 		<definition>
 			<include>AG_Background</include>
-			<control type="group"><!-- 0.56.57 aeonpvrshade --><visible>!Skin.HasSetting(aeon.vglass)</visible><control type="image"><left>0</left><top>120</top><width>1920</width><height>63</height><texture colordiffuse="x_deep">common/white.png</texture></control><control type="image"><left>120</left><top>184</top><width>1680</width><height>56</height><texture colordiffuse="x_column">common/white.png</texture></control><control type="image"><left>120</left><top>246</top><width>1680</width><height>654</height><texture colordiffuse="x_surface">common/white.png</texture><visible>![Window.IsActive(tvsearch) | Window.IsActive(radiosearch)]</visible></control><control type="image"><left>120</left><top>246</top><width>1680</width><height>794</height><texture colordiffuse="x_surface">common/white.png</texture><visible>Window.IsActive(tvsearch) | Window.IsActive(radiosearch)</visible></control><control type="image"><left>120</left><top>246</top><width>1680</width><height>46</height><texture colordiffuse="x_deep">common/white.png</texture><visible>[Window.IsActive(tvchannels) | Window.IsActive(radiochannels)] | [Window.IsActive(tvguide) | Window.IsActive(radioguide)] | [Window.IsActive(tvtimers) | Window.IsActive(radiotimers) | Window.IsActive(tvtimerrules) | Window.IsActive(radiotimerrules)]</visible></control><control type="image"><left>120</left><top>292</top><width>52</width><height>608</height><texture colordiffuse="x_column">common/white.png</texture><visible>Window.IsActive(tvchannels) | Window.IsActive(radiochannels)</visible></control><control type="image"><left>120</left><top>292</top><width>300</width><height>608</height><texture colordiffuse="x_column">common/white.png</texture><visible>Window.IsActive(tvguide) | Window.IsActive(radioguide)</visible></control><control type="image"><left>120</left><top>292</top><width>180</width><height>608</height><texture colordiffuse="x_column">common/white.png</texture><visible>Window.IsActive(tvtimers) | Window.IsActive(radiotimers) | Window.IsActive(tvtimerrules) | Window.IsActive(radiotimerrules)</visible></control><control type="image"><left>120</left><top>916</top><width>1680</width><height>100</height><texture colordiffuse="x_deep">common/white.png</texture><visible>[Window.IsActive(tvchannels) | Window.IsActive(radiochannels)] | [Window.IsActive(tvguide) | Window.IsActive(radioguide)] | [Window.IsActive(tvtimers) | Window.IsActive(radiotimers) | Window.IsActive(tvtimerrules) | Window.IsActive(radiotimerrules)]</visible></control></control>
+			<control type="group"><!-- 0.56.57 aeonpvrshade --><visible>!Skin.HasSetting(aeon.vglass)</visible><control type="image"><left>0</left><top>120</top><width>1920</width><height>63</height><texture colordiffuse="x_deep">common/white.png</texture></control><control type="image"><left>120</left><top>184</top><width>1680</width><height>56</height><texture colordiffuse="x_column">common/white.png</texture></control><control type="image"><left>120</left><top>246</top><width>1680</width><height>654</height><texture colordiffuse="x_surface">common/white.png</texture><visible>![Window.IsActive(tvsearch) | Window.IsActive(radiosearch)] + ![Window.IsActive(tvguide) | Window.IsActive(radioguide)]</visible></control><control type="image"><left>120</left><top>246</top><width>1680</width><height>794</height><texture colordiffuse="x_surface">common/white.png</texture><visible>Window.IsActive(tvsearch) | Window.IsActive(radiosearch)</visible></control><control type="image"><left>120</left><top>246</top><width>1680</width><height>46</height><texture colordiffuse="x_deep">common/white.png</texture><visible>[Window.IsActive(tvchannels) | Window.IsActive(radiochannels)] | [Window.IsActive(tvtimers) | Window.IsActive(radiotimers) | Window.IsActive(tvtimerrules) | Window.IsActive(radiotimerrules)]</visible></control><control type="image"><left>120</left><top>292</top><width>52</width><height>608</height><texture colordiffuse="x_column">common/white.png</texture><visible>Window.IsActive(tvchannels) | Window.IsActive(radiochannels)</visible></control><control type="image"><left>120</left><top>292</top><width>180</width><height>608</height><texture colordiffuse="x_column">common/white.png</texture><visible>Window.IsActive(tvtimers) | Window.IsActive(radiotimers) | Window.IsActive(tvtimerrules) | Window.IsActive(radiotimerrules)</visible></control><control type="image"><left>120</left><top>916</top><width>1680</width><height>100</height><texture colordiffuse="x_deep">common/white.png</texture><visible>[Window.IsActive(tvchannels) | Window.IsActive(radiochannels)] | [Window.IsActive(tvtimers) | Window.IsActive(radiotimers) | Window.IsActive(tvtimerrules) | Window.IsActive(radiotimerrules)]</visible></control></control>
 			<!-- 0.56.56 pvrrule: the header rule under the tabs, not through them -->
 			<control type="image"><left>120</left><top>183</top><width>1680</width><height>1</height><texture colordiffuse="30ffffff">common/white.png</texture><visible>!Skin.HasSetting(aeon.fglass)</visible></control>
 			<include content="AG_TopBar" condition="!Skin.HasSetting(aeon.fglass)">
@@ -2268,170 +2268,12 @@
 	</variable>
 	<include name="Misc_EPGLayouts">
 		<include condition="Skin.HasSetting(aeon.fglass)">Misc_EPGLayouts_fg</include>
-		<include condition="!Skin.HasSetting(aeon.fglass)">Misc_EPGLayouts_old</include>
+		<include condition="!Skin.HasSetting(aeon.fglass)">AeonGuide_Layouts</include>
 	</include>
 	<!-- the guide grid's place and the now marker: the card of mockup A in Fused Glass, the old full-width grid elsewhere -->
 	<include name="FG_EpgGrid">
 		<include condition="Skin.HasSetting(aeon.fglass)">FG_EpgGrid_fg</include>
-		<include condition="!Skin.HasSetting(aeon.fglass)">FG_EpgGrid_old</include>
-	</include>
-	<include name="FG_EpgGrid_old">
-		<left>page_margin</left><top>misc_pvr_top</top><width>page_width</width><height>639</height>
-		<timeblocks>36</timeblocks><rulerunit>6</rulerunit>
-		<progresstexture border="0,0,2,0" colordiffuse="2effffff">misc/epg_now.png</progresstexture>
-	</include>
-	<include name="Misc_EPGLayouts_old">
-		<rulerlayout height="45" width="238">
-			<control type="image">
-				<left>0</left>
-				<top>0</top>
-				<width>1</width>
-				<height>45</height>
-				<texture colordiffuse="$VAR[AG_Line2]">common/hairline_v.png</texture>
-			</control>
-			<control type="label">
-				<left>10</left>
-				<top>0</top>
-				<width>220</width>
-				<height>45</height>
-				<font>cap_20</font>
-				<textcolor>$VAR[AG_Ink3]</textcolor>
-				<label>$INFO[ListItem.Label]</label>
-			</control>
-		</rulerlayout>
-		<channellayout height="66" width="300">
-			<control type="label">
-				<left>12</left>
-				<top>0</top>
-				<width>60</width>
-				<height>66</height>
-				<font>num_20</font>
-				<textcolor>$VAR[AG_Ink3]</textcolor>
-				<label>$INFO[ListItem.ChannelNumberLabel]</label>
-			</control>
-			<control type="image">
-				<left>68</left>
-				<top>9</top>
-				<width>56</width>
-				<height>48</height>
-				<aspectratio>keep</aspectratio>
-				<texture background="true">$INFO[ListItem.Icon]</texture>
-			</control>
-			<control type="label" id="1">
-				<left>130</left>
-				<top>0</top>
-				<width>160</width>
-				<height>66</height>
-				<font>un_ui_22</font>
-				<textcolor>$VAR[AG_Ink2]</textcolor>
-				<label>$INFO[ListItem.ChannelName]</label>
-			</control>
-			<control type="image">
-				<left>0</left>
-				<bottom>0</bottom>
-				<width>300</width>
-				<height>rule_h</height>
-				<texture colordiffuse="$VAR[AG_Line]">common/hairline.png</texture>
-			</control>
-		</channellayout>
-		<focusedchannellayout height="66" width="300">
-			<control type="image">
-				<left>0</left>
-				<top>0</top>
-				<width>list_bar_w</width>
-				<height>66</height>
-				<texture colordiffuse="$VAR[AG_FocusFill]">common/white.png</texture>
-				<visible>Control.HasFocus(50)</visible>
-			</control>
-			<control type="label">
-				<left>12</left>
-				<top>0</top>
-				<width>60</width>
-				<height>66</height>
-				<font>num_20</font>
-				<textcolor>$VAR[Misc_EpgChInk]</textcolor>
-				<label>$INFO[ListItem.ChannelNumberLabel]</label>
-			</control>
-			<control type="image">
-				<left>68</left>
-				<top>9</top>
-				<width>56</width>
-				<height>48</height>
-				<aspectratio>keep</aspectratio>
-				<texture background="true">$INFO[ListItem.Icon]</texture>
-			</control>
-			<control type="label" id="1">
-				<left>130</left>
-				<top>0</top>
-				<width>160</width>
-				<height>66</height>
-				<font>un_ui_22_bold</font>
-				<textcolor>$VAR[Misc_EpgChName]</textcolor>
-				<label>$INFO[ListItem.ChannelName]</label>
-			</control>
-			<control type="image">
-				<left>0</left>
-				<bottom>0</bottom>
-				<width>300</width>
-				<height>rule_h</height>
-				<texture colordiffuse="$VAR[AG_Line]">common/hairline.png</texture>
-			</control>
-		</focusedchannellayout>
-		<itemlayout height="66" width="40">
-			<control type="image" id="2">
-				<left>0</left>
-				<top>0</top>
-				<width>40</width>
-				<height>66</height>
-				<include>FG_EpgCell</include>
-			</control>
-			<control type="label" id="1">
-				<left>12</left>
-				<top>0</top>
-				<width>20</width>
-				<height>66</height>
-				<font>small_20</font>
-				<textcolor>$VAR[AG_Ink2]</textcolor>
-				<label>$INFO[ListItem.Label]</label>
-			</control>
-		</itemlayout>
-		<focusedlayout height="66" width="40">
-			<control type="image" id="2">
-				<left>0</left>
-				<top>0</top>
-				<width>40</width>
-				<height>66</height>
-				<include>FG_EpgCellFocus</include>
-				<visible>Control.HasFocus(50)</visible>
-			</control>
-			<control type="image" id="3">
-				<left>0</left>
-				<top>0</top>
-				<width>40</width>
-				<height>66</height>
-				<include>FG_EpgCellIdle</include>
-				<visible>!Control.HasFocus(50)</visible>
-			</control>
-			<control type="label" id="1">
-				<left>12</left>
-				<top>0</top>
-				<width>20</width>
-				<height>66</height>
-				<font>small_20_bold</font>
-				<textcolor>$VAR[Misc_EpgOnInk]</textcolor><selectedcolor>$VAR[Misc_EpgOnInk]</selectedcolor>
-				<label>$INFO[ListItem.Label]</label>
-				<visible>Control.HasFocus(50)</visible>
-			</control>
-			<control type="label" id="4">
-				<left>12</left>
-				<top>0</top>
-				<width>20</width>
-				<height>66</height>
-				<font>small_20</font>
-				<label>$INFO[ListItem.Label]</label>
-				<visible>!Control.HasFocus(50)</visible>
-			</control>
-		</focusedlayout>
+		<include condition="!Skin.HasSetting(aeon.fglass)">AeonGuide_Grid</include>
 	</include>
 	<!-- the channel list over live TV (DialogPVRChannelsOSD): the themes other than Fused Glass (FG_ChOSD) -->
 	<include name="ChOSD_Classic">

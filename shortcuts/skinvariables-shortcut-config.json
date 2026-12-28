@@ -80,6 +80,34 @@
             "node": "videos"
         },
         {
+            "name": "My highest rated movies",
+            "path": "special://skin/playlists/aeon_movies_myrating.xsp",
+            "icon": "special://skin/media/common/aeon_mi_star.png",
+            "link": "false",
+            "node": "videos"
+        },
+        {
+            "name": "My highest rated TV shows",
+            "path": "special://skin/playlists/aeon_tv_myrating.xsp",
+            "icon": "special://skin/media/common/aeon_mi_star.png",
+            "link": "false",
+            "node": "videos"
+        },
+        {
+            "name": "My highest rated albums",
+            "path": "special://skin/playlists/aeon_albums_myrating.xsp",
+            "icon": "special://skin/media/common/aeon_mi_star.png",
+            "link": "false",
+            "node": "music"
+        },
+        {
+            "name": "My highest rated songs",
+            "path": "special://skin/playlists/aeon_songs_myrating.xsp",
+            "icon": "special://skin/media/common/aeon_mi_star.png",
+            "link": "false",
+            "node": "music"
+        },
+        {
             "name": "Music library",
             "path": "musicdb://",
             "icon": "DefaultMusicAlbums.png",

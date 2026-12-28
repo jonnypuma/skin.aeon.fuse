@@ -7611,3 +7611,35 @@ msgstr "Carte de notation à la fin"
 msgctxt "#32933"
 msgid "After a film or the last episode of a season, a small card asks for your own rating, 1 to 10. It goes away by itself, and titles you have already rated are not asked about."
 msgstr "Après un film ou le dernier épisode d'une saison, une petite carte demande votre propre note, de 1 à 10. Elle disparaît toute seule et ne demande rien pour les titres déjà notés."
+
+msgctxt "#32934"
+msgid "Rate this song"
+msgstr "Noter ce morceau"
+
+msgctxt "#32935"
+msgid "My rating on posters"
+msgstr "Ma note sur les affiches"
+
+msgctxt "#32936"
+msgid "A small star with your own rating, 1 to 10, on the posters of the films and shows you have rated."
+msgstr "Une petite étoile avec votre propre note, de 1 à 10, sur les affiches des films et séries que vous avez notés."
+
+msgctxt "#32937"
+msgid "Cast and file"
+msgstr "Distribution et fichier"
+
+msgctxt "#32938"
+msgid "Live figures"
+msgstr "Valeurs en direct"
+
+msgctxt "#32939"
+msgid "Plot with the player controls"
+msgstr "Résumé avec les commandes"
+
+msgctxt "#32940"
+msgid "Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip."
+msgstr "Fusion : l'accroche, le résumé, la réalisation et la distribution à gauche des commandes : toujours, en pause ou jamais. Ils s'effacent pendant les sauts."
+
+msgctxt "#32941"
+msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
+msgstr "Les commandes de Fusion n'ont pas de place pour l'image du disque. Ce réglage fonctionne dans les autres styles."

@@ -419,13 +419,13 @@
 	<variable name="MS_PlayerAudio">
 		<value condition="String.Contains(VideoPlayer.AudioCodec,truehd) + String.Contains(VideoPlayer.AudioCodec,atmos)">$LOCALIZE[31420]</value>
 		<value condition="String.Contains(VideoPlayer.AudioCodec,eac3) + String.Contains(VideoPlayer.AudioCodec,atmos)">$LOCALIZE[31421]</value>
-		<value condition="String.StartsWith(VideoPlayer.AudioCodec,dtshd_ma_x) | String.IsEqual(VideoPlayer.AudioCodec,dtsx)">DTS:X</value>
+		<value condition="String.StartsWith(VideoPlayer.AudioCodec,dtshd_ma_x) | [String.StartsWith(VideoPlayer.AudioCodec,dts) + String.EndsWith(VideoPlayer.AudioCodec,x)] | String.IsEqual(VideoPlayer.AudioCodec,dts_x) | String.IsEqual(VideoPlayer.AudioCodec,dtsx)">DTS:X</value>
 		<value condition="[String.IsEqual(VideoPlayer.AudioCodec,dtshd_ma) | [String.StartsWith(VideoPlayer.AudioCodec,dts-hd) + String.EndsWith(VideoPlayer.AudioCodec,ma)]]">$LOCALIZE[31422]</value>
 		<value condition="[String.IsEqual(VideoPlayer.AudioCodec,dtshd_hra) | [String.StartsWith(VideoPlayer.AudioCodec,dts-hd) + String.EndsWith(VideoPlayer.AudioCodec,hra)]]">$LOCALIZE[31423]</value>
 		<value condition="[String.IsEqual(VideoPlayer.AudioCodec,truehd) | String.StartsWith(VideoPlayer.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 		<value condition="[String.IsEqual(VideoPlayer.AudioCodec,eac3) | String.IsEqual(VideoPlayer.AudioCodec,e-ac-3) | String.IsEqual(VideoPlayer.AudioCodec,eac-3) | String.StartsWith(VideoPlayer.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 		<value condition="[String.IsEqual(VideoPlayer.AudioCodec,ac3) | String.IsEqual(VideoPlayer.AudioCodec,ac-3) | String.IsEqual(VideoPlayer.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-		<value condition="String.IsEqual(VideoPlayer.AudioCodec,dca) | [String.IsEqual(VideoPlayer.AudioCodec,dts) | String.IsEqual(VideoPlayer.AudioCodec,dca)]">DTS</value>
+		<value condition="String.IsEqual(VideoPlayer.AudioCodec,dca) | [String.IsEqual(VideoPlayer.AudioCodec,dts) | String.IsEqual(VideoPlayer.AudioCodec,dca) | String.StartsWith(VideoPlayer.AudioCodec,dts)]">DTS</value>
 		<value condition="String.StartsWith(VideoPlayer.AudioCodec,aac)">AAC</value>
 		<value condition="String.IsEqual(VideoPlayer.AudioCodec,flac)">$LOCALIZE[31427]</value>
 		<value condition="String.IsEqual(VideoPlayer.AudioCodec,alac)">$LOCALIZE[31428]</value>

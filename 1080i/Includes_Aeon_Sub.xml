@@ -10211,7 +10211,7 @@
 		<value condition="[String.IsEqual(Container(9421).ListItem.AudioCodec,truehd) | String.StartsWith(Container(9421).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 		<value condition="[String.IsEqual(Container(9421).ListItem.AudioCodec,eac3) | String.IsEqual(Container(9421).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(9421).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(9421).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 		<value condition="[String.IsEqual(Container(9421).ListItem.AudioCodec,ac3) | String.IsEqual(Container(9421).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(9421).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-		<value condition="[String.IsEqual(Container(9421).ListItem.AudioCodec,dts) | String.IsEqual(Container(9421).ListItem.AudioCodec,dca)]">DTS</value>
+		<value condition="[String.IsEqual(Container(9421).ListItem.AudioCodec,dts) | String.IsEqual(Container(9421).ListItem.AudioCodec,dca) | String.StartsWith(Container(9421).ListItem.AudioCodec,dts)]">DTS</value>
 		<value condition="[String.IsEqual(Container(9421).ListItem.AudioCodec,aac) | String.StartsWith(Container(9421).ListItem.AudioCodec,aac) | String.IsEqual(Container(9421).ListItem.AudioCodec,mp4a)]">AAC</value>
 		<value condition="String.IsEqual(Container(9421).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 		<value condition="String.IsEqual(Container(9421).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -10290,7 +10290,7 @@
 		<value condition="[String.IsEqual(Container(9422).ListItem.AudioCodec,truehd) | String.StartsWith(Container(9422).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 		<value condition="[String.IsEqual(Container(9422).ListItem.AudioCodec,eac3) | String.IsEqual(Container(9422).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(9422).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(9422).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 		<value condition="[String.IsEqual(Container(9422).ListItem.AudioCodec,ac3) | String.IsEqual(Container(9422).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(9422).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-		<value condition="[String.IsEqual(Container(9422).ListItem.AudioCodec,dts) | String.IsEqual(Container(9422).ListItem.AudioCodec,dca)]">DTS</value>
+		<value condition="[String.IsEqual(Container(9422).ListItem.AudioCodec,dts) | String.IsEqual(Container(9422).ListItem.AudioCodec,dca) | String.StartsWith(Container(9422).ListItem.AudioCodec,dts)]">DTS</value>
 		<value condition="[String.IsEqual(Container(9422).ListItem.AudioCodec,aac) | String.StartsWith(Container(9422).ListItem.AudioCodec,aac) | String.IsEqual(Container(9422).ListItem.AudioCodec,mp4a)]">AAC</value>
 		<value condition="String.IsEqual(Container(9422).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 		<value condition="String.IsEqual(Container(9422).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -10369,7 +10369,7 @@
 		<value condition="[String.IsEqual(Container(9423).ListItem.AudioCodec,truehd) | String.StartsWith(Container(9423).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 		<value condition="[String.IsEqual(Container(9423).ListItem.AudioCodec,eac3) | String.IsEqual(Container(9423).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(9423).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(9423).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 		<value condition="[String.IsEqual(Container(9423).ListItem.AudioCodec,ac3) | String.IsEqual(Container(9423).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(9423).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-		<value condition="[String.IsEqual(Container(9423).ListItem.AudioCodec,dts) | String.IsEqual(Container(9423).ListItem.AudioCodec,dca)]">DTS</value>
+		<value condition="[String.IsEqual(Container(9423).ListItem.AudioCodec,dts) | String.IsEqual(Container(9423).ListItem.AudioCodec,dca) | String.StartsWith(Container(9423).ListItem.AudioCodec,dts)]">DTS</value>
 		<value condition="[String.IsEqual(Container(9423).ListItem.AudioCodec,aac) | String.StartsWith(Container(9423).ListItem.AudioCodec,aac) | String.IsEqual(Container(9423).ListItem.AudioCodec,mp4a)]">AAC</value>
 		<value condition="String.IsEqual(Container(9423).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 		<value condition="String.IsEqual(Container(9423).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -10472,7 +10472,7 @@
 		<value condition="[String.IsEqual(ListItem.AudioCodec,truehd) | String.StartsWith(ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 		<value condition="[String.IsEqual(ListItem.AudioCodec,eac3) | String.IsEqual(ListItem.AudioCodec,e-ac-3) | String.IsEqual(ListItem.AudioCodec,eac-3) | String.StartsWith(ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 		<value condition="[String.IsEqual(ListItem.AudioCodec,ac3) | String.IsEqual(ListItem.AudioCodec,ac-3) | String.IsEqual(ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-		<value condition="[String.IsEqual(ListItem.AudioCodec,dts) | String.IsEqual(ListItem.AudioCodec,dca)]">DTS</value>
+		<value condition="[String.IsEqual(ListItem.AudioCodec,dts) | String.IsEqual(ListItem.AudioCodec,dca) | String.StartsWith(ListItem.AudioCodec,dts)]">DTS</value>
 		<value condition="[String.IsEqual(ListItem.AudioCodec,aac) | String.StartsWith(ListItem.AudioCodec,aac) | String.IsEqual(ListItem.AudioCodec,mp4a)]">AAC</value>
 		<value condition="String.IsEqual(ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 		<value condition="String.IsEqual(ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -10743,7 +10743,7 @@
 			<value condition="[String.IsEqual(Container(5241).ListItem.AudioCodec,truehd) | String.StartsWith(Container(5241).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 			<value condition="[String.IsEqual(Container(5241).ListItem.AudioCodec,eac3) | String.IsEqual(Container(5241).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(5241).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(5241).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 			<value condition="[String.IsEqual(Container(5241).ListItem.AudioCodec,ac3) | String.IsEqual(Container(5241).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(5241).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-			<value condition="[String.IsEqual(Container(5241).ListItem.AudioCodec,dts) | String.IsEqual(Container(5241).ListItem.AudioCodec,dca)]">DTS</value>
+			<value condition="[String.IsEqual(Container(5241).ListItem.AudioCodec,dts) | String.IsEqual(Container(5241).ListItem.AudioCodec,dca) | String.StartsWith(Container(5241).ListItem.AudioCodec,dts)]">DTS</value>
 			<value condition="[String.IsEqual(Container(5241).ListItem.AudioCodec,aac) | String.StartsWith(Container(5241).ListItem.AudioCodec,aac) | String.IsEqual(Container(5241).ListItem.AudioCodec,mp4a)]">AAC</value>
 			<value condition="String.IsEqual(Container(5241).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 			<value condition="String.IsEqual(Container(5241).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -10822,7 +10822,7 @@
 			<value condition="[String.IsEqual(Container(5221).ListItem.AudioCodec,truehd) | String.StartsWith(Container(5221).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 			<value condition="[String.IsEqual(Container(5221).ListItem.AudioCodec,eac3) | String.IsEqual(Container(5221).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(5221).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(5221).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 			<value condition="[String.IsEqual(Container(5221).ListItem.AudioCodec,ac3) | String.IsEqual(Container(5221).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(5221).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-			<value condition="[String.IsEqual(Container(5221).ListItem.AudioCodec,dts) | String.IsEqual(Container(5221).ListItem.AudioCodec,dca)]">DTS</value>
+			<value condition="[String.IsEqual(Container(5221).ListItem.AudioCodec,dts) | String.IsEqual(Container(5221).ListItem.AudioCodec,dca) | String.StartsWith(Container(5221).ListItem.AudioCodec,dts)]">DTS</value>
 			<value condition="[String.IsEqual(Container(5221).ListItem.AudioCodec,aac) | String.StartsWith(Container(5221).ListItem.AudioCodec,aac) | String.IsEqual(Container(5221).ListItem.AudioCodec,mp4a)]">AAC</value>
 			<value condition="String.IsEqual(Container(5221).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 			<value condition="String.IsEqual(Container(5221).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -11096,7 +11096,7 @@
 		<value condition="[String.IsEqual(Container(5121).ListItem.AudioCodec,truehd) | String.StartsWith(Container(5121).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 		<value condition="[String.IsEqual(Container(5121).ListItem.AudioCodec,eac3) | String.IsEqual(Container(5121).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(5121).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(5121).ListItem.AudioCodec,eac3)]">$LOCALIZE[31448]</value>
 		<value condition="[String.IsEqual(Container(5121).ListItem.AudioCodec,ac3) | String.IsEqual(Container(5121).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(5121).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-		<value condition="[String.IsEqual(Container(5121).ListItem.AudioCodec,dts) | String.IsEqual(Container(5121).ListItem.AudioCodec,dca)]">DTS</value>
+		<value condition="[String.IsEqual(Container(5121).ListItem.AudioCodec,dts) | String.IsEqual(Container(5121).ListItem.AudioCodec,dca) | String.StartsWith(Container(5121).ListItem.AudioCodec,dts)]">DTS</value>
 		<value condition="[String.IsEqual(Container(5121).ListItem.AudioCodec,aac) | String.StartsWith(Container(5121).ListItem.AudioCodec,aac) | String.IsEqual(Container(5121).ListItem.AudioCodec,mp4a)]">AAC</value>
 		<value condition="String.IsEqual(Container(5121).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 		<value condition="String.IsEqual(Container(5121).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -11118,7 +11118,7 @@
 		<value condition="[String.IsEqual(Container(511).ListItem.AudioCodec,truehd) | String.StartsWith(Container(511).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 		<value condition="[String.IsEqual(Container(511).ListItem.AudioCodec,eac3) | String.IsEqual(Container(511).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(511).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(511).ListItem.AudioCodec,eac3)]">$LOCALIZE[31448]</value>
 		<value condition="[String.IsEqual(Container(511).ListItem.AudioCodec,ac3) | String.IsEqual(Container(511).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(511).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-		<value condition="[String.IsEqual(Container(511).ListItem.AudioCodec,dts) | String.IsEqual(Container(511).ListItem.AudioCodec,dca)]">DTS</value>
+		<value condition="[String.IsEqual(Container(511).ListItem.AudioCodec,dts) | String.IsEqual(Container(511).ListItem.AudioCodec,dca) | String.StartsWith(Container(511).ListItem.AudioCodec,dts)]">DTS</value>
 		<value condition="[String.IsEqual(Container(511).ListItem.AudioCodec,aac) | String.StartsWith(Container(511).ListItem.AudioCodec,aac) | String.IsEqual(Container(511).ListItem.AudioCodec,mp4a)]">AAC</value>
 		<value condition="String.IsEqual(Container(511).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 		<value condition="String.IsEqual(Container(511).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -11208,7 +11208,7 @@
 		<value condition="[String.IsEqual(Container(9302).ListItem.AudioCodec,truehd) | String.StartsWith(Container(9302).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 		<value condition="[String.IsEqual(Container(9302).ListItem.AudioCodec,eac3) | String.IsEqual(Container(9302).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(9302).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(9302).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 		<value condition="[String.IsEqual(Container(9302).ListItem.AudioCodec,ac3) | String.IsEqual(Container(9302).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(9302).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-		<value condition="[String.IsEqual(Container(9302).ListItem.AudioCodec,dts) | String.IsEqual(Container(9302).ListItem.AudioCodec,dca)]">DTS</value>
+		<value condition="[String.IsEqual(Container(9302).ListItem.AudioCodec,dts) | String.IsEqual(Container(9302).ListItem.AudioCodec,dca) | String.StartsWith(Container(9302).ListItem.AudioCodec,dts)]">DTS</value>
 		<value condition="[String.IsEqual(Container(9302).ListItem.AudioCodec,aac) | String.StartsWith(Container(9302).ListItem.AudioCodec,aac) | String.IsEqual(Container(9302).ListItem.AudioCodec,mp4a)]">AAC</value>
 		<value condition="String.IsEqual(Container(9302).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 		<value condition="String.IsEqual(Container(9302).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -11298,7 +11298,7 @@
 		<value condition="[String.IsEqual(Container(9301).ListItem.AudioCodec,truehd) | String.StartsWith(Container(9301).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 		<value condition="[String.IsEqual(Container(9301).ListItem.AudioCodec,eac3) | String.IsEqual(Container(9301).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(9301).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(9301).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 		<value condition="[String.IsEqual(Container(9301).ListItem.AudioCodec,ac3) | String.IsEqual(Container(9301).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(9301).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-		<value condition="[String.IsEqual(Container(9301).ListItem.AudioCodec,dts) | String.IsEqual(Container(9301).ListItem.AudioCodec,dca)]">DTS</value>
+		<value condition="[String.IsEqual(Container(9301).ListItem.AudioCodec,dts) | String.IsEqual(Container(9301).ListItem.AudioCodec,dca) | String.StartsWith(Container(9301).ListItem.AudioCodec,dts)]">DTS</value>
 		<value condition="[String.IsEqual(Container(9301).ListItem.AudioCodec,aac) | String.StartsWith(Container(9301).ListItem.AudioCodec,aac) | String.IsEqual(Container(9301).ListItem.AudioCodec,mp4a)]">AAC</value>
 		<value condition="String.IsEqual(Container(9301).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 		<value condition="String.IsEqual(Container(9301).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -11451,7 +11451,7 @@
 		<value condition="[String.IsEqual(Container(9303).ListItem.AudioCodec,truehd) | String.StartsWith(Container(9303).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 		<value condition="[String.IsEqual(Container(9303).ListItem.AudioCodec,eac3) | String.IsEqual(Container(9303).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(9303).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(9303).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 		<value condition="[String.IsEqual(Container(9303).ListItem.AudioCodec,ac3) | String.IsEqual(Container(9303).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(9303).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-		<value condition="[String.IsEqual(Container(9303).ListItem.AudioCodec,dts) | String.IsEqual(Container(9303).ListItem.AudioCodec,dca)]">DTS</value>
+		<value condition="[String.IsEqual(Container(9303).ListItem.AudioCodec,dts) | String.IsEqual(Container(9303).ListItem.AudioCodec,dca) | String.StartsWith(Container(9303).ListItem.AudioCodec,dts)]">DTS</value>
 		<value condition="[String.IsEqual(Container(9303).ListItem.AudioCodec,aac) | String.StartsWith(Container(9303).ListItem.AudioCodec,aac) | String.IsEqual(Container(9303).ListItem.AudioCodec,mp4a)]">AAC</value>
 		<value condition="String.IsEqual(Container(9303).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 		<value condition="String.IsEqual(Container(9303).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -11810,7 +11810,7 @@
 			<value condition="[String.IsEqual(Container(5244).ListItem.AudioCodec,truehd) | String.StartsWith(Container(5244).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 			<value condition="[String.IsEqual(Container(5244).ListItem.AudioCodec,eac3) | String.IsEqual(Container(5244).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(5244).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(5244).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 			<value condition="[String.IsEqual(Container(5244).ListItem.AudioCodec,ac3) | String.IsEqual(Container(5244).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(5244).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-			<value condition="[String.IsEqual(Container(5244).ListItem.AudioCodec,dts) | String.IsEqual(Container(5244).ListItem.AudioCodec,dca)]">DTS</value>
+			<value condition="[String.IsEqual(Container(5244).ListItem.AudioCodec,dts) | String.IsEqual(Container(5244).ListItem.AudioCodec,dca) | String.StartsWith(Container(5244).ListItem.AudioCodec,dts)]">DTS</value>
 			<value condition="[String.IsEqual(Container(5244).ListItem.AudioCodec,aac) | String.StartsWith(Container(5244).ListItem.AudioCodec,aac) | String.IsEqual(Container(5244).ListItem.AudioCodec,mp4a)]">AAC</value>
 			<value condition="String.IsEqual(Container(5244).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 			<value condition="String.IsEqual(Container(5244).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -11909,7 +11909,7 @@
 			<value condition="[String.IsEqual(Container(9441).ListItem.AudioCodec,truehd) | String.StartsWith(Container(9441).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 			<value condition="[String.IsEqual(Container(9441).ListItem.AudioCodec,eac3) | String.IsEqual(Container(9441).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(9441).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(9441).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 			<value condition="[String.IsEqual(Container(9441).ListItem.AudioCodec,ac3) | String.IsEqual(Container(9441).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(9441).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-			<value condition="[String.IsEqual(Container(9441).ListItem.AudioCodec,dts) | String.IsEqual(Container(9441).ListItem.AudioCodec,dca)]">DTS</value>
+			<value condition="[String.IsEqual(Container(9441).ListItem.AudioCodec,dts) | String.IsEqual(Container(9441).ListItem.AudioCodec,dca) | String.StartsWith(Container(9441).ListItem.AudioCodec,dts)]">DTS</value>
 			<value condition="[String.IsEqual(Container(9441).ListItem.AudioCodec,aac) | String.StartsWith(Container(9441).ListItem.AudioCodec,aac) | String.IsEqual(Container(9441).ListItem.AudioCodec,mp4a)]">AAC</value>
 			<value condition="String.IsEqual(Container(9441).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 			<value condition="String.IsEqual(Container(9441).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -12012,7 +12012,7 @@
 			<value condition="[String.IsEqual(Container(5104).ListItem.AudioCodec,truehd) | String.StartsWith(Container(5104).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 			<value condition="[String.IsEqual(Container(5104).ListItem.AudioCodec,eac3) | String.IsEqual(Container(5104).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(5104).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(5104).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 			<value condition="[String.IsEqual(Container(5104).ListItem.AudioCodec,ac3) | String.IsEqual(Container(5104).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(5104).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-			<value condition="[String.IsEqual(Container(5104).ListItem.AudioCodec,dts) | String.IsEqual(Container(5104).ListItem.AudioCodec,dca)]">DTS</value>
+			<value condition="[String.IsEqual(Container(5104).ListItem.AudioCodec,dts) | String.IsEqual(Container(5104).ListItem.AudioCodec,dca) | String.StartsWith(Container(5104).ListItem.AudioCodec,dts)]">DTS</value>
 			<value condition="[String.IsEqual(Container(5104).ListItem.AudioCodec,aac) | String.StartsWith(Container(5104).ListItem.AudioCodec,aac) | String.IsEqual(Container(5104).ListItem.AudioCodec,mp4a)]">AAC</value>
 			<value condition="String.IsEqual(Container(5104).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 			<value condition="String.IsEqual(Container(5104).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -12111,7 +12111,7 @@
 			<value condition="[String.IsEqual(Container(5101).ListItem.AudioCodec,truehd) | String.StartsWith(Container(5101).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 			<value condition="[String.IsEqual(Container(5101).ListItem.AudioCodec,eac3) | String.IsEqual(Container(5101).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(5101).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(5101).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 			<value condition="[String.IsEqual(Container(5101).ListItem.AudioCodec,ac3) | String.IsEqual(Container(5101).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(5101).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-			<value condition="[String.IsEqual(Container(5101).ListItem.AudioCodec,dts) | String.IsEqual(Container(5101).ListItem.AudioCodec,dca)]">DTS</value>
+			<value condition="[String.IsEqual(Container(5101).ListItem.AudioCodec,dts) | String.IsEqual(Container(5101).ListItem.AudioCodec,dca) | String.StartsWith(Container(5101).ListItem.AudioCodec,dts)]">DTS</value>
 			<value condition="[String.IsEqual(Container(5101).ListItem.AudioCodec,aac) | String.StartsWith(Container(5101).ListItem.AudioCodec,aac) | String.IsEqual(Container(5101).ListItem.AudioCodec,mp4a)]">AAC</value>
 			<value condition="String.IsEqual(Container(5101).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 			<value condition="String.IsEqual(Container(5101).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>
@@ -12217,7 +12217,7 @@
 			<value condition="[String.IsEqual(Container(5224).ListItem.AudioCodec,truehd) | String.StartsWith(Container(5224).ListItem.AudioCodec,truehd)]">$LOCALIZE[31424]</value>
 			<value condition="[String.IsEqual(Container(5224).ListItem.AudioCodec,eac3) | String.IsEqual(Container(5224).ListItem.AudioCodec,e-ac-3) | String.IsEqual(Container(5224).ListItem.AudioCodec,eac-3) | String.StartsWith(Container(5224).ListItem.AudioCodec,eac3)]">$LOCALIZE[31425]</value>
 			<value condition="[String.IsEqual(Container(5224).ListItem.AudioCodec,ac3) | String.IsEqual(Container(5224).ListItem.AudioCodec,ac-3) | String.IsEqual(Container(5224).ListItem.AudioCodec,a52)]">$LOCALIZE[31426]</value>
-			<value condition="[String.IsEqual(Container(5224).ListItem.AudioCodec,dts) | String.IsEqual(Container(5224).ListItem.AudioCodec,dca)]">DTS</value>
+			<value condition="[String.IsEqual(Container(5224).ListItem.AudioCodec,dts) | String.IsEqual(Container(5224).ListItem.AudioCodec,dca) | String.StartsWith(Container(5224).ListItem.AudioCodec,dts)]">DTS</value>
 			<value condition="[String.IsEqual(Container(5224).ListItem.AudioCodec,aac) | String.StartsWith(Container(5224).ListItem.AudioCodec,aac) | String.IsEqual(Container(5224).ListItem.AudioCodec,mp4a)]">AAC</value>
 			<value condition="String.IsEqual(Container(5224).ListItem.AudioCodec,flac)">$LOCALIZE[31427]</value>
 			<value condition="String.IsEqual(Container(5224).ListItem.AudioCodec,alac)">$LOCALIZE[31428]</value>

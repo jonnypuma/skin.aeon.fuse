@@ -36,7 +36,7 @@ def ALIAS(x, field, key):
             'eac3': [eq('e-ac-3'), eq('eac-3'), sw('eac3')],
             'truehd': [sw('truehd')],
             'ac3': [eq('ac-3'), eq('a52')],
-            'dts': [eq('dca')],
+            'dts': [eq('dca'), sw('dts')],          # 0.59.3: dts_es, dts_express, dts_96_24 (Curator 5.4.4, Kodi 22)
             'aac': [sw('aac'), eq('mp4a')],
             'pcm': [sw('pcm'), eq('lpcm')],
         },
@@ -59,18 +59,30 @@ ATOM = re.compile(r'(?<!\[)String\.IsEqual\(([A-Za-z0-9_().]+?)\.(AudioCodec|Vid
 VAR = re.compile(r'<variable name="([^"]+)">(.*?)</variable>', re.S)
 # a line that must come first (its key) before a line with the wider plain key
 ORDER = (('eac3_ddp_atmos', 'eac3'), ('truehd_atmos', 'truehd'), ('dtshd_ma_x', 'dtshd_ma'), ('dtshd_ma_x', 'dts'))
+# 0.59.3: plain DTS takes every name starting with dts, so these lines come before it (whole names only: the DTS:X line
+# also tests the start "dts")
+ORDER_EQ = (('dtshd_ma_x', 'dts'), ('dtshd_ma', 'dts'), ('dtshd_hra', 'dts'))
+# 0.59.3: tests wrapped before the 'dts' line above grew get its new part
+# the player's DTS:X lines test the start dtshd_ma_x: they get the other spellings of DTS:X too
+OLD_X = re.compile(r'String\.StartsWith\(([A-Za-z0-9_().]+?)\.AudioCodec,dtshd_ma_x\)(?! \| \[String\.StartsWith)')
+OLD_DTS = re.compile(r'\[String\.IsEqual\(([A-Za-z0-9_().]+?)\.AudioCodec,dts\) \| String\.IsEqual\(\1\.AudioCodec,dca\)\]')
 
 
 def check(text, name):
     bad = []
     for m in VAR.finditer(text):
         lines = re.findall(r'<value condition="([^"]*)"', m.group(2))
-        firsts = {}
+        firsts, whole = {}, {}
         for i, c in enumerate(lines):
             for k in re.findall(r'\.(?:AudioCodec),([a-z0-9_.-]+)\)', c):
                 firsts.setdefault(k, i)
+            for k in re.findall(r'String\.IsEqual\([^,]*\.AudioCodec,([a-z0-9_.-]+)\)', c):
+                whole.setdefault(k, i)
         for hi, lo in ORDER:
             if hi in firsts and lo in firsts and firsts[hi] > firsts[lo]:
+                bad.append((name, m.group(1), hi, lo))
+        for hi, lo in ORDER_EQ:
+            if hi in whole and lo in whole and whole[hi] > whole[lo]:
                 bad.append((name, m.group(1), hi, lo))
     return bad
 
@@ -91,6 +103,10 @@ def main():
             n[0] += 1
             return '[%s | %s]' % (m.group(0), ' | '.join(al))
         new = ATOM.sub(sub, t)
+        new, k = OLD_DTS.subn(lambda m: '[String.IsEqual(%s.AudioCodec,dts) | %s]' % (m.group(1), ' | '.join(ALIAS(m.group(1), 'AudioCodec', 'dts'))), new)
+        n[0] += k
+        new, k = OLD_X.subn(lambda m: '%s | %s' % (m.group(0), ' | '.join(ALIAS(m.group(1), 'AudioCodec', 'dtshd_ma_x'))), new)
+        n[0] += k
         bad += check(new, fn)
         if n[0]:
             io.open(p, 'w', encoding='utf-8', newline='\n').write(new)

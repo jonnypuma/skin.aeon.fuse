@@ -352,13 +352,33 @@ def p_pausebar():
     return o
 
 
+def edge_bar(top=846, w=156):
+    """Fusion's edge bar (fgsosd_0591.py): the poster in the corner, the time line on the top edge, one row of buttons"""
+    h = 1080 - top
+    return (R(0, top, 1920, h, 'e614161c') + R(0, top, w, h, 'ff5c6068') + R(w, top + 8, 1920 - w, 14, '55ffffff') + R(w, top + 8, 700, 14, 'f0ffffff') +
+            R(w + 40, top + h * 0.27, 460, 40, 'ccffffff') + ''.join(R(x + i * 110, top + h * 0.68, 44, 44, '99ffffff') for x in (w + 40, 1290) for i in range(6)))
+
+
 def p_osdplot():
-    """0.59.1: Fusion's edge bar with the plot at the left (fgsosd_0591.py), pause sign while it waits for a pause"""
+    """Fusion's edge bar with the plot at the left, pause sign while it waits for a pause"""
     on = '!' + eq('aeon.osd.vig', 'never')
-    o = ground() + R(0, 0, 1400, 1080, 'e6ffffff', on, tex='fg/fgs_vig.png').replace('e6ffffff', 'ff000000')
-    o += ''.join(R(96, y, w, h, c, on) for y, w, h, c in ((300, 520, 60, 'f0ffffff'), (410, 760, 28, '99ffffff'), (460, 700, 28, '99ffffff'), (510, 560, 28, '99ffffff'), (600, 640, 28, '66ffffff')))
-    o += R(1240, 330, 130, 220, 'e6ffffff', 'String.IsEmpty(Skin.String(aeon.osd.vig))', tex='aeon/icons/pause.png')
-    return o + R(0, 720, 1920, 360, 'e614161c') + R(0, 720, 240, 360, '55ffffff') + R(240, 728, 1680, 16, '55ffffff') + R(240, 728, 700, 16, 'f0ffffff') + R(300, 800, 500, 44, 'ccffffff') + ''.join(R(330 + i * 280, 890, 70, 60, '99ffffff') for i in range(6))
+    o = ground() + R(0, 0, 1528, 1080, 'ff000000', on, tex='fg/fgs_vig.png')
+    o += ''.join(R(38, y, w, h, c, on) for y, w, h, c in ((290, 520, 60, 'f0ffffff'), (390, 760, 28, '99ffffff'), (436, 700, 28, '99ffffff'), (482, 560, 28, '99ffffff'), (560, 640, 28, '66ffffff')))
+    o += R(1240, 330, 130, 220, 'e6ffffff', eq('aeon.osd.vig', 'paused'), tex='aeon/icons/pause.png')
+    return o + edge_bar()
+
+
+def p_disc():
+    """0.59.3 Spinning disc art: beside the poster on the player's card, in Fusion out of the poster's top (drawn larger than
+    it is); turns while the choice shows it for videos or music"""
+    d = 'Skin.String(aeon.osd.discart)'
+    on = '[String.IsEqual(%s,both) | String.IsEqual(%s,video) | String.IsEqual(%s,music) | [String.IsEmpty(%s) + $EXP[FGS]]]' % (d, d, d, d)
+    turn = '<animation effect="rotate" start="0" end="-360" center="auto" time="6000" loop="true" condition="!Skin.HasSetting(aeon.reducemotion)">Conditional</animation></control>'
+    spin = lambda x, y, s: R(x, y, s, s, 'f0ffffff', on, tex='common/aeon_ic_disc.png').replace('</control>', turn)
+    card = (R(96, 700, 1728, 320, 'cc0e0e0e') + spin(270, 750, 220) + R(140, 740, 160, 240, 'ff5c6068') + R(560, 760, 520, 44, 'e6ffffff') + R(560, 840, 1220, 10, '44ffffff') +
+            R(560, 840, 600, 10, 'fg_mark') + ''.join(R(560 + i * 90, 900, 56, 56, '88ffffff') for i in range(5)))
+    return ('<control type="group"><visible>$EXP[FGS]</visible>%s</control><control type="group"><visible>!$EXP[FGS]</visible>%s</control>'
+            % (ground() + spin(14, 560, 252) + edge_bar(720, 280), ground() + card))
 
 
 def p_flags():
@@ -949,7 +969,7 @@ def p_dlgbg():
 NEW = {
     'look': [(9521, 'library', p_watched), (9522, 'info', p_trailer), (9523, 'info', p_logos), (9524, 'library', p_sidestrip),
              (9527, 'library', p_progress), (9546, 'home', p_hmicons), (9528, 'toasts', p_toastpill), (9529, 'sample', p_shadow)],     # 0.56.28: 9529 is Panel shadow
-    'playback': [(9536, 'music', p_lyricscover), (9537, 'player', p_pausebar), (9897, 'player', p_osdplot), (9538, 'player', p_flags), (9539, 'movies', p_cinema),
+    'playback': [(9536, 'music', p_lyricscover), (9537, 'player', p_pausebar), (9897, 'player', p_osdplot), (9725, 'player', p_disc), (9538, 'player', p_flags), (9539, 'movies', p_cinema),
                  (9550, 'music', p_nplogo)],
     'appearance': [(9744, 'skin', p_theme), (9748, 'menu', p_menutheme), (9745, 'library', p_libbg_t), (9746, 'home', p_lowmenu),
                    (9747, 'boxes', p_boxes_t), (9749, 'sample', p_focus_t), (9742, 'menu', p_backdrop),

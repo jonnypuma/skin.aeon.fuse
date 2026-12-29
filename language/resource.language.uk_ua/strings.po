@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion: слоган, сюжет, режисер і актори ліворуч від кнопок плеєра: завжди, на паузі або ніколи. Під час перемотування вони поступаються місцем."
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "У керуванні плеєром Fusion немає місця для зображення диска. Налаштування працює в інших стилях."
+msgid "Left / Right skips"
+msgstr "Вліво / вправо: перехід"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion: зображення диска обертається над верхнім краєм постера біля кнопок плеєра, якщо воно є у відео. Увімкнено, доки ви не виберете інше."

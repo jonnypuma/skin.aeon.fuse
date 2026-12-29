@@ -10,7 +10,7 @@
 	(156 x 234) sits centred in front of it (164) or, with disc art, at 124 with the disc (150) sliding out to its right.
 -->
 <includes>
-	<expression name="Aeon_OSDDisc">[String.IsEqual(Skin.String(aeon.osd.discart),both) | [String.IsEqual(Skin.String(aeon.osd.discart),video) + Player.HasVideo] | [String.IsEqual(Skin.String(aeon.osd.discart),music) + Player.HasAudio]]</expression>
+	<expression name="Aeon_OSDDisc">[String.IsEqual(Skin.String(aeon.osd.discart),both) | [String.IsEmpty(Skin.String(aeon.osd.discart)) + $EXP[FGS]] | [String.IsEqual(Skin.String(aeon.osd.discart),video) + Player.HasVideo] | [String.IsEqual(Skin.String(aeon.osd.discart),music) + Player.HasAudio]]</expression>
 	<expression name="FG_OSDHasDisc">$EXP[Aeon_OSDDisc] + [!String.IsEmpty(Player.Art(discart)) | !String.IsEmpty(Player.Art(album.discart))]</expression>
 	<expression name="FG_OSDLive">[Pvr.IsPlayingTv | Pvr.IsPlayingRadio]</expression>
 	<expression name="FG_NPLogo">Skin.HasSetting(aeon.osd.nplogo) + $EXP[Aeon_OSD_HasLogo]</expression>

@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""0.59.1 strings 32937-32941, all 23 languages: Fusion's player controls (fgsosd_0591.py). Repeatable."""
+"""0.59.1 strings 32937-32940, all 23 languages: Fusion's player controls (fgsosd_0591.py). Repeatable."""
 import io
 import os
 import re
 
 L = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'language')
-IDS = [32937, 32938, 32939, 32940, 32941]
+IDS = [32937, 32938, 32939, 32940]          # 32941 has new words since 0.59.3 (strings_0593_fgsosd.py); 32937 and 32938 are not used any more
 EN = ['Cast and file', 'Live figures', 'Plot with the player controls',
       'Fusion: the tag line, the plot, the director and the cast at the left of the player controls: always, while paused or never. They make room while you skip.',
       'Fusion\'s player controls have no place for disc art. This setting works in the other styles.']
@@ -85,7 +85,7 @@ def esc(s):
 
 langs = sorted(d for d in os.listdir(L) if d.startswith('resource.language.'))
 assert len(langs) == 23 and set(T) == {d.split('.')[-1] for d in langs} - {'en_gb'}, set(d.split('.')[-1] for d in langs) ^ set(T)
-assert all(len(v) == len(IDS) for v in T.values())
+assert all(len(v) == len(IDS) + 1 for v in T.values())
 for d in langs:
     code = d.split('.')[-1]
     p = os.path.join(L, d, 'strings.po')

@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion : l'accroche, le résumé, la réalisation et la distribution à gauche des commandes : toujours, en pause ou jamais. Ils s'effacent pendant les sauts."
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "Les commandes de Fusion n'ont pas de place pour l'image du disque. Ce réglage fonctionne dans les autres styles."
+msgid "Left / Right skips"
+msgstr "Gauche / droite : saut"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion : l'image du disque tourne en sortant du haut de l'affiche dans les commandes, pour les vidéos qui en ont une. Activé sauf si vous choisissez autre chose."

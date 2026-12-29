@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion：在播放控制左側顯示標語、劇情、導演和演員：一律、暫停時或永不。跳轉時會讓出位置。"
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "Fusion 的播放控制沒有光碟圖的位置。此設定在其他樣式中有效。"
+msgid "Left / Right skips"
+msgstr "左 / 右鍵跳轉"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion：影片有光碟圖時，播放控制中的光碟會從海報上緣露出並旋轉。預設開啟，除非您另行選擇。"

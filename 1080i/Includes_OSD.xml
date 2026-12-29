@@ -137,13 +137,13 @@
 	<variable name="OSD_AudioCodec">
 		<value condition="String.Contains(VideoPlayer.AudioCodec,truehd) + String.Contains(VideoPlayer.AudioCodec,atmos)">$LOCALIZE[31561]</value>
 		<value condition="String.Contains(VideoPlayer.AudioCodec,eac3) + String.Contains(VideoPlayer.AudioCodec,atmos)">$LOCALIZE[31562]</value>
-		<value condition="String.StartsWith(VideoPlayer.AudioCodec,dtshd_ma_x) | String.IsEqual(VideoPlayer.AudioCodec,dtsx) | String.IsEqual(VideoPlayer.AudioCodec,dts-x)">DTS:X</value>
+		<value condition="String.StartsWith(VideoPlayer.AudioCodec,dtshd_ma_x) | [String.StartsWith(VideoPlayer.AudioCodec,dts) + String.EndsWith(VideoPlayer.AudioCodec,x)] | String.IsEqual(VideoPlayer.AudioCodec,dts_x) | String.IsEqual(VideoPlayer.AudioCodec,dtsx) | String.IsEqual(VideoPlayer.AudioCodec,dts-x)">DTS:X</value>
 		<value condition="[String.IsEqual(VideoPlayer.AudioCodec,truehd) | String.StartsWith(VideoPlayer.AudioCodec,truehd)]">TrueHD</value>
 		<value condition="[String.IsEqual(VideoPlayer.AudioCodec,eac3) | String.IsEqual(VideoPlayer.AudioCodec,e-ac-3) | String.IsEqual(VideoPlayer.AudioCodec,eac-3) | String.StartsWith(VideoPlayer.AudioCodec,eac3)]">DD+</value>
 		<value condition="[String.IsEqual(VideoPlayer.AudioCodec,ac3) | String.IsEqual(VideoPlayer.AudioCodec,ac-3) | String.IsEqual(VideoPlayer.AudioCodec,a52)]">DD</value>
 		<value condition="[String.IsEqual(VideoPlayer.AudioCodec,dtshd_ma) | [String.StartsWith(VideoPlayer.AudioCodec,dts-hd) + String.EndsWith(VideoPlayer.AudioCodec,ma)]]">$LOCALIZE[31446]</value>
 		<value condition="[String.IsEqual(VideoPlayer.AudioCodec,dtshd_hra) | [String.StartsWith(VideoPlayer.AudioCodec,dts-hd) + String.EndsWith(VideoPlayer.AudioCodec,hra)]]">$LOCALIZE[31447]</value>
-		<value condition="String.IsEqual(VideoPlayer.AudioCodec,dca) | [String.IsEqual(VideoPlayer.AudioCodec,dts) | String.IsEqual(VideoPlayer.AudioCodec,dca)]">DTS</value>
+		<value condition="String.IsEqual(VideoPlayer.AudioCodec,dca) | [String.IsEqual(VideoPlayer.AudioCodec,dts) | String.IsEqual(VideoPlayer.AudioCodec,dca) | String.StartsWith(VideoPlayer.AudioCodec,dts)]">DTS</value>
 		<value condition="String.StartsWith(VideoPlayer.AudioCodec,pcm) | String.IsEqual(VideoPlayer.AudioCodec,lpcm)">PCM</value>
 		<value condition="String.StartsWith(VideoPlayer.AudioCodec,aac_he)">HE-AAC</value>
 		<value condition="String.StartsWith(VideoPlayer.AudioCodec,aac) | String.IsEqual(VideoPlayer.AudioCodec,mp4a)">AAC</value>

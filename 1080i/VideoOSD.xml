@@ -14,6 +14,8 @@
 	<onload condition="Skin.HasSetting(aeon.fglass) + $EXP[FG_OSDLive]">SetFocus(611)</onload>
 	<onload condition="!String.IsEmpty(Window(Home).Property(aeon.guide.back))">SetFocus(70053)</onload>
 	<onload>ClearProperty(aeon.guide.back,home)</onload>
+	<onload condition="String.IsEmpty(Window(Home).Property(aeon.osd.flip))">SetProperty(aeon.osd.flip,1,home)</onload><!-- fgsosd_0591 -->
+	<onload condition="!String.IsEmpty(Window(Home).Property(aeon.osd.flip))">ClearProperty(aeon.osd.flip,home)</onload>
 	<defaultcontrol always="true">602</defaultcontrol>
 	<include>Anim_OSDSlideUp</include>
 	<controls>

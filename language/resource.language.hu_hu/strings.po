@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion: a szlogen, a cselekmény, a rendező és a szereplők a vezérlők bal oldalán: mindig, szünetben vagy soha. Ugráskor helyet adnak a képnek."
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "A Fusion vezérlőiben nincs hely a lemezképnek. A beállítás a többi stílusban működik."
+msgid "Left / Right skips"
+msgstr "Balra / jobbra ugrik"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion: a lemezkép a poszter felső széléből kiemelkedve forog a vezérlőknél, ha a videóhoz van. Bekapcsolva, hacsak mást nem választasz."

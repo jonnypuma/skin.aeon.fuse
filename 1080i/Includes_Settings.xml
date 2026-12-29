@@ -977,7 +977,7 @@
 	</variable>
 
 	<variable name="Dlg_SkinHelp">
-		<value condition="Control.HasFocus(9725) + $EXP[FGS]">$ADDON[skin.aeon.fuse 32941]</value>
+		<value condition="Control.HasFocus(9725) + $EXP[FGS]">$ADDON[skin.aeon.fuse 32942]</value>
 		<value condition="Control.HasFocus(9897)">$ADDON[skin.aeon.fuse 32940]</value>
 		<value condition="Control.HasFocus(9896)">$ADDON[skin.aeon.fuse 32936]</value>
 		<value condition="Control.HasFocus(9895)">$ADDON[skin.aeon.fuse 32933]</value>
@@ -1230,7 +1230,7 @@
 	<expression name="Chg_9537">!String.IsEmpty(Skin.String(aeon.pausebar))</expression>
 	<expression name="Chg_9897">!String.IsEmpty(Skin.String(aeon.osd.vig))</expression>
 	<expression name="Chg_9724">Skin.HasSetting(aeon.osd.noposter)</expression>
-	<expression name="Chg_9725">!String.IsEmpty(Skin.String(aeon.osd.discart)) + !String.IsEqual(Skin.String(aeon.osd.discart),off)</expression>
+	<expression name="Chg_9725">[!String.IsEmpty(Skin.String(aeon.osd.discart)) + [[$EXP[FGS] + !String.IsEqual(Skin.String(aeon.osd.discart),both)] | [!$EXP[FGS] + !String.IsEqual(Skin.String(aeon.osd.discart),off)]]]</expression>
 	<expression name="Chg_9531">!String.IsEmpty(Skin.String(aeon.offsetbar)) + !String.IsEqual(Skin.String(aeon.offsetbar),top)</expression>
 	<expression name="Chg_9532">Skin.HasSetting(aeon.osd.noclock)</expression>
 	<expression name="Chg_9533">Skin.HasSetting(aeon.osd.noweather)</expression>

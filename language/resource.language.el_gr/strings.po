@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion: το σλόγκαν, η πλοκή, ο σκηνοθέτης και οι ηθοποιοί στα αριστερά των χειριστηρίων: πάντα, σε παύση ή ποτέ. Κρύβονται όσο μετακινείστε στην ταινία."
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "Τα χειριστήρια του Fusion δεν έχουν χώρο για εικόνα δίσκου. Η ρύθμιση λειτουργεί στα άλλα στιλ."
+msgid "Left / Right skips"
+msgstr "Αριστερά / δεξιά: άλμα"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion: η εικόνα του δίσκου γυρίζει πάνω από την αφίσα στα χειριστήρια, για βίντεο που την έχουν. Ενεργό, εκτός αν επιλέξετε κάτι άλλο."

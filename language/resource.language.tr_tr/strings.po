@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion: slogan, konu, yönetmen ve oyuncular oynatıcı düğmelerinin solunda: her zaman, duraklatınca veya asla. Atlarken yer açarlar."
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "Fusion oynatıcı düğmelerinde disk görseli için yer yok. Bu ayar diğer stillerde çalışır."
+msgid "Left / Right skips"
+msgstr "Sol / sağ atlar"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion: videoda varsa disk görseli, oynatıcı düğmelerinde afişin üst kenarından çıkarak döner. Başka bir şey seçmediğiniz sürece açıktır."

@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion: o slogan, a sinopse, a realização e o elenco à esquerda dos controlos: sempre, em pausa ou nunca. Dão espaço enquanto avança ou recua."
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "Os controlos do Fusion não têm lugar para a arte do disco. A definição funciona nos outros estilos."
+msgid "Left / Right skips"
+msgstr "Esquerda / direita salta"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion: a arte do disco roda a sair do topo do póster nos controlos, nos vídeos que a têm. Ativo, a menos que escolha outra opção."

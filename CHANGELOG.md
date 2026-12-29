@@ -1,5 +1,25 @@
 # Aeon Fuse changelog
 
+## 0.59.3
+- Fusion: a lower bar for the player controls (the user: "feels and looks too big"). 234 high instead of 360, with a
+  smaller poster and one row of twelve buttons; the name of the button in focus and what is on now (subtitles, sound,
+  picture, chapter) stand in the middle of the row. Title, year or episode and chapter at the left; what Skippy says, the
+  quality chips and the times at the right. The small bar while you skip or pause is 114 high instead of 144 and has the
+  title and the times in the same places. The preview picture stops at the poster's edge. After a skip the small bar goes
+  from +00:10 to the play sign; it flashed "0%" in between (`_src/fgsosd_0591.py`).
+- Fusion: the disc art turns out of the top of the poster, on both bars, for videos that have it. Skin settings > Player >
+  Spinning disc art works in Fusion now and is on there unless you choose otherwise; the other styles keep Off as their
+  default. The row's sample turns with the choice and shows where the disc is (strings 32941 and 32942, all languages).
+- Fusion: the player controls show the darkened left side with the tag line, the plot, the director and the cast
+  while the film plays too, as in the design; 0.59.1 showed them only while paused (the user: "no vignette or movie info
+  there when large osd is displayed"). Skin settings > Player > Plot with the player controls: Always (now the default),
+  Paused or Never. Not while you skip, not on Live TV and trailers, as before. The text stands higher and further left.
+- The plot in there starts at its first line every time the controls open and after a skip, and scrolls only when it is
+  longer than its four lines (it scrolled at once on a second opening, and one line away when everything fitted).
+- DTS-ES, DTS Express and DTS 96/24 (`dts_es`, `dts_express`, `dts_96_24`, the names Kodi 22 and Curator write) read as DTS
+  in the spotlights, the sound chip of some lists and the player's sound line; they showed the raw name in these 18
+  places. The other views and the information page already had it (`_src/codec_aliases_05635.py`).
+
 ## 0.59.2
 - Fusion: the skin's skip button is square also when no player bar is on screen: the same piece as on the new bars, frosted
   with a white edge and a thin outline, in the same place, so it stays where it is when the small bar comes up under it.

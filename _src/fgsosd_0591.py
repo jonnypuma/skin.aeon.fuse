@@ -1,16 +1,21 @@
 # -*- coding: utf-8 -*-
-"""0.59.1 The player controls of the Fusion style: design F "Edge bar large" with its small seek bar and the trickplay
-picture (user, 2026-12-28: "Build F"; mockup skin.glass/mockups/fusion-player, boards F, FSeek, FSmall, FSmallPause).
+"""The player controls of the Fusion style: design B "Edge bar" with its small seek bar and the trickplay picture.
+0.59.1 was design F "Edge bar large" (360 high, two rows of buttons); the user on 2026-12-29: "feels and looks too big. i
+think perhaps the B Edge bar mockup is a better look but keep the vignette and movie tagline, plotline, director, cast.
+also add spinning discart coming out the top of the poster". So since 0.59.3 the bar is 234 high (small: 114), one row of
+12 buttons with the name of the one in focus in the middle (mockup skin.glass/mockups/fusion-player, boards B, BSeek,
+BSkip, BTool, BSmall, BSmallPause; the user moved the text to x 38, its lower edge to y 588, on the canvas).
 
 Written: 1080i/Includes_FusionPlayer.xml (FGS_OSD, FGS_SeekSmall, FGS_Trick, FGO_* variables) and three small images.
 Changed: Includes.xml (the file), Includes_Aeon_OSD.xml (Aeon_OSD picks FGS_OSD in Fusion), DialogSeekBar.xml (Fusion
 gets its own small bar and picture), Custom_1167_SkippySkip.xml (the skip button stands on the small bar),
-Font.xml (ui_32, ui_26_tall and title_40 in every font set), the settings row 9897 on the Seek bar / OSD page.
+Includes_FusedPlayer.xml (Aeon_OSDDisc: on in Fusion while nothing is chosen), Font.xml (ui_30, ui_26_tall and title_40 in
+every font set), the settings rows 9897 (plot) and 9725 (disc art) on the Seek bar / OSD page.
 The ids, actions and conditions of the buttons are those of FG_OSDRow (_src/fg_osdrow.py): 600-612, 70043-70055, 87
-the time line, 88 the skip button, 200 the buttons' group. Every place in the 6 x 2 grid stays; a button that does not
+the time line, 88 the skip button, 200 the buttons' group. Every place in the row stays; a button that does not
 apply is dimmed and disabled, and Kodi steps over it (it follows the disabled button's own Left / Right).
-Run after fg_osdrow.py; then press_0582.py, changedmarks_0573.py, skin_previews.py, ok_only.py and clipfix_05812.py.
-Repeatable."""
+Run after fg_osdrow.py and strings_0593_fgsosd.py; then press_0582.py, changedmarks_0573.py, skin_previews.py, ok_only.py
+and clipfix_05812.py. Repeatable."""
 import io
 import os
 import re
@@ -27,7 +32,9 @@ import settings_rows as sr                      # noqa: E402
 
 OUT = 'Includes_FusionPlayer.xml'
 MARK = '<!-- fgsosd_0591 -->'
-T, TS = 720, 936                                # top edge of the bar: the controls, the small seek bar
+T, TS = 846, 966                                # top edge of the bar: the controls (234 high), the small seek bar (114 high)
+PW, PS = 156, 76                                # the poster's width there; both flush in the corner
+CW, TOOLX = 110, 1260                           # a button's width; the second six buttons start here, up to the right edge
 DIM = '4dffffff'                                # a button that does not apply
 HAIR, SOFT, RULE = '26ffffff', '17ffffff', '52ffffff'
 FROST = '$VAR[FGO_Frost]'
@@ -35,8 +42,9 @@ NOPOST = 'Skin.HasSetting(aeon.osd.noposter)'
 LIVE = '$EXP[FG_OSDLive]'
 SEEKABLE, PREVNEXT = 'Player.SeekEnabled', '$EXP[OSD_HasPrevNext]'
 PAUSABLE = '[!$EXP[FG_OSDLive] | Player.PauseEnabled | Player.Paused | PVR.IsTimeShift]'
-S_CAST, S_FIG, S_ROW, S_HELP, S_DISC = 32937, 32938, 32939, 32940, 32941
+S_ROW, S_HELP, S_SKIPS, S_DISC = 32939, 32940, 32941, 32942
 ROW, AFTER, TEMPLATE, LIST = 9897, 9537, 9537, 9784
+LONG = 98971            # visible while the plot has more than its four lines (vignette)
 
 
 def rd(p):
@@ -154,17 +162,15 @@ TOOLS = {
     70049: ('aeon/icons/audio.png', '$LOCALIZE[31348]', '$VAR[FGO_Audio]', ['ActivateWindow(osdaudiosettings)'], '', 38),
     70048: ('aeon/icons/tv.png', '$LOCALIZE[31349]', '$VAR[OSD_FlagResolution]$VAR[FG_ChipHDR, · ,]', ['ActivateWindow(osdvideosettings)'], '', 38),
     70044: ('aeon/icons/chapters.png', '$LOCALIZE[21396]', '$VAR[FGO_Chapter]', ['ActivateWindow(videobookmarks)'], CHAP, 38),
-    70043: ('aeon/icons/info.png', '$LOCALIZE[31573]', '$VAR[FGO_Info]', ['Action(Info,fullscreenvideo)'], '', 38),
-    70051: ('common/aeon_ic_stats.png', addon(32757), addon(S_FIG), ['Action(PlayerProcessInfo)'], '', 38),
-    70052: ('aeon/icons/ppi.png', addon(32757), addon(S_FIG), ['CancelAlarm(osd_timeout,true)', 'RunScript(script.tinyppi,dialog)'], '', 54),
+    70043: ('aeon/icons/info.png', '$LOCALIZE[31573]', '', ['Action(Info,fullscreenvideo)'], '', 38),
+    70051: ('common/aeon_ic_stats.png', addon(32757), '', ['Action(PlayerProcessInfo)'], '', 38),
+    70052: ('aeon/icons/ppi.png', addon(32757), '', ['CancelAlarm(osd_timeout,true)', 'RunScript(script.tinyppi,dialog)'], '', 54),
     70054: ('aeon/icons/lines.png', '$LOCALIZE[19019]', '$INFO[VideoPlayer.ChannelName]', ['ActivateWindow(pvrosdchannels)'], '', 38),
     70055: ('aeon/icons/layers.png', '$LOCALIZE[19146]', '$INFO[VideoPlayer.ChannelGroup]', ['SetProperty(aeon.osdch.groups,1,home)', 'ActivateWindow(pvrosdchannels)'], '', 38),
 }
 ROW1, ROW1L = [600, 601, 602, 603, 606, 607], [610, 602, 603, 611, 612, 70053]
 ROW2, ROW2L = [70046, 70049, 70048, 70044, 70043, 7005], [70046, 70049, 70054, 70055, 70043, 7005]       # 7005: 70052 with tinyPPI, else 70051
-# from the second row up: the button above, or the nearest one that applies
-UP = [[(600, PREVNEXT), (601, SEEKABLE), (602, '')], [(601, SEEKABLE), (602, '')], [(602, '')], [(603, '')], [(606, SEEKABLE), (603, '')],
-      [(607, PREVNEXT), (606, SEEKABLE), (603, '')]]
+BTN, BTNL = ROW1 + ROW2, ROW1L + ROW2L
 
 
 def both(a, b):
@@ -185,37 +191,14 @@ def sides(i, normal, live):
             if i in cells:
                 k = cells.index(i)
                 alone = i not in (live if cells is normal else normal)
-                o += tag(name, cells[(k + step) % 6], '' if alone else c)
+                o += tag(name, cells[(k + step) % 12], '' if alone else c)
     return o
 
 
-def nav1(i):
-    o = sides(i, ROW1, ROW1L) + '<onup condition="Player.SeekEnabled">87</onup><onup condition="!Player.SeekEnabled">noop</onup>'
-    for cells, tools, c in ((ROW1, ROW2, '!' + LIVE), (ROW1L, ROW2L, LIVE)):
-        if i in cells:
-            down = tools[cells.index(i)]
-            if down == 70044:                    # no chapters: Information, the nearest that applies
-                o += tag('ondown', 70044, both(c, CHAP)) + tag('ondown', 70043, both(c, '!' + CHAP))
-            else:
-                o += tag('ondown', down, c)
-    return o
-
-
-def nav2(i):
-    key = 7005 if i in (70051, 70052) else i
-    o = sides(key, ROW2, ROW2L)
-    if key in ROW2:
-        done = []
-        for to, need in UP[ROW2.index(key)]:
-            o += tag('onup', to, ' + '.join(['!' + LIVE] + ['!' + d for d in done] + ([need] if need else [])))
-            done.append(need)
-    if key in ROW2L:
-        up = ROW1L[ROW2L.index(key)]
-        if up == 602:
-            o += tag('onup', 602, both(LIVE, PAUSABLE)) + tag('onup', 603, both(LIVE, '!' + PAUSABLE))
-        else:
-            o += tag('onup', up, LIVE)
-    return o + '<ondown condition="%s">ActivateWindow(videobookmarks)</ondown><ondown condition="!%s">noop</ondown>' % (CHAP, CHAP)
+def nav(i):
+    """Left / Right walk the twelve buttons (and around), Up is the time line, Down the chapters"""
+    return (sides(7005 if i in (70051, 70052) else i, BTN, BTNL) + '<onup condition="Player.SeekEnabled">87</onup><onup condition="!Player.SeekEnabled">noop</onup>'
+            '<ondown condition="%s">ActivateWindow(videobookmarks)</ondown><ondown condition="!%s">noop</ondown>' % (CHAP, CHAP))
 
 
 def button(i, w, h, acts, need, nav):
@@ -224,86 +207,107 @@ def button(i, w, h, acts, need, nav):
             '%s%s%s</control>' % (i, w, h, ''.join('<onclick>%s</onclick>' % a for a in acts), nav, '<enable>%s</enable>' % need if need else ''))
 
 
-def cell1(i, x, w, shift):
-    tex, name, acts, need = TRANS[i]
-    only = '' if i in ROW1 and i in ROW1L else (LIVE if i in ROW1L else '!' + LIVE)
-    f = on(i)
-    o = [img(0, 0, 1, 115, SOFT) if x else '', button(i, w, 115, acts, need, nav1(i))]
-    if tex == 'rec':
-        o += [icon((w - 28) // 2, 43, 28, 'fg/circle.png', 'ffe5484d', '!' + f), icon((w - 28) // 2 + 2, 29, 28, 'fg/circle.png', 'ffe5484d', f)]
-    else:
-        l = (w - 40) // 2
-        o += [icon(l, 37, 40, tex, 'd1ffffff', both(need, '!' + f)), icon(l, 37, 40, tex, DIM, '!' + need) if need else '', icon(l + 2, 23, 40, tex, 'ffffffff', f)]
-    o.append(lab(10, 79, w - 15, 24, '[UPPERCASE][B]%s[/B][/UPPERCASE]' % name, 'pl_cap_16', 'ffffffff', 'center', f, True))
-    move = '<animation effect="slide" end="%d,0" time="0" condition="%s">Conditional</animation>' % (-shift, LIVE) if shift else ''
-    return group(x, 0, ''.join(o), only, move, w, 115)
-
-
 FLAG = '!Skin.HasSetting(aeon.osd.noflags) + System.AddonIsEnabled(resource.images.languageflags.rounded) + !String.IsEmpty(VideoPlayer.AudioLanguage)'
+H = 119                                          # the button row's height
 
 
-def cell2(i, x, w):
-    tex, name, value, acts, need, s = TOOLS[i]
-    key = 7005 if i in (70051, 70052) else i
-    only = '' if key in ROW2 and key in ROW2L else (LIVE if key in ROW2L else '!' + LIVE)
+def cell(i, x, first, shift=0):
+    """a button: its icon in the middle; its name stands in the middle of the row (here())"""
+    if i in TRANS:
+        tex, name, acts, need = TRANS[i]
+        s, key = 40, i
+    else:
+        tex, name, value, acts, need, s = TOOLS[i]
+        key = 7005 if i in (70051, 70052) else i
+    only = '' if key in BTN and key in BTNL else (LIVE if key in BTNL else '!' + LIVE)
     if key == 7005:
         only = TINY if i == 70052 else '!' + TINY
     f, n = on(i), '!' + on(i)
-    il, it, tl, tw = 43 - s // 2, 61 - s // 2, 74, w - 82
-    o = [img(0, 0, 1, 123, SOFT) if x else '', button(i, w, 123, acts, need, nav2(i))]
-    flag = i == 70049
-    o += [icon(il, it, s, tex, 'd9ffffff', both(need, n)), icon(il, it, s, tex, DIM, '!' + need) if need else '',
-          icon(il, it, s, tex, 'ffffffff', f + (' + ![%s]' % FLAG if flag else ''))]
-    if flag:                                     # the rounded flag of the language you hear, while the button has the focus
-        o.append('<control type="image"><left>%d</left><top>%d</top><width>44</width><height>44</height><aspectratio>keep</aspectratio>'
-                 '<texture>$INFO[VideoPlayer.AudioLanguage,resource://resource.images.languageflags.rounded/,.png]</texture>%s</control>' % (21, 39, vis(f + ' + ' + FLAG)))
-    said = '[UPPERCASE][B]%s[/B][/UPPERCASE]' % name
-    more = '[UPPERCASE][B]%s$INFO[VideoPlayer.AudioLanguage,  ·  ][/B][/UPPERCASE]' % name if flag else said
-    o += [lab(tl, 27, tw, 30, said, 'pl_cap_16', 'a8ffffff', 'left', both(need, n)), lab(tl, 27, tw, 30, more, 'pl_cap_16', 'd9ffffff', 'left', f, True),
-          lab(tl, 57, tw, 34, value, 'pl_cap_21', 'ffffffff', 'left', both(need, n)), lab(tl, 57, tw, 34, value, 'pl_cap_21', 'ffffffff', 'left', f, True)]
-    if need:
-        o += [lab(tl, 27, tw, 30, said, 'pl_cap_16', DIM, 'left', '!' + need), lab(tl, 57, tw, 34, value, 'pl_cap_21', DIM, 'left', '!' + need)]
-    return group(x, 0, ''.join(o), only, '', w, 123)
+    o = ['' if first else img(0, 0, 1, H, SOFT), button(i, CW, H, acts, need, nav(i))]
+    if tex == 'rec':
+        s, l, u = 28, (CW - 28) // 2, (H - 28) // 2
+        o += [icon(l, u, s, 'fg/circle.png', 'ffe5484d', n), icon(l + 2, u, s, 'fg/circle.png', 'ffe5484d', f)]
+    else:
+        l, u, flag = (CW - s) // 2, (H - s) // 2, i == 70049
+        o += [icon(l, u, s, tex, 'd1ffffff', both(need, n)), icon(l, u, s, tex, DIM, '!' + need) if need else '',
+              icon(l + 2, u, s, tex, 'ffffffff', f + (' + ![%s]' % FLAG if flag else ''))]
+        if flag:                                 # the rounded flag of the language you hear, while the button has the focus
+            o.append('<control type="image"><left>%d</left><top>%d</top><width>44</width><height>44</height><aspectratio>keep</aspectratio>'
+                     '<texture>$INFO[VideoPlayer.AudioLanguage,resource://resource.images.languageflags.rounded/,.png]</texture>%s</control>' % ((CW - 44) // 2 + 2, (H - 44) // 2, vis(f + ' + ' + FLAG)))
+    move = '<animation effect="slide" end="%d,0" time="0" condition="%s">Conditional</animation>' % (-shift, LIVE) if shift else ''
+    return group(x, 0, ''.join(o), only, move, CW, H)
+
+
+SHORT = (70046, 70054, 70055)                    # their name may be long (subtitles, channels, groups): less room for the value
+
+
+def here(l, w):
+    """the middle of the row: the name of the button in focus and what is on now"""
+    said = [i for i in TOOLS if TOOLS[i][2]]
+    foc = lambda ids: '[%s]' % ' | '.join(on(i) for i in ids)
+    items = [auto(410, H, '[UPPERCASE][B]$VAR[FGO_Here][/B][/UPPERCASE]', 'pl_ui_24_bold', v='!' + foc(said), scroll=True),
+             auto(190, H, '[UPPERCASE][B]$VAR[FGO_Here][/B][/UPPERCASE]', 'pl_ui_24_bold', v=foc(said), scroll=True),
+             rule(H, foc(said), 24),
+             auto(180, H, '$VAR[FGO_HereOn]', 'pl_ui_24', 'ccffffff', foc(SHORT), True),
+             auto(255, H, '$VAR[FGO_HereOn]', 'pl_ui_24', 'ccffffff', foc([i for i in said if i not in SHORT]), True)]
+    return row(l + 16, 0, w - 32, H, items, 'center', 20)
 
 
 # ------------------------------------------------------------------ the controls
 def times(h):
     """now / total (or -left, or the end, as chosen); fixed widths, so nothing beside it moves every second"""
     long_ = 'Integer.IsGreater(Player.Duration(hours),0)'
-    return [lab(0, 0, 286, h, '$VAR[FGO_Time]', 'pl_ui_28_bold', align='right', v='!%s + %s' % (LIVE, long_)),
-            lab(0, 0, 196, h, '$VAR[FGO_Time]', 'pl_ui_28_bold', align='right', v='!%s + !%s' % (LIVE, long_)),
-            auto(320, h, '$INFO[VideoPlayer.StartTime][COLOR 99ffffff]$INFO[VideoPlayer.EndTime, – ][/COLOR]', 'pl_ui_28_bold', v=LIVE)]
+    return [lab(0, 0, 244, h, '$VAR[FGO_Time]', 'pl_ui_24_bold', align='right', v='!%s + %s' % (LIVE, long_)),
+            lab(0, 0, 168, h, '$VAR[FGO_Time]', 'pl_ui_24_bold', align='right', v='!%s + !%s' % (LIVE, long_)),
+            auto(320, h, '$INFO[VideoPlayer.StartTime][COLOR 99ffffff]$INFO[VideoPlayer.EndTime, – ][/COLOR]', 'pl_ui_24_bold', v=LIVE)]
 
 
-def facts(left, t, h, title_max, small):
-    """title | year | genre | certificate; an episode: title | code | certificate; Live TV: programme | channel | LIVE.
-    What Skippy or the player has to say at the right pushes the genre and the certificate out."""
+def facts(h, small):
+    """title | year | chapter; an episode: title | code | chapter; Live TV: programme | channel | LIVE. The same in both bars,
+    so nothing moves when the small one grows. What Skippy or the player has to say at the right pushes the chapter out."""
     c = 'bdffffff'
+    f = 'pl_ui_30'
     ep = '!String.IsEmpty(VideoPlayer.TVShowTitle) + !String.IsEmpty(VideoPlayer.Episode)'
     film = '![%s] + !%s' % (ep, LIVE)
-    room = '!$EXP[FGO_HasSlot]'
-    f = 'pl_ui_32'
-    if small:
-        it = [auto(640, h, '$VAR[FG_OSDCardTitle]', 'pl_serif_32', v='!$EXP[AGOSD_ShowBedtime]', scroll=True),
-              auto(title_max, h, '$VAR[FG_OSDCardTitle]', 'pl_serif_32', v='$EXP[AGOSD_ShowBedtime]', scroll=True)]
-    else:
-        it = [auto(title_max, h, '$VAR[FG_OSDCardTitle]', 'pl_serif_32', scroll=True)]
+    slot = '' if small else '$EXP[FGO_HasSlot]'
+    has = '$EXP[FGO_HasChapter]'
+    ch = both(has, '!' + slot if slot else '')
+    title = lambda mx, v: auto(mx, h, '$VAR[FG_OSDCardTitle]', 'pl_serif_30', v=v, scroll=True)
+    free = both('!' + LIVE, '!' + slot if slot else '')
+    it = [title(480, '[%s | %s]' % (LIVE, slot) if slot else LIVE), title(760, '%s + !%s' % (free, has)),
+          title(500, '%s + %s + %s' % (free, has, ep)), title(560, '%s + %s + ![%s]' % (free, has, ep))]
     trailer = '$EXP[Aeon_OSD_Trailer]'
     year = film + ' + !%s + !String.IsEmpty(VideoPlayer.Year)' % trailer
     it += [rule(h, trailer), auto(300, h, '$LOCALIZE[20410]', f, c, trailer), rule(h, year), auto(120, h, '$INFO[VideoPlayer.Year]', f, c, year),
            rule(h, ep + ' + !' + LIVE), auto(200, h, '$VAR[OSD_EpisodeCode]', f, c, ep + ' + !' + LIVE),
-           rule(h, LIVE + ' + !String.IsEmpty(VideoPlayer.ChannelName)'), auto(320, h, '$INFO[VideoPlayer.ChannelName]', f, c, LIVE + ' + !String.IsEmpty(VideoPlayer.ChannelName)', True)]
-    if small:
-        ch = '[%s | [!Integer.IsGreater(Player.ChapterCount,1) + $EXP[OSD_HasSkChapters]]] + !%s' % (CHAP, LIVE)
-        it += [rule(h, ch), auto(300, h, '$VAR[FGO_ChapterLine]', f, c, ch)]
-    else:
-        g = '%s + !%s + %s + !String.IsEmpty(VideoPlayer.Genre)' % (film, trailer, room)
-        m = '!%s + !%s + %s + !String.IsEmpty(VideoPlayer.mpaa)' % (LIVE, trailer, room)
-        it += [rule(h, g), auto(400, h, '$INFO[VideoPlayer.Genre]', f, c, g), rule(h, m), auto(140, h, '$VAR[FGO_Rating]', f, c, m + ' + ![%s]' % ep), auto(240, h, '$VAR[FGO_Rating]', f, c, m + ' + ' + ep)]
+           rule(h, LIVE + ' + !String.IsEmpty(VideoPlayer.ChannelName)'), auto(320, h, '$INFO[VideoPlayer.ChannelName]', f, c, LIVE + ' + !String.IsEmpty(VideoPlayer.ChannelName)', True),
+           rule(h, ch), auto(260, h, '$VAR[FGO_ChapterLine]', f, c, ch, True)]
     on_air = LIVE + ' + !Player.IsTimeshifting'
     it.append(group(0, (h - 32) // 2, img(0, 0, 92, 32, 'ffe5484d') + icon(14, 12, 8, 'fg/circle.png', 'ffffffff') +
                     lab(30, 0, 56, 32, '[B][UPPERCASE]%s[/UPPERCASE][/B]' % addon(32477), 'pl_cap_16'), on_air, '', 92, 32))
     return it
+
+
+def chip(h, text, v):
+    """a square outline chip as wide as its text"""
+    line = '<%s border="2" colordiffuse="73ffffff">fg/fgs_frame66.png</%s>'          # a line of 1 px
+    return ('<control type="button"><left>0</left><top>%d</top><width min="46" max="320">auto</width><height>34</height><label>%s</label><font>pl_small_20_bold</font>'
+            '<textcolor>ffffffff</textcolor><focusedcolor>ffffffff</focusedcolor><disabledcolor>ffffffff</disabledcolor><align>center</align><aligny>center</aligny><textoffsetx>12</textoffsetx>'
+            '%s%s<enable>false</enable>%s</control>' % ((h - 34) // 2, text, line % (('texturefocus',) * 2), line % (('texturenofocus',) * 2), vis(v)))
+
+
+def right(h):
+    """what Skippy or the player says | the quality chips, the times; 8 px between the chips, wider steps are spacers"""
+    sp = lambda w, v='': '<control type="group"><width>%d</width><height>%d</height>%s</control>' % (w, h, vis(v))
+    slot = '$EXP[FGO_HasSlot]'
+    ok = '$EXP[Aeon_Chip_player] + [!%s | !%s]' % (LIVE, slot)
+    # its room: Live TV has no chips then; with a Dolby Vision / HDR chip the row is fullest
+    hdr = '!String.IsEmpty(VideoPlayer.HdrType)'
+    say = lambda mx, v: auto(mx, h, '$VAR[FGO_Slot]', 'pl_ui_24', 'e0ffffff', '%s + %s' % (slot, v), True)
+    o = [say(480, LIVE), say(290, '!%s + %s' % (LIVE, hdr)), say(425, '!%s + !%s' % (LIVE, hdr)), sp(12, slot), rule(h, slot), sp(12, slot),
+         chip(h, '$VAR[OSD_FlagResolution]', '!String.IsEmpty(VideoPlayer.VideoResolution) + ' + ok), chip(h, '$VAR[FG_ChipHDR]', '!String.IsEmpty(VideoPlayer.HdrType) + ' + ok),
+         chip(h, '$VAR[OSD_FlagAudio]', '!String.IsEmpty(VideoPlayer.AudioCodec) + ' + ok), sp(42, ok)]
+    return row(700, 0, 1160, h, o + times(h), 'right', 8)
 
 
 def header():
@@ -328,44 +332,65 @@ def vignette():
     c = '!String.IsEmpty(Window(Home).Property(aeon.osd.cast)) + String.IsEqual(Window(Home).Property(aeon.osd.cast.src),Player.FilenameAndPath)'
     box = lambda mx, text, font, col, v, s='': ('<control type="textbox"><width>760</width><height max="%d">auto</height><font>%s</font><textcolor>%s</textcolor>'
                                                 '<label>%s</label>%s%s</control>' % (mx, font, col, text, s, vis(v)))
-    items = [box(100, '$INFO[VideoPlayer.Tagline]', 'pl_title_40', 'ffffffff', tagl), gap(20, tagl + ' + ' + plot),
-             box(156, '$INFO[VideoPlayer.Plot]', 'pl_ui_26_tall', 'ebffffff', plot, '<autoscroll delay="8000" time="3000" repeat="8000">true</autoscroll>'),
-             gap(22, '[%s] | [%s]' % (d, c)), img(0, 0, 760, 1, '40ffffff', v='[%s] | [%s]' % (d, c)), gap(16, '[%s] | [%s]' % (d, c)),
+    items = [box(100, '$INFO[VideoPlayer.Tagline]', 'pl_title_40', 'ffffffff', tagl), gap(25, tagl + ' + ' + plot),
+             # 0.59.3: from its first line on every opening. Kodi keeps the scroll place and the time of a text box while its window
+             # is closed: FGO_Plot changes per opening (back to the top), a key press starts the 8 s anew, and hiding for a skip
+             # hides the box itself a little sooner than the group around it (Kodi puts a hidden box back to the top)
+             box(156, '$VAR[FGO_Plot]', 'pl_ui_26_tall', 'ebffffff', plot + ' + $EXP[FGO_Vig]', '<autoscroll delay="8000" time="3000" repeat="8000">Control.IsVisible(%d) + System.IdleTime(1)</autoscroll>' % LONG +
+                 '<animation effect="fade" start="100" end="0" time="90">Hidden</animation>'),
+             gap(25, '[%s] | [%s]' % (d, c)), img(0, 0, 760, 1, '40ffffff', v='[%s] | [%s]' % (d, c)), gap(21, '[%s] | [%s]' % (d, c)),
              who('$LOCALIZE[20339]', '$INFO[VideoPlayer.Director]', d), gap(4, '%s + %s' % (d, c)), who('$LOCALIZE[206]', '$INFO[Window(Home).Property(aeon.osd.cast)]', c)]
-    text = ('<control type="grouplist"><left>96</left><top>200</top><width>760</width><height>472</height><orientation>vertical</orientation><align>bottom</align><itemgap>0</itemgap>%s</control>' % ''.join(items))
-    return group(0, 0, img(0, 0, 1400, 1080, 'ff000000', 'fg/fgs_vig.png') + text, '$EXP[FGO_Vig]', FADE)
+    text = ('<control type="grouplist"><left>38</left><top>117</top><width>760</width><height>472</height><orientation>vertical</orientation><align>bottom</align><itemgap>0</itemgap>%s</control>' % ''.join(items))
+    # does the plot need more than its four lines? A box with height "auto" counts one line too few (Kodi: text height / line height,
+    # and the last line has no line space), so it would scroll a plot that fits. An unseen box of the full height tells: its scroll
+    # bar (also unseen, no pictures) is only "visible" when there is more than one page.
+    probe = ('<control type="textbox"><left>38</left><top>200</top><width>760</width><height>156</height><font>pl_ui_26_tall</font><textcolor>00ffffff</textcolor>'
+             '<label>$VAR[FGO_Plot]</label><pagecontrol>%d</pagecontrol></control>'
+             '<control type="scrollbar" id="%d"><left>38</left><top>200</top><width>1</width><height>156</height><orientation>vertical</orientation><showonepage>false</showonepage>'
+             '<texturesliderbackground /><texturesliderbar /><texturesliderbarfocus /><textureslidernib /><textureslidernibfocus /></control>' % (LONG, LONG))
+    return group(0, 0, img(0, 0, 1528, 1080, 'ff000000', 'fg/fgs_vig.png') + probe + text, '$EXP[FGO_Vig]', FADE)
 
 
 def tile(w, h, t):
     """the poster flush in the corner; Live TV: the channel"""
-    s = h >= 300
+    s = h >= 200
     return (art(0, t, w, h, '$VAR[Aeon_OSD_Poster]', '!' + LIVE) +
-            group(0, t, img(0, 0, w, h, '12ffffff') + art(*((40, 90, 160, 110) if s else (13, 22, 70, 50)), info='$INFO[VideoPlayer.Cover]', how='center') +
-                  lab(0, 236 if s else 88, w, 44 if s else 34, '$INFO[VideoPlayer.ChannelNumberLabel]', 'pl_ui_30_semibold' if s else 'pl_ui_24_semibold', align='center'), LIVE, '', w, h) +
+            group(0, t, img(0, 0, w, h, '12ffffff') + art(*((18, 54, 120, 82) if s else (8, 16, 60, 42)), info='$INFO[VideoPlayer.Cover]', how='center') +
+                  lab(0, 156 if s else 66, w, 44 if s else 32, '$INFO[VideoPlayer.ChannelNumberLabel]', 'pl_ui_24_semibold' if s else 'pl_small_20_semibold', align='center'), LIVE, '', w, h) +
             img(w, t, 1, h, HAIR))
 
 
+def disc(w, t, d, out, rise):
+    """the disc art comes out of the poster's top edge, "out" of its d pixels showing (the hole whole); the poster hides the rest.
+    One turn in 6 s while the film plays, as everywhere in the skin; still while paused and with Reduce motion"""
+    up = ('<animation type="WindowOpen" tween="cubic" easing="out" condition="!Skin.HasSetting(aeon.reducemotion)"><effect type="slide" start="0,%d" end="0,0" delay="300" time="500"/></animation>' % out) if rise else ''
+    return group(0, 0, '<control type="image"><left>%d</left><top>%d</top><width>%d</width><height>%d</height><aspectratio>keep</aspectratio>'
+                 '<texture background="true" diffuse="aeon/mask_circle.png">$VAR[Aeon_DiscArt]</texture>'
+                 '<animation type="Conditional" reversible="false" condition="Player.Playing + !Player.Paused + !Skin.HasSetting(aeon.reducemotion)" loop="true">'
+                 '<effect type="rotate" start="0" end="-360" center="auto" time="6000" tween="linear"/></animation></control>' % ((w - d) // 2, t - out, d, d),
+                 '$EXP[FG_OSDHasDisc] + !' + LIVE, up)
+
+
 def controls(poster):
-    L = 240 if poster else 0
-    b = L + 1 if poster else 0
+    b = PW + 1 if poster else 0
     w = 1920 - b
-    cw = 280 if poster else 320
-    xs = [i * cw for i in range(6)]
-    ws = [cw] * 5 + [w - 5 * cw]
-    o = [shade(560, 520, 'bf', True), shade(0, 220, 'c7'), vignette(), header(),
-         group(0, 0, '<include>FG_ClockCapsuleEnds</include>', '!Skin.HasSetting(aeon.osd.noclock)'), img(0, T, 1920, 1080 - T, FROST)]
+    o = [shade(620, 460, '8c', True), shade(0, 220, 'c7'), vignette(), header(),
+         group(0, 0, '<include>FG_ClockCapsuleEnds</include>', '!Skin.HasSetting(aeon.osd.noclock)')]
     if poster:
-        o.append(tile(240, 360, T))
+        o.append(disc(PW, T, 144, 90, True))
+    o.append(img(0, T, 1920, 1080 - T, FROST))
+    if poster:
+        o.append(tile(PW, 1080 - T, T))
     o.append(timeline(b, T + 8, w, '[Control.HasFocus(87) | $EXP[OSD_SeekActive]]'))
     o.append(frame(b, T, w, 28, '$VAR[FG_SeekRing]', on(87)))
-    o.append(row(L + 25 if poster else 24, T + 28, 1330, 92, facts(L + 25, T + 28, 92, 560, False)))
-    slot = [auto(460, 92, '$VAR[FGO_Slot]', 'pl_ui_24', 'e0ffffff', '$EXP[FGO_HasSlot]', True), rule(92, '$EXP[FGO_HasSlot]')]
-    o.append(row(1000, T + 28, 860, 92, slot + times(92), 'right'))
-    o.append(img(b, 840, w, 1, HAIR) + img(b, 956, w, 1, HAIR))
-    first = ''.join(cell1(i, xs[ROW1.index(i) if i in ROW1 else ROW1L.index(i)], ws[ROW1.index(i) if i in ROW1 else ROW1L.index(i)],
-                          cw if i in ROW1 and i in ROW1L else 0) for i in ROW1 + [x for x in ROW1L if x not in ROW1])
-    second = ''.join(cell2(i, xs[k], ws[k]) for k, i in ((0, 70046), (1, 70049), (2, 70048), (2, 70054), (3, 70044), (3, 70055), (4, 70043), (5, 70051), (5, 70052)))
-    o.append('<control type="group" id="200">%s%s</control>' % (group(b, 841, first), group(b, 957, second)))
+    o.append(row(b + 24, T + 28, 1160, 86, facts(86, False)))
+    o.append(group(0, T + 28, right(86)))
+    o.append(img(b, 960, w, 1, HAIR))
+    first = ''.join(cell(i, CW * (ROW1.index(i) if i in ROW1 else ROW1L.index(i)), i in (600, 610), CW if i in ROW1 and i in ROW1L else 0) for i in ROW1 + [x for x in ROW1L if x not in ROW1])
+    second = ''.join(cell(i, CW * k, False) for k, i in ((0, 70046), (1, 70049), (2, 70048), (2, 70054), (3, 70044), (3, 70055), (4, 70043), (5, 70051), (5, 70052)))
+    o.append('<control type="group" id="200">%s%s</control>' % (group(b, 961, first), group(TOOLX, 961, second)))
+    m = b + 6 * CW
+    o.append(img(m, 961, 1, H, SOFT) + group(m, 961, here(0, TOOLX - m)))
     # the time line: Left / Right are Kodi's step seek, OK pauses / plays, Up asks the skip button or opens the information
     o.append('<control type="button" id="87"><description>time line</description><left>%d</left><top>%d</top><width>%d</width><height>28</height><label></label><texturefocus /><texturenofocus />'
              '<onleft>Action(StepBack)</onleft><onright>Action(StepForward)</onright><onclick>PlayerControl(Play)</onclick>'
@@ -383,37 +408,40 @@ def controls(poster):
 
 # ------------------------------------------------------------------ the small seek bar (skipping, paused)
 def small(poster):
-    L = 96 if poster else 0
-    b = L + 1 if poster else 0
+    b = PS + 1 if poster else 0
     w = 1920 - b
-    x = 241 if poster else 144                   # the title starts where it does in the full controls
-    o = [shade(740, 340, 'cc', True), img(0, TS, 1920, 144, FROST)]
+    x = PW + 1 if poster else 80                 # the state cell ends where the big poster does: the title keeps its place
+    o = [shade(780, 300, 'b3', True)]
     if poster:
-        o.append(tile(96, 144, TS))
+        o.append(disc(PS, TS, 70, 44, False))
+    o.append(img(0, TS, 1920, 1080 - TS, FROST))
+    if poster:
+        o.append(tile(PS, 1080 - TS, TS))
     o.append(timeline(b, TS + 8, w, '$EXP[OSD_SeekActive]'))
     # where midnight / your bedtime falls: a tick through the line with the moon under it
     ticks = ''.join('<animation effect="slide" end="%.2f,0" time="0" condition="String.IsEqual(Window(Home).Property(aeon.bedpct),%d)">Conditional</animation>' % (w * n / 100.0, n) for n in range(1, 100))
-    o.append(group(b - 2, TS, img(0, 0, 4, 28, 'ffffffff') + icon(-8, 31, 20, 'aeon/icons/moon.png', 'd9ffffff'),
+    o.append(group(b - 2, TS, img(0, 0, 4, 28, 'ffffffff') + icon(-7, 31, 18, 'aeon/icons/moon.png', 'd9ffffff'),
                    '$EXP[AGOSD_ShowBedtime] + !String.IsEmpty(Window(Home).Property(aeon.bedpct)) + !' + LIVE, ticks))
     sw = x - 1 - b                               # the state: what the player is doing
-    seek, busy = '$EXP[FGO_Skipping]', 'Player.Caching'
-    plain = '!Player.Caching + !Player.Paused + !' + seek          # just playing: no word, so the icon in the middle
-    st = [icon((sw - 40) // 2, 16, 40, '$VAR[FGO_StateIcon]', 'ffffffff', '[Player.Paused + !Player.Caching] | ' + seek),
-          icon((sw - 40) // 2, 38, 40, 'aeon/icons/play.png', 'ffffffff', plain),
-          lab(0, 14, sw, 44, '$INFO[Player.CacheLevel,,%]', 'pl_ui_28_bold', align='center', v=busy + ' + !' + seek),
-          lab(4, 64, sw - 8, 30, '$VAR[FGO_StateText]', 'pl_small_20_bold', align='center', v=seek, scroll=True),
-          lab(4, 64, sw - 8, 30, '[UPPERCASE][B]$VAR[FGO_StateText][/B][/UPPERCASE]', 'pl_cap_16', align='center', v='!' + seek, scroll=True)]
-    o.append(group(b, TS + 28, ''.join(st)) + img(x - 1, TS + 28, 1, 116, SOFT))
-    o.append(row(x + 24, TS + 28, 1200, 116, facts(x + 24, TS + 28, 116, 400, True)))
+    # Kodi buffers for a moment after every skip: the percentage only when it lasts, or "0%" would flash each time
+    seek, busy = '$EXP[FGO_Skipping]', '[Player.Caching + !Player.HasPerformedSeek(2)]'
+    calm = '!%s + !%s' % (busy, seek)
+    st = [icon((sw - 34) // 2, 7, 34, '$VAR[FGO_StateIcon]', 'ffffffff', '[Player.Paused + !%s] | %s' % (busy, seek)),
+          icon((sw - 34) // 2, 26, 34, 'aeon/icons/play.png', 'ffffffff', '!Player.Paused + ' + calm),          # just playing: no word
+          lab(0, 21, sw, 44, '$INFO[Player.CacheLevel,,%]', 'pl_ui_24_bold', align='center', v=busy + ' + !' + seek),
+          lab(2, 43, sw - 4, 28, '$VAR[FGO_StateText]', 'pl_small_20_bold', align='center', v=seek, scroll=True),
+          lab(2, 43, sw - 4, 28, '[UPPERCASE][B]$VAR[FGO_StateText][/B][/UPPERCASE]', 'pl_cap_16', align='center', v='Player.Paused + ' + calm, scroll=True)]
+    o.append(group(b, TS + 28, ''.join(st)) + img(x - 1, TS + 28, 1, 86, SOFT))
+    o.append(row(x + 24, TS + 28, 1160, 86, facts(86, True)))
     ends = '!String.IsEmpty(Player.FinishTime) + !' + LIVE
-    o.append(row(1000, TS + 28, 860, 116, [auto(560, 116, '$VAR[FGO_EndLine]', 'pl_ui_24', 'bdffffff', ends, True), rule(116, ends)] + times(116), 'right'))
+    o.append(row(1000, TS + 28, 860, 86, [auto(560, 86, '$VAR[FGO_EndLine]', 'pl_ui_22', 'bdffffff', ends, True), rule(86, ends, 28)] + times(86), 'right'))
     return ''.join(o)
 
 
 # ------------------------------------------------------------------ the trickplay picture
 def trick(poster):
     """a square box standing on the bar's top edge, centred on the marker, the time under the picture; 158 high for
-    wide films, 198 for 16:9. Positions: 101 slides on Trickplay.PreviewSlot, as service.trickplay wants them."""
+    wide films, 198 for 16:9. It stops at the poster's right edge, so it never covers the disc. Positions: 101 slides on Trickplay.PreviewSlot, as service.trickplay wants them."""
     F = '$VAR[FGO_Frost]'
 
     def box(ph, v):
@@ -426,13 +454,14 @@ def trick(poster):
     fade = '<animation effect="fade" start="0" end="100" time="150">Visible</animation><animation effect="fade" start="100" end="0" time="100">Hidden</animation>'
 
     def at(gid, b, top, v, extra=''):
+        least = max(0, b - 1)
         w = 1920 - b
         slides = ''.join('<animation effect="slide" end="%d,0" time="0" condition="String.IsEqual(Window.Property(Trickplay.PreviewSlot),%d)">Conditional</animation>'
-                         % (min(1568, max(0, round(b + w * s / 100.0 - 176))), s) for s in range(101))
+                         % (min(1568, max(least, round(b + w * s / 100.0 - 176))), s) for s in range(101))
         return ('<control type="group" id="%d"><visible>%s</visible><left>0</left><top>%d</top><width>352</width><height>240</height><zorder>10</zorder>'
                 '<colordiffuse>$INFO[Window.Property(Trickplay.PreviewColorDiffuse)]</colordiffuse>%s%s%s%s</control>' % (gid, both(seen, v), top - 240, slides, extra, fade, inner))
     if poster:
-        return at(94103, 241, T, 'Window.IsVisible(videoosd)') + at(94104, 97, TS, '!Window.IsVisible(videoosd)')
+        return at(94103, PW + 1, T, 'Window.IsVisible(videoosd)') + at(94104, PS + 1, TS, '!Window.IsVisible(videoosd)')
     return at(94103, 0, TS, '', '<animation effect="slide" end="0,%d" time="0" condition="Window.IsVisible(videoosd)">Conditional</animation>' % (T - TS))
 
 
@@ -448,11 +477,12 @@ def variables():
         '\t<!-- the bar: the style\'s material (Dark / Clear / Frost), a little denser than a card because text runs over it -->\n',
         var('FGO_Frost', ('$EXP[FGX_On]', '$VAR[FG_FrostX]'), ('String.IsEqual(Skin.String(aeon.fgmat),frost) | String.IsEqual(Skin.String(aeon.fgmat),raised)', 'b82a2e38'),
             ('String.IsEqual(Skin.String(aeon.fgmat),clear)', '8014161c'), ('', 'cc0f1116')),
-        '\t<!-- plot and people beside the controls: always / while paused (default) / never; not while you skip -->\n',
-        exp('FGO_Vig', '[String.IsEqual(Skin.String(aeon.osd.vig),always) | [String.IsEmpty(Skin.String(aeon.osd.vig)) + Player.Paused]] + !$EXP[OSD_SeekActive] + !$EXP[FG_OSDLive] + '
+        '\t<!-- plot and people beside the controls: always (default since 0.59.3) / while paused / never; not while you skip -->\n',
+        var('FGO_Plot', ('!String.IsEmpty(Window(Home).Property(aeon.osd.flip))', '$INFO[VideoPlayer.Plot][B][/B]'), ('', '$INFO[VideoPlayer.Plot]')),
+        exp('FGO_Vig', '!String.IsEqual(Skin.String(aeon.osd.vig),never) + [!String.IsEqual(Skin.String(aeon.osd.vig),paused) | Player.Paused] + !$EXP[OSD_SeekActive] + !$EXP[FG_OSDLive] + '
             '!$EXP[Aeon_OSD_Trailer] + [!String.IsEmpty(VideoPlayer.Plot) | !String.IsEmpty(VideoPlayer.Tagline)]'),
         # ... and so far to the right that its picture reaches the skip button (from x 1436)
-        exp('FGO_TrickOn', '[String.IsEqual(Window(seekbar).Property(Trickplay.PreviewVisible),true) + Integer.IsGreater(Window(seekbar).Property(Trickplay.PreviewSlot),60)]'),
+        exp('FGO_TrickOn', '[String.IsEqual(Window(seekbar).Property(Trickplay.PreviewVisible),true) + Integer.IsGreater(Window(seekbar).Property(Trickplay.PreviewSlot),62)]'),
         exp('FGO_Wide', 'String.StartsWith(VideoPlayer.VideoAspect,2.)'),
         exp('FGO_Skipping', '[!String.IsEmpty(Player.SeekNumeric) | !String.IsEmpty(Player.SeekStepSize) | [Player.HasPerformedSeek(3) + !String.IsEmpty(Player.SeekOffset)] | Player.Forwarding | Player.Rewinding]'),
         # not for a skip: it buffers a moment every time and the genre would blink
@@ -464,9 +494,9 @@ def variables():
             ('$EXP[FG_SkippyNow]', '$INFO[%s][COLOR 99ffffff]$INFO[%s,  ·  , $LOCALIZE[31965]][/COLOR]' % (seg % 'Type', seg % 'Remaining')),
             ('$EXP[FG_OSDUpNext]', '[COLOR 99ffffff]$LOCALIZE[31235][/COLOR]   $INFO[Window(Home).Property(Skippy.NextEpisode.Label)]'),
             ('$EXP[FG_SkippyNext]', '[COLOR 99ffffff]$LOCALIZE[31126][/COLOR]   $INFO[%s]$INFO[%s, $LOCALIZE[31966] ,]' % (seg % 'Next.Type', seg % 'Next.Start'))),
-        # Kodi's library says "Rated TV-MA"
-        var('FGO_Rating', *([('String.StartsWith(VideoPlayer.mpaa,Rated %s)' % r, r) for r in ('TV-MA', 'TV-14', 'TV-PG', 'TV-Y7', 'TV-Y', 'TV-G')] + [('', '$VAR[OSD_MPAA]')])),
-        var('FGO_Info', (LIVE, '$LOCALIZE[31179]'), ('', addon(S_CAST))),
+        '\t<!-- the middle of the button row: the name of the button in focus, and what is on now -->\n',
+        var('FGO_Here', *([(on(i), TRANS[i][1]) for i in TRANS] + [(on(i), TOOLS[i][1]) for i in TOOLS] + [(on(87), addon(S_SKIPS))])),
+        var('FGO_HereOn', *[(on(i), TOOLS[i][2]) for i in TOOLS if TOOLS[i][2]]),
         var('FGO_Time', ('', '$VAR[OSD_SeekTimeLabel] [COLOR 99ffffff]/ $VAR[Aeon_OSD_Total][/COLOR]')),
         var('FGO_EndLine', ('!String.IsEmpty(Player.FinishTime)', '$LOCALIZE[31030] $INFO[Player.FinishTime]$VAR[AG_BedLine]')),
         var('FGO_Subs', ('!VideoPlayer.HasSubtitles', '$LOCALIZE[231]'), ('!VideoPlayer.SubtitlesEnabled', '$LOCALIZE[31548]'),
@@ -476,6 +506,7 @@ def variables():
         '\t<!-- Kodi writes a chapter below 10 as 05 -->\n',
         var('FGO_Ch', *([('Integer.IsEqual(Player.Chapter,%d)' % n, str(n)) for n in range(1, 10)] + [('', '$INFO[Player.Chapter]')])),
         var('FGO_ChAll', *([('Integer.IsEqual(Player.ChapterCount,%d)' % n, str(n)) for n in range(1, 10)] + [('', '$INFO[Player.ChapterCount]')])),
+        exp('FGO_HasChapter', '[[%s | [!Integer.IsGreater(Player.ChapterCount,1) + $EXP[OSD_HasSkChapters]]] + !%s]' % (CHAP, LIVE)),
         var('FGO_ChapterLine', (CHAP, '$LOCALIZE[21396] $VAR[FGO_Ch] / $VAR[FGO_ChAll]'), ('', '$VAR[FG_OSDChapter]')),
         '\t<!-- chapters from a side file (aeon.sk.*) are on the line, but Kodi\'s chapter window cannot list them: shown, dimmed -->\n',
         var('FGO_Chapter', (CHAP, '$VAR[FGO_Ch] %s $VAR[FGO_ChAll]' % addon(32285)),
@@ -484,7 +515,8 @@ def variables():
             ('$EXP[FGO_Skipping]', 'aeon/icons/forward.png'), ('Player.Paused', 'aeon/icons/pause.png'), ('', 'aeon/icons/play.png')),
         var('FGO_StateText', ('!String.IsEmpty(Player.SeekNumeric)', '$INFO[Player.SeekNumeric]'), ('!String.IsEmpty(Player.SeekStepSize)', '$INFO[Player.SeekStepSize]'),
             ('Player.Forwarding | Player.Rewinding', '$VAR[OSD_Speed]'), ('Player.HasPerformedSeek(3) + !String.IsEmpty(Player.SeekOffset)', '$INFO[Player.SeekOffset]'),
-            ('Player.Caching', '$LOCALIZE[31355]'), ('Player.Paused', '$LOCALIZE[31356]')),
+            # the cell is 79 wide: "Paused" fits in English, elsewhere the button's shorter word
+            ('Player.Paused + String.StartsWith(System.Language,English)', '$LOCALIZE[31356]'), ('Player.Paused', '$LOCALIZE[31048]')),
     ])
 
 
@@ -559,7 +591,8 @@ def fonts():
     p = os.path.join(D, 'Font.xml')
     t = rd(p)
     base = hf.strip(t)
-    for new, size, like, tall in (('ui_32', 32, 'ui_28', ''), ('title_40', 40, 'title_50', ''), ('ui_26_tall', 26, 'ui_26', '<linespacing>1.23</linespacing>')):
+    base = re.sub(r'[ \t]*<font><name>ui_32</name>.*?</font>\n', '', base)             # 0.59.1's design F
+    for new, size, like, tall in (('ui_30', 30, 'ui_28', ''), ('title_40', 40, 'title_50', ''), ('ui_26_tall', 26, 'ui_26', '<linespacing>1.23</linespacing>')):
         base = re.sub(r'[ \t]*<font><name>%s</name>.*?</font>\n' % new, '', base)
         base, n = re.subn(r'([ \t]*)<font><name>%s</name>(.*?)<size>\d+</size>(.*?)</font>\n' % like,
                           lambda m: m.group(0) + '%s<font><name>%s</name>%s<size>%d</size>%s</font>\n' % (m.group(1), new, m.group(2), size, tall + m.group(3)), base)
@@ -575,7 +608,43 @@ def once(t, old, new, n=1):
     return t.replace(old, new)
 
 
+DA = 'Skin.String(aeon.osd.discart)'
+
+
+def disc_on():
+    """Skin settings > Spinning disc art: nothing chosen yet = on in Fusion (the user, 2026-12-29), off in the other styles"""
+    p = os.path.join(D, 'Includes_FusedPlayer.xml')
+    t = rd(p)
+    new = ('<expression name="Aeon_OSDDisc">[String.IsEqual(%s,both) | [String.IsEmpty(%s) + $EXP[FGS]] | [String.IsEqual(%s,video) + Player.HasVideo] | [String.IsEqual(%s,music) + Player.HasAudio]]</expression>' % ((DA,) * 4))
+    t, n = re.subn(r'<expression name="Aeon_OSDDisc">.*?</expression>', lambda m: new, t)
+    assert n == 1, n
+    wr(p, t)
+
+
+def disc_row(t):
+    """row 9725: with nothing chosen Fusion lights Both; Off is kept as a word there, else it would be the default again"""
+    s, e = sr.item_span(t, 9725)
+    x = t[s:e]
+    if '$EXP[FGS]] | String.IsEqual(%s,off)' % DA in x:
+        return t
+    for old, new in (('[String.IsEmpty(%s) | String.IsEqual(%s,off)]' % (DA, DA), '[[String.IsEmpty(%s) + !$EXP[FGS]] | String.IsEqual(%s,off)]' % (DA, DA)),
+                     ('[String.IsEqual(%s,both)]' % DA, '[String.IsEqual(%s,both) | [String.IsEmpty(%s) + $EXP[FGS]]]' % (DA, DA))):
+        assert old in x, old
+        x = x.replace(old, new)
+    m = re.search(r'([ \t]*)<onclick condition="([^"]*)">Skin\.Reset\(aeon\.osd\.discart\)</onclick>', x)
+    x = x.replace(m.group(0), '%s<onclick condition="%s + !$EXP[FGS]">Skin.Reset(aeon.osd.discart)</onclick>\n%s<onclick condition="%s + $EXP[FGS]">Skin.SetString(aeon.osd.discart,off)</onclick>'
+                  % (m.group(1), m.group(2), m.group(1), m.group(2)))
+    return t[:s] + x + t[e:]
+
+
 def hooks():
+    disc_on()
+    p = os.path.join(D, 'VideoOSD.xml')
+    # 0.59.3: turns over on every opening, for the plot (FGO_Plot); Kodi looks at both conditions before it runs either
+    f = 'Window(Home).Property(aeon.osd.flip)'
+    wr(p, once(rd(p), '\t<defaultcontrol always="true">602</defaultcontrol>\n',
+               '\t<onload condition="String.IsEmpty(%s)">SetProperty(aeon.osd.flip,1,home)</onload>%s\n\t<onload condition="!String.IsEmpty(%s)">ClearProperty(aeon.osd.flip,home)</onload>\n'
+               '\t<defaultcontrol always="true">602</defaultcontrol>\n' % (f, MARK, f)))
     p = os.path.join(D, 'Includes.xml')
     wr(p, once(rd(p), '\t<include file="Includes_FusedPlayer.xml"/>\n', '\t<include file="Includes_FusedPlayer.xml"/>\n\t<include file="%s"/>\n' % OUT))
     p = os.path.join(D, 'Includes_Aeon_OSD.xml')
@@ -607,10 +676,10 @@ def hooks():
     g = '\t\t\t<control type="group">\n\t\t\t\t<visible>$EXP[Aeon_FGlass] + !$EXP[FGS] + Window.IsVisible(seekbar)</visible>\n'
     assert t.count(g) == 1
     edge = frame(0, 0, 424, 64, '73ffffff', '', 1)                                 # like the trickplay box, only while it stands alone
-    # the dialog sits at 1400,834; Fusion's small bar starts at 936, the times end at 1860
-    t = t.replace(g, '\t\t\t%s<control type="group">\n\t\t\t\t<left>36</left><top>38</top>\n\t\t\t\t<visible>$EXP[FGS] + ![Window.IsVisible(seekbar) + $EXP[FGO_TrickOn]]</visible>\n'
+    # the dialog sits at 1400,834; Fusion's small bar starts at 966, the times end at 1860
+    t = t.replace(g, '\t\t\t%s<control type="group">\n\t\t\t\t<left>36</left><top>%d</top>\n\t\t\t\t<visible>$EXP[FGS] + ![Window.IsVisible(seekbar) + $EXP[FGO_TrickOn]]</visible>\n'
                      '\t\t\t\t<include content="FGO_Skip"><param name="lit" value="Control.HasFocus(10)"/></include>\n'
-                     '\t\t\t\t%s\n\t\t\t</control>\n' % (MARK, group(0, 0, edge, '$EXP[FG_SkipGlass] + !Window.IsVisible(seekbar)')) + g)
+                     '\t\t\t\t%s\n\t\t\t</control>\n' % (MARK, TS - 64 - 834, group(0, 0, edge, '$EXP[FG_SkipGlass] + !Window.IsVisible(seekbar)')) + g)
     wr(p, t)
 
 
@@ -635,23 +704,23 @@ def settings():
     ring = re.search(r'<left>(\d+)</left><top>9</top><width>(\d+)</width><height>52</height>', x)
     assert (ring.group(1), ring.group(2)) == ('556', '308'), ring.groups()
     x = x.replace(ring.group(0), '<left>496</left><top>9</top><width>368</width><height>52</height>')
-    # first choice Always (was: empty), the middle one While paused = the default (was: 5), Never stays
+    # first choice Always = the default (empty, and an old "always"), the middle one While paused (was: 5), Never stays
     x = x.replace('String.IsEmpty(Skin.String(aeon.pausebar))', '@A@').replace('String.IsEqual(Skin.String(aeon.pausebar),5)', '@P@')
     x = x.replace('Skin.Reset(aeon.pausebar)', '@SA@').replace('Skin.SetString(aeon.pausebar,5)', '@SP@').replace('aeon.pausebar', 'aeon.osd.vig')
-    for k, v in (('@A@', 'String.IsEqual(Skin.String(aeon.osd.vig),always)'), ('@P@', 'String.IsEmpty(Skin.String(aeon.osd.vig))'),
-                 ('@SA@', 'Skin.SetString(aeon.osd.vig,always)'), ('@SP@', 'Skin.Reset(aeon.osd.vig)')):
+    for k, v in (('@A@', '![String.IsEqual(Skin.String(aeon.osd.vig),paused) | String.IsEqual(Skin.String(aeon.osd.vig),never)]'), ('@P@', 'String.IsEqual(Skin.String(aeon.osd.vig),paused)'),
+                 ('@SA@', 'Skin.Reset(aeon.osd.vig)'), ('@SP@', 'Skin.SetString(aeon.osd.vig,paused)')):
         assert k in x, k
         x = x.replace(k, v)
     x = x.replace('<label>5 s</label>', '<label>$LOCALIZE[112]</label>')
     t = sr.insert_after(t, AFTER, x)
     t = sr.set_item_visible(t, ROW, '$EXP[FGS]')
-    wr(p, sr.renav(t, LIST))
+    wr(p, sr.renav(disc_row(t), LIST))
     q = os.path.join(D, 'Includes_Settings.xml')
     h = sr.add_help(rd(q), ROW, S_HELP)
-    disc = '\t\t<value condition="Control.HasFocus(9725) + $EXP[FGS]">%s</value>\n' % addon(S_DISC)
-    if disc not in h:                            # the disc has no place in this design: the row says so
-        i = h.index('\n', h.index('<variable name="Dlg_SkinHelp">')) + 1
-        h = h[:i] + disc + h[i:]
+    # the disc art row: where the disc is in this design
+    h = re.sub(r'\t\t<value condition="Control\.HasFocus\(9725\) \+ \$EXP\[FGS\]">.*?</value>\n', '', h)
+    i = h.index('\n', h.index('<variable name="Dlg_SkinHelp">')) + 1
+    h = h[:i] + '\t\t<value condition="Control.HasFocus(9725) + $EXP[FGS]">%s</value>\n' % addon(S_DISC) + h[i:]
     wr(q, h)
 
 
@@ -662,7 +731,7 @@ def main():
     hooks()
     settings()
     import xml.dom.minidom
-    for f in (OUT, 'Includes.xml', 'Includes_Aeon_OSD.xml', 'DialogSeekBar.xml', 'Custom_1167_SkippySkip.xml', 'SkinSettings.xml', 'Includes_Settings.xml', 'Font.xml'):
+    for f in (OUT, 'VideoOSD.xml', 'Includes.xml', 'Includes_Aeon_OSD.xml', 'Includes_FusedPlayer.xml', 'DialogSeekBar.xml', 'Custom_1167_SkippySkip.xml', 'SkinSettings.xml', 'Includes_Settings.xml', 'Font.xml'):
         xml.dom.minidom.parse(os.path.join(D, f))
     t = rd(os.path.join(D, OUT))
     print('fgsosd:', len(t) // 1024, 'KB,', t.count('<control '), 'controls')

@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion: iskulause, juoni, ohjaaja ja näyttelijät ohjainten vasemmalla puolella: aina, tauolla tai ei koskaan. Ne väistyvät kelauksen ajaksi."
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "Fusionin ohjaimissa ei ole tilaa levykuvalle. Asetus toimii muissa tyyleissä."
+msgid "Left / Right skips"
+msgstr "Vasen / oikea hyppää"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion: levykuva pyörii julisteen yläreunasta soittimen ohjaimissa, jos videolla on sellainen. Käytössä, ellet valitse toisin."

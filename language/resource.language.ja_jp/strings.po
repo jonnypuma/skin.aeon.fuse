@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion: 再生コントロールの左にキャッチコピー、あらすじ、監督、出演者を表示します（常に、一時停止中、表示しない）。スキップ中は隠れます。"
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "Fusion の再生コントロールにはディスクアートの場所がありません。他のスタイルで有効です。"
+msgid "Left / Right skips"
+msgstr "左 / 右でスキップ"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion: 再生コントロールで、ディスクアートのある動画ではポスターの上端からディスクが回転して現れます。変更しない限りオンです。"

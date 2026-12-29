@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion: slagord, handling, regissør og medvirkende til venstre ved avspillerknappene: alltid, på pause eller aldri. De viker mens du spoler."
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "Fusions avspillerknapper har ikke plass til platebilde. Innstillingen virker i de andre stilene."
+msgid "Left / Right skips"
+msgstr "Venstre / høyre spoler"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion: diskbildet roterer opp av plakatens overkant ved avspillerknappene når videoen har et. På med mindre du velger noe annet."

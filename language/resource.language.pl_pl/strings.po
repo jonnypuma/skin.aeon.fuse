@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion: slogan, fabuła, reżyser i obsada po lewej stronie sterowania: zawsze, podczas pauzy lub nigdy. Znikają podczas przewijania."
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "Sterowanie w stylu Fusion nie ma miejsca na obraz płyty. Ustawienie działa w pozostałych stylach."
+msgid "Left / Right skips"
+msgstr "Lewo / prawo przeskakuje"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion: grafika płyty obraca się, wystając znad plakatu przy sterowaniu, jeśli film ją ma. Włączone, dopóki nie wybierzesz inaczej."

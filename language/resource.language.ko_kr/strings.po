@@ -7641,5 +7641,9 @@ msgid "Fusion: the tag line, the plot, the director and the cast at the left of 
 msgstr "Fusion: 재생 컨트롤 왼쪽에 태그라인, 줄거리, 감독, 출연진을 표시합니다: 항상, 일시정지 중, 안 함. 건너뛰는 동안에는 숨겨집니다."
 
 msgctxt "#32941"
-msgid "Fusion's player controls have no place for disc art. This setting works in the other styles."
-msgstr "Fusion의 재생 컨트롤에는 디스크 아트를 넣을 자리가 없습니다. 다른 스타일에서 작동합니다."
+msgid "Left / Right skips"
+msgstr "왼쪽 / 오른쪽 건너뛰기"
+
+msgctxt "#32942"
+msgid "Fusion: the disc art turns out of the top of the poster on the player controls, for videos that have it. On unless you choose otherwise."
+msgstr "Fusion: 디스크 아트가 있는 동영상이면 재생 컨트롤의 포스터 위쪽에서 디스크가 회전합니다. 다르게 선택하지 않으면 켜져 있습니다."

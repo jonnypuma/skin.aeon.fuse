@@ -1,5 +1,11 @@
 # Aeon Fuse changelog
 
+## 0.59.2
+- Fusion: the skin's skip button is square also when no player bar is on screen: the same piece as on the new bars, frosted
+  with a white edge and a thin outline, in the same place, so it stays where it is when the small bar comes up under it.
+  It was Fused Glass's white capsule. Fused Glass keeps the capsule; Aeon and Aeon Glass are unchanged
+  (`_src/fgsosd_0591.py`).
+
 ## 0.59.1
 - Information page, Reviews: the reviewers' names are white. TMDb Helper marks everything without an air date as not
   aired yet, reviews included, and wrote the names in dark red italics. The review texts no longer show the Markdown

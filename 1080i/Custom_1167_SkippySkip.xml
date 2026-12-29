@@ -27,7 +27,7 @@
 			     ring that fills as the segment plays (fg/pring/N.png, Skippy.Segment.Progress is a whole per cent), then
 			     "Skip Intro" and the time left. The button itself draws nothing in Fused Glass. -->
 			<control type="group">
-				<visible>$EXP[Aeon_FGlass] + !Window.IsVisible(seekbar)</visible>
+				<visible>$EXP[Aeon_FGlass] + !$EXP[FGS] + !Window.IsVisible(seekbar)</visible>
 				<control type="image"><left>-40</left><top>-26</top><width>500</width><height>176</height><texture border="72" colordiffuse="$VAR[FG_PanelSh_a6]">$VAR[FG_Sh_sh32]</texture></control>
 				<control type="image"><left>0</left><top>4</top><width>420</width><height>88</height><texture border="44" colordiffuse="ffffffff">fg/pill88.png</texture></control>
 				<control type="image"><left>12</left><top>16</top><width>64</width><height>64</height><texture colordiffuse="fg_ink">fg/circle.png</texture></control>
@@ -49,8 +49,9 @@
 			     dialog sits at 1400,834; the seek bar's card is 120..1800 x 862..1016 -->
 			<!-- fgsosd_0591 --><control type="group">
 				<left>36</left><top>38</top>
-				<visible>$EXP[FGS] + Window.IsVisible(seekbar) + !$EXP[FGO_TrickOn]</visible>
+				<visible>$EXP[FGS] + ![Window.IsVisible(seekbar) + $EXP[FGO_TrickOn]]</visible>
 				<include content="FGO_Skip"><param name="lit" value="Control.HasFocus(10)"/></include>
+				<control type="group"><left>0</left><top>0</top><visible>$EXP[FG_SkipGlass] + !Window.IsVisible(seekbar)</visible><control type="image"><left>0</left><top>0</top><width>424</width><height>1</height><texture colordiffuse="73ffffff">common/white.png</texture></control><control type="image"><left>0</left><top>63</top><width>424</width><height>1</height><texture colordiffuse="73ffffff">common/white.png</texture></control><control type="image"><left>0</left><top>1</top><width>1</width><height>62</height><texture colordiffuse="73ffffff">common/white.png</texture></control><control type="image"><left>423</left><top>1</top><width>1</width><height>62</height><texture colordiffuse="73ffffff">common/white.png</texture></control></control>
 			</control>
 			<control type="group">
 				<visible>$EXP[Aeon_FGlass] + !$EXP[FGS] + Window.IsVisible(seekbar)</visible>

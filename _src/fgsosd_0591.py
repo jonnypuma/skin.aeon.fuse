@@ -597,13 +597,20 @@ def hooks():
     wr(p, t)
     p = os.path.join(D, 'Custom_1167_SkippySkip.xml')
     t = rd(p)
-    if MARK not in t:
-        g = '\t\t\t<control type="group">\n\t\t\t\t<visible>$EXP[Aeon_FGlass] + Window.IsVisible(seekbar)</visible>\n'
-        assert t.count(g) == 1
-        # the dialog sits at 1400,834; Fusion's small bar starts at 936, the times end at 1860
-        t = t.replace(g, '\t\t\t%s<control type="group">\n\t\t\t\t<left>36</left><top>38</top>\n\t\t\t\t<visible>$EXP[FGS] + Window.IsVisible(seekbar) + !$EXP[FGO_TrickOn]</visible>\n'
-                         '\t\t\t\t<include content="FGO_Skip"><param name="lit" value="Control.HasFocus(10)"/></include>\n\t\t\t</control>\n' % MARK +
-                      g.replace('$EXP[Aeon_FGlass] + ', '$EXP[Aeon_FGlass] + !$EXP[FGS] + '))
+    # Fusion draws the skip button as one square piece, with and without the small bar (0.59.2, user: "only make it square for
+    # Fusion, the round capsule is for Fused Glass style still"). It keeps its place when the bar comes up under it.
+    t = re.sub(r'\t\t\t' + re.escape(MARK) + r'<control type="group">\n.*?\n\t\t\t</control>\n', '', t, flags=re.S)
+    for c in ('!Window.IsVisible(seekbar)', 'Window.IsVisible(seekbar)'):          # the round capsule; the pill over the bar
+        a, b = ('\t\t\t\t<visible>$EXP[Aeon_FGlass] + %s%s</visible>\n' % (x, c) for x in ('', '!$EXP[FGS] + '))
+        t = t.replace(a, b)
+        assert t.count(b) == 1, c
+    g = '\t\t\t<control type="group">\n\t\t\t\t<visible>$EXP[Aeon_FGlass] + !$EXP[FGS] + Window.IsVisible(seekbar)</visible>\n'
+    assert t.count(g) == 1
+    edge = frame(0, 0, 424, 64, '73ffffff', '', 1)                                 # like the trickplay box, only while it stands alone
+    # the dialog sits at 1400,834; Fusion's small bar starts at 936, the times end at 1860
+    t = t.replace(g, '\t\t\t%s<control type="group">\n\t\t\t\t<left>36</left><top>38</top>\n\t\t\t\t<visible>$EXP[FGS] + ![Window.IsVisible(seekbar) + $EXP[FGO_TrickOn]]</visible>\n'
+                     '\t\t\t\t<include content="FGO_Skip"><param name="lit" value="Control.HasFocus(10)"/></include>\n'
+                     '\t\t\t\t%s\n\t\t\t</control>\n' % (MARK, group(0, 0, edge, '$EXP[FG_SkipGlass] + !Window.IsVisible(seekbar)')) + g)
     wr(p, t)
 
 

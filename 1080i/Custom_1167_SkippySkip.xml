@@ -48,7 +48,7 @@
 			<!-- over the small seek bar (0.39.0): the player card's skip button, Tab or Glass (Skin settings > Behaviour). The
 			     dialog sits at 1400,834; the seek bar's card is 120..1800 x 862..1016 -->
 			<!-- fgsosd_0591 --><control type="group">
-				<left>36</left><top>68</top>
+				<left>72</left><top>68</top>
 				<visible>$EXP[FGS] + ![Window.IsVisible(seekbar) + $EXP[FGO_TrickOn]]</visible>
 				<include content="FGO_Skip"><param name="lit" value="Control.HasFocus(10)"/></include>
 				<control type="group"><left>0</left><top>0</top><visible>$EXP[FG_SkipGlass] + !Window.IsVisible(seekbar)</visible><control type="image"><left>0</left><top>0</top><width>424</width><height>1</height><texture colordiffuse="73ffffff">common/white.png</texture></control><control type="image"><left>0</left><top>63</top><width>424</width><height>1</height><texture colordiffuse="73ffffff">common/white.png</texture></control><control type="image"><left>0</left><top>1</top><width>1</width><height>62</height><texture colordiffuse="73ffffff">common/white.png</texture></control><control type="image"><left>423</left><top>1</top><width>1</width><height>62</height><texture colordiffuse="73ffffff">common/white.png</texture></control></control>

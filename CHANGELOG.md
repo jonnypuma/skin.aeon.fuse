@@ -1,5 +1,16 @@
 # Aeon Fuse changelog
 
+## 0.59.5
+- Fusion, player controls: "Up next" has the room that is really free, 317 to 513 wide with an HDR chip instead of 290, up to
+  585 without one instead of 425 (the user: "episode title is cut off and not scrolling"). How much depends on the title at
+  the left, the chips and the times.
+- Texts on the large bar that are still too long keep scrolling: Up next, the title, the chapter, the channel, the name and value
+  of the button in focus. Kodi stops a scrolling label after three rounds, and for good while the player's windows stay in
+  memory, so long texts were cut off with dots from then on.
+- The times have the width they need. Kodi rounds the hours up, so an episode of 47 minutes got the room of a film of two
+  hours. They now end 24 from the right edge, like the title from the poster, on both bars; the skip button moves along
+  (`_src/fgsosd_0591.py`).
+
 ## 0.59.4
 - Fusion: in every settings row with arrows, the arrow in focus is filled with gold and has a dark arrow in it, the gold of
   the On switch in the same rows. It was a white outline next to a fainter white outline, hard to tell apart on the frosted

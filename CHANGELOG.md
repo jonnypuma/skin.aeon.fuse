@@ -1,5 +1,13 @@
 # Aeon Fuse changelog
 
+## 0.59.7
+- Home > Search: OK on a film in the Last search row does what OK does in the library: the information page, or playing (the
+  user: "when i click on that movie, nothing happens"). The helper's items had no title, file or folder and Kodi takes such
+  an item for empty (helper 0.3.152). The people search had the same fault.
+- Home > Search in Fused Glass and Fusion: with an empty row Down goes to the tabs (the user: "it seems stuck on youtube"). Down
+  went straight into the row of the tab chosen last; Kodi gives an empty list no focus, so the tabs could not be reached. The
+  YouTube row stays empty as long as the YouTube add-on has no API key of one's own (`_src/searchtabs_0597.py`).
+
 ## 0.59.6
 - Library views, every theme: the scroll bar keeps the focus until you leave it (the user: "it only lets me use the scroll bar a
   few times and then it loses focus and goes back to the list itself"). The skin gave the focus back to the list two seconds

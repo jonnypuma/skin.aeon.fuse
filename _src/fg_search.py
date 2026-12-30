@@ -255,9 +255,9 @@ def home_tab(value, ident, lst, label, vis):
             '<textcolor>$VAR[FG_HSearchInk%d]</textcolor><focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>'
             '<texturenofocus border="22" colordiffuse="$VAR[FG_HSearchBg%d]">fg/r22.png</texturenofocus>'
             '<texturefocus border="22" colordiffuse="$VAR[FG_SysTabFocus]">fg/r22.png</texturefocus>'
-            '<onfocus>%s</onfocus><ondown>SetFocus(%d)</ondown><onup>9000</onup><onback>9000</onback>%s</control>\n'
+            '<onfocus>%s</onfocus><ondown condition="Integer.IsGreater(Container(%d).NumItems,0)">SetFocus(%d)</ondown><ondown condition="!Integer.IsGreater(Container(%d).NumItems,0)">noop</ondown><onup>9000</onup><onback>9000</onback>%s</control>\n'
             % (ident, label, ident, ident, ('SetProperty(aeon.searchtab,%s,home)' % value) if value else 'ClearProperty(aeon.searchtab,home)',
-               lst, '<visible>%s</visible>' % vis if vis else ''))
+               lst, lst, lst, '<visible>%s</visible>' % vis if vis else ''))
 
 
 HOME_VARS = ''.join('''	<variable name="FG_HSearchBg%(b)d">
@@ -421,4 +421,4 @@ io.open(HOME, 'w', encoding='utf-8', newline='\n').write(h)
 import xml.etree.ElementTree as ET
 for f in (FUSED, SEARCH, WINDOW, HOME):
     ET.parse(f)
-print('ok')
+print('ok: now run searchtabs_0597.py (Down from the menu to an empty row)')

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="skin.aeon.fuse" version="0.59.6" name="Aeon Fuse" provider-name="Skippy-McSkipface">
+<addon id="skin.aeon.fuse" version="0.59.7" name="Aeon Fuse" provider-name="Skippy-McSkipface">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="script.skinvariables" version="2.1.21"/>
-		<import addon="script.aeon.helper" version="0.3.151"/>
+		<import addon="script.aeon.helper" version="0.3.152"/>
 		<!-- 0.57.5 Skin settings > Sounds: the five sound sets (Kodi takes interface sounds only from sounds add-ons) -->
 		<import addon="resource.uisounds.aeonfuse.glass" version="1.0.0"/>
 		<import addon="resource.uisounds.aeonfuse.felt" version="1.0.0"/>
@@ -36,7 +36,10 @@
 		<license>GPL-2.0-or-later</license>
 		<source>https://github.com/jonnypuma</source>
 		<website>https://jonnypuma.github.io/</website>
-		<news>v0.59.6
+		<news>v0.59.7
+- Home, Search: OK on a film in the Last search row opens it.
+- Fused Glass and Fusion: an empty search row (YouTube, TMDb) no longer blocks the way to the other tabs.
+v0.59.6
 - Library views: the scroll bar keeps the focus while you page, and OK on it goes back to the list.
 - Fused Glass and Fusion: the scroll bar cursor keeps its shape on short lists.
 v0.59.5
@@ -48,15 +51,7 @@ v0.59.3
 - Fusion: lower player controls, with the plot and cast while the film plays and the disc turning out of the poster.
 - DTS-ES, DTS Express and DTS 96/24 read as DTS.
 v0.59.2
-- Fusion: the skin's skip button is square without the player bar too.
-v0.59.1
-- Reviews on the information page: readable names, no more codes such as ** in the text, and they show for titles with an &amp; too.
-- Aeon's channel manager shows its title and whole channel names; the channel group manager has its title too.
-- Your own rating as a star on posters, lists of your highest rated for Home, and a star button for the song playing.
-- Fusion: new player controls along the bottom edge, and a small bar in the same look while you skip or pause.
-- Aeon and Aeon Glass: a new TV guide with days and programme details, a search page that shows results as you type, and chapter, picture and sound in the player.
-- Context menus show when there are more rows.
-		</news>
+- Fusion: the skin's skip button is square without the player bar too.		</news>
 		<assets>
 			<icon>resources/icon.png</icon>
 			<fanart>resources/fanart.jpg</fanart>

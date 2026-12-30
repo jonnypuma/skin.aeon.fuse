@@ -74,7 +74,7 @@ def track_glow():
         e = s.index('</control>', i)
         g = re.search(r'<left>(-?\d+)</left><top>(-?\d+)</top><width>(\d+)</width><height>(\d+)</height>', s[i:e])
         glow = ('<!-- trackglow %s --><control type="image"><left>%s</left><top>%s</top><width>%s</width><height>%s</height>'
-                '<texture border="2" colordiffuse="99e8b04b">fg/r8.png</texture><visible>Control.HasFocus(%s)</visible></control>'
+                '<texture border="4,0,4,0" colordiffuse="99e8b04b">fg/sbar5h.png</texture><visible>Control.HasFocus(%s)</visible></control>'
                 % (bar, g.group(1), g.group(2), g.group(3), g.group(4), bar))
         s = s[:i] + glow + s[i:]
     io.open(P, 'w', encoding='utf-8', newline='\n').write(s)

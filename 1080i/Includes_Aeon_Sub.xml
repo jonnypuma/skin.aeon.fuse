@@ -12924,4 +12924,17 @@
 		<value>$INFO[ListItem.VideoAspect,,:1]</value>
 	</variable>
 	<!-- realaspect_05810 end -->
+	<!-- sbhold 0.59.6 (_src/sbhold_0596.py): the library views' scroll bars. An unseen button holds the focus for the
+	     bar, so OK works; these are the bar's colours without and with it. -->
+	<expression name="SBH_On">[Control.HasFocus(60) | Control.HasFocus(5103) | Control.HasFocus(5110) | Control.HasFocus(5120) | Control.HasFocus(5130) | Control.HasFocus(5190) | Control.HasFocus(5960) | Control.HasFocus(51210) | Control.HasFocus(5110050) | Control.HasFocus(5120050) | Control.HasFocus(5120051) | Control.HasFocus(5130050) | Control.HasFocus(5170050) | Control.HasFocus(5170051) | Control.HasFocus(5180050) | Control.HasFocus(5180051) | Control.HasFocus(5200050) | Control.HasFocus(5210050) | Control.HasFocus(5220050) | Control.HasFocus(5230050) | Control.HasFocus(5240050) | Control.HasFocus(5250050) | Control.HasFocus(5260050) | Control.HasFocus(5270050) | Control.HasFocus(5280050) | Control.HasFocus(5290050) | Control.HasFocus(5290051) | Control.HasFocus(5290052) | Control.HasFocus(5300050) | Control.HasFocus(5310050) | Control.HasFocus(5320050) | Control.HasFocus(5330050) | Control.HasFocus(5340050) | Control.HasFocus(5360050) | Control.HasFocus(5370050) | Control.HasFocus(5380050)]</expression>
+	<variable name="SBH_59ffffff_SBFocus"><value condition="$EXP[SBH_On]">$VAR[Aeon_SBFocus]</value><value>59ffffff</value></variable>
+	<variable name="SBH_66ffffff_SBFocus_L"><value condition="$EXP[SBH_On]">$VAR[Aeon_SBFocus_L]</value><value>66ffffff</value></variable>
+	<variable name="SBH_66ffffff_ffffffff"><value condition="$EXP[SBH_On]">ffffffff</value><value>66ffffff</value></variable>
+	<variable name="SBH_66ffffff_fg_mark"><value condition="$EXP[SBH_On]">fg_mark</value><value>66ffffff</value></variable>
+	<variable name="SBH_73ffffff_fg_mark"><value condition="$EXP[SBH_On]">fg_mark</value><value>73ffffff</value></variable>
+	<variable name="SBH_SBBar_L_SBBarFocus_L"><value condition="$EXP[SBH_On]">$VAR[Aeon_SBBarFocus_L]</value><value>$VAR[Aeon_SBBar_L]</value></variable>
+	<variable name="SBH_SBBar_L_SBFocus_L"><value condition="$EXP[SBH_On]">$VAR[Aeon_SBFocus_L]</value><value>$VAR[Aeon_SBBar_L]</value></variable>
+	<variable name="SBH_SBBar_SBBarFocus"><value condition="$EXP[SBH_On]">$VAR[Aeon_SBBarFocus]</value><value>$VAR[Aeon_SBBar]</value></variable>
+	<variable name="SBH_SBBar_SBFocus_L"><value condition="$EXP[SBH_On]">$VAR[Aeon_SBFocus_L]</value><value>$VAR[Aeon_SBBar]</value></variable>
+	<!-- /sbhold vars -->
 </includes>

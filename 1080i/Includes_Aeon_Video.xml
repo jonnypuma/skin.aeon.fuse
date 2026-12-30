@@ -838,7 +838,7 @@
 				<include>FG_510Geom</include>
 				<width>aeon_list_w</width>
 				<orientation>vertical</orientation>
-				<pagecontrol>5103</pagecontrol>
+				<pagecontrol>510399</pagecontrol>
 				<movement>2</movement>
 				<viewtype label="535">list</viewtype>
 				<visible>$EXP[Aeon_IsView]</visible>
@@ -1104,15 +1104,15 @@
 					</item>
 				</content>
 			</control>
-			<control type="scrollbar" id="5103">
+			<control type="scrollbar" id="510399">
 				<left>1890</left>
 				<top>130</top>
 				<width>18</width>
 				<height>820</height>
 				<texturesliderbackground colordiffuse="$VAR[Aeon_SBTrack]">common/white.png</texturesliderbackground>
-				<texturesliderbar colordiffuse="$VAR[Aeon_SBBar_L]">common/white.png</texturesliderbar>
+				<texturesliderbar colordiffuse="$VAR[SBH_SBBar_L_SBFocus_L]">common/white.png</texturesliderbar>
 				<texturesliderbarfocus colordiffuse="$VAR[Aeon_SBFocus_L]">common/white.png</texturesliderbarfocus>
-				<textureslidernib colordiffuse="$VAR[Aeon_SBBar_L]">common/white.png</textureslidernib>
+				<textureslidernib colordiffuse="$VAR[SBH_SBBar_L_SBBarFocus_L]">common/white.png</textureslidernib>
 				<textureslidernibfocus colordiffuse="$VAR[Aeon_SBBarFocus_L]">common/white.png</textureslidernibfocus>
 				<orientation>vertical</orientation>
 				<showonepage>true</showonepage>
@@ -1120,6 +1120,7 @@
 				<onright>noop</onright>
 				<onback>SetFocus(5102)</onback>
 			</control>
+			<!-- sbhold --><control type="button" id="5103"><left>1890</left><top>130</top><width>1</width><height>1</height><label /><texturefocus /><texturenofocus /><onup>PageUp(510399)</onup><ondown>PageDown(510399)</ondown><onleft>5102</onleft><onright>noop</onright><onback>510</onback><onclick>SetFocus(510)</onclick><visible>Control.IsVisible(510399)</visible></control><!-- /sbhold -->
 			<control type="image">
 				<left>1820</left>
 				<top>0</top>
@@ -1690,18 +1691,19 @@
 		<param name="list">511</param>
 		<param name="vis">true</param>
 		<definition>
-			<control type="scrollbar" id="$PARAM[sid]">
+			<control type="scrollbar" id="$PARAM[sid]99">
 				<left>1892</left><top>130</top><width>18</width><height>820</height>
 				<texturesliderbackground colordiffuse="$VAR[Aeon_SBTrack]">common/white.png</texturesliderbackground>
-				<texturesliderbar colordiffuse="$VAR[Aeon_SBBar_L]">common/white.png</texturesliderbar>
+				<texturesliderbar colordiffuse="$VAR[SBH_SBBar_L_SBFocus_L]">common/white.png</texturesliderbar>
 				<texturesliderbarfocus colordiffuse="$VAR[Aeon_SBFocus_L]">common/white.png</texturesliderbarfocus>
-				<textureslidernib colordiffuse="$VAR[Aeon_SBBar_L]">common/white.png</textureslidernib>
+				<textureslidernib colordiffuse="$VAR[SBH_SBBar_L_SBBarFocus_L]">common/white.png</textureslidernib>
 				<textureslidernibfocus colordiffuse="$VAR[Aeon_SBBarFocus_L]">common/white.png</textureslidernibfocus>
 				<orientation>vertical</orientation>
 				<showonepage>true</showonepage>
 				<onleft>$PARAM[list]</onleft><onright>noop</onright><onback>$PARAM[list]</onback>
 				<visible>$PARAM[vis]</visible>
 			</control>
+			<!-- sbhold --><control type="button" id="$PARAM[sid]"><left>1892</left><top>130</top><width>1</width><height>1</height><label /><texturefocus /><texturenofocus /><onup>PageUp($PARAM[sid]99)</onup><ondown>PageDown($PARAM[sid]99)</ondown><onleft>$PARAM[list]</onleft><onright>noop</onright><onback>$PARAM[list]</onback><onclick>SetFocus($PARAM[list])</onclick><visible>Control.IsVisible($PARAM[sid]99)</visible></control><!-- /sbhold -->
 		</definition>
 	</include>
 	<!-- episode list (511): the focused episode's season poster, then the folder's, then the show poster -->
@@ -1761,7 +1763,7 @@
 				<onback condition="String.IsEqual(Skin.String(aeon.backmode),home)">ActivateWindow(home)</onback>
 				<left>440</left><top>108</top><width>740</width><height>880</height>
 				<orientation>vertical</orientation>
-				<pagecontrol>5110</pagecontrol>
+				<pagecontrol>511099</pagecontrol>
 				<viewtype label="31144">list</viewtype>
 				<visible>Container.Content(episodes)</visible>
 				<scrolltime tween="cubic" easing="out">200</scrolltime>
@@ -1951,7 +1953,7 @@
 			</control>
 			<control type="list" id="527">
 				<left>727</left><include>FG_527Top</include><width>1093</width><height>648</height>
-				<pagecontrol>5270050</pagecontrol>
+				<pagecontrol>5270090</pagecontrol>
 				<orientation>vertical</orientation>
 				<viewtype label="31148">list</viewtype>
 				<visible>Container.Content(seasons) | Container.Content(episodes) | Container.Content(tvshows)</visible>
@@ -2260,7 +2262,7 @@
 			<control type="image"><left>440</left><top>0</top><width>1</width><height>1080</height><texture colordiffuse="33ffffff">common/white.png</texture></control>
 			<control type="list" id="512">
 				<onfocus>ClearProperty(aeon.info)</onfocus>
-				<pagecontrol>5120</pagecontrol>
+				<pagecontrol>512099</pagecontrol>
 				<onback condition="String.IsEqual(Skin.String(aeon.backmode),home)">ActivateWindow(home)</onback>
 				<left>80</left><top>0</top><width>360</width><height>1080</height>
 				<orientation>vertical</orientation>
@@ -2346,7 +2348,7 @@
 					<left>440</left><top>108</top><width>740</width><height>880</height>
 					<orientation>vertical</orientation>
 					<scrolltime tween="cubic" easing="out">200</scrolltime>
-					<onleft>ClearProperty(aeon.info)</onleft><onleft>SetFocus(512)</onleft><onup>Action(LastPage)</onup><ondown>Action(FirstPage)</ondown><onback>ClearProperty(aeon.info)</onback><onback>SetFocus(512)</onback><onright>51210</onright><pagecontrol>51210</pagecontrol>
+					<onleft>ClearProperty(aeon.info)</onleft><onleft>SetFocus(512)</onleft><onup>Action(LastPage)</onup><ondown>Action(FirstPage)</ondown><onback>ClearProperty(aeon.info)</onback><onback>SetFocus(512)</onback><onright>51210</onright><pagecontrol>5121099</pagecontrol>
 					<!--ecf--><itemlayout width="740" height="88" condition="String.IsEmpty(Window(Home).Property(aeon.tail.flip))"><include content="Aeon_Ep5121Row"/></itemlayout><itemlayout width="740" height="88" condition="!String.IsEmpty(Window(Home).Property(aeon.tail.flip))"><include content="Aeon_Ep5121Row"/></itemlayout><!--/ecf-->
 					<!--ecf--><focusedlayout width="740" height="88" condition="String.IsEmpty(Window(Home).Property(aeon.tail.flip))"><include content="Aeon_Ep5121Row"><param name="focused" value="true"/></include></focusedlayout><focusedlayout width="740" height="88" condition="!String.IsEmpty(Window(Home).Property(aeon.tail.flip))"><include content="Aeon_Ep5121Row"><param name="focused" value="true"/></include></focusedlayout><!--/ecf-->
 					<content sortby="episode" sortorder="ascending">$VAR[Aeon_SeasonEpPath]</content>

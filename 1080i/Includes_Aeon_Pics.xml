@@ -236,7 +236,7 @@
 				<ondown>Action(FirstPage)</ondown>
 				<onleft>noop</onleft>
 				<onright>5190</onright>
-				<pagecontrol>5190</pagecontrol>
+				<pagecontrol>519099</pagecontrol>
 				<scrolltime tween="cubic" easing="out">200</scrolltime>
 				<viewtype label="$ADDON[skin.aeon.fuse 32641]">list</viewtype>
 				<itemlayout width="1134" height="76">
@@ -246,15 +246,15 @@
 					<include content="AG_LibListRow_L"><param name="focused" value="true"/><param name="id" value="519"/></include>
 				</focusedlayout>
 			</control>
-			<control type="scrollbar" id="5190">
+			<control type="scrollbar" id="519099">
 				<left>1786</left>
 				<top>262</top>
 				<width>10</width>
 				<height>754</height>
 				<texturesliderbackground colordiffuse="22ffffff">common/white.png</texturesliderbackground>
-				<texturesliderbar colordiffuse="66ffffff">common/white.png</texturesliderbar>
+				<texturesliderbar colordiffuse="$VAR[SBH_66ffffff_SBFocus_L]">common/white.png</texturesliderbar>
 				<texturesliderbarfocus colordiffuse="$VAR[Aeon_SBFocus_L]">common/white.png</texturesliderbarfocus>
-				<textureslidernib colordiffuse="66ffffff">common/white.png</textureslidernib>
+				<textureslidernib colordiffuse="$VAR[SBH_66ffffff_ffffffff]">common/white.png</textureslidernib>
 				<textureslidernibfocus colordiffuse="ffffffff">common/white.png</textureslidernibfocus>
 				<orientation>vertical</orientation>
 				<showonepage>false</showonepage>
@@ -264,6 +264,7 @@
 				<ondown>noop</ondown>
 				<onback>519</onback>
 			</control>
+			<!-- sbhold --><control type="button" id="5190"><left>1786</left><top>262</top><width>1</width><height>1</height><label /><texturefocus /><texturenofocus /><onup condition="Container(519).HasPrevious">PageUp(519099)</onup><onup condition="!Container(519).HasPrevious">SetFocus(9000)</onup><ondown>PageDown(519099)</ondown><onleft>519</onleft><onright>noop</onright><onback>519</onback><onclick>SetFocus(519)</onclick><visible>Control.IsVisible(519099)</visible></control><!-- /sbhold -->
 			<!-- the photo's facts under the title (AG_GenericDetail draws art, title and the second line) -->
 			<control type="group">
 				<left>page_margin</left>
@@ -289,7 +290,7 @@
 				<ondown>noop</ondown>
 				<onleft>noop</onleft>
 				<onright>5190</onright>
-				<pagecontrol>5190</pagecontrol>
+				<pagecontrol>519099</pagecontrol>
 				<scrolltime tween="cubic" easing="out">200</scrolltime>
 				<viewtype label="$ADDON[skin.aeon.fuse 32641]">list</viewtype>
 				<itemlayout width="1000" height="64">
@@ -317,17 +318,18 @@
 						<control type="label"><left>576</left><top>0</top><width>396</width><height>64</height><align>right</align><aligny>center</aligny><font>lb_small_20</font><textcolor>$VAR[FGS_PicInk]</textcolor><selectedcolor>$VAR[FGS_PicInk]</selectedcolor><label>$VAR[AeonP_RowFacts]</label><visible>Control.HasFocus(519)</visible></control>
 				</focusedlayout>
 			</control>
-			<control type="scrollbar" id="5190">
+			<control type="scrollbar" id="519099">
 				<left>1096</left><top>196</top><width>8</width><height>768</height>
 				<texturesliderbackground colordiffuse="22ffffff">common/white.png</texturesliderbackground>
-				<texturesliderbar colordiffuse="66ffffff">common/white.png</texturesliderbar>
+				<texturesliderbar colordiffuse="$VAR[SBH_66ffffff_SBFocus_L]">common/white.png</texturesliderbar>
 				<texturesliderbarfocus colordiffuse="$VAR[Aeon_SBFocus_L]">common/white.png</texturesliderbarfocus>
-				<textureslidernib colordiffuse="66ffffff">common/white.png</textureslidernib>
+				<textureslidernib colordiffuse="$VAR[SBH_66ffffff_ffffffff]">common/white.png</textureslidernib>
 				<textureslidernibfocus colordiffuse="ffffffff">common/white.png</textureslidernibfocus>
 				<orientation>vertical</orientation>
 				<showonepage>false</showonepage>
 				<onleft>519</onleft><onright>noop</onright><onup>9000</onup><ondown>noop</ondown><onback>519</onback>
 			</control>
+			<!-- sbhold --><control type="button" id="5190"><left>1096</left><top>196</top><width>1</width><height>1</height><label /><texturefocus /><texturenofocus /><onup condition="Container(519).HasPrevious">PageUp(519099)</onup><onup condition="!Container(519).HasPrevious">SetFocus(9000)</onup><ondown>PageDown(519099)</ondown><onleft>519</onleft><onright>noop</onright><onback>519</onback><onclick>SetFocus(519)</onclick><visible>Control.IsVisible(519099)</visible></control><!-- /sbhold -->
 			<control type="label"><left>130</left><top>240</top><width>920</width><height>40</height><font>lb_ui_24</font><textcolor>$VAR[AG_Ink2]</textcolor><label>$LOCALIZE[31230]</label><visible>Integer.IsEqual(Container.NumItems,0) + !Container.IsUpdating</visible></control>
 			<!-- the photo panel -->
 			<control type="group">

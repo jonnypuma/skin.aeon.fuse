@@ -350,7 +350,7 @@
 				<onleft condition="Window.IsActive(addonbrowser) + $EXP[Aeon_FGlass] + Control.IsVisible(7700)">7700</onleft>
 				<onleft>noop</onleft>
 				<onright>60</onright>
-				<pagecontrol>60</pagecontrol>
+				<pagecontrol>6099</pagecontrol>
 				<scrolltime tween="cubic" easing="out">200</scrolltime>
 				<viewtype label="535">list</viewtype>
 				<itemlayout width="1134" height="76">
@@ -360,15 +360,15 @@
 					<include content="AG_LibListRow_L"><param name="focused" value="true"/></include>
 				</focusedlayout>
 			</control>
-			<control type="scrollbar" id="60">
+			<control type="scrollbar" id="6099">
 				<left>1786</left>
 				<top>262</top>
 				<width>10</width>
 				<height>754</height>
 				<texturesliderbackground colordiffuse="22ffffff">common/white.png</texturesliderbackground>
-				<texturesliderbar colordiffuse="66ffffff">common/white.png</texturesliderbar>
+				<texturesliderbar colordiffuse="$VAR[SBH_66ffffff_SBFocus_L]">common/white.png</texturesliderbar>
 				<texturesliderbarfocus colordiffuse="$VAR[Aeon_SBFocus_L]">common/white.png</texturesliderbarfocus>
-				<textureslidernib colordiffuse="66ffffff">common/white.png</textureslidernib>
+				<textureslidernib colordiffuse="$VAR[SBH_66ffffff_ffffffff]">common/white.png</textureslidernib>
 				<textureslidernibfocus colordiffuse="ffffffff">common/white.png</textureslidernibfocus>
 				<orientation>vertical</orientation>
 				<!-- Fused Glass (0.56.8): beside the card, 12 px out, not in the focus bar's 12 px gap (the bar covered its left edge) -->
@@ -380,6 +380,7 @@
 				<ondown>noop</ondown>
 				<onback>50</onback>
 			</control>
+			<!-- sbhold --><control type="button" id="60"><left>1786</left><top>262</top><width>1</width><height>1</height><label /><texturefocus /><texturenofocus /><onup condition="Container(50).HasPrevious">PageUp(6099)</onup><onup condition="!Container(50).HasPrevious">SetFocus(9000)</onup><ondown>PageDown(6099)</ondown><onleft>50</onleft><onright>noop</onright><onback>50</onback><onclick>SetFocus(50)</onclick><visible>Control.IsVisible(6099)</visible></control><!-- /sbhold -->
 		</control>
 	</include>
 

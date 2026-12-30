@@ -345,13 +345,13 @@ def rail(cid, az, sb, icon, az_content, subs=(), always=False):
                az_content))
     out += ('<control type="scrollbar" id="%d"><left>1891</left><top>216</top><width>5</width><height>702</height>'
             '<texturesliderbackground colordiffuse="00ffffff">common/white.png</texturesliderbackground>'
-            '<texturesliderbar border="2" colordiffuse="66ffffff">fg/r8.png</texturesliderbar><texturesliderbarfocus border="2" colordiffuse="fg_mark">fg/r8.png</texturesliderbarfocus>'
+            '<texturesliderbar border="0,4,0,4" colordiffuse="66ffffff">fg/sbar5.png</texturesliderbar><texturesliderbarfocus border="0,4,0,4" colordiffuse="fg_mark">fg/sbar5.png</texturesliderbarfocus>'
             '<orientation>vertical</orientation><showonepage>%s</showonepage><onleft>%d</onleft><onright>noop</onright><onback>SetFocus(%d)</onback>%s</control>'
             % (sb, 'true' if always else 'false', az, cid, '<visible>!%s</visible>' % in_sub if subs else ''))
     for s, ssb in subs:
         out += ('<control type="scrollbar" id="%d"><left>1891</left><top>216</top><width>5</width><height>702</height>'
                 '<texturesliderbackground colordiffuse="00ffffff">common/white.png</texturesliderbackground>'
-                '<texturesliderbar border="2" colordiffuse="66ffffff">fg/r8.png</texturesliderbar><texturesliderbarfocus border="2" colordiffuse="fg_mark">fg/r8.png</texturesliderbarfocus>'
+                '<texturesliderbar border="0,4,0,4" colordiffuse="66ffffff">fg/sbar5.png</texturesliderbar><texturesliderbarfocus border="0,4,0,4" colordiffuse="fg_mark">fg/sbar5.png</texturesliderbarfocus>'
                 '<orientation>vertical</orientation><showonepage>%s</showonepage><onleft>%d</onleft><onright>noop</onright><onback>SetFocus(%d)</onback>'
                 '<visible>Control.HasFocus(%d) | Control.HasFocus(%d)</visible></control>' % (ssb, 'true' if always else 'false', s, s, s, ssb))
     out += img(1855, 966, 26, 26, icon, 'ffffffff', aspect='keep')

@@ -1,5 +1,18 @@
 # Aeon Fuse changelog
 
+## 0.59.6
+- Library views, every theme: the scroll bar keeps the focus until you leave it (the user: "it only lets me use the scroll bar a
+  few times and then it loses focus and goes back to the list itself"). The skin gave the focus back to the list two seconds
+  after the last key press (timer aeonsbreturn), because a Kodi scroll bar takes no OK; on a long list a page takes about as
+  long to draw, so it went while you were still paging. An unseen button now holds the focus for the bar: Up and Down page as
+  before, OK and Back go to the list (Back left the library), Left as before. OK works on the bars that never had the timer
+  too: the music List, the episode and season views, Combined, Flix, pictures and the plain list (`_src/sbhold_0596.py`, run it
+  after a view generator).
+- Fused Glass and Fusion: the cursor of the library scroll bars keeps its shape on short lists (the user: "it looks like a
+  pipette"). A 32 px round image was squeezed to 5 px with 2 px of the ends kept, so the curve ran along the whole cursor. New
+  images drawn at the real width (`fg/sbar5.png`, `sbar5h.png`): small pointed ends and a straight body; on long lists the small
+  diamond stays (`_src/sbnib_0596.py`).
+
 ## 0.59.5
 - Fusion, player controls: "Up next" has the room that is really free, 317 to 513 wide with an HDR chip instead of 290, up to
   585 without one instead of 425 (the user: "episode title is cut off and not scrolling"). How much depends on the title at

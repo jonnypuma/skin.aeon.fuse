@@ -963,7 +963,7 @@
 			<include>Aeon_V_Header</include>
 			<control type="panel" id="520">
 				<left>90</left><top>120</top><width>1720</width><height>690</height>
-				<pagecontrol>5200050</pagecontrol>
+				<pagecontrol>5200090</pagecontrol>
 				<orientation>vertical</orientation>
 				<viewtype label="31130">icon</viewtype>
 				<visible>Container.Content(movies) | Container.Content(sets) | Container.Content(tvshows) | Container.Content(seasons)</visible>
@@ -997,7 +997,7 @@
 			<include>Aeon_V_Header</include>
 			<control type="panel" id="521">
 				<left>90</left><top>120</top><width>1720</width><height>600</height>
-				<pagecontrol>5210050</pagecontrol>
+				<pagecontrol>5210090</pagecontrol>
 				<orientation>vertical</orientation>
 				<viewtype label="31133">icon</viewtype>
 				<visible>Container.Content(movies) | Container.Content(sets) | Container.Content(tvshows) | Container.Content(episodes) | Container.Content(musicvideos)</visible>
@@ -1031,7 +1031,7 @@
 			<include>Aeon_V_Header</include>
 			<control type="panel" id="525">
 				<left>90</left><top>120</top><width>1720</width><height>600</height>
-				<pagecontrol>5250050</pagecontrol>
+				<pagecontrol>5250090</pagecontrol>
 				<orientation>vertical</orientation>
 				<viewtype label="31134">icon</viewtype>
 				<visible>Container.Content(movies) | Container.Content(sets) | Container.Content(tvshows) | Container.Content(musicvideos) | Container.Content(seasons)</visible>
@@ -1065,7 +1065,7 @@
 			<include>Aeon_V_Header</include>
 			<control type="panel" id="526">
 				<left>90</left><top>120</top><width>1720</width><height>700</height>
-				<pagecontrol>5260050</pagecontrol>
+				<pagecontrol>5260090</pagecontrol>
 				<orientation>vertical</orientation>
 				<viewtype label="31136">icon</viewtype>
 				<visible>Container.Content(movies) | Container.Content(sets) | Container.Content(tvshows)</visible>
@@ -1143,7 +1143,7 @@
 			<include>Aeon_V_Header</include>
 			<control type="list" id="522">
 				<left>90</left><top>108</top><width>760</width><height>868</height>
-				<pagecontrol>5220050</pagecontrol>
+				<pagecontrol>5220090</pagecontrol>
 				<orientation>vertical</orientation>
 				<focusposition>0</focusposition>
 				<viewtype label="31140">list</viewtype>
@@ -1285,7 +1285,7 @@
 			<include>Aeon_V_Header</include>
 			<control type="list" id="524">
 				<left>90</left><top>108</top><width>1000</width><height>868</height>
-				<pagecontrol>5240050</pagecontrol>
+				<pagecontrol>5240090</pagecontrol>
 				<orientation>vertical</orientation>
 				<focusposition>6</focusposition>
 				<movement>2</movement>
@@ -1762,18 +1762,19 @@
 					<onclick condition="!String.IsEqual(Container($PARAM[cid]).ListItemAbsolute(0).SortLetter,Z)">Action(JumpSMS9)</onclick>
 					<onclick condition="!String.IsEqual(Container($PARAM[cid]).ListItemAbsolute(0).SortLetter,Z)">Action(JumpSMS9)</onclick>
 				</control>
-				<control type="scrollbar" id="$PARAM[base]50">
+				<control type="scrollbar" id="$PARAM[base]90">
 					<left>46</left><top>0</top><width>12</width><height>810</height>
 					<texturesliderbackground colordiffuse="$VAR[Aeon_SBTrack]">common/white.png</texturesliderbackground>
-					<texturesliderbar colordiffuse="$VAR[Aeon_SBBar]">common/white.png</texturesliderbar>
+					<texturesliderbar colordiffuse="$VAR[SBH_SBBar_SBFocus_L]">common/white.png</texturesliderbar>
 					<texturesliderbarfocus colordiffuse="$VAR[Aeon_SBFocus_L]">common/white.png</texturesliderbarfocus>
-					<textureslidernib colordiffuse="$VAR[Aeon_SBBar]">common/white.png</textureslidernib>
+					<textureslidernib colordiffuse="$VAR[SBH_SBBar_SBBarFocus]">common/white.png</textureslidernib>
 					<textureslidernibfocus colordiffuse="$VAR[Aeon_SBBarFocus]">common/white.png</textureslidernibfocus>
 					<orientation>vertical</orientation>
 					<showonepage>true</showonepage>
 					<onleft>$PARAM[base]01</onleft><onright>noop</onright><onback>SetFocus($PARAM[cid])</onback>
 					<visible>$PARAM[scroll]</visible>
 				</control>
+				<!-- sbhold --><control type="button" id="$PARAM[base]50"><left>46</left><top>0</top><width>1</width><height>1</height><label /><texturefocus /><texturenofocus /><onup>PageUp($PARAM[base]90)</onup><ondown>PageDown($PARAM[base]90)</ondown><onleft>$PARAM[base]01</onleft><onright>noop</onright><onback>$PARAM[cid]</onback><onclick>SetFocus($PARAM[cid])</onclick><visible>Control.IsVisible($PARAM[base]90)</visible></control><!-- /sbhold -->
 			</control>
 		</definition>
 	</include>
@@ -1791,7 +1792,7 @@
 			<include>Aeon_M_Menu</include>
 			<control type="panel" id="530">
 				<left>90</left><top>120</top><width>1720</width><height>640</height>
-				<pagecontrol>5300050</pagecontrol>
+				<pagecontrol>5300090</pagecontrol>
 				<orientation>vertical</orientation>
 				<viewtype label="31090">icon</viewtype>
 				<visible>Container.Content(albums) | Container.Content(artists) | Container.Content(songs)</visible>
@@ -1869,7 +1870,7 @@
 			<include>Aeon_M_Menu</include>
 			<control type="list" id="532">
 				<left>90</left><top>144</top><width>1450</width><height>828</height>
-				<pagecontrol>5320050</pagecontrol>
+				<pagecontrol>5320090</pagecontrol>
 				<orientation>vertical</orientation>
 				<focusposition>4</focusposition>
 				<movement>2</movement>
@@ -2021,7 +2022,7 @@
 			<include>Aeon_M_Menu</include>
 			<control type="list" id="533">
 				<left>90</left><top>144</top><width>1450</width><height>828</height>
-				<pagecontrol>5330050</pagecontrol>
+				<pagecontrol>5330090</pagecontrol>
 				<orientation>vertical</orientation>
 				<focusposition>4</focusposition>
 				<movement>2</movement>
@@ -2055,7 +2056,7 @@
 			<include>Aeon_M_Menu</include>
 			<control type="panel" id="534">
 				<left>90</left><top>120</top><width>1720</width><height>640</height>
-				<pagecontrol>5340050</pagecontrol>
+				<pagecontrol>5340090</pagecontrol>
 				<orientation>vertical</orientation>
 				<viewtype label="31088">icon</viewtype>
 				<visible>Container.Content(artists)</visible>

@@ -201,16 +201,8 @@
 		<onstop condition="Window.IsActive(filemanager) + Control.HasFocus(60)">SetFocus(20)</onstop>
 		<onstop condition="Window.IsActive(filemanager) + Control.HasFocus(61)">SetFocus(21)</onstop>
 	</timer>
-	<!-- A scroll bar cannot take OK (Kodi gives it no click), so the list takes the focus back by itself two seconds after
-	     the last key press on the scroll bar of a library view. -->
-	<timer>
-		<name>aeonsbreturn</name>
-		<description>Scroll bar: focus returns to the list</description>
-		<start>[Control.HasFocus(5103) | Control.HasFocus(5130) | Control.HasFocus(5200050) | Control.HasFocus(5210050) | Control.HasFocus(5220050) | Control.HasFocus(5230050) | Control.HasFocus(5240050) | Control.HasFocus(5250050) | Control.HasFocus(5260050) | Control.HasFocus(5270050) | Control.HasFocus(5300050) | Control.HasFocus(5310050) | Control.HasFocus(5320050) | Control.HasFocus(5330050) | Control.HasFocus(5340050)]</start>
-		<reset>!System.IdleTime(1)</reset>
-		<stop>![Control.HasFocus(5103) | Control.HasFocus(5130) | Control.HasFocus(5200050) | Control.HasFocus(5210050) | Control.HasFocus(5220050) | Control.HasFocus(5230050) | Control.HasFocus(5240050) | Control.HasFocus(5250050) | Control.HasFocus(5260050) | Control.HasFocus(5270050) | Control.HasFocus(5300050) | Control.HasFocus(5310050) | Control.HasFocus(5320050) | Control.HasFocus(5330050) | Control.HasFocus(5340050)] | Integer.IsGreaterOrEqual(Skin.TimerElapsedSecs(aeonsbreturn),2)</stop>
-		<onstop condition="[Control.HasFocus(5103) | Control.HasFocus(5130) | Control.HasFocus(5200050) | Control.HasFocus(5210050) | Control.HasFocus(5220050) | Control.HasFocus(5230050) | Control.HasFocus(5240050) | Control.HasFocus(5250050) | Control.HasFocus(5260050) | Control.HasFocus(5270050) | Control.HasFocus(5300050) | Control.HasFocus(5310050) | Control.HasFocus(5320050) | Control.HasFocus(5330050) | Control.HasFocus(5340050)]">SetFocus(50)</onstop>
-	</timer>
+	<!-- 0.59.6: aeonsbreturn is gone: it took the focus off a library view's scroll bar while the user was still paging.
+	     The bars keep it now and take OK (_src/sbhold_0596.py). -->
 	<!-- Now playing: step to the artist's next fanart every 16 seconds (aeon.npfan 0-4; a number without a picture shows the main one) -->
 	<timer>
 		<name>aeonnpfan</name>

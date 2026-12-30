@@ -121,6 +121,11 @@
 			</include>
 		</definition>
 	</include>
+	<!-- 0.59.4 fgsspin_0594: Aeon Glass, the settings arrow in focus: a gold box with a dark arrow -->
+	<include name="AG_SpinTex">
+		<textureupfocus colordiffuse="fg_mark">common/aeon_spin_on.png</textureupfocus>
+		<texturedownfocus colordiffuse="fg_mark" flipx="true">common/aeon_spin_on.png</texturedownfocus>
+	</include>
 	<include name="AG_SettingTemplates_c">
 		<param name="width">1264</param>
 		<param name="sliderwidth">220</param>
@@ -147,6 +152,7 @@
 				<radioheight>24</radioheight>
 			</control>
 			<control type="spincontrolex" id="9">
+				<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)">AG_SpinTex</include>
 				<description>Default SpinControlex</description>
 				<include content="AG_SettingRow">
 					<param name="width" value="$PARAM[width]"/>

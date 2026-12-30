@@ -498,6 +498,7 @@
 					<label>$LOCALIZE[19206]</label>
 				</control>
 				<control type="spincontrolex" id="13">
+					<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)">AG_SpinTex</include>
 					<description>EPG source</description>
 					<include content="Misc_RowLook"><param name="width" value="620"/></include>
 					<label>$LOCALIZE[19200]</label>
@@ -1626,6 +1627,8 @@
 					<orientation>horizontal</orientation>
 					<itemgap>16</itemgap>
 					<control type="edit" id="17">
+						<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+						<include>Aeon_TexRowFocus</include>
 						<description>Value</description>
 						<width>680</width>
 						<height>dialog_row_h</height>
@@ -1698,6 +1701,8 @@
 				<param name="header_label" value="$LOCALIZE[19142]"/>
 			</include>
 			<control type="edit" id="9">
+				<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+				<include>Aeon_TexRowFocus</include>
 				<left>dialog_pad</left>
 				<top>dialog_content_top</top>
 				<width>1340</width>
@@ -1759,6 +1764,7 @@
 					<onright>31</onright>
 				</control>
 				<control type="spincontrolex" id="18">
+					<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)">AG_SpinTex</include>
 					<description>Genre</description>
 					<include content="Misc_RowLook"><param name="width" value="650"/></include>
 					<label>$LOCALIZE[515]</label>
@@ -1794,12 +1800,14 @@
 				<onup>9</onup>
 				<ondown>9</ondown>
 				<control type="spincontrolex" id="12">
+					<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)">AG_SpinTex</include>
 					<description>Min duration</description>
 					<include content="Misc_RowLook"><param name="width" value="650"/></include>
 					<label>$LOCALIZE[19130]</label>
 					<onleft>10</onleft>
 				</control>
 				<control type="spincontrolex" id="13">
+					<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)">AG_SpinTex</include>
 					<description>Max duration</description>
 					<include content="Misc_RowLook"><param name="width" value="650"/></include>
 					<label>$LOCALIZE[19131]</label>
@@ -1830,12 +1838,14 @@
 					<onleft>18</onleft>
 				</control>
 				<control type="spincontrolex" id="21">
+					<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)">AG_SpinTex</include>
 					<description>Groups</description>
 					<include content="Misc_RowLook"><param name="width" value="650"/></include>
 					<label>$LOCALIZE[19141]</label>
 					<onleft>20</onleft>
 				</control>
 				<control type="spincontrolex" id="23">
+					<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)">AG_SpinTex</include>
 					<description>Channels</description>
 					<include content="Misc_RowLook"><param name="width" value="650"/></include>
 					<label>$LOCALIZE[19148]</label>

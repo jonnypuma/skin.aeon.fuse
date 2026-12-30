@@ -1,5 +1,16 @@
 # Aeon Fuse changelog
 
+## 0.59.4
+- Fusion: in every settings row with arrows, the arrow in focus is filled with gold and has a dark arrow in it, the gold of
+  the On switch in the same rows. It was a white outline next to a fainter white outline, hard to tell apart on the frosted
+  bar (the user). It is the same in Kodi's settings, add-on settings, the player's settings and the guide search
+  (`_src/fgsspin_0594.py`).
+- Aeon Glass: the same for its arrows, as a square gold box the size of the arrow. They were white and a fainter white on the
+  frosted bar. Aeon and Fused Glass, with dark arrows on a white bar, are unchanged.
+- Aeon Glass and Fused Glass: three text fields have the focus bar of the other rows, frosted in Aeon Glass and rounded in
+  Fused Glass: the search field of the guide search, the value of a smart playlist rule and the name of a new media source.
+  They had a square white bar in every style (`_src/editfocus_0594.py`).
+
 ## 0.59.3
 - Fusion: a lower bar for the player controls (the user: "feels and looks too big"). 234 high instead of 360, with a
   smaller poster and one row of twelve buttons; the name of the button in focus and what is on now (subtitles, sound,

@@ -225,6 +225,7 @@
 				<include condition="![$PARAM[fgs] + $EXP[FGS]]">Aeon_RadioSize24</include>
 			</control>
 			<control type="spincontrolex" id="9">
+				<include condition="Skin.HasSetting(aeon.vglass) + !Skin.HasSetting(aeon.fglass)">AG_SpinTex</include>
 				<include condition="$PARAM[fgs] + $EXP[FGS]">FGS_SpinTex</include>
 				<include content="Aeon_SettingRow"><param name="width" value="$PARAM[width]"/><param name="fgs" value="$PARAM[fgs]"/><param name="pre" value="$PARAM[pre]"/><param name="fgswidth" value="$PARAM[fgswidth]"/></include>
 			</control>

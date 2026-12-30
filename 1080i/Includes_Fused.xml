@@ -3592,6 +3592,8 @@
 				<param name="label" value="$LOCALIZE[1022]"/>
 			</include>
 			<control type="edit" id="12">
+				<focusedcolor>$VAR[Aeon_OnBarInk]</focusedcolor>
+				<include>Aeon_TexRowFocus</include>
 				<description>Name</description>
 				<left>dialog_pad</left>
 				<top>488</top>
@@ -15772,8 +15774,8 @@
 		<spinheight>32</spinheight>
 		<textureup colordiffuse="8cffffff">fg/fgs_spin_up.png</textureup>
 		<texturedown colordiffuse="8cffffff">fg/fgs_spin_down.png</texturedown>
-		<textureupfocus colordiffuse="ffffffff">fg/fgs_spin_up.png</textureupfocus>
-		<texturedownfocus colordiffuse="ffffffff">fg/fgs_spin_down.png</texturedownfocus>
+		<textureupfocus colordiffuse="fg_mark">fg/fgs_spin_up_on.png</textureupfocus>
+		<texturedownfocus colordiffuse="fg_mark">fg/fgs_spin_down_on.png</texturedownfocus>
 		<textureupdisabled colordiffuse="33ffffff">fg/fgs_spin_up.png</textureupdisabled>
 		<texturedowndisabled colordiffuse="33ffffff">fg/fgs_spin_down.png</texturedowndisabled>
 	</include>
